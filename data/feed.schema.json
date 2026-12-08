@@ -1,0 +1,27 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "pqb-x-tracker feed",
+  "type": "object",
+  "required": ["updated_at", "query_notes", "posts", "news"],
+  "properties": {
+    "sample": {"type": "boolean", "description": "true only for the seeded example data"},
+    "schema_version": {"type": "integer", "const": 1},
+    "updated_at": {"type": "string", "format": "date-time"},
+    "query_notes": {"type": "string"},
+    "posts": {"type": "array", "items": {"type": "object",
+      "required": ["id","url","author_handle","author_name","created_at","text","likes","reposts","replies","quotes","topic_tags"],
+      "properties": {
+        "id": {"type": "string"}, "url": {"type": "string", "format": "uri"},
+        "author_handle": {"type": "string"}, "author_name": {"type": "string"},
+        "created_at": {"type": "string", "format": "date-time"}, "text": {"type": "string"},
+        "likes": {"type": "integer", "minimum": 0}, "reposts": {"type": "integer", "minimum": 0},
+        "replies": {"type": "integer", "minimum": 0}, "quotes": {"type": "integer", "minimum": 0},
+        "topic_tags": {"type": "array", "items": {"type": "string"}}}}},
+    "news": {"type": "array", "items": {"type": "object",
+      "required": ["title","url","source","published_at","summary"],
+      "properties": {
+        "title": {"type": "string"}, "url": {"type": "string", "format": "uri"},
+        "source": {"type": "string"}, "published_at": {"type": "string", "format": "date-time"},
+        "summary": {"type": "string"}}}}
+  }
+}

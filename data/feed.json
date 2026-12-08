@@ -1,0 +1,76 @@
+{
+  "sample": true,
+  "schema_version": 1,
+  "updated_at": "2026-12-08T22:00:00Z",
+  "query_notes": "SAMPLE DATA - not real posts. Replace with real data; the updater sets \"sample\" to false.",
+  "posts": [
+    {
+      "id": "1000000000000000001",
+      "url": "https://x.com/example_dev/status/1000000000000000001",
+      "author_handle": "example_dev",
+      "author_name": "Example Dev (sample)",
+      "created_at": "2026-12-08T20:15:00Z",
+      "text": "SAMPLE: Discussion of BIP-360 (P2MR) and how it would change Bitcoin's quantum exposure.",
+      "likes": 120,
+      "reposts": 30,
+      "replies": 14,
+      "quotes": 5,
+      "topic_tags": ["BIP-360", "P2MR"]
+    },
+    {
+      "id": "1000000000000000002",
+      "url": "https://x.com/example_researcher/status/1000000000000000002",
+      "author_handle": "example_researcher",
+      "author_name": "Example Researcher (sample)",
+      "created_at": "2026-12-08T18:40:00Z",
+      "text": "SAMPLE: Hash-based signatures like SHRINCS trade signature size for conservative security assumptions.",
+      "likes": 340,
+      "reposts": 88,
+      "replies": 41,
+      "quotes": 12,
+      "topic_tags": ["SHRINCS", "hash-based signatures"]
+    },
+    {
+      "id": "1000000000000000003",
+      "url": "https://x.com/example_analyst/status/1000000000000000003",
+      "author_handle": "example_analyst",
+      "author_name": "Example Analyst (sample)",
+      "created_at": "2026-12-07T14:05:00Z",
+      "text": "SAMPLE: Should coins at risk from quantum attacks be frozen? The QRAMP deadline debate continues.",
+      "likes": 910,
+      "reposts": 260,
+      "replies": 205,
+      "quotes": 77,
+      "topic_tags": ["QRAMP", "quantum freeze", "BIP-361"]
+    },
+    {
+      "id": "1000000000000000004",
+      "url": "https://x.com/example_dev2/status/1000000000000000004",
+      "author_handle": "example_dev2",
+      "author_name": "Example Dev Two (sample)",
+      "created_at": "2026-12-06T09:30:00Z",
+      "text": "SAMPLE: CHECKSIGMUX would let script pick a signature scheme per input. Thread on the design.",
+      "likes": 55,
+      "reposts": 9,
+      "replies": 6,
+      "quotes": 1,
+      "topic_tags": ["CHECKSIGMUX"]
+    }
+  ],
+  "news": [
+    {
+      "title": "SAMPLE: Post-quantum Bitcoin proposals compared",
+      "url": "https://example.com/sample-news-1",
+      "source": "Example News",
+      "published_at": "2026-12-08T12:00:00Z",
+      "summary": "Sample summary of an article about post-quantum Bitcoin proposals."
+    },
+    {
+      "title": "SAMPLE: Developers debate quantum freeze timeline",
+      "url": "https://example.com/sample-news-2",
+      "source": "Example Wire",
+      "published_at": "2026-12-05T16:30:00Z",
+      "summary": "Sample summary of an article about the freeze debate."
+    }
+  ]
+}
