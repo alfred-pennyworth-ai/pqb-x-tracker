@@ -55,7 +55,6 @@
           type="button"
           class="theme-toggle"
           aria-pressed="false"
-          aria-label="Dark mode"
         >
           <span class="theme-toggle-icon" aria-hidden="true"></span>
           <span class="theme-toggle-text">Dark mode</span>
@@ -77,8 +76,9 @@
 
     <section id="error-panel" class="banner banner-error" role="alert" hidden>
       <div class="error-body">
-        <h2 class="error-heading">Unable to load feed</h2>
+        <h2 id="error-heading" class="error-heading" tabindex="-1">Unable to load feed</h2>
         <p id="error-message" class="error-message">The feed data could not be loaded.</p>
+        <p id="error-detail" class="error-detail" hidden></p>
       </div>
       <button id="retry-button" type="button" class="btn btn-primary">Retry</button>
     </section>
