@@ -46,12 +46,15 @@
 
   // Cached DOM references (matching IDs in site/index.html)
   var dom = {
+    mainContent: document.getElementById("main-content"),
     lastUpdatedValue: document.getElementById("last-updated-value"),
     staleBadge: document.getElementById("stale-badge"),
     themeToggle: document.getElementById("theme-toggle"),
     sampleBanner: document.getElementById("sample-banner"),
     errorPanel: document.getElementById("error-panel"),
+    errorHeading: document.getElementById("error-heading"),
     errorMessage: document.getElementById("error-message"),
+    errorDetail: document.getElementById("error-detail"),
     retryButton: document.getElementById("retry-button"),
     loadingPanel: document.getElementById("loading-panel"),
     feedApp: document.getElementById("feed-app"),
@@ -142,6 +145,14 @@
     }
 
     return isFuture ? "in " + value + " " + unit : value + " " + unit + " ago";
+  }
+
+  function formatPostTimeText(ms, nowMs) {
+    return formatRelativeTime(ms, nowMs) + " \u00b7 " + formatAbsoluteTime(ms);
+  }
+
+  function formatNewsTimeText(ms, nowMs) {
+    return formatAbsoluteTime(ms) + " (" + formatRelativeTime(ms, nowMs) + ")";
   }
 
   /**
@@ -370,6 +381,29 @@
     return 0;
   }
 
+  function compareIdsDesc(aId, bId) {
+    if (
+      typeof BigInt === "function" &&
+      /^\d+$/.test(aId) &&
+      /^\d+$/.test(bId)
+    ) {
+      try {
+        var aBig = BigInt(aId);
+        var bBig = BigInt(bId);
+        if (bBig > aBig) {
+          return 1;
+        }
+        if (bBig < aBig) {
+          return -1;
+        }
+        return 0;
+      } catch (e) {
+        // Fall through to string comparison.
+      }
+    }
+    return bId.localeCompare(aId);
+  }
+
   function postMatchesSearch(post, query) {
     if (!query) {
       return true;
@@ -442,7 +476,7 @@
           return b.score - a.score;
         }
       }
-      return b.id.localeCompare(a.id);
+      return compareIdsDesc(a.id, b.id);
     });
 
     return filtered;
@@ -469,27 +503,66 @@
      Rendering (createElement + textContent only)
      ------------------------------------------------------------------------ */
 
-  function renderLastUpdated() {
-    clearElement(dom.lastUpdatedValue);
+  function renderLastUpdated(nowMs) {
+    var currentMs = typeof nowMs === "number" ? nowMs : Date.now();
 
     if (isNaN(state.updatedAtMs)) {
+      clearElement(dom.lastUpdatedValue);
       dom.lastUpdatedValue.textContent = "Unknown";
       dom.staleBadge.hidden = true;
       return;
     }
 
-    var nowMs = Date.now();
-    var timeEl = document.createElement("time");
-    timeEl.setAttribute("datetime", state.updatedAtRaw);
-    timeEl.textContent =
+    var nextText =
       formatAbsoluteTime(state.updatedAtMs) +
       " (" +
-      formatRelativeTime(state.updatedAtMs, nowMs) +
+      formatRelativeTime(state.updatedAtMs, currentMs) +
       ")";
-    dom.lastUpdatedValue.appendChild(timeEl);
 
-    var isStale = nowMs - state.updatedAtMs > STALE_THRESHOLD_MS;
+    var existingTime = dom.lastUpdatedValue.querySelector("time");
+    if (existingTime) {
+      existingTime.setAttribute("datetime", state.updatedAtRaw);
+      if (existingTime.textContent !== nextText) {
+        existingTime.textContent = nextText;
+      }
+    } else {
+      clearElement(dom.lastUpdatedValue);
+      var timeEl = document.createElement("time");
+      timeEl.setAttribute("datetime", state.updatedAtRaw);
+      timeEl.textContent = nextText;
+      dom.lastUpdatedValue.appendChild(timeEl);
+    }
+
+    var isStale = currentMs - state.updatedAtMs > STALE_THRESHOLD_MS;
     dom.staleBadge.hidden = !isStale;
+  }
+
+  /**
+   * Update relative timestamps across the header, post cards, and news cards
+   * in place so focus, selection, and scroll position are preserved.
+   */
+  function refreshRelativeTimes() {
+    var nowMs = Date.now();
+
+    if (!isNaN(state.updatedAtMs)) {
+      renderLastUpdated(nowMs);
+    }
+
+    var timeNodes = dom.feedApp.querySelectorAll("time[data-timestamp-ms]");
+    for (var i = 0; i < timeNodes.length; i++) {
+      var el = timeNodes[i];
+      var ms = Number(el.getAttribute("data-timestamp-ms"));
+      if (isNaN(ms)) {
+        continue;
+      }
+      var nextText =
+        el.getAttribute("data-time-format") === "relative-first"
+          ? formatPostTimeText(ms, nowMs)
+          : formatNewsTimeText(ms, nowMs);
+      if (el.textContent !== nextText) {
+        el.textContent = nextText;
+      }
+    }
   }
 
   function renderTagChips() {
@@ -518,8 +591,18 @@
 
         var countSpan = document.createElement("span");
         countSpan.className = "tag-chip-count";
+        countSpan.setAttribute("aria-hidden", "true");
         countSpan.textContent = "(" + formatNumber(entry.count) + ")";
         btn.appendChild(countSpan);
+
+        var srCount = document.createElement("span");
+        srCount.className = "sr-only";
+        srCount.textContent =
+          ", " +
+          formatNumber(entry.count) +
+          " " +
+          pluralize(entry.count, "post", "posts");
+        btn.appendChild(srCount);
 
         btn.addEventListener("click", function () {
           if (state.selectedTags.has(entry.tag)) {
@@ -559,12 +642,13 @@
     li.className = "post-metric";
     var unit = pluralize(value, singular, plural);
     var formatted = formatNumber(value);
-    li.setAttribute("aria-label", formatted + " " + unit);
 
     var valSpan = document.createElement("span");
     valSpan.className = "post-metric-value";
     valSpan.textContent = formatted;
     li.appendChild(valSpan);
+
+    li.appendChild(document.createTextNode(" "));
 
     var labelSpan = document.createElement("span");
     labelSpan.textContent = unit;
@@ -603,10 +687,9 @@
       var timeEl = document.createElement("time");
       timeEl.className = "post-time";
       timeEl.setAttribute("datetime", post.created_at);
-      timeEl.textContent =
-        formatRelativeTime(post.createdMs, nowMs) +
-        " · " +
-        formatAbsoluteTime(post.createdMs);
+      timeEl.setAttribute("data-timestamp-ms", String(post.createdMs));
+      timeEl.setAttribute("data-time-format", "relative-first");
+      timeEl.textContent = formatPostTimeText(post.createdMs, nowMs);
       header.appendChild(timeEl);
     }
 
@@ -657,11 +740,13 @@
       link.href = post.url;
       link.target = "_blank";
       link.rel = "noopener noreferrer";
-      link.setAttribute(
-        "aria-label",
-        "View post by " + displayName + " on X (opens in a new tab)"
-      );
-      link.appendChild(document.createTextNode("View on X "));
+      link.appendChild(document.createTextNode("View on X"));
+
+      var srContext = document.createElement("span");
+      srContext.className = "sr-only";
+      srContext.textContent =
+        ": post by " + displayName + " (opens in a new tab)";
+      link.appendChild(srContext);
 
       var arrow = document.createElement("span");
       arrow.setAttribute("aria-hidden", "true");
@@ -718,12 +803,11 @@
 
       if (!isNaN(item.publishedMs)) {
         var timeEl = document.createElement("time");
+        timeEl.className = "news-time";
         timeEl.setAttribute("datetime", item.published_at);
-        timeEl.textContent =
-          formatAbsoluteTime(item.publishedMs) +
-          " (" +
-          formatRelativeTime(item.publishedMs, nowMs) +
-          ")";
+        timeEl.setAttribute("data-timestamp-ms", String(item.publishedMs));
+        timeEl.setAttribute("data-time-format", "absolute-first");
+        timeEl.textContent = formatNewsTimeText(item.publishedMs, nowMs);
         meta.appendChild(timeEl);
       }
 
@@ -833,11 +917,27 @@
      Feed fetching & error states
      ------------------------------------------------------------------------ */
 
-  function showError(message) {
+  var isLoadingFeed = false;
+
+  function createFeedError(message, detail) {
+    var error = new Error(message);
+    error.isFeedError = true;
+    error.detail = detail || "";
+    return error;
+  }
+
+  function showError(message, detail) {
     dom.loadingPanel.hidden = true;
     dom.feedApp.hidden = true;
     dom.sampleBanner.hidden = true;
     dom.errorMessage.textContent = message;
+    if (detail) {
+      dom.errorDetail.textContent = "Technical detail: " + detail;
+      dom.errorDetail.hidden = false;
+    } else {
+      dom.errorDetail.textContent = "";
+      dom.errorDetail.hidden = true;
+    }
     dom.errorPanel.hidden = false;
     dom.lastUpdatedValue.textContent = "Unavailable";
     dom.staleBadge.hidden = true;
@@ -851,8 +951,9 @@
       !Array.isArray(data.posts) ||
       !Array.isArray(data.news)
     ) {
-      throw new Error(
-        "The feed file is malformed (expected an object with posts and news arrays)."
+      throw createFeedError(
+        "The feed file is malformed and could not be displayed.",
+        "Expected a JSON object with posts and news arrays."
       );
     }
 
@@ -915,11 +1016,40 @@
     dom.feedApp.hidden = false;
   }
 
-  function loadFeed() {
-    dom.errorPanel.hidden = true;
-    dom.loadingPanel.hidden = false;
-    dom.retryButton.disabled = true;
-    dom.retryButton.textContent = "Retrying…";
+  function finishLoad(retrying, succeeded) {
+    isLoadingFeed = false;
+    dom.errorPanel.removeAttribute("aria-busy");
+    dom.retryButton.disabled = false;
+    dom.retryButton.textContent = "Retry";
+
+    if (retrying) {
+      if (succeeded && dom.mainContent) {
+        dom.mainContent.focus();
+      } else if (!succeeded && dom.errorHeading) {
+        dom.errorHeading.focus();
+      }
+    }
+  }
+
+  function loadFeed(isRetry) {
+    if (isLoadingFeed) {
+      return;
+    }
+    isLoadingFeed = true;
+
+    var retrying = Boolean(isRetry) || !dom.errorPanel.hidden;
+    if (retrying) {
+      dom.errorPanel.hidden = false;
+      dom.loadingPanel.hidden = true;
+      dom.errorPanel.setAttribute("aria-busy", "true");
+      dom.retryButton.disabled = true;
+      dom.retryButton.textContent = "Retrying\u2026";
+    } else {
+      dom.errorPanel.hidden = true;
+      dom.loadingPanel.hidden = false;
+      dom.retryButton.disabled = true;
+      dom.retryButton.textContent = "Retry";
+    }
 
     var feedUrl = "data/feed.json?t=" + Date.now();
 
@@ -929,8 +1059,9 @@
     })
       .then(function (response) {
         if (!response.ok) {
-          throw new Error(
-            "Could not load data/feed.json (HTTP " + response.status + ")."
+          throw createFeedError(
+            "Could not load the feed. Please try again.",
+            "HTTP " + response.status + " fetching data/feed.json"
           );
         }
         return response.text();
@@ -940,22 +1071,31 @@
         try {
           parsed = JSON.parse(rawText);
         } catch (e) {
-          throw new Error(
-            "The feed file contains invalid JSON and could not be displayed."
+          throw createFeedError(
+            "The feed file contains invalid JSON and could not be displayed.",
+            e && e.message ? e.message : ""
           );
         }
         applyFeedData(parsed);
+        finishLoad(retrying, true);
       })
       .catch(function (err) {
-        var msg =
-          err && err.message
-            ? err.message
-            : "Could not load data/feed.json. Check your connection and try again.";
-        showError(msg);
-      })
-      .finally(function () {
-        dom.retryButton.disabled = false;
-        dom.retryButton.textContent = "Retry";
+        var friendlyMessage;
+        var technicalDetail = "";
+
+        if (err && err.isFeedError) {
+          friendlyMessage = err.message;
+          technicalDetail = err.detail || "";
+        } else {
+          friendlyMessage =
+            "Could not load the feed. Check your connection and try again.";
+          if (err && err.message) {
+            technicalDetail = err.message;
+          }
+        }
+
+        showError(friendlyMessage, technicalDetail);
+        finishLoad(retrying, false);
       });
   }
 
@@ -1011,18 +1151,20 @@
 
     dom.resetAllButton.addEventListener("click", resetAllFilters);
     dom.postsEmptyReset.addEventListener("click", resetAllFilters);
-    dom.retryButton.addEventListener("click", loadFeed);
+    dom.retryButton.addEventListener("click", function () {
+      loadFeed(true);
+    });
   }
 
   function init() {
     initTheme();
     initControls();
-    loadFeed();
+    loadFeed(false);
 
-    // Keep the "Last updated" relative timestamp and stale hint current.
+    // Keep relative timestamps (header, post cards, news cards) and stale hint current.
     window.setInterval(function () {
-      if (!isNaN(state.updatedAtMs) && !dom.feedApp.hidden) {
-        renderLastUpdated();
+      if (!dom.feedApp.hidden) {
+        refreshRelativeTimes();
       }
     }, RELATIVE_REFRESH_MS);
   }
