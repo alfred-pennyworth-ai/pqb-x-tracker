@@ -10,6 +10,11 @@ It is a companion to [pqbtracker.com](https://pqbtracker.com), deployed at [http
 - The browser never calls X or any external API and requires no API keys. Its only network request is a same-origin relative fetch to `data/feed.json` (with `cache: "no-store"` and a cache-busting query string).
 - All text from `data/feed.json` is treated as untrusted and rendered via DOM nodes (`createElement` / `textContent`, never `innerHTML`). Only explicit `http://` and `https://` URLs are rendered as links.
 
+## Filtering & URL parameters
+
+- **Min engagement**: Posts can be filtered by engagement score (`likes + 2*reposts + 2*quotes + replies`) with the preset buttons **All** (`0`), **5+**, **25+**, and **100+**. The default minimum is `5` (hiding low-engagement posts; the News list is unaffected).
+- **Persistence & `?min=`**: The chosen minimum is saved in `localStorage` (`pqb-x-tracker-min-engagement`) and reflected in the URL as `?min=0`, `?min=25`, or `?min=100` (removed when set to the default `5`). On load, a valid `?min=` query parameter (`0`, `5`, `25`, or `100`) takes precedence over the saved preference.
+
 ## Repository layout
 
 - `site/index.html`, `site/styles.css`, `site/app.js` — the static site.

@@ -10,6 +10,9 @@
   "use strict";
 
   var THEME_STORAGE_KEY = "pqb-x-tracker-theme";
+  var MIN_ENGAGEMENT_STORAGE_KEY = "pqb-x-tracker-min-engagement";
+  var MIN_ENGAGEMENT_PRESETS = [0, 5, 25, 100];
+  var DEFAULT_MIN_ENGAGEMENT = 5;
   var STALE_THRESHOLD_MS = 3 * 60 * 60 * 1000; // 3 hours
   var RELATIVE_REFRESH_MS = 60 * 1000; // 1 minute
 
@@ -42,6 +45,7 @@
     selectedTags: new Set(),
     searchQuery: "",
     sortMode: "newest", // "newest" | "engaged"
+    minEngagement: DEFAULT_MIN_ENGAGEMENT, // 0 | 5 | 25 | 100
   };
 
   // Cached DOM references (matching IDs in site/index.html)
@@ -64,6 +68,9 @@
     clearSearchButton: document.getElementById("clear-search-button"),
     sortNewest: document.getElementById("sort-newest"),
     sortEngaged: document.getElementById("sort-engaged"),
+    minEngagementButtons: document.querySelectorAll(
+      "#min-engagement-group [data-min-engagement]"
+    ),
     tagFilterWrap: document.getElementById("tag-filter-wrap"),
     clearTagsButton: document.getElementById("clear-tags-button"),
     tagChips: document.getElementById("tag-chips"),
@@ -250,6 +257,145 @@
         mediaQuery.addListener(handleSystemChange);
       }
     }
+  }
+
+  /* ------------------------------------------------------------------------
+     Minimum engagement threshold (URL ?min= > localStorage > default 5)
+     ------------------------------------------------------------------------ */
+
+  function parseMinEngagement(raw) {
+    if (typeof raw !== "string") {
+      return null;
+    }
+    var trimmed = raw.trim();
+    if (!/^\d+$/.test(trimmed)) {
+      return null;
+    }
+    // Reject leading zeros such as "05" while still accepting "0".
+    if (trimmed.length > 1 && trimmed.charAt(0) === "0") {
+      return null;
+    }
+    var num = Number(trimmed);
+    for (var i = 0; i < MIN_ENGAGEMENT_PRESETS.length; i++) {
+      if (MIN_ENGAGEMENT_PRESETS[i] === num) {
+        return num;
+      }
+    }
+    return null;
+  }
+
+  function getUrlMinEngagement() {
+    try {
+      var params = new URLSearchParams(window.location.search);
+      if (!params.has("min")) {
+        return null;
+      }
+      return parseMinEngagement(params.get("min"));
+    } catch (e) {
+      return null;
+    }
+  }
+
+  function getSavedMinEngagement() {
+    try {
+      var saved = window.localStorage.getItem(MIN_ENGAGEMENT_STORAGE_KEY);
+      return parseMinEngagement(saved);
+    } catch (e) {
+      // Ignore storage access errors (e.g. private browsing restrictions).
+      return null;
+    }
+  }
+
+  function saveMinEngagement(threshold) {
+    try {
+      window.localStorage.setItem(MIN_ENGAGEMENT_STORAGE_KEY, String(threshold));
+    } catch (e) {
+      // Ignore storage access errors.
+    }
+  }
+
+  function resolveInitialMinEngagement() {
+    var fromUrl = getUrlMinEngagement();
+    if (fromUrl !== null) {
+      return fromUrl;
+    }
+    var fromStorage = getSavedMinEngagement();
+    if (fromStorage !== null) {
+      return fromStorage;
+    }
+    return DEFAULT_MIN_ENGAGEMENT;
+  }
+
+  /**
+   * Reflect the chosen minimum engagement threshold in the URL without
+   * adding a history entry, preserving other query parameters and the hash.
+   * Removes ?min when set to the default threshold (5) to keep URLs clean.
+   */
+  function updateUrlMinEngagement(threshold) {
+    if (
+      !window.history ||
+      typeof window.history.replaceState !== "function"
+    ) {
+      return;
+    }
+    try {
+      var url = new URL(window.location.href);
+      if (threshold === DEFAULT_MIN_ENGAGEMENT) {
+        url.searchParams.delete("min");
+      } else {
+        url.searchParams.set("min", String(threshold));
+      }
+      var nextUrl = url.pathname + url.search + url.hash;
+      var currentUrl =
+        window.location.pathname +
+        window.location.search +
+        window.location.hash;
+      if (nextUrl !== currentUrl) {
+        window.history.replaceState(window.history.state, "", nextUrl);
+      }
+    } catch (e) {
+      // Ignore History API errors (e.g. opaque origins).
+    }
+  }
+
+  function syncMinEngagementButtons() {
+    for (var i = 0; i < dom.minEngagementButtons.length; i++) {
+      var btn = dom.minEngagementButtons[i];
+      var value = parseMinEngagement(btn.getAttribute("data-min-engagement"));
+      btn.setAttribute(
+        "aria-pressed",
+        value === state.minEngagement ? "true" : "false"
+      );
+    }
+  }
+
+  function setMinEngagement(threshold) {
+    var changed = state.minEngagement !== threshold;
+    state.minEngagement = threshold;
+    saveMinEngagement(threshold);
+    updateUrlMinEngagement(threshold);
+    if (changed) {
+      renderAll();
+    } else {
+      syncMinEngagementButtons();
+    }
+  }
+
+  function initMinEngagement() {
+    state.minEngagement = resolveInitialMinEngagement();
+    syncMinEngagementButtons();
+
+    window.addEventListener("popstate", function () {
+      var nextMin = resolveInitialMinEngagement();
+      if (nextMin !== state.minEngagement) {
+        state.minEngagement = nextMin;
+        if (!dom.feedApp.hidden) {
+          renderAll();
+        } else {
+          syncMinEngagementButtons();
+        }
+      }
+    });
   }
 
   /* ------------------------------------------------------------------------
@@ -455,7 +601,11 @@
   function getFilteredSortedPosts() {
     var query = state.searchQuery.trim().toLowerCase();
     var filtered = state.posts.filter(function (post) {
-      return postMatchesTags(post) && postMatchesSearch(post, query);
+      return (
+        post.score >= state.minEngagement &&
+        postMatchesTags(post) &&
+        postMatchesSearch(post, query)
+      );
     });
 
     filtered.sort(function (a, b) {
@@ -721,9 +871,12 @@
       article.appendChild(tagsUl);
     }
 
-    // Footer: engagement counts + View on X link
+    // Footer: engagement counts, engagement score badge, and View on X link
     var footer = document.createElement("div");
     footer.className = "post-footer";
+
+    var engagementWrap = document.createElement("div");
+    engagementWrap.className = "post-engagement";
 
     var metricsUl = document.createElement("ul");
     metricsUl.className = "post-metrics";
@@ -732,7 +885,24 @@
     metricsUl.appendChild(createMetricItem(post.reposts, "repost", "reposts"));
     metricsUl.appendChild(createMetricItem(post.replies, "reply", "replies"));
     metricsUl.appendChild(createMetricItem(post.quotes, "quote", "quotes"));
-    footer.appendChild(metricsUl);
+    engagementWrap.appendChild(metricsUl);
+
+    var formattedScore = formatNumber(post.score);
+    var scoreBadge = document.createElement("span");
+    scoreBadge.className = "post-score-badge";
+
+    var scoreVisual = document.createElement("span");
+    scoreVisual.setAttribute("aria-hidden", "true");
+    scoreVisual.textContent = "Score " + formattedScore;
+    scoreBadge.appendChild(scoreVisual);
+
+    var scoreSr = document.createElement("span");
+    scoreSr.className = "sr-only";
+    scoreSr.textContent = "Engagement score: " + formattedScore;
+    scoreBadge.appendChild(scoreSr);
+
+    engagementWrap.appendChild(scoreBadge);
+    footer.appendChild(engagementWrap);
 
     if (isSafeHttpUrl(post.url)) {
       var link = document.createElement("a");
@@ -828,9 +998,12 @@
     var nowMs = Date.now();
     var hasActiveTags = state.selectedTags.size > 0;
     var hasActiveSearch = state.searchQuery.trim().length > 0;
-    var hasAnyFilter = hasActiveTags || hasActiveSearch;
+    var hasCustomMinEngagement =
+      state.minEngagement !== DEFAULT_MIN_ENGAGEMENT;
+    var hasAnyFilter =
+      hasActiveTags || hasActiveSearch || hasCustomMinEngagement;
 
-    // Sync sort button pressed states
+    // Sync sort and min-engagement button pressed states
     dom.sortNewest.setAttribute(
       "aria-pressed",
       state.sortMode === "newest" ? "true" : "false"
@@ -839,6 +1012,7 @@
       "aria-pressed",
       state.sortMode === "engaged" ? "true" : "false"
     );
+    syncMinEngagementButtons();
 
     // Sync clear / reset button visibility
     dom.clearSearchButton.hidden = state.searchQuery.length === 0;
@@ -880,8 +1054,15 @@
         dom.postsEmptyMessage.textContent = "No posts are in the feed yet.";
         dom.postsEmptyReset.hidden = true;
       } else {
-        dom.postsEmptyMessage.textContent =
-          "No posts match your current topic tags or search query.";
+        if (state.minEngagement > 0) {
+          dom.postsEmptyMessage.textContent =
+            "No posts match your current filters with a minimum engagement of " +
+            formatNumber(state.minEngagement) +
+            ".";
+        } else {
+          dom.postsEmptyMessage.textContent =
+            "No posts match your current topic tags or search query.";
+        }
         dom.postsEmptyReset.hidden = !hasAnyFilter;
       }
     } else {
@@ -1019,7 +1200,7 @@
   function finishLoad(retrying, succeeded) {
     isLoadingFeed = false;
     dom.errorPanel.removeAttribute("aria-busy");
-    dom.retryButton.disabled = false;
+    dom.retryButton.removeAttribute("aria-disabled");
     dom.retryButton.textContent = "Retry";
 
     if (retrying) {
@@ -1038,16 +1219,18 @@
     isLoadingFeed = true;
 
     var retrying = Boolean(isRetry) || !dom.errorPanel.hidden;
+    // Use aria-disabled instead of the disabled attribute so Chromium does
+    // not drop focus from the Retry button onto <body> while retrying.
     if (retrying) {
       dom.errorPanel.hidden = false;
       dom.loadingPanel.hidden = true;
       dom.errorPanel.setAttribute("aria-busy", "true");
-      dom.retryButton.disabled = true;
+      dom.retryButton.setAttribute("aria-disabled", "true");
       dom.retryButton.textContent = "Retrying\u2026";
     } else {
       dom.errorPanel.hidden = true;
       dom.loadingPanel.hidden = false;
-      dom.retryButton.disabled = true;
+      dom.retryButton.setAttribute("aria-disabled", "true");
       dom.retryButton.textContent = "Retry";
     }
 
@@ -1057,6 +1240,16 @@
       cache: "no-store",
       headers: { Accept: "application/json" },
     })
+      .catch(function (err) {
+        // Only network failures from fetch() itself reject with a TypeError.
+        if (err instanceof TypeError) {
+          throw createFeedError(
+            "Could not load the feed. Check your connection and try again.",
+            err.message || ""
+          );
+        }
+        throw err;
+      })
       .then(function (response) {
         if (!response.ok) {
           throw createFeedError(
@@ -1064,7 +1257,12 @@
             "HTTP " + response.status + " fetching data/feed.json"
           );
         }
-        return response.text();
+        return response.text().catch(function (err) {
+          throw createFeedError(
+            "Could not load the feed. Check your connection and try again.",
+            err && err.message ? err.message : ""
+          );
+        });
       })
       .then(function (rawText) {
         var parsed;
@@ -1088,7 +1286,7 @@
           technicalDetail = err.detail || "";
         } else {
           friendlyMessage =
-            "Could not load the feed. Check your connection and try again.";
+            "Something went wrong while displaying the feed.";
           if (err && err.message) {
             technicalDetail = err.message;
           }
@@ -1107,6 +1305,9 @@
     state.selectedTags.clear();
     state.searchQuery = "";
     dom.searchInput.value = "";
+    state.minEngagement = DEFAULT_MIN_ENGAGEMENT;
+    saveMinEngagement(DEFAULT_MIN_ENGAGEMENT);
+    updateUrlMinEngagement(DEFAULT_MIN_ENGAGEMENT);
     renderAll();
     dom.searchInput.focus();
   }
@@ -1138,6 +1339,19 @@
       }
     });
 
+    for (var i = 0; i < dom.minEngagementButtons.length; i++) {
+      (function (btn) {
+        btn.addEventListener("click", function () {
+          var threshold = parseMinEngagement(
+            btn.getAttribute("data-min-engagement")
+          );
+          if (threshold !== null) {
+            setMinEngagement(threshold);
+          }
+        });
+      })(dom.minEngagementButtons[i]);
+    }
+
     dom.clearTagsButton.addEventListener("click", function () {
       if (state.selectedTags.size > 0) {
         state.selectedTags.clear();
@@ -1152,12 +1366,16 @@
     dom.resetAllButton.addEventListener("click", resetAllFilters);
     dom.postsEmptyReset.addEventListener("click", resetAllFilters);
     dom.retryButton.addEventListener("click", function () {
+      if (isLoadingFeed) {
+        return;
+      }
       loadFeed(true);
     });
   }
 
   function init() {
     initTheme();
+    initMinEngagement();
     initControls();
     loadFeed(false);
 

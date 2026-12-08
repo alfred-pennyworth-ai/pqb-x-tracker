@@ -141,6 +141,57 @@
               </button>
             </div>
           </div>
+
+          <div class="engagement-field">
+            <span id="min-engagement-label" class="control-label">Min engagement</span>
+            <span id="min-engagement-desc" class="sr-only">
+              Hides posts whose engagement score (likes + 2 x reposts + 2 x quotes + replies) is below the chosen minimum.
+            </span>
+            <div
+              id="min-engagement-group"
+              class="sort-group"
+              role="group"
+              aria-labelledby="min-engagement-label"
+              aria-describedby="min-engagement-desc"
+            >
+              <button
+                id="min-engagement-0"
+                type="button"
+                class="sort-btn"
+                data-min-engagement="0"
+                aria-pressed="false"
+              >
+                All
+              </button>
+              <button
+                id="min-engagement-5"
+                type="button"
+                class="sort-btn"
+                data-min-engagement="5"
+                aria-pressed="true"
+              >
+                5+
+              </button>
+              <button
+                id="min-engagement-25"
+                type="button"
+                class="sort-btn"
+                data-min-engagement="25"
+                aria-pressed="false"
+              >
+                25+
+              </button>
+              <button
+                id="min-engagement-100"
+                type="button"
+                class="sort-btn"
+                data-min-engagement="100"
+                aria-pressed="false"
+              >
+                100+
+              </button>
+            </div>
+          </div>
         </div>
 
         <div id="tag-filter-wrap" class="tag-filter-wrap" hidden>
