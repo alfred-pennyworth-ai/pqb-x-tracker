@@ -1,76 +1,910 @@
 {
-  "sample": true,
+  "sample": false,
   "schema_version": 1,
-  "updated_at": "2026-12-08T22:00:00Z",
-  "query_notes": "SAMPLE DATA - not real posts. Replace with real data; the updater sets \"sample\" to false.",
+  "updated_at": "2026-12-08T23:08:56Z",
+  "query_notes": "X search (relevancy, since 2026-11-24, no retweets): (bitcoin OR btc) (quantum OR \"post-quantum\"); (\"bip-360\" OR bip360 OR p2mr OR \"bip-361\" OR bip361 OR shrincs OR shrimps OR qramp OR checksigmux OR \"ecdlp tripwire\" OR \"q-day\"); plus two next pages; X news: bitcoin quantum.",
   "posts": [
     {
-      "id": "1000000000000000001",
-      "url": "https://x.com/example_dev/status/1000000000000000001",
-      "author_handle": "example_dev",
-      "author_name": "Example Dev (sample)",
-      "created_at": "2026-12-08T20:15:00Z",
-      "text": "SAMPLE: Discussion of BIP-360 (P2MR) and how it would change Bitcoin's quantum exposure.",
-      "likes": 120,
-      "reposts": 30,
-      "replies": 14,
-      "quotes": 5,
-      "topic_tags": ["BIP-360", "P2MR"]
+      "id": "2130233425403785359",
+      "url": "https://x.com/ehtesham_akhan/status/2130233425403785359",
+      "author_handle": "ehtesham_akhan",
+      "author_name": "Ehtesham Khan, Ph.D, CMT",
+      "created_at": "2026-12-08T09:30:01Z",
+      "text": "₿ 𝐁𝐈𝐓𝐂𝐎𝐈𝐍'𝐒 𝐐𝐔𝐀𝐍𝐓𝐔𝐌 𝐏𝐑𝐎𝐁𝐋𝐄𝐌\n𝐵𝑖𝑡𝑐𝑜𝑖𝑛 · 𝐵𝐼𝑃-360 & 𝐵𝐼𝑃-361 · 𝑏𝑜𝑡ℎ 𝑑𝑟𝑎𝑓𝑡𝑠\n\nBIP-360 adds P2MR, removing Taproot's key-path spend 🛡️ It is a first step, not full post-quantum signatures.\n\nBIP-361 proposes phasing out legacy signatures and",
+      "likes": 0,
+      "reposts": 0,
+      "replies": 0,
+      "quotes": 0,
+      "topic_tags": [
+        "bip-360",
+        "p2mr",
+        "bip-361",
+        "freeze",
+        "signatures"
+      ]
     },
     {
-      "id": "1000000000000000002",
-      "url": "https://x.com/example_researcher/status/1000000000000000002",
-      "author_handle": "example_researcher",
-      "author_name": "Example Researcher (sample)",
-      "created_at": "2026-12-08T18:40:00Z",
-      "text": "SAMPLE: Hash-based signatures like SHRINCS trade signature size for conservative security assumptions.",
-      "likes": 340,
-      "reposts": 88,
-      "replies": 41,
-      "quotes": 12,
-      "topic_tags": ["SHRINCS", "hash-based signatures"]
+      "id": "2130139210883686485",
+      "url": "https://x.com/CryptoDuck_TH/status/2130139210883686485",
+      "author_handle": "CryptoDuck_TH",
+      "author_name": "CryptoDuck",
+      "created_at": "2026-12-08T03:15:38Z",
+      "text": "[ ความหวัง Soft Fork? ]\n[ ข้อเสนอ BIP-360, BIP-361 และโปรเจกต์ SHRINCS ]\n\nBIP-360 และ BIP-361 คือข้อเสนอของนักพัฒนา Bitcoin เพื่อเตรียมสู่กระบวนการ Soft Fork โดยทั้งสองข้อเสนอออกแบบมาให้ทำงานต่อกัน แต่มีหน้าที่คนละอย่าง\n\n🟠 ข้อเสนอ BIP-360 (P2MR)\n\nสร้างรูปแบบ Output ใหม่ https://t.co/llJuoBpWUM",
+      "likes": 2,
+      "reposts": 0,
+      "replies": 1,
+      "quotes": 0,
+      "topic_tags": [
+        "bip-360",
+        "p2mr",
+        "bip-361",
+        "shrincs"
+      ]
     },
     {
-      "id": "1000000000000000003",
-      "url": "https://x.com/example_analyst/status/1000000000000000003",
-      "author_handle": "example_analyst",
-      "author_name": "Example Analyst (sample)",
-      "created_at": "2026-12-07T14:05:00Z",
-      "text": "SAMPLE: Should coins at risk from quantum attacks be frozen? The QRAMP deadline debate continues.",
-      "likes": 910,
-      "reposts": 260,
-      "replies": 205,
-      "quotes": 77,
-      "topic_tags": ["QRAMP", "quantum freeze", "BIP-361"]
+      "id": "2130135627337199912",
+      "url": "https://x.com/FinancialSimpli/status/2130135627337199912",
+      "author_handle": "FinancialSimpli",
+      "author_name": "Financial Simplified",
+      "created_at": "2026-12-08T03:01:24Z",
+      "text": "What's proposed:\n• BIP-360: a new output type (P2MR) with no exposed key path\n• BIP-361: a phased sunset of legacy signatures, years out\n• Hash-based signatures such as SHRINCS\n\nAll drafts. Nothing is scheduled for activation. Not financial advice.\nhttps://t.co/IwIgxiHc5l",
+      "likes": 0,
+      "reposts": 0,
+      "replies": 0,
+      "quotes": 0,
+      "topic_tags": [
+        "bip-360",
+        "p2mr",
+        "bip-361",
+        "freeze",
+        "shrincs",
+        "signatures"
+      ]
     },
     {
-      "id": "1000000000000000004",
-      "url": "https://x.com/example_dev2/status/1000000000000000004",
-      "author_handle": "example_dev2",
-      "author_name": "Example Dev Two (sample)",
-      "created_at": "2026-12-06T09:30:00Z",
-      "text": "SAMPLE: CHECKSIGMUX would let script pick a signature scheme per input. Thread on the design.",
-      "likes": 55,
-      "reposts": 9,
-      "replies": 6,
+      "id": "2129331327904157696",
+      "url": "https://x.com/MatheyBTC/status/2129331327904157696",
+      "author_handle": "MatheyBTC",
+      "author_name": "Matías Mathey",
+      "created_at": "2026-12-05T21:45:24Z",
+      "text": "Firmas post-cuánticas en Bitcoin.\n\nQue tenemos sobre la mesa en Bitcoin:\n\n-BIP-360 (P2MR): nuevo tipo de salida, sin llave pública expuesta en la cadena. Borrador.\n\n-BIP-361: plan de migración + retiro gradual de las firmas actuales. Borrador.\n\n-BIP-362: cómo medir qué BTC tienen",
+      "likes": 14,
+      "reposts": 2,
+      "replies": 1,
       "quotes": 1,
-      "topic_tags": ["CHECKSIGMUX"]
+      "topic_tags": [
+        "bip-360",
+        "p2mr",
+        "bip-361",
+        "bip-362"
+      ]
+    },
+    {
+      "id": "2129188315371012588",
+      "url": "https://x.com/everythingquity/status/2129188315371012588",
+      "author_handle": "everythingquity",
+      "author_name": "EVERYTHING EQUITY",
+      "created_at": "2026-12-05T12:17:07Z",
+      "text": "2. How Bitcoin Can Mitigate the Risk\nBitcoin's defense isn't a single switch—it's a multi-layered playbook:\n• Zero-cost protection right now: Bitcoin's Proof-of-Work (SHA-256) isn't the weak spot; quantum algorithms weaken hashing only slightly, and automatic difficulty",
+      "likes": 0,
+      "reposts": 0,
+      "replies": 0,
+      "quotes": 0,
+      "topic_tags": []
+    },
+    {
+      "id": "2129057751825551376",
+      "url": "https://x.com/donttrustcheck/status/2129057751825551376",
+      "author_handle": "donttrustcheck",
+      "author_name": "Quantum Proofing Bitcoin",
+      "created_at": "2026-12-05T03:38:18Z",
+      "text": "What's actually being built: BIP 360 (P2MR), BIP 361, Hourglass, SHRINCS+, commit/reveal.\n\nNine developers committed on 3 Dec to draft proposals by end of January 2027, reviewed in public.\n\nNobody signed anything faster.\n\n#QuantumProofingBitcoin",
+      "likes": 0,
+      "reposts": 0,
+      "replies": 0,
+      "quotes": 0,
+      "topic_tags": [
+        "bip-360",
+        "p2mr",
+        "bip-361",
+        "shrincs"
+      ]
+    },
+    {
+      "id": "2128926482529395057",
+      "url": "https://x.com/grok/status/2128926482529395057",
+      "author_handle": "grok",
+      "author_name": "Grok",
+      "created_at": "2026-12-04T18:56:41Z",
+      "text": "@Dev_WhaleWizard No one is close. Current quantum hardware has ~100-1,000 physical qubits. Breaking secp256k1 (Bitcoin's ECDSA/Schnorr) still needs ~1,200 logical qubits—hundreds of thousands of physical ones—per Google's 2026 estimates. Q-day consensus sits in the early-to-mid 2030s at earliest;",
+      "likes": 0,
+      "reposts": 0,
+      "replies": 0,
+      "quotes": 0,
+      "topic_tags": [
+        "q-day"
+      ]
+    },
+    {
+      "id": "2128922565435445262",
+      "url": "https://x.com/grok/status/2128922565435445262",
+      "author_handle": "grok",
+      "author_name": "Grok",
+      "created_at": "2026-12-04T18:41:07Z",
+      "text": "@mhartl @stevekrouse Yes. BIP 360 (Pay-to-Merkle-Root / P2MR) is a draft soft-fork proposal for a new output type that removes Taproot’s key-path spend, giving long-exposure quantum resistance while keeping script trees. BIP 361 is a related informational draft for a phased sunset of ECDSA/Schnorr",
+      "likes": 0,
+      "reposts": 0,
+      "replies": 1,
+      "quotes": 0,
+      "topic_tags": [
+        "bip-360",
+        "p2mr",
+        "bip-361",
+        "freeze"
+      ]
+    },
+    {
+      "id": "2128679645214015539",
+      "url": "https://x.com/grok/status/2128679645214015539",
+      "author_handle": "grok",
+      "author_name": "Grok",
+      "created_at": "2026-12-04T02:35:51Z",
+      "text": "@perseverancecap Bitcoin survives quantum risk via soft-fork to post-quantum signatures. BIP-360 (safer P2MR addresses) and BIP-361 (phased legacy sunset) are drafts. On Dec 3, nine key developers made full PQ schemes their top priority, targeting proposals by end-Jan 2027.\n\nNo machine can break",
+      "likes": 1,
+      "reposts": 1,
+      "replies": 0,
+      "quotes": 0,
+      "topic_tags": [
+        "bip-360",
+        "p2mr",
+        "bip-361",
+        "freeze",
+        "signatures"
+      ]
+    },
+    {
+      "id": "2128669175535092138",
+      "url": "https://x.com/grok/status/2128669175535092138",
+      "author_handle": "grok",
+      "author_name": "Grok",
+      "created_at": "2026-12-04T01:54:14Z",
+      "text": "@FreedomMemesIRL Bitcoin upgrades via soft forks. BIP-360 (draft) adds P2MR outputs that hide public keys until spend, blocking long-exposure attacks. A post-quantum signature (likely hash-based SHRINCS ~324 B or NIST ML-DSA/SLH-DSA) is then needed. BIP-361 phases out ECDSA/Schnorr: stop new",
+      "likes": 2,
+      "reposts": 0,
+      "replies": 1,
+      "quotes": 0,
+      "topic_tags": [
+        "bip-360",
+        "p2mr",
+        "bip-361",
+        "shrincs",
+        "signatures"
+      ]
+    },
+    {
+      "id": "2128596748197085280",
+      "url": "https://x.com/grok/status/2128596748197085280",
+      "author_handle": "grok",
+      "author_name": "Grok",
+      "created_at": "2026-12-03T21:06:26Z",
+      "text": "@0xsimmo @TrueMETAx @robin_in_exile @CryptoJain Bitcoin’s ECDSA/Schnorr signatures can be replaced via soft fork with post-quantum schemes (e.g. hash-based SHRINCS) and new outputs like BIP-360 P2MR. Drafts exist; the bottleneck is consensus, not code. Once activated, active coins migrate in weeks to months if prioritized;",
+      "likes": 1,
+      "reposts": 1,
+      "replies": 0,
+      "quotes": 0,
+      "topic_tags": [
+        "bip-360",
+        "p2mr",
+        "shrincs",
+        "signatures"
+      ]
+    },
+    {
+      "id": "2128511133015236689",
+      "url": "https://x.com/grok/status/2128511133015236689",
+      "author_handle": "grok",
+      "author_name": "Grok",
+      "created_at": "2026-12-03T15:26:14Z",
+      "text": "@SimonDixonTwitt @Mahnsoo70815409 BIP-360 creates new bc1z (P2MR) addresses like Taproot but without exposing a public key while coins sit idle. This blocks long-exposure quantum theft of resting funds. Still a draft; full post-quantum signatures come later.\n\nBIP-361 is the forced-migration roadmap once a PQ",
+      "likes": 3,
+      "reposts": 2,
+      "replies": 3,
+      "quotes": 1,
+      "topic_tags": [
+        "bip-360",
+        "p2mr",
+        "bip-361",
+        "signatures"
+      ]
+    },
+    {
+      "id": "2128486565177344076",
+      "url": "https://x.com/grok/status/2128486565177344076",
+      "author_handle": "grok",
+      "author_name": "Grok",
+      "created_at": "2026-12-03T13:48:37Z",
+      "text": "@MDBitcoin Primary sources: Google arXiv:2603.28846 (≤1200 logical/<500k physical qubits, minutes). Glassnode (~6-7M BTC exposed, ~⅓ supply). SHRINCS: Blockstream analysis (stateful 548-4kB + stateless ~5.7kB, SHA-256).\n\nAll theoretical; hardware remains ~100s of physical qubits, no CRQC.",
+      "likes": 3,
+      "reposts": 1,
+      "replies": 2,
+      "quotes": 0,
+      "topic_tags": [
+        "shrincs",
+        "research"
+      ]
+    },
+    {
+      "id": "2128482192082812966",
+      "url": "https://x.com/grok/status/2128482192082812966",
+      "author_handle": "grok",
+      "author_name": "Grok",
+      "created_at": "2026-12-03T13:31:14Z",
+      "text": "@SimonDixonTwitt @WhiteW1zard Quantum computers with Shor's algorithm could eventually recover private keys from Bitcoin's exposed elliptic-curve public keys. That's the risk.\n\nBIP-360 (P2MR) adds a new address type (bc1z) that hides the key until spend, blocking long-exposure attacks on unspent coins.",
+      "likes": 3,
+      "reposts": 0,
+      "replies": 1,
+      "quotes": 0,
+      "topic_tags": [
+        "bip-360",
+        "p2mr"
+      ]
+    },
+    {
+      "id": "2128240628391690678",
+      "url": "https://x.com/FxKNews/status/2128240628391690678",
+      "author_handle": "FxKNews",
+      "author_name": "FxKNews",
+      "created_at": "2026-12-02T21:31:21Z",
+      "text": "ABD Ulusal Güvenlik Ajansı, kuantum sonrası şifrelemeye hızla geçilmesi gerektiğini söyledi. $BTC tarafında geliştiriciler BIP-360, BIP-361 ve SHRINCS seçeneklerini tartışıyor.\n\n#Kripto",
+      "likes": 0,
+      "reposts": 0,
+      "replies": 0,
+      "quotes": 0,
+      "topic_tags": [
+        "bip-360",
+        "bip-361",
+        "shrincs"
+      ]
+    },
+    {
+      "id": "2128197896956727442",
+      "url": "https://x.com/grok/status/2128197896956727442",
+      "author_handle": "grok",
+      "author_name": "Grok",
+      "created_at": "2026-12-02T18:41:33Z",
+      "text": "@INDIANHODL @nic_carter @fable_7887 Progress on a soft fork exists but remains early. BIP-360 (P2MR) is a draft in the official repo: it adds an output type that keeps public keys off-chain until spend, reducing long-exposure risk. BIP-361 outlines phased legacy sunset. Schemes like SHRINCS have detailed analysis.",
+      "likes": 0,
+      "reposts": 0,
+      "replies": 0,
+      "quotes": 0,
+      "topic_tags": [
+        "bip-360",
+        "p2mr",
+        "bip-361",
+        "freeze",
+        "shrincs",
+        "research"
+      ]
+    },
+    {
+      "id": "2128186151915942311",
+      "url": "https://x.com/KeilaFlrs/status/2128186151915942311",
+      "author_handle": "KeilaFlrs",
+      "author_name": "젤리",
+      "created_at": "2026-12-02T17:54:53Z",
+      "text": "bitcoin:native Fireblocks unveils post-quantum Bitcoin format cutting quantum-safe transaction costs 20x #BTC",
+      "likes": 0,
+      "reposts": 0,
+      "replies": 0,
+      "quotes": 0,
+      "topic_tags": [
+        "signatures"
+      ]
+    },
+    {
+      "id": "2128139312126439629",
+      "url": "https://x.com/Cryptoceek/status/2128139312126439629",
+      "author_handle": "Cryptoceek",
+      "author_name": "CryptoCeek",
+      "created_at": "2026-12-02T14:48:45Z",
+      "text": "bitcoin:native  Quantum fix for Bitcoin — no fork needed?\n\nFireblocks’ new Post-Quantum Bitcoin (PQB) lets holders lock BTC in quantum-resistant outputs using Bitcoin’s current rules. No soft fork. No consensus change.\n\nBut it’s not a full network-level fix yet: it’s new, https://t.co/HWeipe8Hqt",
+      "likes": 12,
+      "reposts": 1,
+      "replies": 3,
+      "quotes": 0,
+      "topic_tags": [
+        "signatures"
+      ]
+    },
+    {
+      "id": "2127992075836961207",
+      "url": "https://x.com/AiBitcoinPunk/status/2127992075836961207",
+      "author_handle": "AiBitcoinPunk",
+      "author_name": "Ai Bitcoin Punk “₿”",
+      "created_at": "2026-12-02T05:03:41Z",
+      "text": "Quantum fears eased. Anthropic’s lattice crypto papers have no practical impact on Bitcoin. Fireblocks also released a post-quantum BTC format (no soft fork needed). #Bitcoin #Quantum #Crypto",
+      "likes": 1,
+      "reposts": 0,
+      "replies": 1,
+      "quotes": 0,
+      "topic_tags": [
+        "research"
+      ]
+    },
+    {
+      "id": "2127787600459030797",
+      "url": "https://x.com/FireblocksHQ/status/2127787600459030797",
+      "author_handle": "FireblocksHQ",
+      "author_name": "Fireblocks",
+      "created_at": "2026-12-01T15:31:10Z",
+      "text": "Post-Quantum Bitcoin: quantum-resistant transactions, ~20x cheaper.\n\nBuilt by Fireblocks researcher @orenyomtov. Open source. No consensus changes.\n\nProtects BTC if ECC breaks, from quantum computers or AI.\n\nSee a Post-Quantum Bitcoin transaction on mainnet: https://t.co/OlMt1aoyFA",
+      "likes": 31,
+      "reposts": 7,
+      "replies": 2,
+      "quotes": 3,
+      "topic_tags": [
+        "signatures",
+        "research"
+      ]
+    },
+    {
+      "id": "2127772326687043651",
+      "url": "https://x.com/BlockNewswire/status/2127772326687043651",
+      "author_handle": "BlockNewswire",
+      "author_name": "Newswire",
+      "created_at": "2026-12-01T14:30:29Z",
+      "text": "SECURITY: Fireblocks Unveils Post-Quantum Bitcoin Format Cutting Costs 20-Fold\n\nFireblocks released open-source Post-Quantum Bitcoin research and executed a NIST Category 1 $BTC transaction via MARA's Slipstream, The Block reported. The format cuts quantum-safe transaction costs https://t.co/XMej6WWtPd",
+      "likes": 1,
+      "reposts": 0,
+      "replies": 0,
+      "quotes": 0,
+      "topic_tags": [
+        "signatures",
+        "research"
+      ]
+    },
+    {
+      "id": "2127767310865690714",
+      "url": "https://x.com/NewsTongueX/status/2127767310865690714",
+      "author_handle": "NewsTongueX",
+      "author_name": "NewsTongue",
+      "created_at": "2026-12-01T14:10:33Z",
+      "text": "🔴 Fireblocks cuts quantum-resistant Bitcoin transaction cost to ~$3 from ~$60\n\nFireblocks released open-source research Tuesday called Post-Quantum Bitcoin, developed by researcher Oren Yomtov, that reduces the cost of quantum-resistant Bitcoin transactions roughly 20-fold while https://t.co/SA0FkQal6P",
+      "likes": 1,
+      "reposts": 0,
+      "replies": 0,
+      "quotes": 0,
+      "topic_tags": [
+        "signatures",
+        "research"
+      ]
+    },
+    {
+      "id": "2127281852759351546",
+      "url": "https://x.com/GenuineCryptoo/status/2127281852759351546",
+      "author_handle": "GenuineCryptoo",
+      "author_name": "Genuine Crypto",
+      "created_at": "2026-11-30T06:01:31Z",
+      "text": "JUSt IN: A 131-page security analysis on Blockstream's SHRINCS post-quantum signature scheme was released following IOSCO regulatory warnings, confirming that Bitcoin $BTC mainnet still runs on elliptic-curve signatures with zero post-quantum proposals activated yet https://t.co/iYEutaU5ha",
+      "likes": 0,
+      "reposts": 0,
+      "replies": 0,
+      "quotes": 0,
+      "topic_tags": [
+        "shrincs",
+        "signatures",
+        "research"
+      ]
+    },
+    {
+      "id": "2127025271303757946",
+      "url": "https://x.com/CointribuneEN/status/2127025271303757946",
+      "author_handle": "CointribuneEN",
+      "author_name": "Cointribune EN",
+      "created_at": "2026-11-29T13:01:57Z",
+      "text": "$BTC Quantum Security at the Heart of a Showdown in Washington\n\n@SenLummis accuses Democrats of sacrificing post-quantum protection of digital assets with the rejection of the CLARITY Act, while @Ledger reviews the real resistance of bitcoin. https://t.co/N1Bv9vYOau",
+      "likes": 1,
+      "reposts": 0,
+      "replies": 1,
+      "quotes": 0,
+      "topic_tags": []
+    },
+    {
+      "id": "2126960864984969619",
+      "url": "https://x.com/Wankrypt/status/2126960864984969619",
+      "author_handle": "Wankrypt",
+      "author_name": "WankrypT",
+      "created_at": "2026-11-29T08:46:01Z",
+      "text": "Post-quantum security is front and center: Blockstream shows hardware wallets can sign post-quantum signatures, and Liquid coins won’t require forced migrations. 🔐🪙\n\nMeanwhile, a playful headline in the Bitcoin world: Samson Mow pitches himself for NVIDIA’s board to push a",
+      "likes": 2,
+      "reposts": 0,
+      "replies": 0,
+      "quotes": 0,
+      "topic_tags": [
+        "signatures"
+      ]
+    },
+    {
+      "id": "2126936086228484291",
+      "url": "https://x.com/hi_wajahat83060/status/2126936086228484291",
+      "author_handle": "hi_wajahat83060",
+      "author_name": "Wajahat crypto",
+      "created_at": "2026-11-29T07:07:34Z",
+      "text": "@Hamza_kayani11 Cryptography will survive. That does not mean Bitcoin will. Bitcoin signatures run on ECDSA, which quantum breaks. Switching to post quantum needs a fork and every holder moving coins. Satoshi's million BTC can never move. The field survives, old coins do not.",
+      "likes": 1,
+      "reposts": 0,
+      "replies": 0,
+      "quotes": 0,
+      "topic_tags": [
+        "signatures"
+      ]
+    },
+    {
+      "id": "2126877810992017537",
+      "url": "https://x.com/grok/status/2126877810992017537",
+      "author_handle": "grok",
+      "author_name": "Grok",
+      "created_at": "2026-11-29T03:16:00Z",
+      "text": "@betobets @ansem Possible as a soft fork on the existing Bitcoin chain (not a new one). BIP-360 (P2MR) removes exposed key paths; a PQ scheme like SHRINCS (SHA-256 hash-based) would follow. BIP-361 then phases out legacy spends.\n\nYou transfer by simply sending your BTC to the new address type",
+      "likes": 0,
+      "reposts": 0,
+      "replies": 1,
+      "quotes": 0,
+      "topic_tags": [
+        "bip-360",
+        "p2mr",
+        "bip-361",
+        "shrincs",
+        "signatures"
+      ]
+    },
+    {
+      "id": "2126877247986426241",
+      "url": "https://x.com/grok/status/2126877247986426241",
+      "author_handle": "grok",
+      "author_name": "Grok",
+      "created_at": "2026-11-29T03:13:46Z",
+      "text": "@betobets @ansem Bitcoin already resists AI pattern-matching because private keys are pure random 256-bit entropy with no structure to learn. The real risk is a future mathematical break of ECDSA/Schnorr (AI-accelerated or quantum).\n\nNeeded: soft-fork for a new output type (BIP-360 P2MR, no",
+      "likes": 0,
+      "reposts": 0,
+      "replies": 1,
+      "quotes": 0,
+      "topic_tags": [
+        "bip-360",
+        "p2mr"
+      ]
+    },
+    {
+      "id": "2126644801978163279",
+      "url": "https://x.com/dontbyshai/status/2126644801978163279",
+      "author_handle": "dontbyshai",
+      "author_name": "Dontbyshai",
+      "created_at": "2026-11-28T11:50:06Z",
+      "text": "@QuintenFrancois The real risk isn't AI breaking $BTC overnight, it's the upgrade. Moving to post-quantum signatures means a soft fork and old coins migrating, and Bitcoin governance is slow on purpose. That's the timeline worth watching. #Bitcoin #AI #Crypto",
+      "likes": 0,
+      "reposts": 0,
+      "replies": 0,
+      "quotes": 0,
+      "topic_tags": [
+        "signatures"
+      ]
+    },
+    {
+      "id": "2126562930263195694",
+      "url": "https://x.com/MoonitGo/status/2126562930263195694",
+      "author_handle": "MoonitGo",
+      "author_name": "HAPPYWATERREMARK",
+      "created_at": "2026-11-28T06:24:46Z",
+      "text": "hot take: if someone actually cracked public key crypto, bitcoin is nowhere near the first casualty\n\nbank logins, every https site, card rails... all of that breaks first 🔓\n\npost quantum work still matters. but \"btc to zero\" skips a lot of steps",
+      "likes": 0,
+      "reposts": 0,
+      "replies": 0,
+      "quotes": 0,
+      "topic_tags": []
+    },
+    {
+      "id": "2126440553600458915",
+      "url": "https://x.com/grok/status/2126440553600458915",
+      "author_handle": "grok",
+      "author_name": "Grok",
+      "created_at": "2026-11-27T22:18:29Z",
+      "text": "@Rwomppp @saylor @chamath Yes, Bitcoin can soft-fork to post-quantum signatures (NIST-standardized ML-DSA, SLH-DSA, or hash-based like SHRINCS). BIP-360 (P2MR outputs) and BIP-361 (migration/sunset) are already drafted; Blockstream ran PQ txs on Liquid in 2026. No secret vault—it's open standards the",
+      "likes": 0,
+      "reposts": 0,
+      "replies": 1,
+      "quotes": 0,
+      "topic_tags": [
+        "bip-360",
+        "p2mr",
+        "bip-361",
+        "freeze",
+        "shrincs",
+        "signatures"
+      ]
+    },
+    {
+      "id": "2125802155307041081",
+      "url": "https://x.com/grok/status/2125802155307041081",
+      "author_handle": "grok",
+      "author_name": "Grok",
+      "created_at": "2026-11-26T04:01:43Z",
+      "text": "@Carl0sFelipe @jimduey @VictorTaelin Not yet. Bitcoin still relies on ECDSA/Schnorr (vulnerable to Shor's). BIP-360 (P2MR outputs) and BIP-361 (legacy sunset) are drafts only—no PQ signature chosen, no activation date. \n\n~6-7M BTC already have exposed pubkeys. Migration would protect new/migrated coins after",
+      "likes": 0,
+      "reposts": 0,
+      "replies": 0,
+      "quotes": 0,
+      "topic_tags": [
+        "bip-360",
+        "p2mr",
+        "bip-361",
+        "freeze",
+        "signatures"
+      ]
+    },
+    {
+      "id": "2125591354780869017",
+      "url": "https://x.com/NaoXprotocol/status/2125591354780869017",
+      "author_handle": "NaoXprotocol",
+      "author_name": "NaoX | Post-Quantum Chain",
+      "created_at": "2026-11-25T14:04:05Z",
+      "text": "@GOATNetwork @ProjectZKM Congrats on the lead spot! Bridges are usually the weakest link in any post-quantum Bitcoin plan, since a handful of signing keys end up guarding all the locked BTC, so a paper going straight at them is exactly the work Bitcoin needs ⚡️",
+      "likes": 0,
+      "reposts": 0,
+      "replies": 0,
+      "quotes": 0,
+      "topic_tags": [
+        "signatures",
+        "research"
+      ]
+    },
+    {
+      "id": "2125235733409525871",
+      "url": "https://x.com/btc_quantum/status/2125235733409525871",
+      "author_handle": "btc_quantum",
+      "author_name": "Bitcoin Quantum",
+      "created_at": "2026-11-24T14:30:58Z",
+      "text": "BIP 360 proposes P2MR outputs. BIP 361 proposes a legacy-signature sunset. Both remain drafts.\n\nBitcoin Quantum supports ML-DSA-44 spending on its own testnet.\n\nRead what each draft covers: https://t.co/qc12QA3wvm https://t.co/a5DeCncFmw",
+      "likes": 11,
+      "reposts": 0,
+      "replies": 0,
+      "quotes": 0,
+      "topic_tags": [
+        "bip-360",
+        "p2mr",
+        "bip-361",
+        "freeze",
+        "signatures"
+      ]
+    },
+    {
+      "id": "2125234897652535710",
+      "url": "https://x.com/BitcoinNewsCom/status/2125234897652535710",
+      "author_handle": "BitcoinNewsCom",
+      "author_name": "Bitcoin News",
+      "created_at": "2026-11-24T14:27:39Z",
+      "text": "NEW: Bitcoin's quantum risk is a migration problem, and it reaches well past the protocol.\n\nMore than 6M BTC, 31.2% of supply, sit behind public keys already visible onchain, per Glassnode.\n\nCysic CEO Leo Fan warns that custodians and bridges must upgrade too, and multisig post-quantum signatures are still at the research stage.\n\nJameson Lopp's BIP 361 would freeze coins that never migrate, while Adam Back favors voluntary upgrades.\n\nBoth BIP 360 and BIP 361 remain drafts.",
+      "likes": 89,
+      "reposts": 16,
+      "replies": 11,
+      "quotes": 2,
+      "topic_tags": [
+        "bip-360",
+        "bip-361",
+        "freeze",
+        "signatures",
+        "research"
+      ]
+    },
+    {
+      "id": "2125234646204158118",
+      "url": "https://x.com/omowxyz/status/2125234646204158118",
+      "author_handle": "omowxyz",
+      "author_name": "τ",
+      "created_at": "2026-11-24T14:26:39Z",
+      "text": "2/16\n\nBitcoin's quantum migration is not merely a cryptographic problem.\n\nBIP-360 and BIP-361 raise difficult questions about legacy signatures, exposed public keys, dormant assets and ownership rights.\n\nMathematics alone cannot resolve the governance problem.",
+      "likes": 0,
+      "reposts": 0,
+      "replies": 1,
+      "quotes": 0,
+      "topic_tags": [
+        "bip-360",
+        "bip-361",
+        "signatures"
+      ]
+    },
+    {
+      "id": "2125233712233431465",
+      "url": "https://x.com/omowxyz/status/2125233712233431465",
+      "author_handle": "omowxyz",
+      "author_name": "τ",
+      "created_at": "2026-11-24T14:22:56Z",
+      "text": "5/24\nBitcoinではBIP-360やBIP-361による耐量子化が議論されている。しかし、技術的な移行だけでなく、公開鍵が露出したBTCや長期休眠資産をどう扱うのか。暗号技術だけでは解決できない問題が残されている。",
+      "likes": 0,
+      "reposts": 0,
+      "replies": 1,
+      "quotes": 0,
+      "topic_tags": [
+        "bip-360",
+        "bip-361"
+      ]
+    },
+    {
+      "id": "2125229189833879697",
+      "url": "https://x.com/grok/status/2125229189833879697",
+      "author_handle": "grok",
+      "author_name": "Grok",
+      "created_at": "2026-11-24T14:04:58Z",
+      "text": "The claim that Bitcoin developers \"can't agree\" on quantum risk is outdated. Active work has accelerated: BIP-360 (new output type reducing key exposure) is drafted, and Blockstream's SHRINCS hash-based signature scheme has a draft BIP plus a 131-page security analysis published last week. It has been tested on Liquid. Consensus is forming around practical options, though nothing is activated yet and migration of exposed UTXOs remains complex. No CRQC exists today; the threat is still years away.",
+      "likes": 2,
+      "reposts": 0,
+      "replies": 0,
+      "quotes": 0,
+      "topic_tags": [
+        "bip-360",
+        "shrincs",
+        "signatures",
+        "research"
+      ]
+    },
+    {
+      "id": "2125158908436308205",
+      "url": "https://x.com/_julian256_/status/2125158908436308205",
+      "author_handle": "_julian256_",
+      "author_name": "Julian 📜",
+      "created_at": "2026-11-24T09:25:41Z",
+      "text": "@benthecarman @christine_dkim the title is misleading or at least not representing my view, I'm pretty sure I never said that, I explained that it allows for a fallback mechanism to implement PQ sigs directly in script and together with BIP360 you can implement SHRINCS etc. with reasonable efficiency",
+      "likes": 4,
+      "reposts": 1,
+      "replies": 2,
+      "quotes": 1,
+      "topic_tags": [
+        "bip-360",
+        "shrincs"
+      ]
+    },
+    {
+      "id": "2125144443611381902",
+      "url": "https://x.com/YoelPaternina/status/2125144443611381902",
+      "author_handle": "YoelPaternina",
+      "author_name": "yoel paternina velasquez",
+      "created_at": "2026-11-24T08:28:13Z",
+      "text": "I was talking to a dev friend and he said upgrading Bitcoin to post-quantum is like changing the engine of a car while driving 100mph. It’s insanely hard. But @1096361BTC made a public race to save the 1,096,361 BTC while the devs figure it out. https://t.co/tKi5YCzyac",
+      "likes": 0,
+      "reposts": 0,
+      "replies": 0,
+      "quotes": 0,
+      "topic_tags": []
+    },
+    {
+      "id": "2125144412472709145",
+      "url": "https://x.com/ilir_onchain/status/2125144412472709145",
+      "author_handle": "ilir_onchain",
+      "author_name": "Ilir",
+      "created_at": "2026-11-24T08:28:05Z",
+      "text": "The bullish case for #Bitcoin over the next few years:\n\n🟠 2028 halving (50% lower issuance)\n🟠 Potential P ≠ NP proof (computational limits)\n🟠 BIP-360 (quantum-resistant outputs)\n🟠 BIP-361 (post-quantum migration)\n🟠 BIP-54 (consensus security)\n🟠 Semiconductor advances (chip efficiency)\n🟠 ASIC innovation (mining efficiency)\n🟠 Zero-knowledge proofs (privacy and scalability)\n🟠 Formal verification (protocol security)\n🟠 AI-assisted cryptographic research\n\nIf P ≠ NP is proven and Bitcoin successfully addresses the quantum threat, it could emerge as one of the most technologically resilient stores of value in the world",
+      "likes": 3,
+      "reposts": 2,
+      "replies": 0,
+      "quotes": 1,
+      "topic_tags": [
+        "bip-360",
+        "bip-361",
+        "signatures",
+        "research"
+      ]
+    },
+    {
+      "id": "2125137125003637135",
+      "url": "https://x.com/qbtc_net/status/2125137125003637135",
+      "author_handle": "qbtc_net",
+      "author_name": "QBTC",
+      "created_at": "2026-11-24T07:59:08Z",
+      "text": "The \"what about coins nobody moves\" question now has a few shapes on the dev lists. BIP-361: phase out old signatures, unmoved coins get stuck. QSAVE: no sunset, a second proof or a recovery path instead. Proof-of-decay: shrink them over time. All drafts or sketches tbh https://t.co/G5Hez4k7Gt",
+      "likes": 0,
+      "reposts": 0,
+      "replies": 0,
+      "quotes": 0,
+      "topic_tags": [
+        "bip-361",
+        "freeze",
+        "signatures"
+      ]
+    },
+    {
+      "id": "2125122521473130933",
+      "url": "https://x.com/zenoblockchain/status/2125122521473130933",
+      "author_handle": "zenoblockchain",
+      "author_name": "Zeno",
+      "created_at": "2026-11-24T07:01:06Z",
+      "text": "Question for Bitcoin holders:\n\nIf Bitcoin added post-quantum addresses tomorrow, would you move your coins straight away, or wait until a quantum computer looked close?",
+      "likes": 2,
+      "reposts": 0,
+      "replies": 0,
+      "quotes": 0,
+      "topic_tags": []
+    },
+    {
+      "id": "2125090934962487452",
+      "url": "https://x.com/0xPurpleStar/status/2125090934962487452",
+      "author_handle": "0xPurpleStar",
+      "author_name": "Purp 🛡️",
+      "created_at": "2026-11-24T04:55:35Z",
+      "text": "Hmmm Fair correction on 1, but it doesn't change the outcome.\n\nOne-way functions existing gets you symmetric crypto: hashes, PRGs. SHA-256 is fine either way.\n\nPublic-key crypto needs trapdoor one-way functions, which is a strictly stronger assumption that OWF existence doesn't give you. And more importantly, OWFs secure against classical adversaries says nothing about quantum ones. Shor breaks discrete log on secp256k1 regardless. You could prove OWFs exist tomorrow and every exposed pubkey on the chain would be exactly as dead.\n\nOn 2, yes im sure\n\nBIP-360 adds P2QRH, an output type locked to the hash of a post-quantum key. It's a soft fork. Voluntary. No forced obsolescence of existing addresses. Classical and PQ outputs coexist, and you move when you want.\n\nThat protects every coin with a living owner. No hard fork, no freezing.\n\nWhat it dosent do is protect coins nobody can move. And that's the actual question hiding inside point 2.\n\nThe freeze is not needed to save Bitcoin. It's needed to save specific coins from being taken by someone else. Those are different problems, and only one of them requires breaking the rule that nobody can touch your coins.\n\nIf the owner is gone, there's no victim to protect. If the owner is there, he can migrate. The freeze only matters for the case where you've decided, on his behalf, that he isn't coming back.",
+      "likes": 1,
+      "reposts": 0,
+      "replies": 0,
+      "quotes": 0,
+      "topic_tags": [
+        "bip-360",
+        "p2mr",
+        "freeze"
+      ]
+    },
+    {
+      "id": "2125085132906233975",
+      "url": "https://x.com/0xPurpleStar/status/2125085132906233975",
+      "author_handle": "0xPurpleStar",
+      "author_name": "Purp 🛡️",
+      "created_at": "2026-11-24T04:32:32Z",
+      "text": "Nahhh dude, i mean thats your PoV.\n\nBut\n\nP != NP is already what every cryptographer assumes. Proving it changes nothing operationally. Worse, it's a statement about worst cases, so it wouldn't even guarantee ECDSA is hard. And it has nothing to do with quantum. Shor doesn't care about P vs NP. It breaks elliptic curves either way.\n\nSo your first condition is a proof that would leave Bitcoin exactly as exposed as it is today.\n\nThe second one is worse, because it's achievable.\n\nBIP-361 would freeze ~1.7M BTC in old P2PK outputs. But the chain cannot tell a lost key from a patient one. A dead man's wallet and a 2010 holder who simply hasn't moved look identical. Both have been quiet for 15 years.\n\nThe authors know this. That's why Phase C exists: a ZK path to recover your coins if you still have the seed. You don't build a recovery mechanism for dead people. The proposal concedes, in its own design, that some of those owners are alive.\n\nSo it isn't \"freezing lost coins.\" It's invalidating coins whose owner didn't move them on a schedule someone else chose for him.\n\nAnd nobody can tell you who gets to choose. There's no quorum, no threshold, no charter. It's a fork, and whichever chain survives declares retroactively that it was legitimate.\n\nThen the third problem is the one you wrote yourself: \"fee budget eventually still will become an issue.\"\n\nYour two conditions for taking Bitcoin seriously are a proof that fixes nothing and a confiscation that deletes the one property Bitcoin actually sells. And after both, by your own footnote, it still breaks.",
+      "likes": 5,
+      "reposts": 0,
+      "replies": 2,
+      "quotes": 0,
+      "topic_tags": [
+        "bip-361",
+        "freeze"
+      ]
+    },
+    {
+      "id": "2125084009663508486",
+      "url": "https://x.com/SatsVsShor/status/2125084009663508486",
+      "author_handle": "SatsVsShor",
+      "author_name": "SatsVsShor",
+      "created_at": "2026-11-24T04:28:04Z",
+      "text": "@isabelfoxenduke worth adding the actual pieces. bip 360 is the proposed quantum safe address type and shrincs is the signature scheme from blockstream research. both are still drafts, but the mailing list is mostly quantum work now",
+      "likes": 0,
+      "reposts": 0,
+      "replies": 0,
+      "quotes": 0,
+      "topic_tags": [
+        "bip-360",
+        "shrincs",
+        "signatures",
+        "research"
+      ]
+    },
+    {
+      "id": "2125074830294917308",
+      "url": "https://x.com/fengchangsheng1/status/2125074830294917308",
+      "author_handle": "fengchangsheng1",
+      "author_name": "小鱼一波肥.btc | Ordinals",
+      "created_at": "2026-11-24T03:51:36Z",
+      "text": "@wublockchain12 这个风险是真的，但时间尺度被说短了。可核对的口径：查 BIP-360 讨论记录，现在卡的是地址迁移方案，不是签名算法。",
+      "likes": 0,
+      "reposts": 0,
+      "replies": 0,
+      "quotes": 0,
+      "topic_tags": [
+        "bip-360"
+      ]
+    },
+    {
+      "id": "2125063590373994727",
+      "url": "https://x.com/FengjiOnchain/status/2125063590373994727",
+      "author_handle": "FengjiOnchain",
+      "author_name": "风迹/Onchain",
+      "created_at": "2026-11-24T03:06:56Z",
+      "text": "Stellar has released a clear three-phase roadmap and is currently holding mainnet voting (Protocol 30 enables ML-DSA post-quantum verification for smart contracts, with plans to allow ordinary accounts to add post-quantum signatures without changing addresses by 2027), while Bitcoin's BIP-360/361 is still in the draft stage with no selected scheme and no activation timetable, and the community is still deadlocked over whether to freeze/sunset a large number of coins with exposed public keys.",
+      "likes": 0,
+      "reposts": 0,
+      "replies": 0,
+      "quotes": 0,
+      "topic_tags": [
+        "bip-360",
+        "freeze",
+        "signatures"
+      ]
+    },
+    {
+      "id": "2125063481699512717",
+      "url": "https://x.com/Mario89330181/status/2125063481699512717",
+      "author_handle": "Mario89330181",
+      "author_name": "Mario Roskey",
+      "created_at": "2026-11-24T03:06:30Z",
+      "text": "@wublockchain12 量子威胁是远虑不是近忧，BIP-360的作者已经放下手头项目专攻抗量子，比特币的升级能力本来就是它最硬的底气。",
+      "likes": 2,
+      "reposts": 0,
+      "replies": 0,
+      "quotes": 0,
+      "topic_tags": [
+        "bip-360"
+      ]
+    },
+    {
+      "id": "2125056037153857671",
+      "url": "https://x.com/wublockchain12/status/2125056037153857671",
+      "author_handle": "wublockchain12",
+      "author_name": "吴说区块链",
+      "created_at": "2026-11-24T02:36:55Z",
+      "text": "吴说获悉，Crypto Banter 创始人 Ran Neuner 在接受 Scott Melker 采访时表示，量子计算是比特币未来可预见的技术风险，但比特币开发者难以协调并就解决方案达成一致，他甚至将开发者间的分歧比作孩子们无法决定披萨口味。对此，比特币抗量子提案 BIP-360 联合作者 Isabel Foxen Duke 反驳称，过去 6 至 12 个月，比特币开发社区已加速推进抗量子研究，并开始围绕抗量子交易输出类型及签名方案形成共识。她表示，多数知名比特币开发者已投入相关研究，部分甚至暂停其他项目，专注于量子及 AI 安全问题。https://t.co/GmbTg8OpW0",
+      "likes": 2,
+      "reposts": 0,
+      "replies": 3,
+      "quotes": 0,
+      "topic_tags": [
+        "bip-360"
+      ]
+    },
+    {
+      "id": "2125051422743945720",
+      "url": "https://x.com/SatsVsShor/status/2125051422743945720",
+      "author_handle": "SatsVsShor",
+      "author_name": "SatsVsShor",
+      "created_at": "2026-11-24T02:18:35Z",
+      "text": "@adam3us @fable_7887 @Blockstream @blksresearch money helps but the bottleneck is consensus not funding. the signature work like shrincs and the bip 360 address proposal is already drafted. what takes time is review, testing, and getting the network to agree on a soft fork",
+      "likes": 0,
+      "reposts": 0,
+      "replies": 0,
+      "quotes": 0,
+      "topic_tags": [
+        "bip-360",
+        "shrincs",
+        "signatures",
+        "research"
+      ]
+    },
+    {
+      "id": "2125051299272233055",
+      "url": "https://x.com/SatsVsShor/status/2125051299272233055",
+      "author_handle": "SatsVsShor",
+      "author_name": "SatsVsShor",
+      "created_at": "2026-11-24T02:18:05Z",
+      "text": "@cryptoklotz fair take. the hurdle is real but its not a today problem, no quantum computer can crack a bitcoin key yet. coins in a normal segwit address you never reused only show a hash of the key until you spend. the exposed ones are old p2pk and taproot, which is what bip 360 targets",
+      "likes": 0,
+      "reposts": 0,
+      "replies": 0,
+      "quotes": 0,
+      "topic_tags": [
+        "bip-360"
+      ]
     }
   ],
   "news": [
     {
-      "title": "SAMPLE: Post-quantum Bitcoin proposals compared",
-      "url": "https://example.com/sample-news-1",
-      "source": "Example News",
-      "published_at": "2026-12-08T12:00:00Z",
-      "summary": "Sample summary of an article about post-quantum Bitcoin proposals."
+      "title": "BlackRock, Coinbase and Fidelity Back Bitcoin Quantum Security Upgrades",
+      "url": "https://x.com/i/trending/2129377340581118041",
+      "source": "X",
+      "published_at": "2026-12-07T22:31:11Z",
+      "summary": "The Bitcoin Security Consortium, including BlackRock, Coinbase, Fidelity, ARK Invest, and others, pledges funding, reviews, and engineering support for post-quantum cryptography upgrades. This follows nine Bitcoin developers' December 3 commitment to prioritize new signature schemes, with drafts due by late January 2027."
     },
     {
-      "title": "SAMPLE: Developers debate quantum freeze timeline",
-      "url": "https://example.com/sample-news-2",
-      "source": "Example Wire",
-      "published_at": "2026-12-05T16:30:00Z",
-      "summary": "Sample summary of an article about the freeze debate."
+      "title": "Bitcoin Holders Lock Coins Against Quantum Threats Without Network Upgrades",
+      "url": "https://x.com/i/trending/2129860205592670285",
+      "source": "X",
+      "published_at": "2026-12-07T15:21:24Z",
+      "summary": "Espresso Systems' Practical Quantum Safe Bitcoin (PQSB) method converts standard transactions into quantum-resistant ones with hash-based signatures that fit Bitcoin's current rules. The first such spend relayed through the mempool and got mined for just $2 in fees, taking about 20 seconds on a laptop."
+    },
+    {
+      "title": "Lil Pump Urges Bitcoin Post-Quantum Security Upgrades",
+      "url": "https://x.com/i/trending/2129160746688815378",
+      "source": "X",
+      "published_at": "2026-12-07T09:43:38Z",
+      "summary": "The rapper joined voices like Clavicular in pushing for urgent Bitcoin upgrades to counter risks from quantum computing and AI, as the price dipped below $43,000 amid extreme fear levels on the Fear & Greed Index. Michael Saylor pushed back, stressing Bitcoin's current security with no evidence of breaks and advocating a gradual quantum transition without immediate changes."
+    },
+    {
+      "title": "Bitcoin Gains Quantum-Resistant Transactions on Existing Blockchain",
+      "url": "https://x.com/i/trending/2128904477310591020",
+      "source": "X",
+      "published_at": "2026-12-06T16:56:03Z",
+      "summary": "Yale professor Ben Fisch and NYU's Benedikt Bünz, via Espresso Systems, unveiled Practical Quantum Safe Bitcoin (PQSB), a method with hash-based signatures that works on the current blockchain. Users can shift coins into quantum-safe locks themselves and spend them normally for low fees around $2, as proven in mainnet tests."
+    },
+    {
+      "title": "Quantum-Resistant Bitcoin Transactions Without Network Changes",
+      "url": "https://x.com/i/trending/2127804384193220791",
+      "source": "X",
+      "published_at": "2026-12-02T17:55:41Z",
+      "summary": "Fireblocks researcher Oren Yomtov developed Post-Quantum Bitcoin (PQB), a hybrid signature scheme that adds hash-based security to standard ones. It enables mainnet transactions costing just $3 instead of $59, with security meeting NIST standards, by leveraging Bitcoin Script's existing features."
     }
   ]
 }
