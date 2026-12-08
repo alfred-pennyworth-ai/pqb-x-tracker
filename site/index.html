@@ -1,0 +1,220 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>PQB X Tracker — Post-Quantum Bitcoin Discussion &amp; News</title>
+  <meta name="description" content="Latest X discussion and news on post-quantum Bitcoin: BIP-360/P2MR, BIP-361, SHRINCS, QRAMP, CHECKSIGMUX, and quantum freeze debates.">
+  <meta name="color-scheme" content="light dark">
+  <script>
+    // Apply saved or system color theme before first paint to prevent a flash.
+    (function () {
+      var theme = null;
+      try {
+        var saved = window.localStorage.getItem("pqb-x-tracker-theme");
+        if (saved === "dark" || saved === "light") {
+          theme = saved;
+        }
+      } catch (e) {
+        // Ignore storage errors (e.g. private browsing restrictions).
+      }
+      if (!theme) {
+        theme = window.matchMedia && window.matchMedia("(prefers-color-scheme: dark)").matches
+          ? "dark"
+          : "light";
+      }
+      document.documentElement.setAttribute("data-theme", theme);
+    })();
+  </script>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <div class="header-brand">
+        <div class="header-title-row">
+          <h1 class="site-title">PQB X Tracker</h1>
+          <span class="companion-tag">Companion to <a href="https://pqbtracker.com" target="_blank" rel="noopener noreferrer">pqbtracker.com</a></span>
+        </div>
+        <p class="site-description">
+          Latest X discussion and news on post-quantum Bitcoin (BIP-360/P2MR, BIP-361, SHRINCS, QRAMP, CHECKSIGMUX, quantum freeze).
+        </p>
+      </div>
+
+      <div class="header-meta">
+        <div id="last-updated" class="last-updated" aria-live="off">
+          <span class="meta-label">Last updated:</span>
+          <span id="last-updated-value">Loading…</span>
+          <span id="stale-badge" class="stale-badge" hidden>Stale (over 3 hours old)</span>
+        </div>
+
+        <button
+          id="theme-toggle"
+          type="button"
+          class="theme-toggle"
+          aria-pressed="false"
+          aria-label="Dark mode"
+        >
+          <span class="theme-toggle-icon" aria-hidden="true"></span>
+          <span class="theme-toggle-text">Dark mode</span>
+        </button>
+      </div>
+    </div>
+
+    <nav class="section-nav container" aria-label="Page sections">
+      <a href="#posts-section" class="section-nav-link">Posts</a>
+      <a href="#news-section" class="section-nav-link">News</a>
+    </nav>
+  </header>
+
+  <main id="main-content" class="container site-main" tabindex="-1">
+    <div id="sample-banner" class="banner banner-sample" role="status" hidden>
+      <strong class="banner-prefix">Notice:</strong>
+      <span>Sample data - not real posts</span>
+    </div>
+
+    <section id="error-panel" class="banner banner-error" role="alert" hidden>
+      <div class="error-body">
+        <h2 class="error-heading">Unable to load feed</h2>
+        <p id="error-message" class="error-message">The feed data could not be loaded.</p>
+      </div>
+      <button id="retry-button" type="button" class="btn btn-primary">Retry</button>
+    </section>
+
+    <div id="loading-panel" class="loading-panel" role="status" aria-live="polite">
+      Loading feed…
+    </div>
+
+    <div id="feed-app" hidden>
+      <aside id="query-notes-box" class="about-feed" aria-label="About this feed" hidden>
+        <strong class="about-feed-label">About this feed:</strong>
+        <span id="query-notes-text"></span>
+      </aside>
+
+      <section class="controls-panel" aria-label="Filter and sort controls">
+        <div class="controls-top">
+          <div class="search-field">
+            <label for="search-input" class="control-label">Search posts and news</label>
+            <div class="search-input-wrap">
+              <input
+                id="search-input"
+                type="search"
+                class="search-input"
+                placeholder="Filter by keyword, @handle, author, or tag…"
+                autocomplete="off"
+                spellcheck="false"
+              >
+              <button
+                id="clear-search-button"
+                type="button"
+                class="btn btn-subtle clear-search-btn"
+                aria-label="Clear search query"
+                hidden
+              >
+                Clear
+              </button>
+            </div>
+          </div>
+
+          <div class="sort-field">
+            <span id="sort-label" class="control-label">Sort posts</span>
+            <div class="sort-group" role="group" aria-labelledby="sort-label">
+              <button
+                id="sort-newest"
+                type="button"
+                class="sort-btn"
+                data-sort="newest"
+                aria-pressed="true"
+              >
+                Newest
+              </button>
+              <button
+                id="sort-engaged"
+                type="button"
+                class="sort-btn"
+                data-sort="engaged"
+                aria-pressed="false"
+              >
+                Most engaged
+              </button>
+            </div>
+          </div>
+        </div>
+
+        <div id="tag-filter-wrap" class="tag-filter-wrap" hidden>
+          <div class="tag-filter-header">
+            <span id="tag-filter-label" class="control-label">Filter posts by topic</span>
+            <button
+              id="clear-tags-button"
+              type="button"
+              class="btn btn-subtle clear-tags-btn"
+              disabled
+            >
+              Clear tags
+            </button>
+          </div>
+          <div id="tag-chips" class="tag-chips" role="group" aria-labelledby="tag-filter-label"></div>
+        </div>
+
+        <div class="results-bar">
+          <p id="result-count" class="result-count" aria-live="polite" aria-atomic="true"></p>
+          <button
+            id="reset-all-button"
+            type="button"
+            class="btn btn-subtle reset-all-btn"
+            hidden
+          >
+            Reset all filters
+          </button>
+        </div>
+      </section>
+
+      <div class="content-grid">
+        <section id="posts-section" class="posts-section" aria-labelledby="posts-heading">
+          <div class="section-heading-row">
+            <h2 id="posts-heading" class="section-heading">X Discussion</h2>
+            <span id="posts-count-badge" class="count-badge" aria-hidden="true"></span>
+          </div>
+          <div id="posts-list" class="posts-list"></div>
+          <div id="posts-empty" class="empty-state" hidden>
+            <p id="posts-empty-message" class="empty-state-message"></p>
+            <button id="posts-empty-reset" type="button" class="btn btn-subtle" hidden>Reset filters</button>
+          </div>
+        </section>
+
+        <section id="news-section" class="news-section" aria-labelledby="news-heading">
+          <div class="section-heading-row">
+            <h2 id="news-heading" class="section-heading">News</h2>
+            <span id="news-count-badge" class="count-badge" aria-hidden="true"></span>
+          </div>
+          <div id="news-list" class="news-list"></div>
+          <div id="news-empty" class="empty-state" hidden>
+            <p id="news-empty-message" class="empty-state-message"></p>
+          </div>
+        </section>
+      </div>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-links">
+        <a href="https://github.com/alfred-pennyworth-ai/pqb-x-tracker" target="_blank" rel="noopener noreferrer">
+          GitHub Repository
+        </a>
+        <span class="footer-sep" aria-hidden="true">·</span>
+        <a href="https://pqbtracker.com" target="_blank" rel="noopener noreferrer">
+          pqbtracker.com
+        </a>
+      </div>
+      <p class="footer-note">
+        Posts are public links to x.com. This site is an independent tracker and is not affiliated with X.
+      </p>
+    </div>
+  </footer>
+
+  <script src="app.js" defer></script>
+</body>
+</html>
