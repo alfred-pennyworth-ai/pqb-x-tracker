@@ -1,8 +1,8 @@
 {
   "sample": false,
   "schema_version": 1,
-  "updated_at": "2026-12-09T13:09:13Z",
-  "query_notes": "X search, no retweets: (bitcoin OR btc) + quantum/PQ terms (quantum, post-quantum, bip-360, bip-361, p2mr, shrincs, shrimps, qramp, checksigmux, tripwire, q-day, ml-dsa, sphincs, slh-dsa), relevancy-sorted over the last 14 days excluding Grok and excluding replies; engagement re-checked by id for existing posts; X news: bitcoin quantum / bitcoin post-quantum BIP-360 SHRINCS / Google Quantum AI bitcoin. Engagement filter (Parker's rule): score = likes + 2*reposts + 2*quotes + replies, only posts with score >= 100 are included (no grace period for new posts); other-chain token shills, copy-paste multi-chain tier lists and spam are dropped; posts older than 14 days are dropped.",
+  "updated_at": "2026-12-09T13:38:06Z",
+  "query_notes": "X search, no retweets: (bitcoin OR btc) + quantum/PQ terms (quantum, post-quantum, bip-360, bip-361, p2mr, shrincs, shrimps, qramp, checksigmux, tripwire, q-day, ml-dsa, sphincs, slh-dsa), relevancy-sorted over the last 14 days and recency-sorted since 2026-12-08, excluding Grok and replies; plus relevancy search for Google Quantum AI / 21-second Bitcoin key estimates; engagement re-checked by id for existing posts; X news: bitcoin quantum / bitcoin post-quantum BIP-360 / Google Quantum AI bitcoin. Engagement filter (Parker's rule): score = likes + 2*reposts + 2*quotes + replies, only posts with score >= 100 are included (no grace period for new posts); other-chain token shills, copy-paste multi-chain tier lists and spam are dropped; posts older than 14 days are dropped.",
   "posts": [
     {
       "id": "2127406241932558499",
@@ -60,10 +60,10 @@
       "author_name": "Vet",
       "created_at": "2026-12-09T01:31:35Z",
       "text": "Testing Bitcoins post quantum signature candidate on XRP Ledger! Pay attention.\n\nOn the XRP Ledger post quantum test net we are testing the PQ signature SHRINKS, Shrunken SPHINCS. A hash based sig.\n\nThis is currently a hot candidate by Bitcoin core developers for Bitcoin, endorsed by Adam Back and others. \n\nIt's similar to leanSPHINCS which is the candidate for Ethereum.",
-      "likes": 507,
-      "reposts": 84,
-      "replies": 20,
-      "quotes": 14,
+      "likes": 518,
+      "reposts": 85,
+      "replies": 21,
+      "quotes": 15,
       "topic_tags": [
         "shrincs",
         "signatures"
@@ -97,7 +97,7 @@
       "author_name": "Cointelegraph",
       "created_at": "2026-12-09T01:30:31Z",
       "text": "🚨 TODAY: Cloudflare CEO Matthew Prince says \"I'm not short Bitcoin.\"\n\nHe warns that only crypto projects with plans to fork to post-quantum algorithms will survive the new attack on their core cryptography. https://t.co/Pg7mQcQb5t",
-      "likes": 287,
+      "likes": 293,
       "reposts": 17,
       "replies": 89,
       "quotes": 6,
@@ -132,10 +132,10 @@
       "author_name": "Bitcoin Security Consortium",
       "created_at": "2026-12-09T11:09:07Z",
       "text": "On December 8, researchers at Google Quantum AI published a paper estimating how a network of quantum computers could shorten an attack on elliptic curve cryptography, including the secp256k1 curve Bitcoin uses.\n\nThe paper is a theoretical resource estimate that includes no new machine or experiment, and nothing changes for Bitcoin today.\n\nThe paper shows a way to split the computation across multiple quantum machines. The authors estimate that 13 fault-tolerant quantum computers linked by a quantum network, or 37 linked classically, could recover a private key in about 21 seconds instead of several minutes. In their model, that raises the success rate of intercepting a pending Bitcoin transaction from about 61% to about 96%.\n\nThose numbers describe an attacker who already has that fleet of quantum machines built and primed. Not even one such machine is known to exist today, and most expert estimates do not expect one before the 2030s.\n\nThe technique requires more hardware than earlier estimates, and the 13-machine version depends on quantum networking, which the authors describe as an unresolved technological challenge.\n\nThe durable answer for Bitcoin is hash-based post-quantum signatures. Bitcoin developers have made this their top priority and work is already under way, with an initial design published and draft proposals targeted for the end of January.\n\nHash-based signatures rely only on hash functions, so they are not affected by this result or by recent AI-assisted findings.",
-      "likes": 317,
-      "reposts": 63,
-      "replies": 29,
-      "quotes": 14,
+      "likes": 392,
+      "reposts": 74,
+      "replies": 33,
+      "quotes": 15,
       "topic_tags": [
         "signatures",
         "research"
@@ -340,6 +340,70 @@
       "topic_tags": [
         "shrincs",
         "signatures",
+        "research"
+      ]
+    },
+    {
+      "id": "2130656908839424039",
+      "url": "https://x.com/WatcherGuru/status/2130656908839424039",
+      "author_handle": "WatcherGuru",
+      "author_name": "Watcher Guru",
+      "created_at": "2026-12-09T13:32:47Z",
+      "text": "JUST IN: Google Quantum AI estimates 13 advanced quantum computers working together could crack a Bitcoin private key in just 21 seconds.",
+      "likes": 470,
+      "reposts": 70,
+      "replies": 187,
+      "quotes": 27,
+      "topic_tags": [
+        "q-day",
+        "research"
+      ]
+    },
+    {
+      "id": "2130587728416792689",
+      "url": "https://x.com/crypto_banter/status/2130587728416792689",
+      "author_handle": "crypto_banter",
+      "author_name": "Crypto Banter",
+      "created_at": "2026-12-09T08:57:53Z",
+      "text": "🚨GOOGLE QUANTUM TEAM CUTS MODELED BITCOIN KEY RECOVERY TO ~21 SECONDS ON NETWORKED FUTURE HARDWARE!\n\nA new paper just dropped from the Google Quantum AI team. They show a network of future quantum computers could recover a Bitcoin/Ethereum private key in ~21 seconds once the public key appears in the mempool.\n\nThat would raise the modeled success rate of an on-spend attack on bitcoin:native from ~61% to ~96% and, for the first time, make the same window realistic for Ethereum.\n\nThis assumes advanced quantum hardware and networking that does not exist today.",
+      "likes": 281,
+      "reposts": 49,
+      "replies": 114,
+      "quotes": 15,
+      "topic_tags": [
+        "q-day",
+        "research"
+      ]
+    },
+    {
+      "id": "2130650193112477887",
+      "url": "https://x.com/BitcoinMagazine/status/2130650193112477887",
+      "author_handle": "BitcoinMagazine",
+      "author_name": "Bitcoin Magazine",
+      "created_at": "2026-12-09T13:06:06Z",
+      "text": "JUST IN: Google Quantum AI researchers estimate it would take 13 quantum computers (which do not currently exist) to crack a single Bitcoin key in about 21 seconds. 👀 https://t.co/sXXVTLYYK6",
+      "likes": 298,
+      "reposts": 43,
+      "replies": 52,
+      "quotes": 15,
+      "topic_tags": [
+        "q-day",
+        "research"
+      ]
+    },
+    {
+      "id": "2130651443480674614",
+      "url": "https://x.com/scottmelker/status/2130651443480674614",
+      "author_handle": "scottmelker",
+      "author_name": "The Wolf Of All Streets",
+      "created_at": "2026-12-09T13:11:04Z",
+      "text": "GOOGLE QUANTUM AI RESEARCHERS ESTIMATE 13 NETWORKED QUANTUM COMPUTERS COULD CRACK A BITCOIN $BTC PRIVATE KEY IN ABOUT 21 SECONDS\n\nNO MACHINE CAPABLE OF THE ATTACK EXISTS TODAY https://t.co/lpS4qfUxQK",
+      "likes": 79,
+      "reposts": 8,
+      "replies": 20,
+      "quotes": 2,
+      "topic_tags": [
+        "q-day",
         "research"
       ]
     }
