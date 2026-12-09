@@ -1,7 +1,7 @@
 {
   "sample": false,
   "schema_version": 1,
-  "updated_at": "2026-12-09T12:11:15Z",
+  "updated_at": "2026-12-09T12:35:40Z",
   "query_notes": "X search, no retweets: (bitcoin OR btc) + quantum/PQ terms (quantum, post-quantum, bip-360, bip-361, p2mr, shrincs, shrimps, qramp, checksigmux, tripwire, q-day, ml-dsa, sphincs, slh-dsa), relevancy-sorted over the last 14 days excluding Grok and excluding replies; engagement re-checked by id for existing posts; X news: bitcoin quantum / bitcoin post-quantum BIP-360 SHRINCS / Google Quantum AI bitcoin. Engagement filter (Parker's rule): score = likes + 2*reposts + 2*quotes + replies, only posts with score >= 100 are included (no grace period for new posts); other-chain token shills, copy-paste multi-chain tier lists and spam are dropped; posts older than 14 days are dropped.",
   "posts": [
     {
@@ -18,6 +18,22 @@
       "topic_tags": [
         "shrincs",
         "signatures"
+      ]
+    },
+    {
+      "id": "2127939053748408401",
+      "url": "https://x.com/solidintel_x/status/2127939053748408401",
+      "author_handle": "solidintel_x",
+      "author_name": "Solid Intel 📡",
+      "created_at": "2026-12-02T01:33:00Z",
+      "text": "INTEL: NEW RESEARCH ENABLES QUANTUM-RESISTANT BITCOIN TRANSACTIONS WITHOUT A NETWORK UPGRADE https://t.co/2X4BqKOrOs",
+      "likes": 1646,
+      "reposts": 274,
+      "replies": 55,
+      "quotes": 98,
+      "topic_tags": [
+        "signatures",
+        "research"
       ]
     },
     {
@@ -44,8 +60,8 @@
       "author_name": "Vet",
       "created_at": "2026-12-09T01:31:35Z",
       "text": "Testing Bitcoins post quantum signature candidate on XRP Ledger! Pay attention.\n\nOn the XRP Ledger post quantum test net we are testing the PQ signature SHRINKS, Shrunken SPHINCS. A hash based sig.\n\nThis is currently a hot candidate by Bitcoin core developers for Bitcoin, endorsed by Adam Back and others. \n\nIt's similar to leanSPHINCS which is the candidate for Ethereum.",
-      "likes": 486,
-      "reposts": 79,
+      "likes": 493,
+      "reposts": 81,
       "replies": 20,
       "quotes": 14,
       "topic_tags": [
@@ -81,7 +97,7 @@
       "author_name": "Cointelegraph",
       "created_at": "2026-12-09T01:30:31Z",
       "text": "🚨 TODAY: Cloudflare CEO Matthew Prince says \"I'm not short Bitcoin.\"\n\nHe warns that only crypto projects with plans to fork to post-quantum algorithms will survive the new attack on their core cryptography. https://t.co/Pg7mQcQb5t",
-      "likes": 273,
+      "likes": 278,
       "reposts": 16,
       "replies": 88,
       "quotes": 6,
@@ -105,6 +121,22 @@
         "p2mr",
         "bip-361",
         "shrincs",
+        "signatures",
+        "research"
+      ]
+    },
+    {
+      "id": "2130620752671949267",
+      "url": "https://x.com/BTCconsortium/status/2130620752671949267",
+      "author_handle": "BTCconsortium",
+      "author_name": "Bitcoin Security Consortium",
+      "created_at": "2026-12-09T11:09:07Z",
+      "text": "On December 8, researchers at Google Quantum AI published a paper estimating how a network of quantum computers could shorten an attack on elliptic curve cryptography, including the secp256k1 curve Bitcoin uses.\n\nThe paper is a theoretical resource estimate that includes no new machine or experiment, and nothing changes for Bitcoin today.\n\nThe paper shows a way to split the computation across multiple quantum machines. The authors estimate that 13 fault-tolerant quantum computers linked by a quantum network, or 37 linked classically, could recover a private key in about 21 seconds instead of several minutes. In their model, that raises the success rate of intercepting a pending Bitcoin transaction from about 61% to about 96%.\n\nThose numbers describe an attacker who already has that fleet of quantum machines built and primed. Not even one such machine is known to exist today, and most expert estimates do not expect one before the 2030s.\n\nThe technique requires more hardware than earlier estimates, and the 13-machine version depends on quantum networking, which the authors describe as an unresolved technological challenge.\n\nThe durable answer for Bitcoin is hash-based post-quantum signatures. Bitcoin developers have made this their top priority and work is already under way, with an initial design published and draft proposals targeted for the end of January.\n\nHash-based signatures rely only on hash functions, so they are not affected by this result or by recent AI-assisted findings.",
+      "likes": 233,
+      "reposts": 46,
+      "replies": 21,
+      "quotes": 11,
+      "topic_tags": [
         "signatures",
         "research"
       ]
@@ -141,22 +173,6 @@
         "bip-360",
         "bip-361",
         "signatures"
-      ]
-    },
-    {
-      "id": "2130620752671949267",
-      "url": "https://x.com/BTCconsortium/status/2130620752671949267",
-      "author_handle": "BTCconsortium",
-      "author_name": "Bitcoin Security Consortium",
-      "created_at": "2026-12-09T11:09:07Z",
-      "text": "On December 8, researchers at Google Quantum AI published a paper estimating how a network of quantum computers could shorten an attack on elliptic curve cryptography, including the secp256k1 curve Bitcoin uses.\n\nThe paper is a theoretical resource estimate that includes no new machine or experiment, and nothing changes for Bitcoin today.\n\nThe paper shows a way to split the computation across multiple quantum machines. The authors estimate that 13 fault-tolerant quantum computers linked by a quantum network, or 37 linked classically, could recover a private key in about 21 seconds instead of several minutes. In their model, that raises the success rate of intercepting a pending Bitcoin transaction from about 61% to about 96%.\n\nThose numbers describe an attacker who already has that fleet of quantum machines built and primed. Not even one such machine is known to exist today, and most expert estimates do not expect one before the 2030s.\n\nThe technique requires more hardware than earlier estimates, and the 13-machine version depends on quantum networking, which the authors describe as an unresolved technological challenge.\n\nThe durable answer for Bitcoin is hash-based post-quantum signatures. Bitcoin developers have made this their top priority and work is already under way, with an initial design published and draft proposals targeted for the end of January.\n\nHash-based signatures rely only on hash functions, so they are not affected by this result or by recent AI-assisted findings.",
-      "likes": 180,
-      "reposts": 37,
-      "replies": 17,
-      "quotes": 7,
-      "topic_tags": [
-        "signatures",
-        "research"
       ]
     },
     {
@@ -209,6 +225,22 @@
       ]
     },
     {
+      "id": "2128002011383882221",
+      "url": "https://x.com/BSCNews/status/2128002011383882221",
+      "author_handle": "BSCNews",
+      "author_name": "BSCN",
+      "created_at": "2026-12-02T05:43:10Z",
+      "text": "BREAKING: New Fireblocks research enables quantum-resistant Bitcoin $BTC transactions without requiring a network upgrade.",
+      "likes": 139,
+      "reposts": 14,
+      "replies": 6,
+      "quotes": 1,
+      "topic_tags": [
+        "signatures",
+        "research"
+      ]
+    },
+    {
       "id": "2125666120589889794",
       "url": "https://x.com/isabelfoxenduke/status/2125666120589889794",
       "author_handle": "isabelfoxenduke",
@@ -256,6 +288,22 @@
       "topic_tags": [
         "bip-360",
         "bip-361",
+        "signatures",
+        "research"
+      ]
+    },
+    {
+      "id": "2127918543706509698",
+      "url": "https://x.com/stutxo/status/2127918543706509698",
+      "author_handle": "stutxo",
+      "author_name": "stu 🥪🥞",
+      "created_at": "2026-12-02T00:11:30Z",
+      "text": "just 1 year later\n\nquantum computers: 0 \nquantum resistant bitcoin transactions: 22\n\ngg ez https://t.co/I2eQyMefTB https://t.co/eHFXKZzUNu",
+      "likes": 97,
+      "reposts": 9,
+      "replies": 7,
+      "quotes": 1,
+      "topic_tags": [
         "signatures",
         "research"
       ]
