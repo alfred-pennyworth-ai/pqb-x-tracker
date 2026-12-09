@@ -1,8 +1,8 @@
 {
   "sample": false,
   "schema_version": 1,
-  "updated_at": "2026-12-09T06:36:35Z",
-  "query_notes": "X search, no retweets: (bitcoin OR btc) + quantum/PQ terms (quantum, post-quantum, quantum-resistant, bip-360, bip-361, p2mr, shrincs, shrimps, qramp, checksigmux, tripwire, q-day, ml-dsa, sphincs, slh-dsa, hash-based), relevancy-sorted over the last 14 days (including a second page excluding Grok replies) and recency-sorted since Dec 8; engagement re-checked by id for existing posts; X news: bitcoin quantum / bitcoin post-quantum. Engagement filter (Parker's rule): score = likes + 2*reposts + 2*quotes + replies, only posts with score >= 100 are included (no grace period for new posts); other-chain token shills, copy-paste multi-chain tier lists and spam are dropped; posts older than 14 days are dropped.",
+  "updated_at": "2026-12-09T07:10:13Z",
+  "query_notes": "X search, no retweets: (bitcoin OR btc) + quantum/PQ terms (quantum, post-quantum, quantum-resistant, bip-360, bip-361, p2mr, shrincs, shrimps, qramp, checksigmux, tripwire, q-day, ml-dsa, sphincs, slh-dsa), relevancy-sorted over the last 14 days (including a second page excluding Grok) and recency-sorted since Dec 8; engagement re-checked by id for existing posts; X news: bitcoin quantum / bitcoin post-quantum / BIP-360 / SHRINCS. Engagement filter (Parker's rule): score = likes + 2*reposts + 2*quotes + replies, only posts with score >= 100 are included (no grace period for new posts); other-chain token shills, copy-paste multi-chain tier lists and spam are dropped; posts older than 14 days are dropped.",
   "posts": [
     {
       "id": "2129700661621412050",
@@ -32,8 +32,8 @@
       "author_name": "Vet",
       "created_at": "2026-12-09T01:31:35Z",
       "text": "Testing Bitcoins post quantum signature candidate on XRP Ledger! Pay attention.\n\nOn the XRP Ledger post quantum test net we are testing the PQ signature SHRINKS, Shrunken SPHINCS. A hash based sig.\n\nThis is currently a hot candidate by Bitcoin core developers for Bitcoin, endorsed by Adam Back and others. \n\nIt's similar to leanSPHINCS which is the candidate for Ethereum.",
-      "likes": 350,
-      "reposts": 57,
+      "likes": 369,
+      "reposts": 58,
       "replies": 18,
       "quotes": 12,
       "topic_tags": [
@@ -66,9 +66,9 @@
       "author_name": "Cointelegraph",
       "created_at": "2026-12-09T01:30:31Z",
       "text": "🚨 TODAY: Cloudflare CEO Matthew Prince says \"I'm not short Bitcoin.\"\n\nHe warns that only crypto projects with plans to fork to post-quantum algorithms will survive the new attack on their core cryptography. https://t.co/Pg7mQcQb5t",
-      "likes": 166,
+      "likes": 182,
       "reposts": 11,
-      "replies": 68,
+      "replies": 73,
       "quotes": 4,
       "topic_tags": [
         "signatures"
@@ -94,11 +94,18 @@
   ],
   "news": [
     {
-      "title": "Bitcoin Developers Revise Post-Quantum Cryptography Upgrade Proposal to Retain secp256k1 Alongside SHRINCS and P-521",
+      "title": "Binance Launches Quantum-Resistant Security Upgrades and $10M Program",
+      "url": "https://x.com/i/trending/2130551592889831879",
+      "source": "X",
+      "published_at": "2026-12-09T06:51:34Z",
+      "summary": "The exchange is restructuring its cold wallets by transferring assets in batches to new, unused public keys, followed by an updated Proof of Reserves for users to verify. They're also kicking off a Post-Quantum Support Program with at least $10 million to fund open-source developers, researchers, and projects like Bitcoin Core and Ethereum for post-quantum upgrades, selected by an independent expert committee with full transparency. Community members appreciate the proactive, collaborative steps, and stress that no user action is needed since current quantum tech poses no threat."
+    },
+    {
+      "title": "Bitcoin Developers Revise Post-Quantum Crypto Proposal with Secp256k1 Hybrids",
       "url": "https://x.com/i/trending/2130526422586249362",
       "source": "X",
-      "published_at": "2026-12-09T05:01:17Z",
-      "summary": "Ten Bitcoin developers updated their post-quantum upgrade proposal following community feedback, adding hybrid signature options including P-521 + secp256k1 and SHRINCS + P-521 + secp256k1 to the new output type. The revision addresses concerns about excluding Bitcoin's original secp256k1 elliptic curve, while SHRINCS provides hash-based post-quantum security as a long-term backup despite larger signature sizes. The proposal introduces Pay-to-Merkle-Root (P2MR) with a tripwire mechanism to potentially disable elliptic curve leaves if compromised."
+      "published_at": "2026-12-09T05:18:54Z",
+      "summary": "The revised proposal introduces a new output type using a Merkle tree of scripts, offering post-quantum SHRINCS signatures alone, with larger P-521 curves, or triple hybrids including secp256k1 for extra protection. A tripwire lets future updates disable elliptic curve leaves if needed, while keeping funds spendable via quantum-safe paths. Community feedback praised the changes, with one calling it a 'legendary' effort to safeguard Bitcoin steadily. Full BIP drafts and code are due by January 2027, following open debates on sizes and wallet support."
     },
     {
       "title": "Rasmr and Clavicular Stream Quantum Risks to Bitcoin",
