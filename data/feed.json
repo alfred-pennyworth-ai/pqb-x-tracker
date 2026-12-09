@@ -1,9 +1,26 @@
 {
   "sample": false,
   "schema_version": 1,
-  "updated_at": "2026-12-09T08:34:18Z",
-  "query_notes": "X search, no retweets: (bitcoin OR btc) + quantum/PQ terms (quantum, post-quantum, bip-360, bip-361, p2mr, shrincs, shrimps, qramp, checksigmux, tripwire, q-day, ml-dsa, sphincs, slh-dsa), relevancy-sorted over the last 14 days including extra pages excluding Grok, plus a recency-sorted pass since Dec 8; engagement re-checked by id for existing posts; X news: bitcoin quantum / bitcoin post-quantum BIP-360 SHRINCS. Engagement filter (Parker's rule): score = likes + 2*reposts + 2*quotes + replies, only posts with score >= 100 are included (no grace period for new posts); other-chain token shills, copy-paste multi-chain tier lists and spam are dropped; posts older than 14 days are dropped.",
+  "updated_at": "2026-12-09T09:03:29Z",
+  "query_notes": "X search, no retweets: (bitcoin OR btc) + quantum/PQ terms (quantum, post-quantum, bip-360, bip-361, p2mr, shrincs, shrimps, qramp, checksigmux, tripwire, q-day, ml-dsa, sphincs, slh-dsa), relevancy-sorted over the last 14 days excluding Grok and excluding replies on later pages; engagement re-checked by id for existing posts; X news: bitcoin quantum / bitcoin post-quantum BIP-360 SHRINCS. Engagement filter (Parker's rule): score = likes + 2*reposts + 2*quotes + replies, only posts with score >= 100 are included (no grace period for new posts); other-chain token shills, copy-paste multi-chain tier lists and spam are dropped; posts older than 14 days are dropped.",
   "posts": [
+    {
+      "id": "2127041726204236184",
+      "url": "https://x.com/IIICapital/status/2127041726204236184",
+      "author_handle": "IIICapital",
+      "author_name": "Joe Burnett",
+      "created_at": "2026-11-29T14:07:20Z",
+      "text": "Bitcoin is already one of the most secure systems in the world.\n\nI think a proposed upgrade called P2MR (BIP 360), paired with post-quantum signatures, could make it the most secure system in the world.\n\nAs I wrote in a previous post, many bitcoin already sit behind two layers of cryptographic protection.\n\nThe first is a hash that keeps your public key hidden until you spend. The second is a signature that proves you can spend the coins.\n\nThat first layer buys time. If AI researchers discover a way to derive a private key from an exposed public key, coins whose public keys are still hidden retain a layer of protection. That could give Bitcoin time to adopt an upgrade that lets owners move those coins safely.\n\nP2MR takes this idea further. It would let you keep your public keys hidden behind a hash and choose the rules for spending your bitcoin.\n\nIf Bitcoin also adopts a post-quantum signature algorithm, you could require both a Schnorr signature and a post-quantum signature to move your coins.\n\nNow imagine a quantum computer breaks Schnorr. Even with your Schnorr private key in hand, an attacker would still need your post-quantum signature.\n\nAnd if AI finds a flaw in the post-quantum algorithm first, the attacker would still need your Schnorr signature.\n\nIn either case, breaking one signature algorithm alone would be insufficient to steal bitcoin secured by both.\n\nOver time, Bitcoin could support more signature algorithms built on different mathematical assumptions. You could require several of them together. If one weakens, the others could continue protecting your coins while you move them to stronger rules.\n\nThat’s how I think Bitcoin could become virtually unbreakable. Even a historic breakthrough in cryptography could leave your bitcoin secure.",
+      "likes": 799,
+      "reposts": 81,
+      "replies": 50,
+      "quotes": 11,
+      "topic_tags": [
+        "bip-360",
+        "p2mr",
+        "signatures"
+      ]
+    },
     {
       "id": "2130475413759476085",
       "url": "https://x.com/Vet_X0/status/2130475413759476085",
@@ -11,8 +28,8 @@
       "author_name": "Vet",
       "created_at": "2026-12-09T01:31:35Z",
       "text": "Testing Bitcoins post quantum signature candidate on XRP Ledger! Pay attention.\n\nOn the XRP Ledger post quantum test net we are testing the PQ signature SHRINKS, Shrunken SPHINCS. A hash based sig.\n\nThis is currently a hot candidate by Bitcoin core developers for Bitcoin, endorsed by Adam Back and others. \n\nIt's similar to leanSPHINCS which is the candidate for Ethereum.",
-      "likes": 410,
-      "reposts": 66,
+      "likes": 418,
+      "reposts": 67,
       "replies": 18,
       "quotes": 12,
       "topic_tags": [
@@ -62,17 +79,69 @@
       ]
     },
     {
+      "id": "2127081582624174141",
+      "url": "https://x.com/isabelfoxenduke/status/2127081582624174141",
+      "author_handle": "isabelfoxenduke",
+      "author_name": "Isabel Foxen Duke⚡️",
+      "created_at": "2026-11-29T16:45:43Z",
+      "text": "Could someone please explain to me exactly how Bitcoin has “failed to demonstrate that it can effectively coordinate and implement necessary upgrades” to protect against potential threats by AI or quantum?? \n\nWe literally have complete BIPs written for both a post-quantum address type AND a post-signature scheme — currently being reviewed by pretty much every senior bitcoin developer on planet Earth — with hardly *any* contention or substantive pushback about either proposal. \n\nI actually have a new theory about why this super out-of-touch FUD propelled by non-technical people seems to persist while the devs make accelerating progress on Bitcoin quantum resistance… it’s because it’s all going toooo smoothly. SHRINCS and BIP 360 aren’t controversial enough to make noise about on Twitter, and so the progress points just aren’t reaching the masses. \n\nI guess in fairness, the devs aren’t exactly well known for their comms efforts - and probably could be doing more to update the public on some of these milestones - but I highly suspect the former plays a larger role in the problem.",
+      "likes": 254,
+      "reposts": 33,
+      "replies": 36,
+      "quotes": 4,
+      "topic_tags": [
+        "bip-360",
+        "shrincs",
+        "signatures"
+      ]
+    },
+    {
+      "id": "2126611304974880888",
+      "url": "https://x.com/QuintenFrancois/status/2126611304974880888",
+      "author_handle": "QuintenFrancois",
+      "author_name": "Quinten",
+      "created_at": "2026-11-28T09:37:00Z",
+      "text": "Chamath’s latest article on why Bitcoin could go to zero because of AI is technically misleading.\n\nA few things conveniently missing from his narrative:\n\n• Solving the Riemann hypothesis does not break Bitcoin’s cryptography.\n\n• AI attacking a deliberately weakened version of AES is not the same as breaking SHA-256. Bitcoin doesn’t even use AES in its consensus protocol.\n\n• Bitcoin’s security is far more than SHA-256. It includes ECDSA, Schnorr signatures, elliptic curve cryptography, public key hashing, Proof of Work and independently enforced consensus rules.\n\n• Many Bitcoin addresses conceal public keys behind cryptographic hashes until the coins are spent.\n\n• Breaking Bitcoin’s signature algorithm would not automatically allow someone to rewrite its blockchain or create unlimited Bitcoin.\n\n• AI and quantum computing are two fundamentally different threats.\n\n• Bitcoin is not static software. SegWit and Taproot already demonstrated that a decentralized network can implement major protocol upgrades.\n\n• Post-quantum security proposals, including BIP-360 and BIP-361, are already being discussed.\n\n• Even if ECDSA were broken, developers are researching zero-knowledge recovery proofs that allow legitimate owners to prove ownership through their seed phrase without revealing it. Cracking a private key does not automatically reveal the original seed phrase.\n\n• Commit-reveal schemes could also allow owners to securely migrate vulnerable Bitcoin before attackers can exploit newly exposed public keys.\n\n• AI accelerates cryptographic research on both sides. Not just attacks, but defenses too.\n\n• There is currently no demonstrated practical AI attack that breaks Bitcoin’s underlying cryptography.\n\nIf AI fundamentally breaks modern cryptography, the implications for global banking, stock exchanges, military infrastructure, government databases and the entire internet could be far more catastrophic than for Bitcoin alone.\n\nBut what I find particularly funny is how Chamath and his Silicon Valley friends, who supposedly sit at the forefront of the greatest wealth creation opportunity in human history, can’t stop talking about an asset they think is going to zero.\n\nMaybe they just hate the fact that the most disruptive monetary technology of our lifetime is something they can’t own, control, dilute or sell you at a ridiculous venture capital valuation.",
+      "likes": 269,
+      "reposts": 27,
+      "replies": 22,
+      "quotes": 2,
+      "topic_tags": [
+        "bip-360",
+        "bip-361",
+        "signatures"
+      ]
+    },
+    {
       "id": "2130475146037063914",
       "url": "https://x.com/Cointelegraph/status/2130475146037063914",
       "author_handle": "Cointelegraph",
       "author_name": "Cointelegraph",
       "created_at": "2026-12-09T01:30:31Z",
       "text": "🚨 TODAY: Cloudflare CEO Matthew Prince says \"I'm not short Bitcoin.\"\n\nHe warns that only crypto projects with plans to fork to post-quantum algorithms will survive the new attack on their core cryptography. https://t.co/Pg7mQcQb5t",
-      "likes": 221,
-      "reposts": 12,
+      "likes": 230,
+      "reposts": 13,
       "replies": 77,
       "quotes": 4,
       "topic_tags": [
+        "signatures"
+      ]
+    },
+    {
+      "id": "2128196142475194755",
+      "url": "https://x.com/IIICapital/status/2128196142475194755",
+      "author_handle": "IIICapital",
+      "author_name": "Joe Burnett",
+      "created_at": "2026-12-02T18:34:34Z",
+      "text": "I'm glad Bitcoin developers have been working on the quantum threat throughout 2025 and 2026.\n\nToday the NSA told national security systems to \"immediately accelerate\" their move to post-quantum cryptography, citing AI discoveries alongside quantum computing.\n\nI don't see this as an imminent threat to Bitcoin. If you haven't reused an address or spent from it, your public key has never been revealed. Those coins sit behind two locks: a hash protecting the public key, and the signature itself. An attacker has to break both.\n\nEven in a near worst-case scenario, I think Bitcoin survives.\n\nStill, I think Bitcoin should move faster on the dual-signature approach. P2MR (BIP 360) could require a post-quantum signature like SHRINCS alongside today's Schnorr signature, so an attacker would need to break both.\n\nhttps://t.co/DuqbnB23CV",
+      "likes": 195,
+      "reposts": 22,
+      "replies": 17,
+      "quotes": 2,
+      "topic_tags": [
+        "bip-360",
+        "p2mr",
+        "shrincs",
         "signatures"
       ]
     },
@@ -91,6 +160,23 @@
         "bip-360",
         "shrincs",
         "signatures"
+      ]
+    },
+    {
+      "id": "2128104217550192916",
+      "url": "https://x.com/BitcoinNewsCom/status/2128104217550192916",
+      "author_handle": "BitcoinNewsCom",
+      "author_name": "Bitcoin News",
+      "created_at": "2026-12-02T12:29:18Z",
+      "text": "NEW: Researchers at Localhost propose NAEST, a post-quantum signature scheme for Bitcoin built on FAEST, which rests on AES instead of hash trees.\n\nTheir case: hash-based designs like SHRINCS are conservative but make watch-only wallets, stealth addresses and threshold signing hard to keep.\n\nIn their benchmarks FAEST-128f signs in 0.3 milliseconds versus 27 to 122 for stateless SHRINCS, though verification can be slower.\n\nIt still needs security review and a BIP. \"If there is a time to discuss alternatives, it's now,\" Localhost writes.",
+      "likes": 109,
+      "reposts": 13,
+      "replies": 5,
+      "quotes": 2,
+      "topic_tags": [
+        "shrincs",
+        "signatures",
+        "research"
       ]
     },
     {
