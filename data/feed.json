@@ -1,25 +1,9 @@
 {
   "sample": false,
   "schema_version": 1,
-  "updated_at": "2026-12-09T15:06:23Z",
-  "query_notes": "X search, no retweets: (bitcoin OR btc) + quantum/PQ terms (quantum, post-quantum, bip-360, bip-361, p2mr, shrincs, shrimps, qramp, checksigmux, tripwire, q-day, ml-dsa, sphincs, slh-dsa), relevancy-sorted over the last 14 days and recency-sorted since 2026-12-08; plus relevancy and recency searches of major bitcoin/crypto accounts (WatcherGuru, BitcoinMagazine, CoinDesk, Cointelegraph, adam3us, scottmelker, WuBlockchain, BTCconsortium, DocumentingBTC, BitcoinNewsCom, solidintel_x, saylor, lopp, jimmysong, peterktodd, nic__carter, TheBlock__) since 2026-12-07; phrase search for the Google Quantum AI 13-computer / 21-second estimate; engagement re-checked by id for existing posts; X news: bitcoin quantum. Engagement filter (Parker's rule): score = likes + 2*reposts + 2*quotes + replies, only posts with score >= 100 are included (no grace period for new posts); replies, other-chain quantum posts (e.g. Solana, XRP, Ethereum, Chainlink), and generic crypto-industry posts that do not concern Bitcoin are dropped; posts older than 14 days are dropped.",
+  "updated_at": "2026-12-09T15:36:10Z",
+  "query_notes": "X search, no retweets: (bitcoin OR btc) + quantum/PQ terms (quantum, post-quantum, bip-360, bip-361, p2mr, shrincs, shrimps, qramp, checksigmux, tripwire, q-day, ml-dsa, sphincs, slh-dsa), relevancy-sorted over the last several days and recency-sorted since 2026-12-08; plus relevancy search of major bitcoin/crypto accounts (WatcherGuru, BitcoinMagazine, CoinDesk, Cointelegraph, adam3us, scottmelker, WuBlockchain, BTCconsortium, DocumentingBTC, BitcoinNewsCom, solidintel_x, saylor, lopp, jimmysong, peterktodd, nic__carter, TheBlock__, BitcoinArchive, tier10k) since 2026-12-07; engagement re-checked by id for existing posts; X news: bitcoin quantum. Engagement filter (Parker's rule): score = likes + 2*reposts + 2*quotes + replies, only posts with score >= 100 are included (no grace period for new posts); replies, other-chain quantum posts (e.g. Solana, XRP, Ethereum, Chainlink), and generic crypto-industry posts that do not concern Bitcoin are dropped; posts older than 14 days are dropped.",
   "posts": [
-    {
-      "id": "2130656908839424039",
-      "url": "https://x.com/WatcherGuru/status/2130656908839424039",
-      "author_handle": "WatcherGuru",
-      "author_name": "Watcher Guru",
-      "created_at": "2026-12-09T13:32:47Z",
-      "text": "JUST IN: Google Quantum AI estimates 13 advanced quantum computers working together could crack a Bitcoin private key in just 21 seconds.",
-      "likes": 5677,
-      "reposts": 540,
-      "replies": 1152,
-      "quotes": 350,
-      "topic_tags": [
-        "q-day",
-        "research"
-      ]
-    },
     {
       "id": "2127406241932558499",
       "url": "https://x.com/adam3us/status/2127406241932558499",
@@ -43,10 +27,10 @@
       "author_name": "Solid Intel 📡",
       "created_at": "2026-12-09T11:22:27Z",
       "text": "INTEL: CRACKING A SINGLE BITCOIN KEY COULD REQUIRE 13 QUANTUM COMPUTERS WORKING IN PARALLEL USING TECHNOLOGY AND COMPUTING POWER THAT DOESN'T YET EXIST | PER GOOGLE QUANTUM AI https://t.co/DjdVPSXKN1",
-      "likes": 4309,
-      "reposts": 709,
-      "replies": 173,
-      "quotes": 326,
+      "likes": 4893,
+      "reposts": 831,
+      "replies": 204,
+      "quotes": 389,
       "topic_tags": [
         "q-day",
         "research"
@@ -59,8 +43,8 @@
       "author_name": "Adam Back",
       "created_at": "2026-12-07T23:09:48Z",
       "text": "reminder bitcoin signatures evolved in three major  times before: \n\n2012 introduction of p2sh better multisig, more complex spend scripts without huge addresses.\n\n2017 introduction of p2wsh with segwit. (important because with p2sh the script hash was ripeMD 160-bit. which is ok for single sig but technically 80-bit birthday vulnerable in multiparty protocols.\n\n2021 introduction of schnorr and taproot. schnorr has better algebraic properties (for musig, frost etc). conversation started in 2013) and better security proofs, and bare pubkeys (good for silent payments, convenient way to automate avoiding address reuse).\n\nand the future continues to evolve:\n\n2028 SHRINCS taprootv2 (PTRv2 or other TBD) Post-Quantum and AI robust signature, with opt-in ECC deprecation\n\nSHRINCS related R&D started summer 2025 with @blockstream research @blksresearch and other collaborators. https://t.co/06NhdjJvPA",
-      "likes": 3662,
-      "reposts": 468,
+      "likes": 3680,
+      "reposts": 471,
       "replies": 147,
       "quotes": 53,
       "topic_tags": [
@@ -91,10 +75,10 @@
       "author_name": "Documenting ₿itcoin 📄",
       "created_at": "2026-12-09T12:50:22Z",
       "text": "₿𝗥𝗘𝗔𝗞𝗜𝗡𝗚: Google researches discover it would take 13 quantum computers, that do not exist yet, connected together to break a single Bitcoin key. https://t.co/aC4EJIrvTA",
-      "likes": 1534,
-      "reposts": 291,
-      "replies": 55,
-      "quotes": 34,
+      "likes": 1887,
+      "reposts": 342,
+      "replies": 69,
+      "quotes": 38,
       "topic_tags": [
         "q-day",
         "research"
@@ -140,9 +124,9 @@
       "author_name": "Bitcoin Magazine",
       "created_at": "2026-12-09T13:06:06Z",
       "text": "JUST IN: Google Quantum AI researchers estimate it would take 13 quantum computers (which do not currently exist) to crack a single Bitcoin key in about 21 seconds. 👀 https://t.co/sXXVTLYYK6",
-      "likes": 759,
-      "reposts": 94,
-      "replies": 108,
+      "likes": 837,
+      "reposts": 102,
+      "replies": 121,
       "quotes": 33,
       "topic_tags": [
         "q-day",
@@ -156,9 +140,9 @@
       "author_name": "Adam Back",
       "created_at": "2026-12-09T13:15:00Z",
       "text": "for investors interested in bitcoin security, follow the industry association providing guidance and information on bitcoin security, post-quantum, AI from an institutional outlook. follow @BTCconsortium launch members were @strategy @BlackRock @Blockstream @DigitalAssets @arkinvest @galaxyhq @coinbase @blocks @Anchorage",
-      "likes": 799,
-      "reposts": 104,
-      "replies": 54,
+      "likes": 942,
+      "reposts": 121,
+      "replies": 59,
       "quotes": 8,
       "topic_tags": [
         "research"
@@ -204,9 +188,9 @@
       "author_name": "Bitcoin News",
       "created_at": "2026-12-09T03:57:00Z",
       "text": "BITCOIN DEVELOPERS REVISE CRYPTOGRAPHIC UPGRADE PROPOSAL TO RETAIN SATOSHI’S ORIGINAL ELLIPTIC CURVE\n\nFollowing community pushback against the exclusion of secp256k1, the ten Bitcoin developers behind yesterday’s proposed cryptographic upgrade have revised their design to incorporate Bitcoin’s battle-tested elliptic curve.\n\nThe updated proposal introduces two additional hybrid signature options:\n\nP-521 + secp256k1\nSHRINCS + P-521 + secp256k1\n\nThe developers acknowledged that while their original objective was to move away from secp256k1 amid declining confidence in its security, excluding hybrid signature schemes incorporating the curve was an oversight.\n\nThe first option provides a more practical way to continue using Bitcoin’s existing cryptography alongside a larger elliptic curve.\n\nThe second incorporates hash-based, post-quantum SHRINCS signatures as an additional layer of security.\n\nThe developers explained that SHRINCS is intended as a long-term secure backup option but remains impractical for widespread use due to its signature size and lack of support for BIP32 extended public keys, among other limitations.\n\nThe revision addresses concerns raised by several prominent Bitcoiners about prematurely abandoning the cryptography that has secured the network since its inception, while maintaining a pathway toward post-quantum security.",
-      "likes": 663,
-      "reposts": 105,
-      "replies": 46,
+      "likes": 673,
+      "reposts": 108,
+      "replies": 47,
       "quotes": 21,
       "topic_tags": [
         "shrincs",
@@ -220,10 +204,10 @@
       "author_name": "Bitcoin Security Consortium",
       "created_at": "2026-12-09T11:09:07Z",
       "text": "On December 8, researchers at Google Quantum AI published a paper estimating how a network of quantum computers could shorten an attack on elliptic curve cryptography, including the secp256k1 curve Bitcoin uses.\n\nThe paper is a theoretical resource estimate that includes no new machine or experiment, and nothing changes for Bitcoin today.\n\nThe paper shows a way to split the computation across multiple quantum machines. The authors estimate that 13 fault-tolerant quantum computers linked by a quantum network, or 37 linked classically, could recover a private key in about 21 seconds instead of several minutes. In their model, that raises the success rate of intercepting a pending Bitcoin transaction from about 61% to about 96%.\n\nThose numbers describe an attacker who already has that fleet of quantum machines built and primed. Not even one such machine is known to exist today, and most expert estimates do not expect one before the 2030s.\n\nThe technique requires more hardware than earlier estimates, and the 13-machine version depends on quantum networking, which the authors describe as an unresolved technological challenge.\n\nThe durable answer for Bitcoin is hash-based post-quantum signatures. Bitcoin developers have made this their top priority and work is already under way, with an initial design published and draft proposals targeted for the end of January.\n\nHash-based signatures rely only on hash functions, so they are not affected by this result or by recent AI-assisted findings.",
-      "likes": 635,
-      "reposts": 108,
-      "replies": 44,
-      "quotes": 23,
+      "likes": 679,
+      "reposts": 113,
+      "replies": 45,
+      "quotes": 24,
       "topic_tags": [
         "signatures",
         "research"
@@ -236,8 +220,8 @@
       "author_name": "Vet",
       "created_at": "2026-12-09T01:31:35Z",
       "text": "Testing Bitcoins post quantum signature candidate on XRP Ledger! Pay attention.\n\nOn the XRP Ledger post quantum test net we are testing the PQ signature SHRINKS, Shrunken SPHINCS. A hash based sig.\n\nThis is currently a hot candidate by Bitcoin core developers for Bitcoin, endorsed by Adam Back and others. \n\nIt's similar to leanSPHINCS which is the candidate for Ethereum.",
-      "likes": 536,
-      "reposts": 88,
+      "likes": 540,
+      "reposts": 89,
       "replies": 24,
       "quotes": 16,
       "topic_tags": [
@@ -252,9 +236,9 @@
       "author_name": "Documenting ₿itcoin 📄",
       "created_at": "2026-12-09T11:44:45Z",
       "text": "₿𝗥𝗘𝗔𝗞𝗜𝗡𝗚: 5,000 new quantum secure Bitcoin transactions have been sent on the blockchain.",
-      "likes": 586,
-      "reposts": 53,
-      "replies": 31,
+      "likes": 607,
+      "reposts": 54,
+      "replies": 33,
       "quotes": 2,
       "topic_tags": [
         "signatures",
@@ -268,9 +252,9 @@
       "author_name": "Bitcoin Magazine",
       "created_at": "2026-12-09T12:13:32Z",
       "text": "JUST IN: Bitcoin developers release a revised quantum upgrade plan, to keep the original secp256k1 curve in hybrid signatures for \"additive security\" 👀 https://t.co/FDNUyzONq6",
-      "likes": 438,
-      "reposts": 75,
-      "replies": 63,
+      "likes": 462,
+      "reposts": 78,
+      "replies": 64,
       "quotes": 6,
       "topic_tags": [
         "signatures"
@@ -283,9 +267,9 @@
       "author_name": "Crypto Banter",
       "created_at": "2026-12-09T08:57:53Z",
       "text": "🚨GOOGLE QUANTUM TEAM CUTS MODELED BITCOIN KEY RECOVERY TO ~21 SECONDS ON NETWORKED FUTURE HARDWARE!\n\nA new paper just dropped from the Google Quantum AI team. They show a network of future quantum computers could recover a Bitcoin/Ethereum private key in ~21 seconds once the public key appears in the mempool.\n\nThat would raise the modeled success rate of an on-spend attack on bitcoin:native from ~61% to ~96% and, for the first time, make the same window realistic for Ethereum.\n\nThis assumes advanced quantum hardware and networking that does not exist today.",
-      "likes": 315,
-      "reposts": 56,
-      "replies": 124,
+      "likes": 318,
+      "reposts": 57,
+      "replies": 125,
       "quotes": 18,
       "topic_tags": [
         "q-day",
@@ -314,10 +298,10 @@
       "author_name": "Cointelegraph",
       "created_at": "2026-12-09T13:33:31Z",
       "text": "🔥 LATEST: Adam Back says Bitcoin is ahead in quantum security, with quantum-resistant signatures already live on a Bitcoin layer 2 for nine months. https://t.co/hbZKow8gJb",
-      "likes": 407,
-      "reposts": 35,
-      "replies": 51,
-      "quotes": 4,
+      "likes": 473,
+      "reposts": 38,
+      "replies": 55,
+      "quotes": 6,
       "topic_tags": [
         "signatures"
       ]
@@ -350,7 +334,7 @@
       "author_name": "Cointelegraph",
       "created_at": "2026-12-09T01:30:31Z",
       "text": "🚨 TODAY: Cloudflare CEO Matthew Prince says \"I'm not short Bitcoin.\"\n\nHe warns that only crypto projects with plans to fork to post-quantum algorithms will survive the new attack on their core cryptography. https://t.co/Pg7mQcQb5t",
-      "likes": 315,
+      "likes": 317,
       "reposts": 19,
       "replies": 92,
       "quotes": 6,
@@ -435,8 +419,8 @@
       "author_name": "Documenting ₿itcoin 📄",
       "created_at": "2026-12-09T12:53:25Z",
       "text": "₿𝗥𝗘𝗔𝗞𝗜𝗡𝗚: Bitcoin developers updated their quantum plan after community feedback. They will keep Bitcoin’s original signature curve and add hybrid options that mix it with newer, more secure methods, including a quantum-resistant backup. https://t.co/1vycOmFhLq",
-      "likes": 213,
-      "reposts": 37,
+      "likes": 224,
+      "reposts": 39,
       "replies": 25,
       "quotes": 5,
       "topic_tags": [
@@ -465,8 +449,8 @@
       "author_name": "Bitcoin News",
       "created_at": "2026-12-08T15:00:00Z",
       "text": "BITCOIN HAS A LONG HISTORY OF CRYPTOGRAPHIC UPGRADES\n\nBlockstream CEO Adam Back says a post-quantum upgrade would be the fourth major change to how Bitcoin is locked and spent, not the first.\n\n- 2012: P2SH made multisig and more complex scripts practical.\n\n- 2017: SegWit added P2WSH, with a stronger script hash for multi-party setups.\n\n- 2021: Taproot brought Schnorr signatures and better security proofs.\n\nNext, he says, is SHRINCS in a new version of Taproot around 2028. It is a hash-based signature scheme, rooted in Lamport signatures from 1979, that he says holds up against both quantum computers and AI-driven math attacks. Old elliptic-curve signatures would be phased out on an opt-in basis.\n\nHis post came the same day BlackRock, Fidelity, Coinbase and Strategy backed post-quantum work. Back says research on SHRINCS started in summer 2025.",
-      "likes": 210,
-      "reposts": 31,
+      "likes": 211,
+      "reposts": 32,
       "replies": 9,
       "quotes": 3,
       "topic_tags": [
@@ -515,9 +499,9 @@
       "author_name": "The Wolf Of All Streets",
       "created_at": "2026-12-09T13:11:04Z",
       "text": "GOOGLE QUANTUM AI RESEARCHERS ESTIMATE 13 NETWORKED QUANTUM COMPUTERS COULD CRACK A BITCOIN $BTC PRIVATE KEY IN ABOUT 21 SECONDS\n\nNO MACHINE CAPABLE OF THE ATTACK EXISTS TODAY https://t.co/lpS4qfUxQK",
-      "likes": 151,
-      "reposts": 14,
-      "replies": 36,
+      "likes": 163,
+      "reposts": 15,
+      "replies": 38,
       "quotes": 4,
       "topic_tags": [
         "q-day",
@@ -531,8 +515,8 @@
       "author_name": "CoinDesk",
       "created_at": "2026-12-08T17:37:00Z",
       "text": "INSIGHT: Blockstream CEO @Adam3us identifies 2028 as a potential target for Bitcoin’s post-quantum upgrade, proposing SHRINCS-based signatures as an opt-in alternative to elliptic curve cryptography.\n\nResearch began in summer 2025. Nine core developers are targeting January 2027 for draft proposals.\n\n📸 @consensus2027",
-      "likes": 137,
-      "reposts": 21,
+      "likes": 140,
+      "reposts": 22,
       "replies": 30,
       "quotes": 4,
       "topic_tags": [
@@ -547,7 +531,7 @@
       "author_name": "Solid Intel 📡",
       "created_at": "2026-12-09T09:30:53Z",
       "text": "INTEL: ADAM BACK SAYS BITCOIN HAS HAD POST-QUANTUM SIGNATURES LIVE ON LIQUID FOR 9 MONTHS https://t.co/6NO4ctczJR",
-      "likes": 159,
+      "likes": 160,
       "reposts": 13,
       "replies": 7,
       "quotes": 1,
@@ -577,10 +561,10 @@
       "author_name": "CoinDesk",
       "created_at": "2026-12-09T13:33:59Z",
       "text": "NEW: Google Quantum AI researchers estimate a network of future quantum computers could crack a $BTC private key in 21 seconds, fast enough to steal funds before a transaction confirms.\n\nThe hardware doesn't exist yet. Researchers say vulnerable systems will likely transition to post-quantum cryptography before such an attack is possible.",
-      "likes": 95,
-      "reposts": 16,
+      "likes": 106,
+      "reposts": 18,
       "replies": 34,
-      "quotes": 12,
+      "quotes": 15,
       "topic_tags": [
         "q-day",
         "research"
@@ -643,7 +627,7 @@
       "author_name": "Solid Intel 📡",
       "created_at": "2026-12-09T13:43:00Z",
       "text": "INTEL: BITCOIN HAS UPGRADED ITS CRYPTOGRAPHY THREE TIMES IN THE PAST\n\n2012: P2SH\nMade complex Bitcoin transactions easier to use by allowing scripts to be represented by a hash.\n\n2017: P2WPKH / P2WSH\nIntroduced SegWit, improving transaction efficiency and enabling more flexible spending conditions.\n\n2021: P2TR (Taproot)\nIntroduced Schnorr signatures, improved privacy and made complex transactions more efficient.\n\nNEXT: POST-QUANTUM CRYPTOGRAPHY",
-      "likes": 102,
+      "likes": 110,
       "reposts": 13,
       "replies": 5,
       "quotes": 2,
@@ -728,11 +712,11 @@
       "summary": "Bitcoin took early action with an 18-month R&D push, deploying the SHRINCS post-quantum signature scheme on its Liquid Layer 2 network since March. A group of developers updated plans for the main network, keeping Satoshi's original curve while adding hybrid options with P-521 and SHRINCS after community input. Nine major firms like BlackRock and Coinbase formed a consortium to fund and test proposals by January, as Back noted plenty of time for users to prepare since real quantum risks are years away."
     },
     {
-      "title": "Bitcoin Developers Revise Post-Quantum Crypto Plans to Retain Core Curve",
+      "title": "Google Quantum AI Estimates 21-Second Bitcoin Key Breaks with Future Tech",
       "url": "https://x.com/i/trending/2130526422586249362",
       "source": "X",
       "published_at": "2026-12-09T10:07:07Z",
-      "summary": "Developers updated their proposal after feedback, sticking with the original secp256k1 curve while adding hybrid protections like SHRINCS signatures and P-521 to counter future quantum threats. A Google Quantum AI paper warns that networked quantum systems could crack private keys in seconds during transactions, boosting attack success rates to 96% in modeled Bitcoin scenarios. Bitcoin has tested SHRINCS on a Layer 2 for nine months, gained $15 million from institutions like BlackRock for research, and seen efficiency boosts, all while planning opt-in upgrades to avoid disrupting existing coins."
+      "summary": "Google Quantum AI researchers published estimates on December 8, 2026, showing that 13 networked future quantum computers could recover a Bitcoin private key in about 21 seconds under optimistic conditions. This approach, building on Shor's algorithm with a reusable priming phase, boosts the modeled success rate for 'on-spend' attacks on pending Bitcoin transactions to 96% and introduces risks to Ethereum. The paper notes no such machines exist today—practical attacks need hundreds of thousands of qubits—and highlights ongoing quantum-resistant upgrades in Bitcoin and Ethereum communities."
     },
     {
       "title": "Binance Launches Quantum-Resistant Security Upgrades and $10M Program",
