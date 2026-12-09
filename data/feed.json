@@ -1,8 +1,8 @@
 {
   "sample": false,
   "schema_version": 1,
-  "updated_at": "2026-12-09T02:36:57Z",
-  "query_notes": "X search, no retweets: (bitcoin OR btc) + quantum/PQ terms (quantum, post-quantum, quantum-resistant, bip-360, bip-361, p2mr, shrincs, shrimps, qramp, checksigmux, tripwire, q-day, ml-dsa, sphincs, slh-dsa), relevancy-sorted over the last 14 days and last day; engagement re-checked by id for existing posts scoring 15+; X news: bitcoin quantum / bitcoin post-quantum. Engagement filter (Parker's rule): score = likes + 2*reposts + 2*quotes + replies, only posts with score >= 100 are included (no grace period for new posts); other-chain token shills, copy-paste multi-chain tier lists and spam are dropped; posts older than 14 days are dropped.",
+  "updated_at": "2026-12-09T03:10:48Z",
+  "query_notes": "X search, no retweets: (bitcoin OR btc) + quantum/PQ terms (quantum, post-quantum, quantum-resistant, bip-360, bip-361, p2mr, shrincs, shrimps, qramp, checksigmux, tripwire, q-day, ml-dsa, sphincs, slh-dsa), relevancy-sorted over the last 14 days (two pages) and recency-sorted since Dec 8; engagement re-checked by id for existing posts; X news: bitcoin quantum / bitcoin post-quantum. Engagement filter (Parker's rule): score = likes + 2*reposts + 2*quotes + replies, only posts with score >= 100 are included (no grace period for new posts); other-chain token shills, copy-paste multi-chain tier lists and spam are dropped; posts older than 14 days are dropped.",
   "posts": [
     {
       "id": "2129700661621412050",
@@ -32,10 +32,10 @@
       "author_name": "Vet",
       "created_at": "2026-12-09T01:31:35Z",
       "text": "Testing Bitcoins post quantum signature candidate on XRP Ledger! Pay attention.\n\nOn the XRP Ledger post quantum test net we are testing the PQ signature SHRINKS, Shrunken SPHINCS. A hash based sig.\n\nThis is currently a hot candidate by Bitcoin core developers for Bitcoin, endorsed by Adam Back and others. \n\nIt's similar to leanSPHINCS which is the candidate for Ethereum.",
-      "likes": 190,
-      "reposts": 32,
-      "replies": 8,
-      "quotes": 5,
+      "likes": 226,
+      "reposts": 37,
+      "replies": 12,
+      "quotes": 6,
       "topic_tags": [
         "shrincs",
         "signatures"
@@ -66,9 +66,9 @@
       "author_name": "Cointelegraph",
       "created_at": "2026-12-09T01:30:31Z",
       "text": "🚨 TODAY: Cloudflare CEO Matthew Prince says \"I'm not short Bitcoin.\"\n\nHe warns that only crypto projects with plans to fork to post-quantum algorithms will survive the new attack on their core cryptography. https://t.co/Pg7mQcQb5t",
-      "likes": 81,
-      "reposts": 6,
-      "replies": 46,
+      "likes": 105,
+      "reposts": 8,
+      "replies": 53,
       "quotes": 3,
       "topic_tags": [
         "signatures"
@@ -112,11 +112,11 @@
       "summary": "In a December 8 livestream interview, Carnegie Mellon researcher Kyle Soska argued that fears of a massive Bitcoin sell-off—potentially 2 million BTC worth about $80 billion at $40,000 each—are overblown, noting it's less than Anthropic's $107.3 billion IPO haul or a SpaceX funding round. He envisions buyers steadily clearing the wall, leaving Bitcoin stronger, amid worries that labs like OpenAI or Anthropic might chase the prestige of accessing Satoshi's estimated 1.1 million dormant coins within six months to three years. Soska ties current market jitters near $47,000 to these cryptography fears, suggesting Bitcoin could have hit $175,000–$190,000 without them, while highlighting community splits between ideological purists and valuation-focused institutions."
     },
     {
-      "title": "Crypto Industry Accelerates Quantum-Resistant Blockchain Upgrades",
+      "title": "Crypto Industry Advances Quantum-Resistant Upgrades After NSA Warnings",
       "url": "https://x.com/i/trending/2130386851827687872",
       "source": "X",
       "published_at": "2026-12-08T19:55:25Z",
-      "summary": "Binance is batch-moving around $15 billion in Bitcoin from cold wallets to new addresses with fresh public keys, followed by Proof of Reserves updates for verification. The exchange also pledged at least $10 million for a Post-Quantum Support Program to fund researchers and migration tools for Bitcoin Core and Ethereum. At least 23 networks shared timelines, from Zcash in late 2026 to Ethereum by year-end 2027, with trackers like DefiLlama monitoring progress amid warnings against scams."
+      "summary": "Early December 2026 statements from the NSA and AI firms like Anthropic and OpenAI highlighted potential weaknesses in elliptic curve cryptography, though no immediate threats exist with quantum computers still years away. Binance leads with its Quantum-Resistance Initiative, moving $15 billion in Bitcoin to fresh addresses, pledging $10 million for researchers and tools, and planning Proof of Reserves updates. Bitcoin developers proposed a SHRINCS-based output type with a safety tripwire, while chains like Solana aim for mainnet upgrades by March 2027 and Ethereum by year-end, with tracking tools showing 34% of Bitcoin's supply still exposed."
     },
     {
       "title": "Nic Carter Warns of Quantum Clock Ticking on Bitcoin Security",
@@ -165,7 +165,7 @@
       "url": "https://x.com/i/trending/2127804384193220791",
       "source": "X",
       "published_at": "2026-12-02T17:55:41Z",
-      "summary": "Fireblocks researcher Oren Yomtov developed Post-Quantum Bitcoin (PQB), a hybrid signature scheme that adds hash-based security to standard ones. It enables mainnet transactions costing just $3 instead of $59, with security meeting NIST standards, by leveraging Bitcoin Script's existing features."
+      "summary": "Fireblocks researcher Oren Yomtov developed Post-Quantum Bitcoin (PQB), a hybrid signature scheme that adds hash-based security to standard ones. It enables mainnet transactions costing just $3 instead of $59, with security meeting NIST standards, by leveraging Bitcoin Script's existing features. Meanwhile, Quip Network offers quantum-safe accounts and cross-chain swaps on current blockchains, plus tools like paper mode for practice. These advances help protect about 30% of Bitcoin's vulnerable supply from potential 'store now, decrypt later' attacks."
     }
   ]
 }
