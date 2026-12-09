@@ -1,9 +1,25 @@
 {
   "sample": false,
   "schema_version": 1,
-  "updated_at": "2026-12-09T11:34:44Z",
-  "query_notes": "X search, no retweets: (bitcoin OR btc) + quantum/PQ terms (quantum, post-quantum, bip-360, bip-361, p2mr, shrincs, shrimps, qramp, checksigmux, tripwire, q-day, ml-dsa, sphincs, slh-dsa), relevancy-sorted over the last 14 days excluding Grok and excluding replies on later pages; engagement re-checked by id for existing posts; X news: bitcoin quantum / bitcoin post-quantum BIP-360 SHRINCS. Engagement filter (Parker's rule): score = likes + 2*reposts + 2*quotes + replies, only posts with score >= 100 are included (no grace period for new posts); other-chain token shills, copy-paste multi-chain tier lists and spam are dropped; posts older than 14 days are dropped.",
+  "updated_at": "2026-12-09T12:11:15Z",
+  "query_notes": "X search, no retweets: (bitcoin OR btc) + quantum/PQ terms (quantum, post-quantum, bip-360, bip-361, p2mr, shrincs, shrimps, qramp, checksigmux, tripwire, q-day, ml-dsa, sphincs, slh-dsa), relevancy-sorted over the last 14 days excluding Grok and excluding replies; engagement re-checked by id for existing posts; X news: bitcoin quantum / bitcoin post-quantum BIP-360 SHRINCS / Google Quantum AI bitcoin. Engagement filter (Parker's rule): score = likes + 2*reposts + 2*quotes + replies, only posts with score >= 100 are included (no grace period for new posts); other-chain token shills, copy-paste multi-chain tier lists and spam are dropped; posts older than 14 days are dropped.",
   "posts": [
+    {
+      "id": "2127406241932558499",
+      "url": "https://x.com/adam3us/status/2127406241932558499",
+      "author_handle": "adam3us",
+      "author_name": "Adam Back",
+      "created_at": "2026-11-30T14:15:48Z",
+      "text": "bitcoiners unaffected: BTC doesn't use NIST lattice-based ML-DSA (if that's even affected by leaked title rumor paper). quantum computers remain experimental for now. plus bitcoin's PQ signature proposal uses the more conservative hash based SLH-DSA optimized for bitcoin: SHRINCS",
+      "likes": 5178,
+      "reposts": 661,
+      "replies": 161,
+      "quotes": 73,
+      "topic_tags": [
+        "shrincs",
+        "signatures"
+      ]
+    },
     {
       "id": "2127041726204236184",
       "url": "https://x.com/IIICapital/status/2127041726204236184",
@@ -28,10 +44,10 @@
       "author_name": "Vet",
       "created_at": "2026-12-09T01:31:35Z",
       "text": "Testing Bitcoins post quantum signature candidate on XRP Ledger! Pay attention.\n\nOn the XRP Ledger post quantum test net we are testing the PQ signature SHRINKS, Shrunken SPHINCS. A hash based sig.\n\nThis is currently a hot candidate by Bitcoin core developers for Bitcoin, endorsed by Adam Back and others. \n\nIt's similar to leanSPHINCS which is the candidate for Ethereum.",
-      "likes": 470,
-      "reposts": 77,
+      "likes": 486,
+      "reposts": 79,
       "replies": 20,
-      "quotes": 13,
+      "quotes": 14,
       "topic_tags": [
         "shrincs",
         "signatures"
@@ -56,6 +72,21 @@
         "freeze",
         "signatures",
         "research"
+      ]
+    },
+    {
+      "id": "2130475146037063914",
+      "url": "https://x.com/Cointelegraph/status/2130475146037063914",
+      "author_handle": "Cointelegraph",
+      "author_name": "Cointelegraph",
+      "created_at": "2026-12-09T01:30:31Z",
+      "text": "🚨 TODAY: Cloudflare CEO Matthew Prince says \"I'm not short Bitcoin.\"\n\nHe warns that only crypto projects with plans to fork to post-quantum algorithms will survive the new attack on their core cryptography. https://t.co/Pg7mQcQb5t",
+      "likes": 273,
+      "reposts": 16,
+      "replies": 88,
+      "quotes": 6,
+      "topic_tags": [
+        "signatures"
       ]
     },
     {
@@ -113,18 +144,35 @@
       ]
     },
     {
-      "id": "2130475146037063914",
-      "url": "https://x.com/Cointelegraph/status/2130475146037063914",
-      "author_handle": "Cointelegraph",
-      "author_name": "Cointelegraph",
-      "created_at": "2026-12-09T01:30:31Z",
-      "text": "🚨 TODAY: Cloudflare CEO Matthew Prince says \"I'm not short Bitcoin.\"\n\nHe warns that only crypto projects with plans to fork to post-quantum algorithms will survive the new attack on their core cryptography. https://t.co/Pg7mQcQb5t",
-      "likes": 266,
-      "reposts": 15,
-      "replies": 87,
-      "quotes": 5,
+      "id": "2130620752671949267",
+      "url": "https://x.com/BTCconsortium/status/2130620752671949267",
+      "author_handle": "BTCconsortium",
+      "author_name": "Bitcoin Security Consortium",
+      "created_at": "2026-12-09T11:09:07Z",
+      "text": "On December 8, researchers at Google Quantum AI published a paper estimating how a network of quantum computers could shorten an attack on elliptic curve cryptography, including the secp256k1 curve Bitcoin uses.\n\nThe paper is a theoretical resource estimate that includes no new machine or experiment, and nothing changes for Bitcoin today.\n\nThe paper shows a way to split the computation across multiple quantum machines. The authors estimate that 13 fault-tolerant quantum computers linked by a quantum network, or 37 linked classically, could recover a private key in about 21 seconds instead of several minutes. In their model, that raises the success rate of intercepting a pending Bitcoin transaction from about 61% to about 96%.\n\nThose numbers describe an attacker who already has that fleet of quantum machines built and primed. Not even one such machine is known to exist today, and most expert estimates do not expect one before the 2030s.\n\nThe technique requires more hardware than earlier estimates, and the 13-machine version depends on quantum networking, which the authors describe as an unresolved technological challenge.\n\nThe durable answer for Bitcoin is hash-based post-quantum signatures. Bitcoin developers have made this their top priority and work is already under way, with an initial design published and draft proposals targeted for the end of January.\n\nHash-based signatures rely only on hash functions, so they are not affected by this result or by recent AI-assisted findings.",
+      "likes": 180,
+      "reposts": 37,
+      "replies": 17,
+      "quotes": 7,
       "topic_tags": [
-        "signatures"
+        "signatures",
+        "research"
+      ]
+    },
+    {
+      "id": "2126605255282499972",
+      "url": "https://x.com/martypartymusic/status/2126605255282499972",
+      "author_handle": "martypartymusic",
+      "author_name": "MartyParty",
+      "created_at": "2026-11-28T09:12:57Z",
+      "text": "To @chamath from a scientist - me.\n\nThat last point is the one to put to Chamath: a vulnerability that the protocol can soft-fork around, on the same clock as every bank and TLS connection on earth, is a migration project not a structural flaw unique to Bitcoin.\n\nThe key move is that signature security doesn't depend on quantum computers being impossible it depends on being able to swap the hard problem before a quantum machine can solve the current one. Here's the mechanism.\n\nWhat quantum actually breaks. Shor's algorithm efficiently solves integer factorization and discrete logarithms which is exactly what RSA and elliptic-curve signatures (ECDSA, the scheme Bitcoin and most of the web use) rest on. That's the real exposure. Hashing is different: Grover's algorithm only gives a quadratic speedup, so SHA-256 drops from 256 to ~128 bits of effective security, which is still safe. So the thing that has to evolve is the signature, not the hash.\n\nYou move to problems Shor doesn't touch. Post-quantum signatures are built on math with no known efficient quantum attack:\n\nLattice-based (ML-DSA, formerly Dilithium; and FALCON)  security rests on finding short vectors in high-dimensional lattices. These are now NIST standards (FIPS 204) and are the general-purpose default: reasonable key and signature sizes, fast.\n\nHash-based (SLH-DSA/SPHINCS+, and the stateful XMSS/LMS) the most conservative option, because their only assumption is that a hash function is secure, which we already trust for everything else. The tradeoff is larger signatures. This matters for the Chamath argument: a hash-based signature is quantum-safe using the very primitive he's worried about.\n\nThese are already standardized and shipping NSA's CNSA 2.0 guidance is pushing federal systems onto them this decade.\n\nHow you stay ahead rather than behind comes down to three design principles:\n\nCrypto-agility : build the protocol so the algorithm is negotiable and replaceable, not hard-wired. Then migration is a parameter change, not a redesign.\n\nHybrid signatures : require both a classical and a post-quantum signature to validate. You're protected as long as either scheme holds, which hedges against a new PQC scheme being broken classically (as happened to the isogeny scheme SIKE). TLS already does this for key exchange.\n\nLead time is observable : a cryptographically relevant quantum computer needs on the order of millions of physical qubits with low error rates to break 256-bit ECC. That capability develops measurably qubit counts, error-correction thresholds, logical-qubit demonstrations are all public. You don't wake up to it; you watch it approach and migrate during the runway.\n\nThe signature-specific nuance is when the public key is exposed. A signature forged in 2040 is useless against a transaction already confirmed. The danger is a reusable public key sitting exposed in the open, where an attacker with a future quantum computer could derive the private key and sign new transactions. That's why the migration target is: get value behind quantum-safe keys before the key material is exposed to a capable adversary.\n\nWhy this sinks the \"hack to zero\" framing for Bitcoin specifically: Bitcoin addresses hash the public key, so for an unspent, unreused address the public key isn't even visible on-chain — there's nothing for Shor to attack until you spend. And the network can soft-fork in a post-quantum signature type, letting people move coins to quantum-safe outputs on the normal migration timeline the rest of the banking stack is already on. The upgrade path exists; it's governance and coordination, not a cryptographic dead end.\n\nArgue me @chamath or shut the f up. @kostascrypto lets get @chamath on a Space and destroy him for good.",
+      "likes": 199,
+      "reposts": 19,
+      "replies": 16,
+      "quotes": 4,
+      "topic_tags": [
+        "signatures",
+        "research"
       ]
     },
     {
@@ -142,6 +190,21 @@
         "bip-360",
         "p2mr",
         "shrincs",
+        "signatures"
+      ]
+    },
+    {
+      "id": "2128789918407172158",
+      "url": "https://x.com/Cryptoskyrun/status/2128789918407172158",
+      "author_handle": "Cryptoskyrun",
+      "author_name": "Sky_Run ♟️",
+      "created_at": "2026-12-04T09:54:02Z",
+      "text": "There’s been a lot of talk about quantum threat on CT lately, but should Bitcoin holders actually be worried?\n\nThere’s a reason this conversation is getting louder.\n\nOn December 3, NIST urged organisations to speed up their move to post-quantum cryptography after recent research raised fresh concerns about existing encryption methods.\n\nThat warning also reached the crypto market, but there’s an important difference between preparing for a future threat and dealing with an attack that is already happening.\n\nLet’s break it down.\n\n⸻\n● What is the actual threat to crypto?\n\nBitcoin and Ethereum rely on cryptography to protect wallets and authorise transactions.\n\nThink of your wallet this way:\nYour public address is where people send you money. Your private key is what proves you own it and allows you to move it. A sufficiently powerful quantum computer could potentially use information from a public address to work out the private key.\n\nThat could allow someone to move funds without the owner’s permission. This is the concern behind the quantum discussion.\n\n⸻\n● Why are people talking about millions of exposed BTC?\n\nA report citing Glassnode estimates that around 7.2 million BTC are held in addresses where the public keys are already visible onchain.\n\nThat’s roughly one-third of Bitcoin’s circulating supply.\n\nWhy does this matter?\n\nThink about an old wallet that has held Bitcoin for years. Its owner may not have moved the funds in a long time. If a powerful enough quantum computer becomes available in the future, exposed public keys could create a way to attack some of these wallets.\n\nDon’t misunderstand it, this does not mean 7.2 million BTC can be stolen today. It represents potential future exposure if the technology becomes powerful enough.\n\nIt also raises a difficult question: what happens to Bitcoin in wallets whose owners can no longer move their funds or access their wallets again?\n\n⸻\n● Are Bitcoin and Ethereum doing anything about it?\nYes, but they have different challenges.\n\nEthereum already has a dedicated team working on post quantum security. The work includes finding safer ways to approve transactions and protect the network.\n\nThe Ethereum Foundation has discussed a roadmap targeting broader post-quantum readiness around 2029. That is a target, not a completed upgrade.\n\nBitcoin faces a different challenge.\nIts community needs to work out how to introduce safer cryptography without putting existing users and funds at risk. It also raises difficult questions around old wallets and coins that may never migrate.\n\nThese are not easy decisions because any major change has to consider millions of users and their funds.\n\n⸻\n● What does post-quantum cryptography actually mean?\n\nThe name sounds complicated, but the idea is simple.\nIt simply means developing new ways to protect digital information that are designed to remain secure even against future quantum computers.\n\nNIST has already published three important standards:\n    ❖ ML-KEM: helps systems establish secure encryption keys.\n    ❖ ML-DSA: provides a method for creating digital signatures.\n    ❖ SLH-DSA: offers another type of digital signature based on hash functions.\n\nThese standards give developers and organisations a starting point for upgrading systems before the threat becomes practical.\n\n⸻\n● Where could the opportunity be in crypto?\nThe opportunity may extend beyond building another blockchain with quantum-resistant branding.\n\nThink about the infrastructure needed to make the transition:\n    ❖ Wallets that support post-quantum security.\n    ❖ Better private-key management and custody.\n    ❖ Tools that help users migrate old wallets.\n    ❖ Security audits for protocols and smart contract infrastructure.\n    ❖ New ways to verify transactions.\n\nProjects exploring different parts of this space include @QANplatform, @StarkWareLtd, @ProjectEleven, @PQabelian, @BTQ_Tech\n\nTheir approaches are different, and being involved in quantum resistant technology does not automatically make every part of a project secure against quantum attacks.\n\n⸻\n● Which protocols already support PQC?\nSome crypto projects have already started preparing for the quantum era and they’re not all taking the same route.\n\nA few examples:\n    ❖ @mochimocrypto has used WOTS+, a hash-based signature system, since its mainnet launch in 2018.\n    ❖ @NEARProtocol supports additional account keys using ML-DSA-65, a post quantum signature standard.\n    ❖ @Algorand offers optional quantum resistant accounts using Falcon-1024.\n    ❖ @QRLedger uses XMSS, another hash-based signature system, and has been running its mainnet since 2018.\n    ❖ @Starknet uses STARK proofs, which rely on hash based cryptography, in its live proof system.\n\nThe important thing to understand is that using one quantum resistant technology doesn’t automatically make an entire blockchain safe from quantum attacks.\nDifferent parts of a network can rely on different cryptographic systems. Each part needs to be assessed and upgraded where necessary.\n\nMy takeaway\nI don’t think the current panic should be confused with an immediate threat to crypto but I also wouldn’t ignore the issue.\n\nThink about it this way: you don’t wait until someone breaks into your house before improving/changing the locks.\nThe same thinking applies to crypto security.\n\nThe industry has time to prepare, but upgrading the systems that protect billions of dollars won’t happen overnight.\nThe work needs to start now, before quantum computers become a practical threat.",
+      "likes": 152,
+      "reposts": 7,
+      "replies": 26,
+      "quotes": 0,
+      "topic_tags": [
         "signatures"
       ]
     },
@@ -212,21 +275,6 @@
         "bip-360",
         "bip-361",
         "freeze",
-        "signatures"
-      ]
-    },
-    {
-      "id": "2128789918407172158",
-      "url": "https://x.com/Cryptoskyrun/status/2128789918407172158",
-      "author_handle": "Cryptoskyrun",
-      "author_name": "Sky_Run ♟️",
-      "created_at": "2026-12-04T09:54:02Z",
-      "text": "There’s been a lot of talk about quantum threat on CT lately, but should Bitcoin holders actually be worried?\n\nThere’s a reason this conversation is getting louder.\n\nOn December 3, NIST urged organisations to speed up their move to post-quantum cryptography after recent research raised fresh concerns about existing encryption methods.\n\nThat warning also reached the crypto market, but there’s an important difference between preparing for a future threat and dealing with an attack that is already happening.\n\nLet’s break it down.\n\n⸻\n● What is the actual threat to crypto?\n\nBitcoin and Ethereum rely on cryptography to protect wallets and authorise transactions.\n\nThink of your wallet this way:\nYour public address is where people send you money. Your private key is what proves you own it and allows you to move it. A sufficiently powerful quantum computer could potentially use information from a public address to work out the private key.\n\nThat could allow someone to move funds without the owner’s permission. This is the concern behind the quantum discussion.\n\n⸻\n● Why are people talking about millions of exposed BTC?\n\nA report citing Glassnode estimates that around 7.2 million BTC are held in addresses where the public keys are already visible onchain.\n\nThat’s roughly one-third of Bitcoin’s circulating supply.\n\nWhy does this matter?\n\nThink about an old wallet that has held Bitcoin for years. Its owner may not have moved the funds in a long time. If a powerful enough quantum computer becomes available in the future, exposed public keys could create a way to attack some of these wallets.\n\nDon’t misunderstand it, this does not mean 7.2 million BTC can be stolen today. It represents potential future exposure if the technology becomes powerful enough.\n\nIt also raises a difficult question: what happens to Bitcoin in wallets whose owners can no longer move their funds or access their wallets again?\n\n⸻\n● Are Bitcoin and Ethereum doing anything about it?\nYes, but they have different challenges.\n\nEthereum already has a dedicated team working on post quantum security. The work includes finding safer ways to approve transactions and protect the network.\n\nThe Ethereum Foundation has discussed a roadmap targeting broader post-quantum readiness around 2029. That is a target, not a completed upgrade.\n\nBitcoin faces a different challenge.\nIts community needs to work out how to introduce safer cryptography without putting existing users and funds at risk. It also raises difficult questions around old wallets and coins that may never migrate.\n\nThese are not easy decisions because any major change has to consider millions of users and their funds.\n\n⸻\n● What does post-quantum cryptography actually mean?\n\nThe name sounds complicated, but the idea is simple.\nIt simply means developing new ways to protect digital information that are designed to remain secure even against future quantum computers.\n\nNIST has already published three important standards:\n    ❖ ML-KEM: helps systems establish secure encryption keys.\n    ❖ ML-DSA: provides a method for creating digital signatures.\n    ❖ SLH-DSA: offers another type of digital signature based on hash functions.\n\nThese standards give developers and organisations a starting point for upgrading systems before the threat becomes practical.\n\n⸻\n● Where could the opportunity be in crypto?\nThe opportunity may extend beyond building another blockchain with quantum-resistant branding.\n\nThink about the infrastructure needed to make the transition:\n    ❖ Wallets that support post-quantum security.\n    ❖ Better private-key management and custody.\n    ❖ Tools that help users migrate old wallets.\n    ❖ Security audits for protocols and smart contract infrastructure.\n    ❖ New ways to verify transactions.\n\nProjects exploring different parts of this space include @QANplatform, @StarkWareLtd, @ProjectEleven, @PQabelian, @BTQ_Tech\n\nTheir approaches are different, and being involved in quantum resistant technology does not automatically make every part of a project secure against quantum attacks.\n\n⸻\n● Which protocols already support PQC?\nSome crypto projects have already started preparing for the quantum era and they’re not all taking the same route.\n\nA few examples:\n    ❖ @mochimocrypto has used WOTS+, a hash-based signature system, since its mainnet launch in 2018.\n    ❖ @NEARProtocol supports additional account keys using ML-DSA-65, a post quantum signature standard.\n    ❖ @Algorand offers optional quantum resistant accounts using Falcon-1024.\n    ❖ @QRLedger uses XMSS, another hash-based signature system, and has been running its mainnet since 2018.\n    ❖ @Starknet uses STARK proofs, which rely on hash based cryptography, in its live proof system.\n\nThe important thing to understand is that using one quantum resistant technology doesn’t automatically make an entire blockchain safe from quantum attacks.\nDifferent parts of a network can rely on different cryptographic systems. Each part needs to be assessed and upgraded where necessary.\n\nMy takeaway\nI don’t think the current panic should be confused with an immediate threat to crypto but I also wouldn’t ignore the issue.\n\nThink about it this way: you don’t wait until someone breaks into your house before improving/changing the locks.\nThe same thinking applies to crypto security.\n\nThe industry has time to prepare, but upgrading the systems that protect billions of dollars won’t happen overnight.\nThe work needs to start now, before quantum computers become a practical threat.",
-      "likes": 152,
-      "reposts": 7,
-      "replies": 26,
-      "quotes": 0,
-      "topic_tags": [
         "signatures"
       ]
     }
