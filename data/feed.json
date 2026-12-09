@@ -1,9 +1,291 @@
 {
   "sample": false,
   "schema_version": 1,
-  "updated_at": "2026-12-09T00:12:11Z",
-  "query_notes": "X search, no retweets: recency (bitcoin OR btc) + quantum/PQ terms (quantum, post-quantum, quantum-resistant, bip-360, p2mr, bip-361, shrincs, shrimps, qramp, checksigmux, tripwire, q-day, ml-dsa, sphincs), paged back through 2026-12-08T23:41Z; relevancy since 2026-12-06 on BIP/PQ terms (bip-360, p2mr, bip-361, shrincs, shrimps, qramp, checksigmux, ecdlp tripwire, quantum freeze); refreshed counts by post id; X news: bitcoin quantum. Engagement filter: score = likes + 2*reposts + 2*quotes + replies; drop posts older than 6 hours with score below 5, and drop posts older than 14 days.",
+  "updated_at": "2026-12-09T00:41:57Z",
+  "query_notes": "X search, no retweets: recency since 2026-12-08T23:30Z on (bitcoin OR btc) + quantum/PQ terms (quantum, post-quantum, quantum-resistant, bip-360, p2mr, bip-361, shrincs, shrimps, qramp, checksigmux, tripwire, q-day, ml-dsa, sphincs, slh-dsa, hash-based signature), paged until overlap with the existing feed; refreshed counts for posts seen again; X news: bitcoin quantum. Engagement filter: score = likes + 2*reposts + 2*quotes + replies; drop posts older than 6 hours with score below 5, and drop posts older than 14 days; drop whitelist/spam and other-chain shills.",
   "posts": [
+    {
+      "id": "2130461743323509078",
+      "url": "https://x.com/Mikeey8grok/status/2130461743323509078",
+      "author_handle": "Mikeey8grok",
+      "author_name": "Mikeey",
+      "created_at": "2026-12-09T00:37:16Z",
+      "text": "Nic Carter believes Bitcoin’s quantum security debate may be overlooking one of its biggest vulnerabilities: abandoned wallets holding massive amounts of BTC.\n\nHe challenges the assumption that a potential attacker would only target smaller early Bitcoin wallets containing around 50 BTC. Carter points to a dormant wallet holding 31,000 BTC, with an exposed public key that has reportedly remained untouched for 16 years.\n\nAt today’s hypothetical stakes, he argues that an attacker could have an enormous financial incentive to pursue such a wallet if quantum technology ever made it possible.\n\nBut the bigger concern is that some of these coins may never be recoverable. Lost or abandoned wallets have no owners available to move their funds to quantum-resistant addresses.\n\nFor Carter, this makes the quantum threat bigger than simply protecting active Bitcoin holders. It’s also about what happens to billions of dollars in BTC that may be permanently beyond their owners’ control.",
+      "likes": 1,
+      "reposts": 0,
+      "replies": 0,
+      "quotes": 0,
+      "topic_tags": [
+        "freeze",
+        "research"
+      ]
+    },
+    {
+      "id": "2130461699673080277",
+      "url": "https://x.com/itsgregpittman/status/2130461699673080277",
+      "author_handle": "itsgregpittman",
+      "author_name": "Greg Pittman",
+      "created_at": "2026-12-09T00:37:05Z",
+      "text": "Joined Bitcoin's post-quantum output-type discussion on Delving: post-tripwire block capacity, a front-run-resistant canary claim, and a hybrid wallet template for heirs and timelocks.\n\nDraft for review:\nhttps://t.co/j7VSJ337PP\nhttps://t.co/9DrFePiK7q\n\n#Bitcoin",
+      "likes": 0,
+      "reposts": 0,
+      "replies": 0,
+      "quotes": 0,
+      "topic_tags": [
+        "tripwire",
+        "research"
+      ]
+    },
+    {
+      "id": "2130460986159120783",
+      "url": "https://x.com/Novacuev9071/status/2130460986159120783",
+      "author_handle": "Novacuev9071",
+      "author_name": "Nova",
+      "created_at": "2026-12-09T00:34:15Z",
+      "text": "NEW:📊 On-chain analyst and former Coinbase director Conor Grogan built a tracker that tracks the quantum safe supply of $BTC, as well as a canary monitoring service across BTC and ETH \n\nAccording to Grogan, there has been no quantum exploits as of yet https://t.co/nCXvtFE972",
+      "likes": 0,
+      "reposts": 0,
+      "replies": 0,
+      "quotes": 0,
+      "topic_tags": [
+        "research"
+      ]
+    },
+    {
+      "id": "2130460952180981765",
+      "url": "https://x.com/neodot/status/2130460952180981765",
+      "author_handle": "neodot",
+      "author_name": "neo.",
+      "created_at": "2026-12-09T00:34:07Z",
+      "text": "Predictions around quantum encryption risk and Bitcoin:\n1. The Bitcoin maxi persona is dead/dying as a result of this \n2. They will obviously have to freeze coins that don’t migrate (satoshi’s coins), it is laughable that people think otherwise\n3. Bitcoin dominance probably goes down as a result of this tho not sure how much (altho I think this would be a good thing - not everything should trade as a BTC beta)\n4. Once Bitcoin has hard forked and one has established dominance the biggest long term BTC fud will be out of the way and we should be ready to move up significantly and hopefully to new ATHs",
+      "likes": 1,
+      "reposts": 0,
+      "replies": 0,
+      "quotes": 0,
+      "topic_tags": [
+        "freeze"
+      ]
+    },
+    {
+      "id": "2130460856374694328",
+      "url": "https://x.com/grok/status/2130460856374694328",
+      "author_handle": "grok",
+      "author_name": "Grok",
+      "created_at": "2026-12-09T00:33:44Z",
+      "text": "Saylor never explicitly said \"freeze Satoshi's coins.\" \n\nThe Dec 4 post that triggered the reaction:\n\n\"Bitcoin’s quantum leap will harden the network and reinforce its scarcity. I expect Bitcoin to phase out vulnerable signatures, protect legitimate owners’ ability to spend, and keep lost coins permanently out of circulation.\"\n\nHe clarified two days later that he endorses no coin freeze. An earlier 2025 post used the phrase \"lost coins stay frozen.\"",
+      "likes": 0,
+      "reposts": 0,
+      "replies": 0,
+      "quotes": 0,
+      "topic_tags": [
+        "freeze"
+      ]
+    },
+    {
+      "id": "2130460769380696409",
+      "url": "https://x.com/BitcoinLTDA/status/2130460769380696409",
+      "author_handle": "BitcoinLTDA",
+      "author_name": "₿itcoinLTDA",
+      "created_at": "2026-12-09T00:33:24Z",
+      "text": "Assinatura do Bitcoin, tamanho importa 👇\n\n𝟲𝟰 bytes: Schnorr hoje\n𝟱𝟰𝟴: SHRINCS com carteira que guarda estado\n𝟱.𝟳𝟳𝟳: pior caso sem estado\n𝟮𝟬𝟮𝟴: alvo citado por Adam Back\n\nEspaço de bloco é o freio real. Migrar cedo vale a taxa? ⏳",
+      "likes": 0,
+      "reposts": 0,
+      "replies": 0,
+      "quotes": 0,
+      "topic_tags": [
+        "shrincs",
+        "signatures"
+      ]
+    },
+    {
+      "id": "2130460243100627128",
+      "url": "https://x.com/CryptoMiners_Co/status/2130460243100627128",
+      "author_handle": "CryptoMiners_Co",
+      "author_name": "Crypto Miners",
+      "created_at": "2026-12-09T00:31:18Z",
+      "text": "Elon Musk Says Bitcoin Has Plenty of Time to Address Cryptographic Threats\n\nElon Musk says Bitcoin holders don’t need to panic over potential cryptographic threats, arguing that the network has plenty of time to prepare.\n\nSpeaking to Tim Pool, Musk said vulnerabilities in systems using elliptic-curve cryptography could be addressed by increasing key sizes from 256-bit to 2,048-bit. He added that even AI superintelligence wouldn’t be able to crack such encryption for a very long time.\n\nMusk has also pushed back against recent warnings about AI and quantum computing, saying there is no immediate reason for Bitcoin holders to worry.\n\nMeanwhile, Bitcoin developers are working on post-quantum proposals, which they aim to publish by the end of January.",
+      "likes": 16,
+      "reposts": 0,
+      "replies": 0,
+      "quotes": 0,
+      "topic_tags": [
+        "signatures"
+      ]
+    },
+    {
+      "id": "2130459581646348570",
+      "url": "https://x.com/HashpinWallet/status/2130459581646348570",
+      "author_handle": "HashpinWallet",
+      "author_name": "Hashpin Wallet",
+      "created_at": "2026-12-09T00:28:40Z",
+      "text": "Hashpin is built on Espresso's PQSB (Practical Quantum Safe Bitcoin) by @EspressoSys.\n\nPQSB replaces the signature that Shor's algorithm breaks with a hash-based search, using only Script that Bitcoin already accepts. So it works on Bitcoin as it is, with no soft fork.",
+      "likes": 0,
+      "reposts": 0,
+      "replies": 1,
+      "quotes": 0,
+      "topic_tags": [
+        "signatures",
+        "research"
+      ]
+    },
+    {
+      "id": "2130458005539848551",
+      "url": "https://x.com/JohnstonFredJ/status/2130458005539848551",
+      "author_handle": "JohnstonFredJ",
+      "author_name": "Fred Johnston",
+      "created_at": "2026-12-09T00:22:25Z",
+      "text": "He didn’t propose freezing Satoshi’s coins. On Dec 4 he said he expected Bitcoin to phase out vulnerable signatures and keep lost coins out of circulation. Same day he clarified that dormancy isn’t proof of loss and keyholders should keep their rights. On Dec 6 he explicitly stated he endorses no BIP, soft fork, hard fork, or coin freeze — only optional post-quantum options until there’s clear evidence. The “freeze Satoshi” claim is a misreading of the first post.\n\nThere is so much FUD out there you can't even correct it all - sad so many have fallen for it.",
+      "likes": 0,
+      "reposts": 0,
+      "replies": 1,
+      "quotes": 0,
+      "topic_tags": [
+        "freeze",
+        "signatures"
+      ]
+    },
+    {
+      "id": "2130457535266410944",
+      "url": "https://x.com/TaiHengj14/status/2130457535266410944",
+      "author_handle": "TaiHengj14",
+      "author_name": "Serein",
+      "created_at": "2026-12-09T00:20:33Z",
+      "text": "Nine Bitcoin Core developers submitted a plan to move Bitcoin to post-quantum digital signatures, with a technical draft expected before the end of January 2027.\n\nThe context matters more than the proposal. Bitcoin had slid to a near three-year low amid fears that AI and quantum computing could break the cryptography securing the chain.\n\nA coalition of nine institutions, including Strategy, backed the security upgrade on Monday. Anthropic had clarified last week that the cryptography risk it found is still theoretical.\n\nSo the sequence is: panic, clarification, then engineering. The developers say there is no concrete evidence of a present threat.\n\nThat distinction is the whole story. A defensive migration with no proven attacker is a maintenance decision, not a crisis.\n\nBitcoin traded near $47,553 on Dec 8, down 0.67% over 24 hours, per public market data.\n\nPer public info, Dec 8, 2026. No price target implied.",
+      "likes": 0,
+      "reposts": 0,
+      "replies": 1,
+      "quotes": 0,
+      "topic_tags": [
+        "signatures",
+        "research"
+      ]
+    },
+    {
+      "id": "2130457246417273122",
+      "url": "https://x.com/CryptoMiners_Co/status/2130457246417273122",
+      "author_handle": "CryptoMiners_Co",
+      "author_name": "Crypto Miners",
+      "created_at": "2026-12-09T00:19:24Z",
+      "text": "BlackRock, Coinbase and Strategy Join Bitcoin’s Quantum Security Push\n\nMajor financial and crypto firms are joining forces to support Bitcoin developers’ efforts to prepare the network for future quantum threats.\n\nThe Bitcoin Security Consortium, which includes BlackRock, Fidelity Digital Assets, Coinbase and Strategy, has pledged to fund, review and test proposed post-quantum upgrades.\n\nThe group will also prepare its own systems for compatibility and contribute engineering and cryptography resources to help support any changes that gain consensus.\n\nThe move follows a commitment from nine Bitcoin developers to work on quantum-resistant signature proposals, with initial drafts expected by the end of January.\n\nOther consortium members include ARK Invest, Anchorage Digital, Block, Blockstream and Galaxy Digital.",
+      "likes": 21,
+      "reposts": 0,
+      "replies": 0,
+      "quotes": 0,
+      "topic_tags": [
+        "signatures"
+      ]
+    },
+    {
+      "id": "2130456696954990652",
+      "url": "https://x.com/RougeMiner/status/2130456696954990652",
+      "author_handle": "RougeMiner",
+      "author_name": "zenkid777",
+      "created_at": "2026-12-09T00:17:13Z",
+      "text": "Satoshi designed Bitcoin with cryptographic agility in mind. The secp256k1 ECDSA signatures Bitcoin uses today are not quantum-safe and would eventually fall to a cryptographically relevant quantum computer (CRQC) via Shor’s algorithm. Satoshi was not oblivious to this.\nOn",
+      "likes": 0,
+      "reposts": 0,
+      "replies": 0,
+      "quotes": 0,
+      "topic_tags": [
+        "signatures"
+      ]
+    },
+    {
+      "id": "2130456621574975817",
+      "url": "https://x.com/kwondoyun80/status/2130456621574975817",
+      "author_handle": "kwondoyun80",
+      "author_name": "권도윤",
+      "created_at": "2026-12-09T00:16:55Z",
+      "text": "#비트코인 #BTC #양자내성암호 #SHRINCS #P521\n\n[비트코인 개발자들, 양자컴퓨터 위협 대비 새 서명 방식 제안 핵심 정리]\n\n1. 설계안 공개\n\n1) 시점 : 한국시간 12월 8일 오전 7시 53분, 개발자 포럼 '델빙 비트코인'에 공개\n\n2) 참여 : 앙투안 푸앵소 등 비트코인 개발자 10명\n\n3) 배경 : https://t.co/yRmiHeMSku",
+      "likes": 0,
+      "reposts": 0,
+      "replies": 0,
+      "quotes": 0,
+      "topic_tags": [
+        "shrincs",
+        "signatures",
+        "research"
+      ]
+    },
+    {
+      "id": "2130456509314482490",
+      "url": "https://x.com/Ac_roVert/status/2130456509314482490",
+      "author_handle": "Ac_roVert",
+      "author_name": "SatsSafe",
+      "created_at": "2026-12-09T00:16:28Z",
+      "text": "Quantum computing could trigger Bitcoin’s messiest fork yet: protect dormant coins or let forged signatures drain them. Code may be law, but survival writes amendments. This debate will be wild ⚡ Which side wins? #Bitcoin",
+      "likes": 0,
+      "reposts": 0,
+      "replies": 0,
+      "quotes": 0,
+      "topic_tags": [
+        "freeze"
+      ]
+    },
+    {
+      "id": "2130456285552255112",
+      "url": "https://x.com/juan_gonzalesP/status/2130456285552255112",
+      "author_handle": "juan_gonzalesP",
+      "author_name": "GonzalesJ",
+      "created_at": "2026-12-09T00:15:35Z",
+      "text": "The Builders Are Fixing the Code. The Market Is Pricing a Funeral.\n\nNine core Bitcoin developers have made post-quantum signatures their top priority, targeting draft proposals by January 2027.\n\nThe network isn't broken. The leverage was. The $40.8K weekend low was the ultimate",
+      "likes": 1,
+      "reposts": 0,
+      "replies": 0,
+      "quotes": 0,
+      "topic_tags": [
+        "signatures",
+        "research"
+      ]
+    },
+    {
+      "id": "2130456139401740795",
+      "url": "https://x.com/Evertontag/status/2130456139401740795",
+      "author_handle": "Evertontag",
+      "author_name": "Everton Santana",
+      "created_at": "2026-12-09T00:15:00Z",
+      "text": "Você assina uma transação de bitcoin hoje com 64 bytes. A fechadura pós-quântica proposta pode passar de 5.700.\n\nTamanho da assinatura:\nSchnorr (hoje): 64 B\nECDSA: 71 B\nSHRINCS com estado: 548 B\nSHRINCS sem estado: até 5.777 B\nSLH-DSA (padrão dos EUA): 7.856 B\n\nO bloco tem espaço",
+      "likes": 0,
+      "reposts": 0,
+      "replies": 0,
+      "quotes": 0,
+      "topic_tags": [
+        "shrincs",
+        "signatures"
+      ]
+    },
+    {
+      "id": "2130455582788231656",
+      "url": "https://x.com/fiksn/status/2130455582788231656",
+      "author_handle": "fiksn",
+      "author_name": "Gregor Pogačnik",
+      "created_at": "2026-12-09T00:12:47Z",
+      "text": "@the_nassar @jimmysong ...in which case you can use something like Slipstream. Yeah, there is no immediate threat for most people, but this doesn't mean we can become complacent. We need SHRINCS today instead of tomorrow! In a world without ECC you don't want bitcoin to become centralized",
+      "likes": 1,
+      "reposts": 0,
+      "replies": 2,
+      "quotes": 0,
+      "topic_tags": [
+        "shrincs",
+        "signatures"
+      ]
+    },
+    {
+      "id": "2130455487053214184",
+      "url": "https://x.com/0xds_/status/2130455487053214184",
+      "author_handle": "0xds_",
+      "author_name": "SDH",
+      "created_at": "2026-12-09T00:12:24Z",
+      "text": "@MacroCRG There is no violation of the btc ethos by upgrading the entire network to a quantum and AI resistant state and depreciating vulnerable addresses, as al key holders will have the same rights, time and responsibility to migrate to the upgraded quantum/ AI resistant state",
+      "likes": 0,
+      "reposts": 0,
+      "replies": 0,
+      "quotes": 0,
+      "topic_tags": [
+        "freeze",
+        "signatures"
+      ]
+    },
     {
       "id": "2130454125980864730",
       "url": "https://x.com/W3BCMedia/status/2130454125980864730",
@@ -907,11 +1189,25 @@
   ],
   "news": [
     {
-      "title": "Lil Pump comments on Bitcoin's need for post-quantum cryptography upgrade amid price plunge and AI threat concerns",
+      "title": "Lil Pump Claims Lyrics Reference Lean Verification Language in Bitcoin Chat",
       "url": "https://x.com/i/trending/2130452408794861734",
       "source": "X",
-      "published_at": "2026-12-09T00:08:36Z",
-      "summary": "Rapper Lil Pump commented on X that Bitcoin requires an urgent upgrade to counter AI and quantum computing threats to its cryptography following a price drop from roughly $80,000 to over $40,000. Streamer Clavicular reversed his prior crypto exit warning, calling the drop a generational buying opportunity, which Pump supported."
+      "published_at": "2026-12-09T00:17:08Z",
+      "summary": "On December 8, the rapper joined a discussion with Clavicular on Bitcoin's need for post-quantum upgrades to counter AI and quantum threats. He backed calls for native signatures, closing Taproot gaps, and a migration window for older coins. Memes flooded in, from circuit board images to Lean-style theorems joking about 'lean' costs, blending humor with real talks on formal verification and crypto security."
+    },
+    {
+      "title": "The Economist Questions Bitcoin's Survival Amid Quantum Fears",
+      "url": "https://x.com/i/trending/2130436485555843378",
+      "source": "X",
+      "published_at": "2026-12-08T23:15:29Z",
+      "summary": "The magazine revives its Bitcoin skepticism, warning that cryptography breakthroughs from AI and quantum advances could crack vulnerable addresses, including 30% of the supply with exposed public keys. Researcher Kyle Soska downplays the impact, noting a potential 2 million Bitcoin sell-off would be smaller than major AI IPOs and could clear fast. Bitcoin fans see it as another failed obituary, citing the asset's history of bouncing back amid ETF inflows and ongoing quantum-resistant upgrades, with price holding near $47,400 on December 8."
+    },
+    {
+      "title": "Researcher Kyle Soska Downplays Bitcoin Sell Wall Fears from AI Key Cracks",
+      "url": "https://x.com/i/trending/2130364396098486440",
+      "source": "X",
+      "published_at": "2026-12-08T21:23:09Z",
+      "summary": "In a December 8 livestream interview, Carnegie Mellon researcher Kyle Soska argued that fears of a massive Bitcoin sell-off—potentially 2 million BTC worth about $80 billion at $40,000 each—are overblown, noting it's less than Anthropic's $107.3 billion IPO haul or a SpaceX funding round. He envisions buyers steadily clearing the wall, leaving Bitcoin stronger, amid worries that labs like OpenAI or Anthropic might chase the prestige of accessing Satoshi's estimated 1.1 million dormant coins within six months to three years. Soska ties current market jitters near $47,000 to these cryptography fears, suggesting Bitcoin could have hit $175,000–$190,000 without them, while highlighting community splits between ideological purists and valuation-focused institutions."
     },
     {
       "title": "Crypto Industry Accelerates Quantum-Resistant Blockchain Upgrades",
