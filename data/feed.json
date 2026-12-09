@@ -1,8 +1,8 @@
 {
   "sample": false,
   "schema_version": 1,
-  "updated_at": "2026-12-09T07:40:17Z",
-  "query_notes": "X search, no retweets: (bitcoin OR btc) + quantum/PQ terms (quantum, post-quantum, quantum-resistant, bip-360, bip-361, p2mr, shrincs, shrimps, qramp, checksigmux, tripwire, q-day, ml-dsa, sphincs, slh-dsa), relevancy-sorted over the last 14 days (including a second page excluding Grok) and recency-sorted since Dec 8; engagement re-checked by id for existing posts; X news: bitcoin quantum / bitcoin post-quantum / BIP-360 / SHRINCS. Engagement filter (Parker's rule): score = likes + 2*reposts + 2*quotes + replies, only posts with score >= 100 are included (no grace period for new posts); other-chain token shills, copy-paste multi-chain tier lists and spam are dropped; posts older than 14 days are dropped.",
+  "updated_at": "2026-12-09T08:06:53Z",
+  "query_notes": "X search, no retweets: (bitcoin OR btc) + quantum/PQ terms (quantum, post-quantum, bip-360, bip-361, p2mr, shrincs, shrimps, qramp, checksigmux, tripwire, q-day, ml-dsa, sphincs, slh-dsa), relevancy-sorted over the last 14 days (extra page excluding Grok and whitelist spam) and recency-sorted since Dec 8; engagement re-checked by id for existing posts; X news: bitcoin quantum / bitcoin post-quantum BIP-360 SHRINCS. Engagement filter (Parker's rule): score = likes + 2*reposts + 2*quotes + replies, only posts with score >= 100 are included (no grace period for new posts); other-chain token shills, copy-paste multi-chain tier lists and spam are dropped; posts older than 14 days are dropped.",
   "posts": [
     {
       "id": "2129700661621412050",
@@ -32,8 +32,8 @@
       "author_name": "Vet",
       "created_at": "2026-12-09T01:31:35Z",
       "text": "Testing Bitcoins post quantum signature candidate on XRP Ledger! Pay attention.\n\nOn the XRP Ledger post quantum test net we are testing the PQ signature SHRINKS, Shrunken SPHINCS. A hash based sig.\n\nThis is currently a hot candidate by Bitcoin core developers for Bitcoin, endorsed by Adam Back and others. \n\nIt's similar to leanSPHINCS which is the candidate for Ethereum.",
-      "likes": 383,
-      "reposts": 60,
+      "likes": 393,
+      "reposts": 61,
       "replies": 18,
       "quotes": 12,
       "topic_tags": [
@@ -66,9 +66,9 @@
       "author_name": "Cointelegraph",
       "created_at": "2026-12-09T01:30:31Z",
       "text": "🚨 TODAY: Cloudflare CEO Matthew Prince says \"I'm not short Bitcoin.\"\n\nHe warns that only crypto projects with plans to fork to post-quantum algorithms will survive the new attack on their core cryptography. https://t.co/Pg7mQcQb5t",
-      "likes": 197,
+      "likes": 211,
       "reposts": 12,
-      "replies": 74,
+      "replies": 76,
       "quotes": 4,
       "topic_tags": [
         "signatures"
@@ -94,6 +94,13 @@
   ],
   "news": [
     {
+      "title": "Bitcoin Developers Revise Post-Quantum Upgrade to Keep Original Curve",
+      "url": "https://x.com/i/trending/2130526422586249362",
+      "source": "X",
+      "published_at": "2026-12-09T07:41:54Z",
+      "summary": "The revised proposal adds hybrid paths like P-521 + secp256k1 and SHRINCS + P-521 + secp256k1, responding to pushback against dropping the battle-tested curve used since Bitcoin's start. Every new output will include a SHRINCS path for long-term quantum protection, with a tripwire to disable risky options later if needed. Major support comes from $15 million pledged by the Bitcoin Security Consortium—including BlackRock and Coinbase—and Binance's $10 million program for research and wallet updates. No immediate user action is required, as quantum threats remain years away."
+    },
+    {
       "title": "Binance Launches Quantum-Resistant Security Upgrades and $10M Program",
       "url": "https://x.com/i/trending/2130551592889831879",
       "source": "X",
@@ -101,11 +108,11 @@
       "summary": "The exchange is restructuring its cold wallets by transferring assets in batches to new, unused public keys, followed by an updated Proof of Reserves for users to verify. They're also kicking off a Post-Quantum Support Program with at least $10 million to fund open-source developers, researchers, and projects like Bitcoin Core and Ethereum for post-quantum upgrades, selected by an independent expert committee with full transparency. Community members appreciate the proactive, collaborative steps, and stress that no user action is needed since current quantum tech poses no threat."
     },
     {
-      "title": "Bitcoin Developers Revise Post-Quantum Crypto Proposal with Secp256k1 Hybrids",
-      "url": "https://x.com/i/trending/2130526422586249362",
+      "title": "Bitcoin Community Debates Satoshi's Dormant Coins Amid Quantum Fears",
+      "url": "https://x.com/i/trending/2130364396098486440",
       "source": "X",
-      "published_at": "2026-12-09T05:18:54Z",
-      "summary": "The revised proposal introduces a new output type using a Merkle tree of scripts, offering post-quantum SHRINCS signatures alone, with larger P-521 curves, or triple hybrids including secp256k1 for extra protection. A tripwire lets future updates disable elliptic curve leaves if needed, while keeping funds spendable via quantum-safe paths. Community feedback praised the changes, with one calling it a 'legendary' effort to safeguard Bitcoin steadily. Full BIP drafts and code are due by January 2027, following open debates on sizes and wallet support."
+      "published_at": "2026-12-09T01:38:20Z",
+      "summary": "In a recent Counterparty show interview, cryptocurrency researcher Kyle Soska downplayed fears of a massive sell-off from Satoshi's dormant coins, noting their $30,000-$40,000 per coin value would total less than major tech raises like Anthropic's IPO. He argued that absorbing this supply on exchanges like Coinbase could clear overhangs and rally the market toward a 'pristine' Bitcoin. While some worry about property rights, AI targeting keys, or price crashes from quantum threats, Soska sees it strengthening the asset long-term amid accelerating post-quantum upgrades by mid-2027."
     },
     {
       "title": "Rasmr and Clavicular Stream Quantum Risks to Bitcoin",
@@ -134,13 +141,6 @@
       "source": "X",
       "published_at": "2026-12-08T22:54:14Z",
       "summary": "Lil Pump posted detailed arguments for urgent post-quantum signature upgrades in Bitcoin, criticizing Musk's view and aligning with calls for native protections against elliptic curve weaknesses exposed by AI advances. Musk responded that larger key sizes like 2,048 bits would suffice, emphasizing Bitcoin's ample time for changes via soft forks. The back-and-forth, complete with memes and a clever Lean programming language pun from Pump, highlighted industry pushes from BlackRock and Coinbase, amid Tesla and SpaceX's combined 30,221 BTC holdings."
-    },
-    {
-      "title": "Researcher Kyle Soska Downplays Bitcoin Sell Wall Fears from AI Key Cracks",
-      "url": "https://x.com/i/trending/2130364396098486440",
-      "source": "X",
-      "published_at": "2026-12-08T21:23:09Z",
-      "summary": "In a December 8 livestream interview, Carnegie Mellon researcher Kyle Soska argued that fears of a massive Bitcoin sell-off—potentially 2 million BTC worth about $80 billion at $40,000 each—are overblown, noting it's less than Anthropic's $107.3 billion IPO haul or a SpaceX funding round. He envisions buyers steadily clearing the wall, leaving Bitcoin stronger, amid worries that labs like OpenAI or Anthropic might chase the prestige of accessing Satoshi's estimated 1.1 million dormant coins within six months to three years. Soska ties current market jitters near $47,000 to these cryptography fears, suggesting Bitcoin could have hit $175,000–$190,000 without them, while highlighting community splits between ideological purists and valuation-focused institutions."
     },
     {
       "title": "Crypto Industry Advances Quantum-Resistant Upgrades After NSA Warnings",
