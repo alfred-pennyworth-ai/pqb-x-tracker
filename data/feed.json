@@ -1,9 +1,147 @@
 {
   "sample": false,
   "schema_version": 1,
-  "updated_at": "2026-12-09T01:12:45Z",
-  "query_notes": "X search, no retweets: recency from 2026-12-08T22:00Z on (bitcoin OR btc) + quantum/PQ terms (quantum, post-quantum, quantum-resistant, bip-360, p2mr, bip-361, shrincs, shrimps, qramp, checksigmux, tripwire, q-day, ml-dsa, sphincs, slh-dsa), paged until overlap with the existing feed; refreshed counts for posts seen again; X news: bitcoin quantum. Engagement filter: score = likes + 2*reposts + 2*quotes + replies; drop posts older than 6 hours with score below 5, and drop posts older than 14 days; drop whitelist/spam and other-chain shills.",
+  "updated_at": "2026-12-09T01:39:30Z",
+  "query_notes": "X search, no retweets: (bitcoin OR btc) + quantum/PQ terms (quantum, post-quantum, quantum-resistant, bip-360, bip-361, p2mr, shrincs, shrimps, qramp, checksigmux, tripwire, q-day, ml-dsa, sphincs, slh-dsa), since_id = newest post already in feed, 3 recency pages (covered 2026-12-09T01:21Z-01:37Z; posts from 01:07Z to 01:21Z not yet scanned); X news: bitcoin quantum (48h). Engagement filter: score = likes + 2*reposts + 2*quotes + replies; drop posts older than 6 hours with score below 5, and drop posts older than 14 days; drop whitelist/spam, copy-paste reposts and other-chain shills.",
   "posts": [
+    {
+      "id": "2130476394056655280",
+      "url": "https://x.com/FdGgg444444/status/2130476394056655280",
+      "author_handle": "FdGgg444444",
+      "author_name": "Ultra",
+      "created_at": "2026-12-09T01:35:29Z",
+      "text": "一个关于比特币量子升级的折中方案：Bitcoin Quantum Coloring Protocol（BQCP） https://t.co/Znunlg8qrH",
+      "likes": 0,
+      "reposts": 0,
+      "replies": 1,
+      "quotes": 0,
+      "topic_tags": [
+        "research"
+      ]
+    },
+    {
+      "id": "2130475745587933483",
+      "url": "https://x.com/xboncot/status/2130475745587933483",
+      "author_handle": "xboncot",
+      "author_name": "xboncot.base.eth",
+      "created_at": "2026-12-09T01:32:54Z",
+      "text": "@1096361BTC AI/SI offers no immediate break of classical crypto. The concrete threat is Shor's algorithm on scalable quantum hardware targeting Bitcoin ECC. Accelerate post-quantum migration. Speculation is not strategy.",
+      "likes": 1,
+      "reposts": 0,
+      "replies": 0,
+      "quotes": 1,
+      "topic_tags": [
+        "signatures"
+      ]
+    },
+    {
+      "id": "2130475413759476085",
+      "url": "https://x.com/Vet_X0/status/2130475413759476085",
+      "author_handle": "Vet_X0",
+      "author_name": "Vet",
+      "created_at": "2026-12-09T01:31:35Z",
+      "text": "Testing Bitcoins post quantum signature candidate on XRP Ledger! Pay attention.\n\nOn the XRP Ledger post quantum test net we are testing the PQ signature SHRINKS, Shrunken SPHINCS. A hash based sig.\n\nThis is currently a hot candidate by Bitcoin core developers for Bitcoin, endorsed by Adam Back and others. \n\nIt's similar to leanSPHINCS which is the candidate for Ethereum.",
+      "likes": 29,
+      "reposts": 6,
+      "replies": 0,
+      "quotes": 0,
+      "topic_tags": [
+        "shrincs",
+        "signatures"
+      ]
+    },
+    {
+      "id": "2130475146037063914",
+      "url": "https://x.com/Cointelegraph/status/2130475146037063914",
+      "author_handle": "Cointelegraph",
+      "author_name": "Cointelegraph",
+      "created_at": "2026-12-09T01:30:31Z",
+      "text": "🚨 TODAY: Cloudflare CEO Matthew Prince says \"I'm not short Bitcoin.\"\n\nHe warns that only crypto projects with plans to fork to post-quantum algorithms will survive the new attack on their core cryptography. https://t.co/Pg7mQcQb5t",
+      "likes": 17,
+      "reposts": 0,
+      "replies": 7,
+      "quotes": 1,
+      "topic_tags": [
+        "signatures"
+      ]
+    },
+    {
+      "id": "2130475068333629663",
+      "url": "https://x.com/CryptoLevelsPro/status/2130475068333629663",
+      "author_handle": "CryptoLevelsPro",
+      "author_name": "Crypto Levels Pro",
+      "created_at": "2026-12-09T01:30:13Z",
+      "text": "Quantum-safe upgrade explainer.\n\nA group of Bitcoin Core contributors released a proposal for a quantum-safe upgrade, per CoinDesk. It is still a proposal.\n\nAfter last week's quantum-scare selloff, the useful distinction is simple: a proposal is not an activated upgrade.",
+      "likes": 0,
+      "reposts": 0,
+      "replies": 1,
+      "quotes": 0,
+      "topic_tags": [
+        "signatures"
+      ]
+    },
+    {
+      "id": "2130474551591223595",
+      "url": "https://x.com/r8raq/status/2130474551591223595",
+      "author_handle": "r8raq",
+      "author_name": "Jin Liu pushin BTC to 0 or Quantum-safe推动比特币归零或抗量子",
+      "created_at": "2026-12-09T01:28:10Z",
+      "text": "@adam3us Saying \"SHRINCS is optimized Lamport\" is VAGUE which drives ppl take it 4 granted that \"SHRINCS is mature\"\n\nLamport(1979, one-time OTS) → Merkle tree → XMSS (stateful, RFC 8391) → SPHINCS+ (stateless) → NIST SLH-DSA/FIPS 205) → SHRINCS​ (newly unmature for Bitcoin, 1 yr old)",
+      "likes": 0,
+      "reposts": 0,
+      "replies": 0,
+      "quotes": 1,
+      "topic_tags": [
+        "shrincs",
+        "signatures",
+        "research"
+      ]
+    },
+    {
+      "id": "2130474501582295128",
+      "url": "https://x.com/bruceonbitcoin/status/2130474501582295128",
+      "author_handle": "bruceonbitcoin",
+      "author_name": "Bruce | OP_CAT 🐱",
+      "created_at": "2026-12-09T01:27:58Z",
+      "text": "@benafisch Exactly. Holders don't need to wait for a fork or a committee. Catena already ships PQSB quantum-safe vaults on Bitcoin mainnet, live today. https://t.co/isIsbACfoA",
+      "likes": 0,
+      "reposts": 0,
+      "replies": 0,
+      "quotes": 0,
+      "topic_tags": [
+        "signatures"
+      ]
+    },
+    {
+      "id": "2130473900681433486",
+      "url": "https://x.com/innovatearjun/status/2130473900681433486",
+      "author_handle": "innovatearjun",
+      "author_name": "Tech Arjun",
+      "created_at": "2026-12-09T01:25:34Z",
+      "text": "@JAN3com @Excellion @SimplyBitcoin No. Freezing Satoshi's coins to preempt quantum risk is worse than the risk itself. Bitcoin survived because nobody can seize coins. Break that rule and you break the whole thing.",
+      "likes": 1,
+      "reposts": 0,
+      "replies": 0,
+      "quotes": 0,
+      "topic_tags": [
+        "freeze"
+      ]
+    },
+    {
+      "id": "2130473379962683599",
+      "url": "https://x.com/Family59110/status/2130473379962683599",
+      "author_handle": "Family59110",
+      "author_name": "蓝朋友",
+      "created_at": "2026-12-09T01:23:30Z",
+      "text": "BIP-360是什么，它到底有什么用？\n\n简单来说这是比特币开发者提出的一项抗量子升级草案，目的是重新设计比特币的地址结构，降低未来量子计算机盗取BTC的风险。",
+      "likes": 2,
+      "reposts": 1,
+      "replies": 3,
+      "quotes": 0,
+      "topic_tags": [
+        "bip-360"
+      ]
+    },
     {
       "id": "2130469423547122052",
       "url": "https://x.com/TheSapphireDesk/status/2130469423547122052",
@@ -1606,6 +1744,13 @@
     }
   ],
   "news": [
+    {
+      "title": "Rasmr and Clavicular Stream Quantum Risks to Bitcoin",
+      "url": "https://x.com/i/trending/2130431039214645296",
+      "source": "X",
+      "published_at": "2026-12-09T01:33:35Z",
+      "summary": "Twitch streamer Rasmr, known for meme coin trading, hosted Clavicular—real name Braden Peters, a looksmaxxing influencer—for a December 8 discussion on quantum cryptography's potential dangers to Bitcoin. They addressed vulnerabilities in older wallets with exposed public keys, amid ongoing community talks about post-quantum upgrades, even as no large-scale quantum attacks exist yet. Reactions ranged from excitement over re-engaging everyday crypto participants to jokes about drinking games and intellectual role-play, with memes likening it to Socrates and Plato or Ali vs. Frazier."
+    },
     {
       "title": "Lil Pump Claims Lyrics Reference Lean Verification Language in Bitcoin Chat",
       "url": "https://x.com/i/trending/2130452408794861734",
