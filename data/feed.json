@@ -1,7 +1,7 @@
 {
   "sample": false,
   "schema_version": 1,
-  "updated_at": "2026-12-09T02:11:03Z",
+  "updated_at": "2026-12-09T02:36:57Z",
   "query_notes": "X search, no retweets: (bitcoin OR btc) + quantum/PQ terms (quantum, post-quantum, quantum-resistant, bip-360, bip-361, p2mr, shrincs, shrimps, qramp, checksigmux, tripwire, q-day, ml-dsa, sphincs, slh-dsa), relevancy-sorted over the last 14 days and last day; engagement re-checked by id for existing posts scoring 15+; X news: bitcoin quantum / bitcoin post-quantum. Engagement filter (Parker's rule): score = likes + 2*reposts + 2*quotes + replies, only posts with score >= 100 are included (no grace period for new posts); other-chain token shills, copy-paste multi-chain tier lists and spam are dropped; posts older than 14 days are dropped.",
   "posts": [
     {
@@ -32,10 +32,10 @@
       "author_name": "Vet",
       "created_at": "2026-12-09T01:31:35Z",
       "text": "Testing Bitcoins post quantum signature candidate on XRP Ledger! Pay attention.\n\nOn the XRP Ledger post quantum test net we are testing the PQ signature SHRINKS, Shrunken SPHINCS. A hash based sig.\n\nThis is currently a hot candidate by Bitcoin core developers for Bitcoin, endorsed by Adam Back and others. \n\nIt's similar to leanSPHINCS which is the candidate for Ethereum.",
-      "likes": 128,
-      "reposts": 25,
-      "replies": 5,
-      "quotes": 4,
+      "likes": 190,
+      "reposts": 32,
+      "replies": 8,
+      "quotes": 5,
       "topic_tags": [
         "shrincs",
         "signatures"
@@ -66,10 +66,10 @@
       "author_name": "Cointelegraph",
       "created_at": "2026-12-09T01:30:31Z",
       "text": "🚨 TODAY: Cloudflare CEO Matthew Prince says \"I'm not short Bitcoin.\"\n\nHe warns that only crypto projects with plans to fork to post-quantum algorithms will survive the new attack on their core cryptography. https://t.co/Pg7mQcQb5t",
-      "likes": 55,
-      "reposts": 5,
-      "replies": 36,
-      "quotes": 1,
+      "likes": 81,
+      "reposts": 6,
+      "replies": 46,
+      "quotes": 3,
       "topic_tags": [
         "signatures"
       ]
