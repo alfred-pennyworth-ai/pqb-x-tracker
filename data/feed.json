@@ -1,9 +1,25 @@
 {
   "sample": false,
   "schema_version": 1,
-  "updated_at": "2026-12-09T08:06:53Z",
-  "query_notes": "X search, no retweets: (bitcoin OR btc) + quantum/PQ terms (quantum, post-quantum, bip-360, bip-361, p2mr, shrincs, shrimps, qramp, checksigmux, tripwire, q-day, ml-dsa, sphincs, slh-dsa), relevancy-sorted over the last 14 days (extra page excluding Grok and whitelist spam) and recency-sorted since Dec 8; engagement re-checked by id for existing posts; X news: bitcoin quantum / bitcoin post-quantum BIP-360 SHRINCS. Engagement filter (Parker's rule): score = likes + 2*reposts + 2*quotes + replies, only posts with score >= 100 are included (no grace period for new posts); other-chain token shills, copy-paste multi-chain tier lists and spam are dropped; posts older than 14 days are dropped.",
+  "updated_at": "2026-12-09T08:34:18Z",
+  "query_notes": "X search, no retweets: (bitcoin OR btc) + quantum/PQ terms (quantum, post-quantum, bip-360, bip-361, p2mr, shrincs, shrimps, qramp, checksigmux, tripwire, q-day, ml-dsa, sphincs, slh-dsa), relevancy-sorted over the last 14 days including extra pages excluding Grok, plus a recency-sorted pass since Dec 8; engagement re-checked by id for existing posts; X news: bitcoin quantum / bitcoin post-quantum BIP-360 SHRINCS. Engagement filter (Parker's rule): score = likes + 2*reposts + 2*quotes + replies, only posts with score >= 100 are included (no grace period for new posts); other-chain token shills, copy-paste multi-chain tier lists and spam are dropped; posts older than 14 days are dropped.",
   "posts": [
+    {
+      "id": "2130475413759476085",
+      "url": "https://x.com/Vet_X0/status/2130475413759476085",
+      "author_handle": "Vet_X0",
+      "author_name": "Vet",
+      "created_at": "2026-12-09T01:31:35Z",
+      "text": "Testing Bitcoins post quantum signature candidate on XRP Ledger! Pay attention.\n\nOn the XRP Ledger post quantum test net we are testing the PQ signature SHRINKS, Shrunken SPHINCS. A hash based sig.\n\nThis is currently a hot candidate by Bitcoin core developers for Bitcoin, endorsed by Adam Back and others. \n\nIt's similar to leanSPHINCS which is the candidate for Ethereum.",
+      "likes": 410,
+      "reposts": 66,
+      "replies": 18,
+      "quotes": 12,
+      "topic_tags": [
+        "shrincs",
+        "signatures"
+      ]
+    },
     {
       "id": "2129700661621412050",
       "url": "https://x.com/Raullen/status/2129700661621412050",
@@ -26,37 +42,23 @@
       ]
     },
     {
-      "id": "2130475413759476085",
-      "url": "https://x.com/Vet_X0/status/2130475413759476085",
-      "author_handle": "Vet_X0",
-      "author_name": "Vet",
-      "created_at": "2026-12-09T01:31:35Z",
-      "text": "Testing Bitcoins post quantum signature candidate on XRP Ledger! Pay attention.\n\nOn the XRP Ledger post quantum test net we are testing the PQ signature SHRINKS, Shrunken SPHINCS. A hash based sig.\n\nThis is currently a hot candidate by Bitcoin core developers for Bitcoin, endorsed by Adam Back and others. \n\nIt's similar to leanSPHINCS which is the candidate for Ethereum.",
-      "likes": 393,
-      "reposts": 61,
-      "replies": 18,
-      "quotes": 12,
-      "topic_tags": [
-        "shrincs",
-        "signatures"
-      ]
-    },
-    {
-      "id": "2129848389995041249",
-      "url": "https://x.com/2xnmore/status/2129848389995041249",
-      "author_handle": "2xnmore",
-      "author_name": "2xnmore",
-      "created_at": "2026-12-07T08:00:01Z",
-      "text": "Elon just told Bitcoin holders to stop panicking about quantum.\n\nHe is right about the timing.\n\nHe left out the part that should bother you.\n\nRoughly a third of all bitcoin already has its public key visible on chain.\n\nIf a powerful quantum computer ever arrives, those coins are the first target.\n\nThe popular fix is also incomplete:\n\nLonger keys do not stop a quantum attack\nBitcoin needs entirely new signature math\nBigger signatures take more block space\n\nThe hard part is not physics, it is people:\n\nUpgrades take years to win consensus\nEvery wallet, exchange and custodian must migrate\nLost and abandoned coins have nobody to move them\n\nThe work has started.\n\nBIP 360, a quantum resistant address type, was merged in February.\n\nBIP 361, a phased retirement of old signatures, is still a debated draft because it can freeze coins that never move.\n\nCore developers are aiming for post quantum drafts by the end of January 2027.\n\nThe threat is distant and the fix is slow.\n\nThat gap is the risk. https://t.co/T88iBcvRNG",
-      "likes": 78,
-      "reposts": 11,
-      "replies": 10,
-      "quotes": 0,
+      "id": "2128290021522493658",
+      "url": "https://x.com/jakob_btc/status/2128290021522493658",
+      "author_handle": "jakob_btc",
+      "author_name": "Jakob",
+      "created_at": "2026-12-03T00:47:37Z",
+      "text": "NSA just confirmed what I suspected.\n\nA month ago, I wrote that AI labs had likely found weaknesses in cryptography and that the government would want to know first.\n\nNSA has confirmed that frontier labs had reported discoveries affecting cryptography already in use, and urged faster adoption of post-quantum standards.\n\nNSA's warning is a call to action for Bitcoin to accelerate its post-quantum preparations. Fortunately, Bitcoin developers have already made significant progress.\n\nBIP 360 (P2MR), merged as a draft in February, proposes a Taproot-like output without the key-path spend, keeping public keys hidden until spending.\n\nBIP 361 outlines how quantum-vulnerable signatures could be phased out. @Blockstream has already deployed verification for SHRINCS, a compact hash-based signature scheme, on Liquid.\n\nTwo more proposals emerged this week:\n\n- PQB (@orenyomtov): combines conventional and hash-based signatures on Bitcoin mainnet, without a soft fork\n\n- NAEST (@lclhostresearch): uses AES-based signatures to support watch-only wallets without tracking key use\n\nMost of this remains research. An activated upgrade will take years of review and agreement.\n\nDon't panic. If you want extra protection now, move your coins to a fresh non-Taproot address whose public key has never been revealed, so it stays hidden behind a hash.\n\nTake your time and double-check every step, because sending coins to the wrong address in a hurry is a bigger risk today than any quantum computer.\n\nRead the proposals and support the developers doing this work. The sooner Bitcoin agrees on a path, the more time we have to implement it safely.",
+      "likes": 280,
+      "reposts": 39,
+      "replies": 8,
+      "quotes": 4,
       "topic_tags": [
         "bip-360",
+        "p2mr",
         "bip-361",
-        "freeze",
-        "signatures"
+        "shrincs",
+        "signatures",
+        "research"
       ]
     },
     {
@@ -66,9 +68,9 @@
       "author_name": "Cointelegraph",
       "created_at": "2026-12-09T01:30:31Z",
       "text": "🚨 TODAY: Cloudflare CEO Matthew Prince says \"I'm not short Bitcoin.\"\n\nHe warns that only crypto projects with plans to fork to post-quantum algorithms will survive the new attack on their core cryptography. https://t.co/Pg7mQcQb5t",
-      "likes": 211,
+      "likes": 221,
       "reposts": 12,
-      "replies": 76,
+      "replies": 77,
       "quotes": 4,
       "topic_tags": [
         "signatures"
@@ -88,6 +90,42 @@
       "topic_tags": [
         "bip-360",
         "shrincs",
+        "signatures"
+      ]
+    },
+    {
+      "id": "2128010022173265956",
+      "url": "https://x.com/CryptoastMedia/status/2128010022173265956",
+      "author_handle": "CryptoastMedia",
+      "author_name": "Cryptoast",
+      "created_at": "2026-12-02T06:15:00Z",
+      "text": "🔐 Protéger ses bitcoins d'un futur ordinateur quantique pour environ 3 $, sans aucune mise à jour du réseau : un chercheur de Fireblocks vient de le rendre possible.\n\nLe 1er décembre, Oren Yomtov a publié en open source PQB, pour « Post-Quantum Bitcoin ». Cette méthode permet de verrouiller des bitcoins derrière une protection résistante aux ordinateurs quantiques, puis de les dépenser sans que cette protection puisse être détournée.\n\n⚠️ Pourquoi c'est important : un ordinateur quantique assez puissant pourrait retrouver une clé privée à partir d'une clé publique visible sur la blockchain. Selon Chaincode Labs, environ 6,26 millions de BTC, près de 30 % de l'offre, sont déjà dans ce cas.\n\nPQB s'appuie à la place sur des fonctions de hachage, que le quantique affaiblit sans les casser. Et la méthode fonctionne déjà avec les règles actuelles de Bitcoin : des BTC ont été verrouillés au bloc 975 813, puis dépensés au bloc 975 838.\n\n💸 Par rapport à QSB, la méthode précédente :\n- Environ 3 $ de calcul sur GPU loués pour dépenser ses BTC, contre près de 60 $\n- Un script de verrouillage deux fois plus léger\n- Un niveau de sécurité reconnu par le NIST, l'institut américain de référence, que QSB n'atteignait pas\n\nMais PQB reste réservé aux utilisateurs avancés :\n- Le code n'a pas encore été audité\n- Chaque adresse ne doit servir qu'une seule fois\n- Les transactions doivent être envoyées directement à un mineur\n- Les BTC dont la clé publique est déjà visible, comme ceux de Satoshi Nakamoto, restent exposés\n\nLa vraie parade passera par une mise à jour du protocole, comme les propositions BIP 360 et BIP 361, encore à l'état de brouillon. D'ici là, PQB prouve qu'une protection concrète existe déjà.",
+      "likes": 84,
+      "reposts": 16,
+      "replies": 9,
+      "quotes": 3,
+      "topic_tags": [
+        "bip-360",
+        "bip-361",
+        "signatures",
+        "research"
+      ]
+    },
+    {
+      "id": "2129848389995041249",
+      "url": "https://x.com/2xnmore/status/2129848389995041249",
+      "author_handle": "2xnmore",
+      "author_name": "2xnmore",
+      "created_at": "2026-12-07T08:00:01Z",
+      "text": "Elon just told Bitcoin holders to stop panicking about quantum.\n\nHe is right about the timing.\n\nHe left out the part that should bother you.\n\nRoughly a third of all bitcoin already has its public key visible on chain.\n\nIf a powerful quantum computer ever arrives, those coins are the first target.\n\nThe popular fix is also incomplete:\n\nLonger keys do not stop a quantum attack\nBitcoin needs entirely new signature math\nBigger signatures take more block space\n\nThe hard part is not physics, it is people:\n\nUpgrades take years to win consensus\nEvery wallet, exchange and custodian must migrate\nLost and abandoned coins have nobody to move them\n\nThe work has started.\n\nBIP 360, a quantum resistant address type, was merged in February.\n\nBIP 361, a phased retirement of old signatures, is still a debated draft because it can freeze coins that never move.\n\nCore developers are aiming for post quantum drafts by the end of January 2027.\n\nThe threat is distant and the fix is slow.\n\nThat gap is the risk. https://t.co/T88iBcvRNG",
+      "likes": 78,
+      "reposts": 11,
+      "replies": 10,
+      "quotes": 0,
+      "topic_tags": [
+        "bip-360",
+        "bip-361",
+        "freeze",
         "signatures"
       ]
     }
