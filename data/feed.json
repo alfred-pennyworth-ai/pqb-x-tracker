@@ -1,7 +1,7 @@
 {
   "sample": false,
   "schema_version": 1,
-  "updated_at": "2026-12-10T19:38:41Z",
+  "updated_at": "2026-12-10T20:08:22Z",
   "query_notes": "X search, no retweets: (bitcoin OR btc) + quantum/PQ terms (quantum, post-quantum, bip-360, bip-361, p2mr, shrincs, shrimps, qramp, checksigmux, tripwire, q-day, ml-dsa, sphincs, slh-dsa), relevancy-sorted over the last 14 days and recency-sorted over the last few hours; plus relevancy search of major bitcoin/crypto accounts over the last 5 days; engagement re-checked by id for existing posts; X news: bitcoin quantum. Engagement filter (Parker's rule): score = likes + 2*reposts + 2*quotes + replies, only posts with score >= 100 are included (no grace period for new posts); replies, other-chain quantum posts, and generic crypto-industry posts that do not concern Bitcoin are dropped; posts older than 14 days are dropped.",
   "posts": [
     {
@@ -11,9 +11,9 @@
       "author_name": "Solid Intel 📡",
       "created_at": "2026-12-09T11:22:27Z",
       "text": "INTEL: CRACKING A SINGLE BITCOIN KEY COULD REQUIRE 13 QUANTUM COMPUTERS WORKING IN PARALLEL USING TECHNOLOGY AND COMPUTING POWER THAT DOESN'T YET EXIST | PER GOOGLE QUANTUM AI https://t.co/DjdVPSXKN1",
-      "likes": 7872,
-      "reposts": 1411,
-      "replies": 366,
+      "likes": 7875,
+      "reposts": 1412,
+      "replies": 367,
       "quotes": 654,
       "topic_tags": [
         "q-day",
@@ -59,7 +59,7 @@
       "author_name": "Documenting ₿itcoin 📄",
       "created_at": "2026-12-09T12:50:22Z",
       "text": "₿𝗥𝗘𝗔𝗞𝗜𝗡𝗚: Google researches discover it would take 13 quantum computers, that do not exist yet, connected together to break a single Bitcoin key. https://t.co/aC4EJIrvTA",
-      "likes": 3801,
+      "likes": 3802,
       "reposts": 653,
       "replies": 112,
       "quotes": 84,
@@ -91,8 +91,8 @@
       "author_name": "Documenting ₿itcoin 📄",
       "created_at": "2026-12-08T16:23:53Z",
       "text": "Bitcoin has updated its cryptography three times.\n\nIn 2012, to P2SH.\n\nIn 2017, to P2WPKH and P2WSH.\n\nIn 2022, to P2TR.\n\nNext, it can update to post-quantum. https://t.co/619CkHbARy",
-      "likes": 1551,
-      "reposts": 383,
+      "likes": 1552,
+      "reposts": 384,
       "replies": 48,
       "quotes": 24,
       "topic_tags": [
@@ -106,7 +106,7 @@
       "author_name": "Adam Back",
       "created_at": "2026-12-09T13:15:00Z",
       "text": "for investors interested in bitcoin security, follow the industry association providing guidance and information on bitcoin security, post-quantum, AI from an institutional outlook. follow @BTCconsortium launch members were @strategy @BlackRock @Blockstream @DigitalAssets @arkinvest @galaxyhq @coinbase @blocks @Anchorage",
-      "likes": 2168,
+      "likes": 2172,
       "reposts": 252,
       "replies": 110,
       "quotes": 19,
@@ -139,9 +139,9 @@
       "created_at": "2026-12-09T13:06:06Z",
       "text": "JUST IN: Google Quantum AI researchers estimate it would take 13 quantum computers (which do not currently exist) to crack a single Bitcoin key in about 21 seconds. 👀 https://t.co/sXXVTLYYK6",
       "likes": 1426,
-      "reposts": 181,
-      "replies": 184,
-      "quotes": 60,
+      "reposts": 182,
+      "replies": 185,
+      "quotes": 61,
       "topic_tags": [
         "q-day",
         "research"
@@ -281,7 +281,7 @@
       "author_name": "Documenting ₿itcoin 📄",
       "created_at": "2026-12-09T11:44:45Z",
       "text": "₿𝗥𝗘𝗔𝗞𝗜𝗡𝗚: 5,000 new quantum secure Bitcoin transactions have been sent on the blockchain.",
-      "likes": 1215,
+      "likes": 1217,
       "reposts": 94,
       "replies": 38,
       "quotes": 3,
@@ -412,7 +412,7 @@
       "text": "🚨 TODAY: Cloudflare CEO Matthew Prince says \"I'm not short Bitcoin.\"\n\nHe warns that only crypto projects with plans to fork to post-quantum algorithms will survive the new attack on their core cryptography. https://t.co/Pg7mQcQb5t",
       "likes": 361,
       "reposts": 24,
-      "replies": 96,
+      "replies": 95,
       "quotes": 6,
       "topic_tags": [
         "signatures"
@@ -508,7 +508,7 @@
       "author_name": "Bitcoin Archive",
       "created_at": "2026-12-09T13:59:42Z",
       "text": "GOOGLE QUANTUM PAPER FAR BEYOND ANY REAL HARDWARE — STRIVE CEO\n\n\"An initial quantum-resistant upgrade design for Bitcoin is already public, with draft proposals targeted for the end of January.\" https://t.co/5GrHzVpDzV",
-      "likes": 418,
+      "likes": 419,
       "reposts": 47,
       "replies": 32,
       "quotes": 4,
@@ -541,9 +541,9 @@
       "author_name": "Bitcoin Magazine",
       "created_at": "2026-12-09T15:35:14Z",
       "text": "JUST IN: A Bitcoin miner from 2009 has moved 19,300 BTC since December 3rd, but none went to exchanges, according to Cairos Research.\n\n\"Transfers appear consistent with moving coins into newer wallets amid quantum security concerns rather than an immediate exchange sell-off.\" 👏 https://t.co/fdUvPx5Cpy",
-      "likes": 512,
+      "likes": 514,
       "reposts": 62,
-      "replies": 62,
+      "replies": 63,
       "quotes": 9,
       "topic_tags": [
         "q-day"
@@ -792,10 +792,10 @@
       "author_name": "Bitcoin Magazine",
       "created_at": "2026-12-10T19:18:33Z",
       "text": "JUST IN: A Bitcoin Improvement Proposal for the post-quantum signature scheme SHRINCS has been submitted 👀 https://t.co/djALJhPglz",
-      "likes": 121,
-      "reposts": 16,
-      "replies": 10,
-      "quotes": 4,
+      "likes": 288,
+      "reposts": 37,
+      "replies": 28,
+      "quotes": 5,
       "topic_tags": [
         "shrincs",
         "signatures"
@@ -858,8 +858,8 @@
       "author_name": "Cointelegraph",
       "created_at": "2026-12-10T15:20:29Z",
       "text": "⚡️ INSIGHT: Vitalik Buterin weighs in on Bitcoin’s post-quantum upgrade debate, advocating for SHRINCS signature support and user choice over mandatory security mechanisms. https://t.co/y84H0rQ9Vc",
-      "likes": 168,
-      "reposts": 13,
+      "likes": 171,
+      "reposts": 14,
       "replies": 22,
       "quotes": 0,
       "topic_tags": [
