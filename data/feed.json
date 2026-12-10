@@ -1,7 +1,7 @@
 {
   "sample": false,
   "schema_version": 1,
-  "updated_at": "2026-12-10T23:09:47Z",
+  "updated_at": "2026-12-10T23:33:15Z",
   "query_notes": "X search, no retweets: (bitcoin OR btc) + quantum/PQ terms (quantum, post-quantum, bip-360, bip-361, p2mr, shrincs, shrimps, qramp, checksigmux, tripwire, q-day, ml-dsa, sphincs, slh-dsa), relevancy-sorted over the last 14 days and recency-sorted over the last few hours; plus relevancy search of major bitcoin/crypto accounts over the last 5 days; engagement re-checked by id for existing posts; X news: bitcoin quantum. Engagement filter (Parker's rule): score = likes + 2*reposts + 2*quotes + replies, only posts with score >= 100 are included (no grace period for new posts); replies, other-chain quantum posts, and generic crypto-industry posts that do not concern Bitcoin are dropped; posts older than 14 days are dropped.",
   "posts": [
     {
@@ -11,7 +11,7 @@
       "author_name": "Solid Intel 📡",
       "created_at": "2026-12-09T11:22:27Z",
       "text": "INTEL: CRACKING A SINGLE BITCOIN KEY COULD REQUIRE 13 QUANTUM COMPUTERS WORKING IN PARALLEL USING TECHNOLOGY AND COMPUTING POWER THAT DOESN'T YET EXIST | PER GOOGLE QUANTUM AI https://t.co/DjdVPSXKN1",
-      "likes": 7897,
+      "likes": 7901,
       "reposts": 1415,
       "replies": 370,
       "quotes": 659,
@@ -59,7 +59,7 @@
       "author_name": "Documenting ₿itcoin 📄",
       "created_at": "2026-12-09T12:50:22Z",
       "text": "₿𝗥𝗘𝗔𝗞𝗜𝗡𝗚: Google researches discover it would take 13 quantum computers, that do not exist yet, connected together to break a single Bitcoin key. https://t.co/aC4EJIrvTA",
-      "likes": 3805,
+      "likes": 3806,
       "reposts": 653,
       "replies": 113,
       "quotes": 84,
@@ -108,8 +108,8 @@
       "text": "for investors interested in bitcoin security, follow the industry association providing guidance and information on bitcoin security, post-quantum, AI from an institutional outlook. follow @BTCconsortium launch members were @strategy @BlackRock @Blockstream @DigitalAssets @arkinvest @galaxyhq @coinbase @blocks @Anchorage",
       "likes": 2200,
       "reposts": 255,
-      "replies": 112,
-      "quotes": 19,
+      "replies": 113,
+      "quotes": 18,
       "topic_tags": [
         "research"
       ]
@@ -792,9 +792,9 @@
       "author_name": "Bitcoin Magazine",
       "created_at": "2026-12-10T19:18:33Z",
       "text": "JUST IN: A Bitcoin Improvement Proposal for the post-quantum signature scheme SHRINCS has been submitted 👀 https://t.co/djALJhPglz",
-      "likes": 774,
-      "reposts": 97,
-      "replies": 51,
+      "likes": 800,
+      "reposts": 102,
+      "replies": 53,
       "quotes": 9,
       "topic_tags": [
         "shrincs",
@@ -858,7 +858,7 @@
       "author_name": "Cointelegraph",
       "created_at": "2026-12-10T15:20:29Z",
       "text": "⚡️ INSIGHT: Vitalik Buterin weighs in on Bitcoin’s post-quantum upgrade debate, advocating for SHRINCS signature support and user choice over mandatory security mechanisms. https://t.co/y84H0rQ9Vc",
-      "likes": 192,
+      "likes": 195,
       "reposts": 15,
       "replies": 23,
       "quotes": 0,
