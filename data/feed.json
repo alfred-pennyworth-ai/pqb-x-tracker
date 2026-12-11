@@ -1,7 +1,7 @@
 {
   "sample": false,
   "schema_version": 1,
-  "updated_at": "2026-12-11T04:38:09Z",
+  "updated_at": "2026-12-11T05:09:19Z",
   "query_notes": "X search, no retweets: (bitcoin OR btc) + quantum/PQ terms (quantum, post-quantum, bip-360, bip-361, p2mr, shrincs, shrimps, qramp, checksigmux, tripwire, q-day, ml-dsa, sphincs, slh-dsa), relevancy-sorted over the last 14 days and recency-sorted over the last few hours; plus relevancy search of major bitcoin/crypto accounts over the last 5 days; engagement re-checked by id for existing posts; X news: bitcoin quantum. Engagement filter (Parker's rule): score = likes + 2*reposts + 2*quotes + replies, only posts with score >= 100 are included (no grace period for new posts); replies, other-chain quantum posts, and generic crypto-industry posts that do not concern Bitcoin are dropped; posts older than 14 days are dropped.",
   "posts": [
     {
@@ -11,8 +11,8 @@
       "author_name": "Solid Intel 📡",
       "created_at": "2026-12-09T11:22:27Z",
       "text": "INTEL: CRACKING A SINGLE BITCOIN KEY COULD REQUIRE 13 QUANTUM COMPUTERS WORKING IN PARALLEL USING TECHNOLOGY AND COMPUTING POWER THAT DOESN'T YET EXIST | PER GOOGLE QUANTUM AI https://t.co/DjdVPSXKN1",
-      "likes": 7917,
-      "reposts": 1419,
+      "likes": 7919,
+      "reposts": 1420,
       "replies": 371,
       "quotes": 660,
       "topic_tags": [
@@ -185,8 +185,8 @@
       "author_name": "Bitcoin Security Consortium",
       "created_at": "2026-12-09T11:09:07Z",
       "text": "On December 8, researchers at Google Quantum AI published a paper estimating how a network of quantum computers could shorten an attack on elliptic curve cryptography, including the secp256k1 curve Bitcoin uses.\n\nThe paper is a theoretical resource estimate that includes no new machine or experiment, and nothing changes for Bitcoin today.\n\nThe paper shows a way to split the computation across multiple quantum machines. The authors estimate that 13 fault-tolerant quantum computers linked by a quantum network, or 37 linked classically, could recover a private key in about 21 seconds instead of several minutes. In their model, that raises the success rate of intercepting a pending Bitcoin transaction from about 61% to about 96%.\n\nThose numbers describe an attacker who already has that fleet of quantum machines built and primed. Not even one such machine is known to exist today, and most expert estimates do not expect one before the 2030s.\n\nThe technique requires more hardware than earlier estimates, and the 13-machine version depends on quantum networking, which the authors describe as an unresolved technological challenge.\n\nThe durable answer for Bitcoin is hash-based post-quantum signatures. Bitcoin developers have made this their top priority and work is already under way, with an initial design published and draft proposals targeted for the end of January.\n\nHash-based signatures rely only on hash functions, so they are not affected by this result or by recent AI-assisted findings.",
-      "likes": 931,
-      "reposts": 158,
+      "likes": 932,
+      "reposts": 159,
       "replies": 55,
       "quotes": 32,
       "topic_tags": [
@@ -237,7 +237,7 @@
       "likes": 738,
       "reposts": 122,
       "replies": 50,
-      "quotes": 22,
+      "quotes": 23,
       "topic_tags": [
         "shrincs",
         "signatures"
@@ -329,7 +329,7 @@
       "created_at": "2026-12-09T13:33:31Z",
       "text": "🔥 LATEST: Adam Back says Bitcoin is ahead in quantum security, with quantum-resistant signatures already live on a Bitcoin layer 2 for nine months. https://t.co/hbZKow8gJb",
       "likes": 984,
-      "reposts": 90,
+      "reposts": 91,
       "replies": 65,
       "quotes": 6,
       "topic_tags": [
@@ -524,7 +524,7 @@
       "author_name": "Quinten",
       "created_at": "2026-11-28T09:37:00Z",
       "text": "Chamath’s latest article on why Bitcoin could go to zero because of AI is technically misleading.\n\nA few things conveniently missing from his narrative:\n\n• Solving the Riemann hypothesis does not break Bitcoin’s cryptography.\n\n• AI attacking a deliberately weakened version of AES is not the same as breaking SHA-256. Bitcoin doesn’t even use AES in its consensus protocol.\n\n• Bitcoin’s security is far more than SHA-256. It includes ECDSA, Schnorr signatures, elliptic curve cryptography, public key hashing, Proof of Work and independently enforced consensus rules.\n\n• Many Bitcoin addresses conceal public keys behind cryptographic hashes until the coins are spent.\n\n• Breaking Bitcoin’s signature algorithm would not automatically allow someone to rewrite its blockchain or create unlimited Bitcoin.\n\n• AI and quantum computing are two fundamentally different threats.\n\n• Bitcoin is not static software. SegWit and Taproot already demonstrated that a decentralized network can implement major protocol upgrades.\n\n• Post-quantum security proposals, including BIP-360 and BIP-361, are already being discussed.\n\n• Even if ECDSA were broken, developers are researching zero-knowledge recovery proofs that allow legitimate owners to prove ownership through their seed phrase without revealing it. Cracking a private key does not automatically reveal the original seed phrase.\n\n• Commit-reveal schemes could also allow owners to securely migrate vulnerable Bitcoin before attackers can exploit newly exposed public keys.\n\n• AI accelerates cryptographic research on both sides. Not just attacks, but defenses too.\n\n• There is currently no demonstrated practical AI attack that breaks Bitcoin’s underlying cryptography.\n\nIf AI fundamentally breaks modern cryptography, the implications for global banking, stock exchanges, military infrastructure, government databases and the entire internet could be far more catastrophic than for Bitcoin alone.\n\nBut what I find particularly funny is how Chamath and his Silicon Valley friends, who supposedly sit at the forefront of the greatest wealth creation opportunity in human history, can’t stop talking about an asset they think is going to zero.\n\nMaybe they just hate the fact that the most disruptive monetary technology of our lifetime is something they can’t own, control, dilute or sell you at a ridiculous venture capital valuation.",
-      "likes": 269,
+      "likes": 254,
       "reposts": 27,
       "replies": 22,
       "quotes": 2,
@@ -541,9 +541,9 @@
       "author_name": "Bitcoin Magazine",
       "created_at": "2026-12-09T15:35:14Z",
       "text": "JUST IN: A Bitcoin miner from 2009 has moved 19,300 BTC since December 3rd, but none went to exchanges, according to Cairos Research.\n\n\"Transfers appear consistent with moving coins into newer wallets amid quantum security concerns rather than an immediate exchange sell-off.\" 👏 https://t.co/fdUvPx5Cpy",
-      "likes": 518,
+      "likes": 519,
       "reposts": 63,
-      "replies": 63,
+      "replies": 64,
       "quotes": 9,
       "topic_tags": [
         "q-day"
@@ -700,7 +700,7 @@
       "author_name": "Solid Intel 📡",
       "created_at": "2026-12-09T09:30:53Z",
       "text": "INTEL: ADAM BACK SAYS BITCOIN HAS HAD POST-QUANTUM SIGNATURES LIVE ON LIQUID FOR 9 MONTHS https://t.co/6NO4ctczJR",
-      "likes": 176,
+      "likes": 177,
       "reposts": 14,
       "replies": 11,
       "quotes": 1,
@@ -792,9 +792,9 @@
       "author_name": "Bitcoin Magazine",
       "created_at": "2026-12-10T19:18:33Z",
       "text": "JUST IN: A Bitcoin Improvement Proposal for the post-quantum signature scheme SHRINCS has been submitted 👀 https://t.co/djALJhPglz",
-      "likes": 979,
-      "reposts": 115,
-      "replies": 61,
+      "likes": 997,
+      "reposts": 118,
+      "replies": 63,
       "quotes": 13,
       "topic_tags": [
         "shrincs",
@@ -858,7 +858,7 @@
       "author_name": "Cointelegraph",
       "created_at": "2026-12-10T15:20:29Z",
       "text": "⚡️ INSIGHT: Vitalik Buterin weighs in on Bitcoin’s post-quantum upgrade debate, advocating for SHRINCS signature support and user choice over mandatory security mechanisms. https://t.co/y84H0rQ9Vc",
-      "likes": 217,
+      "likes": 219,
       "reposts": 16,
       "replies": 23,
       "quotes": 0,
