@@ -1,7 +1,7 @@
 {
   "sample": false,
   "schema_version": 1,
-  "updated_at": "2026-12-11T11:32:27Z",
+  "updated_at": "2026-12-11T12:06:55Z",
   "query_notes": "X search, no retweets: (bitcoin OR btc) + quantum/PQ terms (quantum, post-quantum, bip-360, bip-361, p2mr, shrincs, shrimps, qramp, checksigmux, tripwire, q-day, ml-dsa, sphincs, slh-dsa), relevancy-sorted over the last 14 days and recency-sorted over the last few hours; plus relevancy search of major bitcoin/crypto accounts over the last 5 days; engagement re-checked by id for existing posts; X news: bitcoin quantum. Engagement filter (Parker's rule): score = likes + 2*reposts + 2*quotes + replies, only posts with score >= 100 are included (no grace period for new posts); replies, other-chain quantum posts, and generic crypto-industry posts that do not concern Bitcoin are dropped; posts older than 14 days are dropped.",
   "posts": [
     {
@@ -91,7 +91,7 @@
       "author_name": "Documenting ₿itcoin 📄",
       "created_at": "2026-12-08T16:23:53Z",
       "text": "Bitcoin has updated its cryptography three times.\n\nIn 2012, to P2SH.\n\nIn 2017, to P2WPKH and P2WSH.\n\nIn 2022, to P2TR.\n\nNext, it can update to post-quantum. https://t.co/619CkHbARy",
-      "likes": 1572,
+      "likes": 1573,
       "reposts": 384,
       "replies": 48,
       "quotes": 24,
@@ -792,10 +792,10 @@
       "author_name": "Bitcoin Magazine",
       "created_at": "2026-12-10T19:18:33Z",
       "text": "JUST IN: A Bitcoin Improvement Proposal for the post-quantum signature scheme SHRINCS has been submitted 👀 https://t.co/djALJhPglz",
-      "likes": 1106,
+      "likes": 1115,
       "reposts": 129,
-      "replies": 67,
-      "quotes": 15,
+      "replies": 68,
+      "quotes": 16,
       "topic_tags": [
         "shrincs",
         "signatures"
@@ -858,7 +858,7 @@
       "author_name": "Cointelegraph",
       "created_at": "2026-12-10T15:20:29Z",
       "text": "⚡️ INSIGHT: Vitalik Buterin weighs in on Bitcoin’s post-quantum upgrade debate, advocating for SHRINCS signature support and user choice over mandatory security mechanisms. https://t.co/y84H0rQ9Vc",
-      "likes": 269,
+      "likes": 273,
       "reposts": 18,
       "replies": 25,
       "quotes": 0,
@@ -939,9 +939,9 @@
       "author_name": "Bitcoin News",
       "created_at": "2026-12-11T01:50:49Z",
       "text": "BLOCK ACCELERATES POST-QUANTUM CRYPTOGRAPHIC UPGRADES\n\nJack Dorsey’s Block is accelerating post-quantum preparations across Cash App, Square, Bitkey, Proto and its corporate infrastructure.\n\n- Block will prioritize external network communications to protect customers against “Harvest Now, Decrypt Later” attacks.\n\n- Square is already using hybrid post-quantum key exchange in one of its hardware provisioning systems.\n\n- Block welcomes Bitcoin developers’ recently published cryptographic upgrade proposal and is evaluating it alongside industry partners.\n\n- Its teams are examining the implications for Bitcoin wallets, hardware, Lightning, transaction costs, recovery, signing performance and storage requirements.\n\n- Block emphasizes preserving existing cryptographic protections while introducing new ones.\n\n“Public review, testing and broad adoption across bitcoin will be essential before any proposal becomes part of the network.”",
-      "likes": 88,
-      "reposts": 10,
-      "replies": 7,
+      "likes": 90,
+      "reposts": 11,
+      "replies": 8,
       "quotes": 1,
       "topic_tags": [
         "signatures"
@@ -982,6 +982,13 @@
     }
   ],
   "news": [
+    {
+      "title": "Adam Back States Bitcoin Quantum-Resistant Upgrade Could Launch as Soon as Q1 2027 Amid Industry Preparations",
+      "url": "https://x.com/i/trending/2131356755233796502",
+      "source": "X",
+      "published_at": "2026-12-11T12:00:42Z",
+      "summary": "Adam Back announced Bitcoin's post-quantum cryptography upgrade could go live in as little as 90 days, potentially Q1 2027, following draft proposals targeted for end-January 2027 using hash-based SHRINCS signatures. Major exchanges including Binance, Coinbase, and Upbit moved Bitcoin from exposed public key addresses to fresh ones, reducing quantum-exposed supply from 36% to 33% with over 600,000 BTC relocated. Binance launched a $10 million post-quantum initiative for developers, while 83 crypto firms including Trust Wallet, Coinbase, and Ripple signed a joint post-quantum readiness statement."
+    },
     {
       "title": "Upbit Moves $4.24 Billion in Bitcoin to Secure New Wallets",
       "url": "https://x.com/i/trending/2130939338200686777",
@@ -1114,13 +1121,6 @@
       "source": "X",
       "published_at": "2026-12-07T18:52:40Z",
       "summary": "Deutsche Bank analysts pointed to threats like tight Federal Reserve policy, a record $6.2 billion in U.S. spot Bitcoin ETF outflows last November—with BlackRock’s IBIT losing $5.24 billion—and AI drawing investor capital away. They noted miners shifting to AI data centers and faster quantum risks from AI advances, though no real attack on Bitcoin’s cryptography has appeared. Bitcoin sits about 63% below its 2025 peak, with average holder costs near $52,500, as the bank monitors if it can hold $48,000 and if outflows ease post-Fed meeting."
-    },
-    {
-      "title": "Bitcoin Holders Lock Coins Against Quantum Threats Without Network Upgrades",
-      "url": "https://x.com/i/trending/2129860205592670285",
-      "source": "X",
-      "published_at": "2026-12-07T15:21:24Z",
-      "summary": "Espresso Systems' Practical Quantum Safe Bitcoin (PQSB) method converts standard transactions into quantum-resistant ones with hash-based signatures that fit Bitcoin's current rules. The first such spend relayed through the mempool and got mined for just $2 in fees, taking about 20 seconds on a laptop. Independent developers boosted speeds up to 529 times faster, while projects like Quantum Grid's launchpad and Catena wallets make these tools accessible today. Though unaudited and costlier in fees, the advances offer a practical path forward amid rising quantum concerns."
     }
   ]
 }
