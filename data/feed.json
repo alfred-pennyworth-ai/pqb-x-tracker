@@ -1,7 +1,7 @@
 {
   "sample": false,
   "schema_version": 1,
-  "updated_at": "2026-12-11T14:36:01Z",
+  "updated_at": "2026-12-11T15:09:26Z",
   "query_notes": "X search, no retweets: (bitcoin OR btc) + quantum/PQ terms (quantum, post-quantum, bip-360, bip-361, p2mr, shrincs, shrimps, qramp, checksigmux, tripwire, q-day, ml-dsa, sphincs, slh-dsa), relevancy-sorted over the last 14 days and recency-sorted over the last few hours; plus relevancy search of major bitcoin/crypto accounts over the last 5 days; engagement re-checked by id for existing posts; X news: bitcoin quantum. Engagement filter (Parker's rule): score = likes + 2*reposts + 2*quotes + replies, only posts with score >= 100 are included (no grace period for new posts); replies, other-chain quantum posts, and generic crypto-industry posts that do not concern Bitcoin are dropped; posts older than 14 days are dropped.",
   "posts": [
     {
@@ -106,7 +106,7 @@
       "author_name": "Adam Back",
       "created_at": "2026-12-09T13:15:00Z",
       "text": "for investors interested in bitcoin security, follow the industry association providing guidance and information on bitcoin security, post-quantum, AI from an institutional outlook. follow @BTCconsortium launch members were @strategy @BlackRock @Blockstream @DigitalAssets @arkinvest @galaxyhq @coinbase @blocks @Anchorage",
-      "likes": 2227,
+      "likes": 2228,
       "reposts": 257,
       "replies": 117,
       "quotes": 19,
@@ -140,7 +140,7 @@
       "text": "JUST IN: Google Quantum AI researchers estimate it would take 13 quantum computers (which do not currently exist) to crack a single Bitcoin key in about 21 seconds. 👀 https://t.co/sXXVTLYYK6",
       "likes": 1438,
       "reposts": 183,
-      "replies": 187,
+      "replies": 186,
       "quotes": 62,
       "topic_tags": [
         "q-day",
@@ -573,7 +573,7 @@
       "created_at": "2026-12-07T15:36:04Z",
       "text": "BITCOIN SECURITY CONSORTIUM BACKS POST-QUANTUM SIGNATURES\n\nBlackRock, Strategy, Fidelity, Coinbase, Blockstream, Block, Galaxy, ARK Invest and Anchorage Digital have pledged to support Bitcoin developers’ efforts to introduce post-quantum signatures.\n\nMembers will help fund, review and test proposals, commit engineering and cryptography resources, and prepare their infrastructure for an accelerated ecosystem-wide rollout of any changes that achieve consensus.\n\nThe consortium emphasized its commitment to respecting the independence of Bitcoin developers and the open development process.",
       "likes": 228,
-      "reposts": 31,
+      "reposts": 32,
       "replies": 12,
       "quotes": 2,
       "topic_tags": [
@@ -792,8 +792,8 @@
       "author_name": "Bitcoin Magazine",
       "created_at": "2026-12-10T19:18:33Z",
       "text": "JUST IN: A Bitcoin Improvement Proposal for the post-quantum signature scheme SHRINCS has been submitted 👀 https://t.co/djALJhPglz",
-      "likes": 1138,
-      "reposts": 135,
+      "likes": 1143,
+      "reposts": 136,
       "replies": 72,
       "quotes": 17,
       "topic_tags": [
@@ -825,8 +825,8 @@
       "author_name": "Wu Blockchain",
       "created_at": "2026-12-08T00:00:01Z",
       "text": "Quantus CEO:Why might Bitcoin be riskier than traditional banks with quantum computing?\n\nChristopher Smith @YuviLightman, founder and CEO of Quantus, told Wu Blockchain that banks rely on cryptography too, but they are already migrating to post-quantum. \n\nHe argues that a bank's ledger can be rolled back, and that there are other checks between a user and the bank, such as personal information — while Bitcoin relies only on cryptographic signatures: once the private key is compromised, the assets can be moved. He says the Bitcoin community should not wait for banks to upgrade first.\n\nFollow Wu Blockchain on YouTube for more crypto interviews, podcasts, and short videos\n\n(Christopher Smith is an early Bitcoin developer and the co-founder of a post-quantum blockchain project backed by Balaji Srinivasan and others.)",
-      "likes": 72,
-      "reposts": 17,
+      "likes": 73,
+      "reposts": 18,
       "replies": 27,
       "quotes": 3,
       "topic_tags": [
@@ -858,7 +858,7 @@
       "author_name": "Cointelegraph",
       "created_at": "2026-12-10T15:20:29Z",
       "text": "⚡️ INSIGHT: Vitalik Buterin weighs in on Bitcoin’s post-quantum upgrade debate, advocating for SHRINCS signature support and user choice over mandatory security mechanisms. https://t.co/y84H0rQ9Vc",
-      "likes": 292,
+      "likes": 297,
       "reposts": 18,
       "replies": 25,
       "quotes": 0,
@@ -939,8 +939,8 @@
       "author_name": "Bitcoin News",
       "created_at": "2026-12-11T01:50:49Z",
       "text": "BLOCK ACCELERATES POST-QUANTUM CRYPTOGRAPHIC UPGRADES\n\nJack Dorsey’s Block is accelerating post-quantum preparations across Cash App, Square, Bitkey, Proto and its corporate infrastructure.\n\n- Block will prioritize external network communications to protect customers against “Harvest Now, Decrypt Later” attacks.\n\n- Square is already using hybrid post-quantum key exchange in one of its hardware provisioning systems.\n\n- Block welcomes Bitcoin developers’ recently published cryptographic upgrade proposal and is evaluating it alongside industry partners.\n\n- Its teams are examining the implications for Bitcoin wallets, hardware, Lightning, transaction costs, recovery, signing performance and storage requirements.\n\n- Block emphasizes preserving existing cryptographic protections while introducing new ones.\n\n“Public review, testing and broad adoption across bitcoin will be essential before any proposal becomes part of the network.”",
-      "likes": 110,
-      "reposts": 14,
+      "likes": 113,
+      "reposts": 15,
       "replies": 9,
       "quotes": 1,
       "topic_tags": [
@@ -970,7 +970,7 @@
       "author_name": "Wu Blockchain",
       "created_at": "2026-12-11T00:00:00Z",
       "text": "Adam Back: Rushing Bitcoin's Post-Quantum Upgrade Could Introduce New Security Vulnerabilities\n\nOn December 5, Blockstream CEO Adam Back @adam3us said that Bitcoin's post-quantum upgrade requires careful planning. Rushing to adopt cryptographic schemes that have not been thoroughly tested could instead introduce new security risks. \n\nHe believes hash-based signature schemes such as SHRINCS are a more reliable choice than lattice-based cryptography. Their relatively simple mathematical structure leaves less room for AI to discover breakthrough mathematical patterns and makes it harder for quantum computers to gain an advantage by exploiting specific mathematical structures. Development of this technology has already reached a relatively advanced stage.",
-      "likes": 79,
+      "likes": 84,
       "reposts": 17,
       "replies": 18,
       "quotes": 3,
