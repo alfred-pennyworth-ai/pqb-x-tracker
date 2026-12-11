@@ -1,7 +1,7 @@
 {
   "sample": false,
   "schema_version": 1,
-  "updated_at": "2026-12-11T18:35:06Z",
+  "updated_at": "2026-12-11T19:00:34Z",
   "query_notes": "X search, no retweets: (bitcoin OR btc) + quantum/PQ terms (quantum, post-quantum, bip-360, bip-361, p2mr, shrincs, shrimps, qramp, checksigmux, tripwire, q-day, ml-dsa, sphincs, slh-dsa), relevancy-sorted over the last 14 days and recency-sorted over the last few hours; plus relevancy search of major bitcoin/crypto accounts over the last 5 days; engagement re-checked by id for existing posts; X news: bitcoin quantum. Engagement filter (Parker's rule): score = likes + 2*reposts + 2*quotes + replies, only posts with score >= 100 are included (no grace period for new posts); replies, other-chain quantum posts, and generic crypto-industry posts that do not concern Bitcoin are dropped; posts older than 14 days are dropped.",
   "posts": [
     {
@@ -59,7 +59,7 @@
       "author_name": "Documenting ₿itcoin 📄",
       "created_at": "2026-12-09T12:50:22Z",
       "text": "₿𝗥𝗘𝗔𝗞𝗜𝗡𝗚: Google researches discover it would take 13 quantum computers, that do not exist yet, connected together to break a single Bitcoin key. https://t.co/aC4EJIrvTA",
-      "likes": 3811,
+      "likes": 3810,
       "reposts": 653,
       "replies": 114,
       "quotes": 84,
@@ -91,7 +91,7 @@
       "author_name": "Documenting ₿itcoin 📄",
       "created_at": "2026-12-08T16:23:53Z",
       "text": "Bitcoin has updated its cryptography three times.\n\nIn 2012, to P2SH.\n\nIn 2017, to P2WPKH and P2WSH.\n\nIn 2022, to P2TR.\n\nNext, it can update to post-quantum. https://t.co/619CkHbARy",
-      "likes": 1583,
+      "likes": 1585,
       "reposts": 384,
       "replies": 48,
       "quotes": 24,
@@ -106,7 +106,7 @@
       "author_name": "Adam Back",
       "created_at": "2026-12-09T13:15:00Z",
       "text": "for investors interested in bitcoin security, follow the industry association providing guidance and information on bitcoin security, post-quantum, AI from an institutional outlook. follow @BTCconsortium launch members were @strategy @BlackRock @Blockstream @DigitalAssets @arkinvest @galaxyhq @coinbase @blocks @Anchorage",
-      "likes": 2231,
+      "likes": 2232,
       "reposts": 257,
       "replies": 117,
       "quotes": 19,
@@ -746,10 +746,10 @@
       "author_name": "Bitcoin Magazine",
       "created_at": "2026-12-11T18:11:52Z",
       "text": "JUST IN: Bitcoin Core contributor jarolrod says they completed what he believes is the first post-quantum SHRINCS multisig transaction 👀\n\nDevelopers are moving with insane speed 👏 https://t.co/0dqDCni2Lo",
-      "likes": 126,
-      "reposts": 20,
-      "replies": 17,
-      "quotes": 2,
+      "likes": 255,
+      "reposts": 41,
+      "replies": 26,
+      "quotes": 4,
       "topic_tags": [
         "shrincs",
         "signatures"
@@ -808,8 +808,8 @@
       "author_name": "Bitcoin Magazine",
       "created_at": "2026-12-10T19:18:33Z",
       "text": "JUST IN: A Bitcoin Improvement Proposal for the post-quantum signature scheme SHRINCS has been submitted 👀 https://t.co/djALJhPglz",
-      "likes": 1178,
-      "reposts": 141,
+      "likes": 1180,
+      "reposts": 142,
       "replies": 73,
       "quotes": 18,
       "topic_tags": [
@@ -955,7 +955,7 @@
       "author_name": "Bitcoin News",
       "created_at": "2026-12-11T01:50:49Z",
       "text": "BLOCK ACCELERATES POST-QUANTUM CRYPTOGRAPHIC UPGRADES\n\nJack Dorsey’s Block is accelerating post-quantum preparations across Cash App, Square, Bitkey, Proto and its corporate infrastructure.\n\n- Block will prioritize external network communications to protect customers against “Harvest Now, Decrypt Later” attacks.\n\n- Square is already using hybrid post-quantum key exchange in one of its hardware provisioning systems.\n\n- Block welcomes Bitcoin developers’ recently published cryptographic upgrade proposal and is evaluating it alongside industry partners.\n\n- Its teams are examining the implications for Bitcoin wallets, hardware, Lightning, transaction costs, recovery, signing performance and storage requirements.\n\n- Block emphasizes preserving existing cryptographic protections while introducing new ones.\n\n“Public review, testing and broad adoption across bitcoin will be essential before any proposal becomes part of the network.”",
-      "likes": 132,
+      "likes": 135,
       "reposts": 21,
       "replies": 9,
       "quotes": 1,
@@ -986,7 +986,7 @@
       "author_name": "Wu Blockchain",
       "created_at": "2026-12-11T00:00:00Z",
       "text": "Adam Back: Rushing Bitcoin's Post-Quantum Upgrade Could Introduce New Security Vulnerabilities\n\nOn December 5, Blockstream CEO Adam Back @adam3us said that Bitcoin's post-quantum upgrade requires careful planning. Rushing to adopt cryptographic schemes that have not been thoroughly tested could instead introduce new security risks. \n\nHe believes hash-based signature schemes such as SHRINCS are a more reliable choice than lattice-based cryptography. Their relatively simple mathematical structure leaves less room for AI to discover breakthrough mathematical patterns and makes it harder for quantum computers to gain an advantage by exploiting specific mathematical structures. Development of this technology has already reached a relatively advanced stage.",
-      "likes": 96,
+      "likes": 97,
       "reposts": 17,
       "replies": 19,
       "quotes": 3,
@@ -998,6 +998,13 @@
     }
   ],
   "news": [
+    {
+      "title": "Bitcoin Developers Propose Quantum Tripwire Addresses",
+      "url": "https://x.com/i/trending/2131402506886345143",
+      "source": "X",
+      "published_at": "2026-12-11T18:48:02Z",
+      "summary": "The plan introduces 'z-addresses' that bundle quantum-resistant SHRINCS signatures alongside elliptic curve options, with a 'tripwire' on vulnerable paths that could be disabled later via soft fork. Matt Corallo explains it ensures a backup spending path exists from the start, avoiding rushed migrations or coin-freezing fights if threats emerge. Supporters praise the long-term protection without seizing funds, while critics like James O'Beirne argue it forces user actions based on unproven risks and limits choice. Ten Bitcoin Core contributors aim for draft proposals by early 2027, focusing only on new outputs."
+    },
     {
       "title": "Adam Back States Bitcoin Quantum-Resistant Upgrade Could Launch as Soon as Q1 2027 Amid Industry Preparations",
       "url": "https://x.com/i/trending/2131356755233796502",
@@ -1130,13 +1137,6 @@
       "source": "X",
       "published_at": "2026-12-07T22:31:11Z",
       "summary": "The Bitcoin Security Consortium, including BlackRock, Coinbase, Fidelity, ARK Invest, and others, pledges funding, reviews, and engineering support for post-quantum cryptography upgrades. This follows nine Bitcoin developers' December 3 commitment to prioritize new signature schemes, with drafts due by late January 2027. While Elon Musk says Bitcoin faces no immediate risks, the group aims for a phased, backward-compatible transition to protect long-term holdings amid U.S. government advisories on quantum advances."
-    },
-    {
-      "title": "Deutsche Bank Flags Bitcoin Risks from AI and ETF Outflows",
-      "url": "https://x.com/i/trending/2129956121716695226",
-      "source": "X",
-      "published_at": "2026-12-07T18:52:40Z",
-      "summary": "Deutsche Bank analysts pointed to threats like tight Federal Reserve policy, a record $6.2 billion in U.S. spot Bitcoin ETF outflows last November—with BlackRock’s IBIT losing $5.24 billion—and AI drawing investor capital away. They noted miners shifting to AI data centers and faster quantum risks from AI advances, though no real attack on Bitcoin’s cryptography has appeared. Bitcoin sits about 63% below its 2025 peak, with average holder costs near $52,500, as the bank monitors if it can hold $48,000 and if outflows ease post-Fed meeting."
     }
   ]
 }
