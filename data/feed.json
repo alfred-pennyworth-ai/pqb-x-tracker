@@ -1,7 +1,7 @@
 {
   "sample": false,
   "schema_version": 1,
-  "updated_at": "2026-12-11T09:31:08Z",
+  "updated_at": "2026-12-11T10:38:07Z",
   "query_notes": "X search, no retweets: (bitcoin OR btc) + quantum/PQ terms (quantum, post-quantum, bip-360, bip-361, p2mr, shrincs, shrimps, qramp, checksigmux, tripwire, q-day, ml-dsa, sphincs, slh-dsa), relevancy-sorted over the last 14 days and recency-sorted over the last few hours; plus relevancy search of major bitcoin/crypto accounts over the last 5 days; engagement re-checked by id for existing posts; X news: bitcoin quantum. Engagement filter (Parker's rule): score = likes + 2*reposts + 2*quotes + replies, only posts with score >= 100 are included (no grace period for new posts); replies, other-chain quantum posts, and generic crypto-industry posts that do not concern Bitcoin are dropped; posts older than 14 days are dropped.",
   "posts": [
     {
@@ -11,7 +11,7 @@
       "author_name": "Solid Intel 📡",
       "created_at": "2026-12-09T11:22:27Z",
       "text": "INTEL: CRACKING A SINGLE BITCOIN KEY COULD REQUIRE 13 QUANTUM COMPUTERS WORKING IN PARALLEL USING TECHNOLOGY AND COMPUTING POWER THAT DOESN'T YET EXIST | PER GOOGLE QUANTUM AI https://t.co/DjdVPSXKN1",
-      "likes": 7931,
+      "likes": 7934,
       "reposts": 1425,
       "replies": 372,
       "quotes": 661,
@@ -43,7 +43,7 @@
       "author_name": "Adam Back",
       "created_at": "2026-12-07T23:09:48Z",
       "text": "reminder bitcoin signatures evolved in three major  times before: \n\n2012 introduction of p2sh better multisig, more complex spend scripts without huge addresses.\n\n2017 introduction of p2wsh with segwit. (important because with p2sh the script hash was ripeMD 160-bit. which is ok for single sig but technically 80-bit birthday vulnerable in multiparty protocols.\n\n2021 introduction of schnorr and taproot. schnorr has better algebraic properties (for musig, frost etc). conversation started in 2013) and better security proofs, and bare pubkeys (good for silent payments, convenient way to automate avoiding address reuse).\n\nand the future continues to evolve:\n\n2028 SHRINCS taprootv2 (PTRv2 or other TBD) Post-Quantum and AI robust signature, with opt-in ECC deprecation\n\nSHRINCS related R&D started summer 2025 with @blockstream research @blksresearch and other collaborators. https://t.co/06NhdjJvPA",
-      "likes": 3765,
+      "likes": 3766,
       "reposts": 482,
       "replies": 152,
       "quotes": 53,
@@ -91,7 +91,7 @@
       "author_name": "Documenting ₿itcoin 📄",
       "created_at": "2026-12-08T16:23:53Z",
       "text": "Bitcoin has updated its cryptography three times.\n\nIn 2012, to P2SH.\n\nIn 2017, to P2WPKH and P2WSH.\n\nIn 2022, to P2TR.\n\nNext, it can update to post-quantum. https://t.co/619CkHbARy",
-      "likes": 1567,
+      "likes": 1569,
       "reposts": 384,
       "replies": 48,
       "quotes": 24,
@@ -106,7 +106,7 @@
       "author_name": "Adam Back",
       "created_at": "2026-12-09T13:15:00Z",
       "text": "for investors interested in bitcoin security, follow the industry association providing guidance and information on bitcoin security, post-quantum, AI from an institutional outlook. follow @BTCconsortium launch members were @strategy @BlackRock @Blockstream @DigitalAssets @arkinvest @galaxyhq @coinbase @blocks @Anchorage",
-      "likes": 2220,
+      "likes": 2222,
       "reposts": 257,
       "replies": 117,
       "quotes": 19,
@@ -283,7 +283,7 @@
       "text": "₿𝗥𝗘𝗔𝗞𝗜𝗡𝗚: 5,000 new quantum secure Bitcoin transactions have been sent on the blockchain.",
       "likes": 1224,
       "reposts": 96,
-      "replies": 38,
+      "replies": 39,
       "quotes": 3,
       "topic_tags": [
         "signatures",
@@ -389,7 +389,7 @@
       "author_name": "raullen",
       "created_at": "2026-12-06T22:13:00Z",
       "text": "Bitcoin will survive the quantum era.\n\nThis is the first existential stress-test of Bitcoin’s evolutionary mechanism—upgrading via rough consensus without breaking its social contract.\n\nBehind the bitcoin/bips PR noise, Bitcoin’s evolution is unfolding along two sequential paths—one happening now, one coming next:\n\n1️⃣ Now (2027): Technical Evolution — Stop the Bleed\nA conservative, opt-in, hash-only soft fork. Zero chain-split risk.\n• BIP-360 (P2MR) strips Taproot pubkey exposure, while Core’s old guard (Wuille, Corallo, Nick) targets a Jan 2027 draft for hash-only PQC (SHRINCS / SHA-256).\n• Challengers are pushing NIST Lattice for smaller sigs, but Core won’t bet a multi-trillion-dollar network on newer math.\n• Hash-only will win here IMO.\n\n2️⃣ Next (2028+): Governance Evolution — Satoshi’s 1.1M BTC\nOnce active coins are safe, the real ideological civil war begins. Three camps are staring each other down:\n• Do Nothing (Purists — Core, Paolo Ardoino): Absolute property rights, even if quantum loots Satoshi. Think Democratic\n• Hourglass V2 (Compromise — Hunter Beast, Samson Mow): Cap legacy P2PK spends at 1 BTC/block. No confiscation—turns a nuclear dump into a decades-long trickle. Think Republican\n• BIP-361 (Nuclear — Jameson Lopp, Saylor): A 5-year countdown to freeze unmigrated coins. Kills the overhang, risks Blocksize Wars 2.0.\n\nBitcoin evolves by separating engineering from politics: ship the conservative fix first, let the market price the civil war later.\n\nWatch Jan 2027.",
-      "likes": 340,
+      "likes": 339,
       "reposts": 38,
       "replies": 55,
       "quotes": 3,
@@ -792,8 +792,8 @@
       "author_name": "Bitcoin Magazine",
       "created_at": "2026-12-10T19:18:33Z",
       "text": "JUST IN: A Bitcoin Improvement Proposal for the post-quantum signature scheme SHRINCS has been submitted 👀 https://t.co/djALJhPglz",
-      "likes": 1073,
-      "reposts": 125,
+      "likes": 1089,
+      "reposts": 127,
       "replies": 67,
       "quotes": 15,
       "topic_tags": [
@@ -858,7 +858,7 @@
       "author_name": "Cointelegraph",
       "created_at": "2026-12-10T15:20:29Z",
       "text": "⚡️ INSIGHT: Vitalik Buterin weighs in on Bitcoin’s post-quantum upgrade debate, advocating for SHRINCS signature support and user choice over mandatory security mechanisms. https://t.co/y84H0rQ9Vc",
-      "likes": 249,
+      "likes": 259,
       "reposts": 18,
       "replies": 24,
       "quotes": 0,
@@ -946,6 +946,23 @@
       "topic_tags": [
         "p2mr",
         "signatures"
+      ]
+    },
+    {
+      "id": "2131177142457192573",
+      "url": "https://x.com/WuBlockchain/status/2131177142457192573",
+      "author_handle": "WuBlockchain",
+      "author_name": "Wu Blockchain",
+      "created_at": "2026-12-11T00:00:00Z",
+      "text": "Adam Back: Rushing Bitcoin's Post-Quantum Upgrade Could Introduce New Security Vulnerabilities\n\nOn December 5, Blockstream CEO Adam Back @adam3us said that Bitcoin's post-quantum upgrade requires careful planning. Rushing to adopt cryptographic schemes that have not been thoroughly tested could instead introduce new security risks. \n\nHe believes hash-based signature schemes such as SHRINCS are a more reliable choice than lattice-based cryptography. Their relatively simple mathematical structure leaves less room for AI to discover breakthrough mathematical patterns and makes it harder for quantum computers to gain an advantage by exploiting specific mathematical structures. Development of this technology has already reached a relatively advanced stage.",
+      "likes": 55,
+      "reposts": 11,
+      "replies": 18,
+      "quotes": 3,
+      "topic_tags": [
+        "shrincs",
+        "signatures",
+        "q-day"
       ]
     }
   ],
