@@ -1,7 +1,7 @@
 {
   "sample": false,
   "schema_version": 1,
-  "updated_at": "2026-12-11T19:00:34Z",
+  "updated_at": "2026-12-11T19:32:19Z",
   "query_notes": "X search, no retweets: (bitcoin OR btc) + quantum/PQ terms (quantum, post-quantum, bip-360, bip-361, p2mr, shrincs, shrimps, qramp, checksigmux, tripwire, q-day, ml-dsa, sphincs, slh-dsa), relevancy-sorted over the last 14 days and recency-sorted over the last few hours; plus relevancy search of major bitcoin/crypto accounts over the last 5 days; engagement re-checked by id for existing posts; X news: bitcoin quantum. Engagement filter (Parker's rule): score = likes + 2*reposts + 2*quotes + replies, only posts with score >= 100 are included (no grace period for new posts); replies, other-chain quantum posts, and generic crypto-industry posts that do not concern Bitcoin are dropped; posts older than 14 days are dropped.",
   "posts": [
     {
@@ -91,7 +91,7 @@
       "author_name": "Documenting ₿itcoin 📄",
       "created_at": "2026-12-08T16:23:53Z",
       "text": "Bitcoin has updated its cryptography three times.\n\nIn 2012, to P2SH.\n\nIn 2017, to P2WPKH and P2WSH.\n\nIn 2022, to P2TR.\n\nNext, it can update to post-quantum. https://t.co/619CkHbARy",
-      "likes": 1585,
+      "likes": 1586,
       "reposts": 384,
       "replies": 48,
       "quotes": 24,
@@ -138,7 +138,7 @@
       "author_name": "Bitcoin Magazine",
       "created_at": "2026-12-09T13:06:06Z",
       "text": "JUST IN: Google Quantum AI researchers estimate it would take 13 quantum computers (which do not currently exist) to crack a single Bitcoin key in about 21 seconds. 👀 https://t.co/sXXVTLYYK6",
-      "likes": 1438,
+      "likes": 1437,
       "reposts": 183,
       "replies": 186,
       "quotes": 62,
@@ -442,7 +442,7 @@
       "text": "BITCOIN COMMUNITY PUSHES BACK AGAINST DROPPING SATOSHI’S ORIGINAL ELLIPTIC CURVE\n\nFollowing last night’s proposed cryptographic upgrade by ten Bitcoin developers, several prominent voices are advocating retaining secp256k1, the elliptic curve Satoshi Nakamoto originally chose.\n\nThe proposed upgrade introduces hash-based, post-quantum signatures (SHRINCS) alongside a larger elliptic curve (P-521), leaving secp256k1 out of the new output type.\n\n- James O’Beirne warns that excluding secp256k1 could lead to its de facto retirement through institutional and regulatory pressure, arguing that users should be able to combine existing cryptography with newer signature schemes for additive security.\n\n- Dario Nakamoto argues that P-521 is an unnecessary intermediary. A fundamental break in elliptic curve cryptography would compromise both curves, while a break in 256-bit curves would warrant migrating directly to post-quantum signatures without adding permanent consensus complexity.\n\n- Rob Hamilton advocates preserving user choice, seeing no harm in keeping secp256k1 available and arguing that one of the world’s most battle-tested elliptic curves should not be abandoned on the basis of unverified claims.\n\nThe Bitcoin community overwhelmingly agrees that Bitcoin should adopt post-quantum signatures, but whether doing so requires abandoning the cryptography that has secured the network since its inception is less clear.",
       "likes": 298,
       "reposts": 37,
-      "replies": 20,
+      "replies": 21,
       "quotes": 9,
       "topic_tags": [
         "shrincs",
@@ -456,7 +456,7 @@
       "author_name": "Documenting ₿itcoin 📄",
       "created_at": "2026-12-09T12:53:25Z",
       "text": "₿𝗥𝗘𝗔𝗞𝗜𝗡𝗚: Bitcoin developers updated their quantum plan after community feedback. They will keep Bitcoin’s original signature curve and add hybrid options that mix it with newer, more secure methods, including a quantum-resistant backup. https://t.co/1vycOmFhLq",
-      "likes": 511,
+      "likes": 510,
       "reposts": 99,
       "replies": 36,
       "quotes": 9,
@@ -543,7 +543,7 @@
       "text": "JUST IN: A Bitcoin miner from 2009 has moved 19,300 BTC since December 3rd, but none went to exchanges, according to Cairos Research.\n\n\"Transfers appear consistent with moving coins into newer wallets amid quantum security concerns rather than an immediate exchange sell-off.\" 👏 https://t.co/fdUvPx5Cpy",
       "likes": 521,
       "reposts": 64,
-      "replies": 65,
+      "replies": 66,
       "quotes": 9,
       "topic_tags": [
         "q-day"
@@ -746,10 +746,10 @@
       "author_name": "Bitcoin Magazine",
       "created_at": "2026-12-11T18:11:52Z",
       "text": "JUST IN: Bitcoin Core contributor jarolrod says they completed what he believes is the first post-quantum SHRINCS multisig transaction 👀\n\nDevelopers are moving with insane speed 👏 https://t.co/0dqDCni2Lo",
-      "likes": 255,
-      "reposts": 41,
-      "replies": 26,
-      "quotes": 4,
+      "likes": 355,
+      "reposts": 54,
+      "replies": 29,
+      "quotes": 6,
       "topic_tags": [
         "shrincs",
         "signatures"
@@ -808,7 +808,7 @@
       "author_name": "Bitcoin Magazine",
       "created_at": "2026-12-10T19:18:33Z",
       "text": "JUST IN: A Bitcoin Improvement Proposal for the post-quantum signature scheme SHRINCS has been submitted 👀 https://t.co/djALJhPglz",
-      "likes": 1180,
+      "likes": 1185,
       "reposts": 142,
       "replies": 73,
       "quotes": 18,
@@ -955,7 +955,7 @@
       "author_name": "Bitcoin News",
       "created_at": "2026-12-11T01:50:49Z",
       "text": "BLOCK ACCELERATES POST-QUANTUM CRYPTOGRAPHIC UPGRADES\n\nJack Dorsey’s Block is accelerating post-quantum preparations across Cash App, Square, Bitkey, Proto and its corporate infrastructure.\n\n- Block will prioritize external network communications to protect customers against “Harvest Now, Decrypt Later” attacks.\n\n- Square is already using hybrid post-quantum key exchange in one of its hardware provisioning systems.\n\n- Block welcomes Bitcoin developers’ recently published cryptographic upgrade proposal and is evaluating it alongside industry partners.\n\n- Its teams are examining the implications for Bitcoin wallets, hardware, Lightning, transaction costs, recovery, signing performance and storage requirements.\n\n- Block emphasizes preserving existing cryptographic protections while introducing new ones.\n\n“Public review, testing and broad adoption across bitcoin will be essential before any proposal becomes part of the network.”",
-      "likes": 135,
+      "likes": 138,
       "reposts": 21,
       "replies": 9,
       "quotes": 1,
@@ -986,8 +986,8 @@
       "author_name": "Wu Blockchain",
       "created_at": "2026-12-11T00:00:00Z",
       "text": "Adam Back: Rushing Bitcoin's Post-Quantum Upgrade Could Introduce New Security Vulnerabilities\n\nOn December 5, Blockstream CEO Adam Back @adam3us said that Bitcoin's post-quantum upgrade requires careful planning. Rushing to adopt cryptographic schemes that have not been thoroughly tested could instead introduce new security risks. \n\nHe believes hash-based signature schemes such as SHRINCS are a more reliable choice than lattice-based cryptography. Their relatively simple mathematical structure leaves less room for AI to discover breakthrough mathematical patterns and makes it harder for quantum computers to gain an advantage by exploiting specific mathematical structures. Development of this technology has already reached a relatively advanced stage.",
-      "likes": 97,
-      "reposts": 17,
+      "likes": 98,
+      "reposts": 18,
       "replies": 19,
       "quotes": 3,
       "topic_tags": [
@@ -998,6 +998,13 @@
     }
   ],
   "news": [
+    {
+      "title": "Bitcoin Core contributor jarolrod completes first post-quantum SHRINCS multisig transaction on test network",
+      "url": "https://x.com/i/trending/2131466570006224900",
+      "source": "X",
+      "published_at": "2026-12-11T19:17:54Z",
+      "summary": "Bitcoin Core contributor jarolrod successfully completed the first quantum-resistant multi-signature transaction using SHRINCS hash-based signatures on a Bitcoin test network. This achievement involves Bitcoin developers and represents a key step toward protecting Bitcoin from future quantum computing threats."
+    },
     {
       "title": "Bitcoin Developers Propose Quantum Tripwire Addresses",
       "url": "https://x.com/i/trending/2131402506886345143",
@@ -1130,13 +1137,6 @@
       "source": "X",
       "published_at": "2026-12-08T01:15:29Z",
       "summary": "In a December 7 interview on the Counterparty show, Castle Island Ventures partner Nic Carter urged faster migration from vulnerable cryptography, estimating just 18 months before certain quantum attacks become cheaper. He addressed the 1.1 million unmoved bitcoins linked to Satoshi Nakamoto, noting community resistance to freezing them but warning that could shift if wallets move. Carter proposed ideas like recycling those coins into block rewards or a 'Satoshi Prize' for security, while praising recent developer focus on post-quantum upgrades amid broader governance debates."
-    },
-    {
-      "title": "BlackRock, Coinbase and Fidelity Back Bitcoin Quantum Security Upgrades",
-      "url": "https://x.com/i/trending/2129377340581118041",
-      "source": "X",
-      "published_at": "2026-12-07T22:31:11Z",
-      "summary": "The Bitcoin Security Consortium, including BlackRock, Coinbase, Fidelity, ARK Invest, and others, pledges funding, reviews, and engineering support for post-quantum cryptography upgrades. This follows nine Bitcoin developers' December 3 commitment to prioritize new signature schemes, with drafts due by late January 2027. While Elon Musk says Bitcoin faces no immediate risks, the group aims for a phased, backward-compatible transition to protect long-term holdings amid U.S. government advisories on quantum advances."
     }
   ]
 }
