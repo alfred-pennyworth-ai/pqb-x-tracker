@@ -1,7 +1,7 @@
 {
   "sample": false,
   "schema_version": 1,
-  "updated_at": "2026-12-11T10:38:07Z",
+  "updated_at": "2026-12-11T11:07:37Z",
   "query_notes": "X search, no retweets: (bitcoin OR btc) + quantum/PQ terms (quantum, post-quantum, bip-360, bip-361, p2mr, shrincs, shrimps, qramp, checksigmux, tripwire, q-day, ml-dsa, sphincs, slh-dsa), relevancy-sorted over the last 14 days and recency-sorted over the last few hours; plus relevancy search of major bitcoin/crypto accounts over the last 5 days; engagement re-checked by id for existing posts; X news: bitcoin quantum. Engagement filter (Parker's rule): score = likes + 2*reposts + 2*quotes + replies, only posts with score >= 100 are included (no grace period for new posts); replies, other-chain quantum posts, and generic crypto-industry posts that do not concern Bitcoin are dropped; posts older than 14 days are dropped.",
   "posts": [
     {
@@ -59,7 +59,7 @@
       "author_name": "Documenting ₿itcoin 📄",
       "created_at": "2026-12-09T12:50:22Z",
       "text": "₿𝗥𝗘𝗔𝗞𝗜𝗡𝗚: Google researches discover it would take 13 quantum computers, that do not exist yet, connected together to break a single Bitcoin key. https://t.co/aC4EJIrvTA",
-      "likes": 3808,
+      "likes": 3809,
       "reposts": 653,
       "replies": 114,
       "quotes": 84,
@@ -91,7 +91,7 @@
       "author_name": "Documenting ₿itcoin 📄",
       "created_at": "2026-12-08T16:23:53Z",
       "text": "Bitcoin has updated its cryptography three times.\n\nIn 2012, to P2SH.\n\nIn 2017, to P2WPKH and P2WSH.\n\nIn 2022, to P2TR.\n\nNext, it can update to post-quantum. https://t.co/619CkHbARy",
-      "likes": 1569,
+      "likes": 1570,
       "reposts": 384,
       "replies": 48,
       "quotes": 24,
@@ -169,7 +169,7 @@
       "author_name": "Bitcoin Magazine",
       "created_at": "2026-12-02T16:22:49Z",
       "text": "JUST IN: Fireblocks introduces a Post-Quantum Bitcoin framework that protects transactions from a quantum attack without the need of a network softfork 👀 https://t.co/p4BtfHu44n",
-      "likes": 958,
+      "likes": 957,
       "reposts": 157,
       "replies": 76,
       "quotes": 14,
@@ -283,7 +283,7 @@
       "text": "₿𝗥𝗘𝗔𝗞𝗜𝗡𝗚: 5,000 new quantum secure Bitcoin transactions have been sent on the blockchain.",
       "likes": 1224,
       "reposts": 96,
-      "replies": 39,
+      "replies": 40,
       "quotes": 3,
       "topic_tags": [
         "signatures",
@@ -792,8 +792,8 @@
       "author_name": "Bitcoin Magazine",
       "created_at": "2026-12-10T19:18:33Z",
       "text": "JUST IN: A Bitcoin Improvement Proposal for the post-quantum signature scheme SHRINCS has been submitted 👀 https://t.co/djALJhPglz",
-      "likes": 1089,
-      "reposts": 127,
+      "likes": 1101,
+      "reposts": 128,
       "replies": 67,
       "quotes": 15,
       "topic_tags": [
@@ -858,7 +858,7 @@
       "author_name": "Cointelegraph",
       "created_at": "2026-12-10T15:20:29Z",
       "text": "⚡️ INSIGHT: Vitalik Buterin weighs in on Bitcoin’s post-quantum upgrade debate, advocating for SHRINCS signature support and user choice over mandatory security mechanisms. https://t.co/y84H0rQ9Vc",
-      "likes": 259,
+      "likes": 265,
       "reposts": 18,
       "replies": 24,
       "quotes": 0,
@@ -933,6 +933,21 @@
       ]
     },
     {
+      "id": "2131205027301609938",
+      "url": "https://x.com/BitcoinNewsCom/status/2131205027301609938",
+      "author_handle": "BitcoinNewsCom",
+      "author_name": "Bitcoin News",
+      "created_at": "2026-12-11T01:50:49Z",
+      "text": "BLOCK ACCELERATES POST-QUANTUM CRYPTOGRAPHIC UPGRADES\n\nJack Dorsey’s Block is accelerating post-quantum preparations across Cash App, Square, Bitkey, Proto and its corporate infrastructure.\n\n- Block will prioritize external network communications to protect customers against “Harvest Now, Decrypt Later” attacks.\n\n- Square is already using hybrid post-quantum key exchange in one of its hardware provisioning systems.\n\n- Block welcomes Bitcoin developers’ recently published cryptographic upgrade proposal and is evaluating it alongside industry partners.\n\n- Its teams are examining the implications for Bitcoin wallets, hardware, Lightning, transaction costs, recovery, signing performance and storage requirements.\n\n- Block emphasizes preserving existing cryptographic protections while introducing new ones.\n\n“Public review, testing and broad adoption across bitcoin will be essential before any proposal becomes part of the network.”",
+      "likes": 84,
+      "reposts": 9,
+      "replies": 7,
+      "quotes": 1,
+      "topic_tags": [
+        "signatures"
+      ]
+    },
+    {
       "id": "2130712094349668723",
       "url": "https://x.com/BitcoinNewsCom/status/2130712094349668723",
       "author_handle": "BitcoinNewsCom",
@@ -955,7 +970,7 @@
       "author_name": "Wu Blockchain",
       "created_at": "2026-12-11T00:00:00Z",
       "text": "Adam Back: Rushing Bitcoin's Post-Quantum Upgrade Could Introduce New Security Vulnerabilities\n\nOn December 5, Blockstream CEO Adam Back @adam3us said that Bitcoin's post-quantum upgrade requires careful planning. Rushing to adopt cryptographic schemes that have not been thoroughly tested could instead introduce new security risks. \n\nHe believes hash-based signature schemes such as SHRINCS are a more reliable choice than lattice-based cryptography. Their relatively simple mathematical structure leaves less room for AI to discover breakthrough mathematical patterns and makes it harder for quantum computers to gain an advantage by exploiting specific mathematical structures. Development of this technology has already reached a relatively advanced stage.",
-      "likes": 55,
+      "likes": 57,
       "reposts": 11,
       "replies": 18,
       "quotes": 3,
