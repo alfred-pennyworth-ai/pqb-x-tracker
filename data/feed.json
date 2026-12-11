@@ -1,7 +1,7 @@
 {
   "sample": false,
   "schema_version": 1,
-  "updated_at": "2026-12-11T23:09:57Z",
+  "updated_at": "2026-12-11T23:38:20Z",
   "query_notes": "X search, no retweets: (bitcoin OR btc) + quantum/PQ terms (quantum, post-quantum, bip-360, bip-361, p2mr, shrincs, shrimps, qramp, checksigmux, tripwire, q-day, ml-dsa, sphincs, slh-dsa), relevancy-sorted over the last 14 days and recency-sorted over the last few hours; plus relevancy search of major bitcoin/crypto accounts over the last 5 days; engagement re-checked by id for existing posts; X news: bitcoin quantum. Engagement filter (Parker's rule): score = likes + 2*reposts + 2*quotes + replies, only posts with score >= 100 are included (no grace period for new posts); replies, other-chain quantum posts, and generic crypto-industry posts that do not concern Bitcoin are dropped; posts older than 14 days are dropped.",
   "posts": [
     {
@@ -12,7 +12,7 @@
       "created_at": "2026-12-09T11:22:27Z",
       "text": "INTEL: CRACKING A SINGLE BITCOIN KEY COULD REQUIRE 13 QUANTUM COMPUTERS WORKING IN PARALLEL USING TECHNOLOGY AND COMPUTING POWER THAT DOESN'T YET EXIST | PER GOOGLE QUANTUM AI https://t.co/DjdVPSXKN1",
       "likes": 7947,
-      "reposts": 1425,
+      "reposts": 1426,
       "replies": 375,
       "quotes": 662,
       "topic_tags": [
@@ -60,7 +60,7 @@
       "created_at": "2026-12-09T12:50:22Z",
       "text": "₿𝗥𝗘𝗔𝗞𝗜𝗡𝗚: Google researches discover it would take 13 quantum computers, that do not exist yet, connected together to break a single Bitcoin key. https://t.co/aC4EJIrvTA",
       "likes": 3810,
-      "reposts": 653,
+      "reposts": 654,
       "replies": 114,
       "quotes": 85,
       "topic_tags": [
@@ -92,7 +92,7 @@
       "created_at": "2026-12-08T16:23:53Z",
       "text": "Bitcoin has updated its cryptography three times.\n\nIn 2012, to P2SH.\n\nIn 2017, to P2WPKH and P2WSH.\n\nIn 2022, to P2TR.\n\nNext, it can update to post-quantum. https://t.co/619CkHbARy",
       "likes": 1590,
-      "reposts": 385,
+      "reposts": 386,
       "replies": 48,
       "quotes": 24,
       "topic_tags": [
@@ -106,9 +106,9 @@
       "author_name": "Adam Back",
       "created_at": "2026-12-09T13:15:00Z",
       "text": "for investors interested in bitcoin security, follow the industry association providing guidance and information on bitcoin security, post-quantum, AI from an institutional outlook. follow @BTCconsortium launch members were @strategy @BlackRock @Blockstream @DigitalAssets @arkinvest @galaxyhq @coinbase @blocks @Anchorage",
-      "likes": 2232,
-      "reposts": 257,
-      "replies": 117,
+      "likes": 2233,
+      "reposts": 258,
+      "replies": 116,
       "quotes": 19,
       "topic_tags": [
         "research"
@@ -746,10 +746,10 @@
       "author_name": "Bitcoin Magazine",
       "created_at": "2026-12-11T18:11:52Z",
       "text": "JUST IN: Bitcoin Core contributor jarolrod says they completed what he believes is the first post-quantum SHRINCS multisig transaction 👀\n\nDevelopers are moving with insane speed 👏 https://t.co/0dqDCni2Lo",
-      "likes": 587,
-      "reposts": 92,
+      "likes": 614,
+      "reposts": 95,
       "replies": 42,
-      "quotes": 12,
+      "quotes": 13,
       "topic_tags": [
         "shrincs",
         "signatures"
@@ -955,8 +955,8 @@
       "author_name": "Bitcoin News",
       "created_at": "2026-12-11T01:50:49Z",
       "text": "BLOCK ACCELERATES POST-QUANTUM CRYPTOGRAPHIC UPGRADES\n\nJack Dorsey’s Block is accelerating post-quantum preparations across Cash App, Square, Bitkey, Proto and its corporate infrastructure.\n\n- Block will prioritize external network communications to protect customers against “Harvest Now, Decrypt Later” attacks.\n\n- Square is already using hybrid post-quantum key exchange in one of its hardware provisioning systems.\n\n- Block welcomes Bitcoin developers’ recently published cryptographic upgrade proposal and is evaluating it alongside industry partners.\n\n- Its teams are examining the implications for Bitcoin wallets, hardware, Lightning, transaction costs, recovery, signing performance and storage requirements.\n\n- Block emphasizes preserving existing cryptographic protections while introducing new ones.\n\n“Public review, testing and broad adoption across bitcoin will be essential before any proposal becomes part of the network.”",
-      "likes": 151,
-      "reposts": 22,
+      "likes": 152,
+      "reposts": 23,
       "replies": 9,
       "quotes": 1,
       "topic_tags": [
