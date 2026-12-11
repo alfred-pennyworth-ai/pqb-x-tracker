@@ -1,7 +1,7 @@
 {
   "sample": false,
   "schema_version": 1,
-  "updated_at": "2026-12-11T01:35:24Z",
+  "updated_at": "2026-12-11T02:07:58Z",
   "query_notes": "X search, no retweets: (bitcoin OR btc) + quantum/PQ terms (quantum, post-quantum, bip-360, bip-361, p2mr, shrincs, shrimps, qramp, checksigmux, tripwire, q-day, ml-dsa, sphincs, slh-dsa), relevancy-sorted over the last 14 days and recency-sorted over the last few hours; plus relevancy search of major bitcoin/crypto accounts over the last 5 days; engagement re-checked by id for existing posts; X news: bitcoin quantum. Engagement filter (Parker's rule): score = likes + 2*reposts + 2*quotes + replies, only posts with score >= 100 are included (no grace period for new posts); replies, other-chain quantum posts, and generic crypto-industry posts that do not concern Bitcoin are dropped; posts older than 14 days are dropped.",
   "posts": [
     {
@@ -11,9 +11,9 @@
       "author_name": "Solid Intel 📡",
       "created_at": "2026-12-09T11:22:27Z",
       "text": "INTEL: CRACKING A SINGLE BITCOIN KEY COULD REQUIRE 13 QUANTUM COMPUTERS WORKING IN PARALLEL USING TECHNOLOGY AND COMPUTING POWER THAT DOESN'T YET EXIST | PER GOOGLE QUANTUM AI https://t.co/DjdVPSXKN1",
-      "likes": 7908,
+      "likes": 7912,
       "reposts": 1418,
-      "replies": 370,
+      "replies": 371,
       "quotes": 659,
       "topic_tags": [
         "q-day",
@@ -43,7 +43,7 @@
       "author_name": "Adam Back",
       "created_at": "2026-12-07T23:09:48Z",
       "text": "reminder bitcoin signatures evolved in three major  times before: \n\n2012 introduction of p2sh better multisig, more complex spend scripts without huge addresses.\n\n2017 introduction of p2wsh with segwit. (important because with p2sh the script hash was ripeMD 160-bit. which is ok for single sig but technically 80-bit birthday vulnerable in multiparty protocols.\n\n2021 introduction of schnorr and taproot. schnorr has better algebraic properties (for musig, frost etc). conversation started in 2013) and better security proofs, and bare pubkeys (good for silent payments, convenient way to automate avoiding address reuse).\n\nand the future continues to evolve:\n\n2028 SHRINCS taprootv2 (PTRv2 or other TBD) Post-Quantum and AI robust signature, with opt-in ECC deprecation\n\nSHRINCS related R&D started summer 2025 with @blockstream research @blksresearch and other collaborators. https://t.co/06NhdjJvPA",
-      "likes": 3758,
+      "likes": 3759,
       "reposts": 480,
       "replies": 152,
       "quotes": 53,
@@ -91,7 +91,7 @@
       "author_name": "Documenting ₿itcoin 📄",
       "created_at": "2026-12-08T16:23:53Z",
       "text": "Bitcoin has updated its cryptography three times.\n\nIn 2012, to P2SH.\n\nIn 2017, to P2WPKH and P2WSH.\n\nIn 2022, to P2TR.\n\nNext, it can update to post-quantum. https://t.co/619CkHbARy",
-      "likes": 1559,
+      "likes": 1560,
       "reposts": 383,
       "replies": 48,
       "quotes": 24,
@@ -106,7 +106,7 @@
       "author_name": "Adam Back",
       "created_at": "2026-12-09T13:15:00Z",
       "text": "for investors interested in bitcoin security, follow the industry association providing guidance and information on bitcoin security, post-quantum, AI from an institutional outlook. follow @BTCconsortium launch members were @strategy @BlackRock @Blockstream @DigitalAssets @arkinvest @galaxyhq @coinbase @blocks @Anchorage",
-      "likes": 2206,
+      "likes": 2207,
       "reposts": 256,
       "replies": 114,
       "quotes": 19,
@@ -138,8 +138,8 @@
       "author_name": "Bitcoin Magazine",
       "created_at": "2026-12-09T13:06:06Z",
       "text": "JUST IN: Google Quantum AI researchers estimate it would take 13 quantum computers (which do not currently exist) to crack a single Bitcoin key in about 21 seconds. 👀 https://t.co/sXXVTLYYK6",
-      "likes": 1435,
-      "reposts": 182,
+      "likes": 1436,
+      "reposts": 183,
       "replies": 187,
       "quotes": 61,
       "topic_tags": [
@@ -297,7 +297,7 @@
       "author_name": "Vet",
       "created_at": "2026-12-09T01:31:35Z",
       "text": "Testing Bitcoins post quantum signature candidate on XRP Ledger! Pay attention.\n\nOn the XRP Ledger post quantum test net we are testing the PQ signature SHRINKS, Shrunken SPHINCS. A hash based sig.\n\nThis is currently a hot candidate by Bitcoin core developers for Bitcoin, endorsed by Adam Back and others. \n\nIt's similar to leanSPHINCS which is the candidate for Ethereum.",
-      "likes": 660,
+      "likes": 661,
       "reposts": 115,
       "replies": 38,
       "quotes": 21,
@@ -328,7 +328,7 @@
       "author_name": "Cointelegraph",
       "created_at": "2026-12-09T13:33:31Z",
       "text": "🔥 LATEST: Adam Back says Bitcoin is ahead in quantum security, with quantum-resistant signatures already live on a Bitcoin layer 2 for nine months. https://t.co/hbZKow8gJb",
-      "likes": 985,
+      "likes": 984,
       "reposts": 91,
       "replies": 65,
       "quotes": 6,
@@ -390,7 +390,7 @@
       "created_at": "2026-12-06T22:13:00Z",
       "text": "Bitcoin will survive the quantum era.\n\nThis is the first existential stress-test of Bitcoin’s evolutionary mechanism—upgrading via rough consensus without breaking its social contract.\n\nBehind the bitcoin/bips PR noise, Bitcoin’s evolution is unfolding along two sequential paths—one happening now, one coming next:\n\n1️⃣ Now (2027): Technical Evolution — Stop the Bleed\nA conservative, opt-in, hash-only soft fork. Zero chain-split risk.\n• BIP-360 (P2MR) strips Taproot pubkey exposure, while Core’s old guard (Wuille, Corallo, Nick) targets a Jan 2027 draft for hash-only PQC (SHRINCS / SHA-256).\n• Challengers are pushing NIST Lattice for smaller sigs, but Core won’t bet a multi-trillion-dollar network on newer math.\n• Hash-only will win here IMO.\n\n2️⃣ Next (2028+): Governance Evolution — Satoshi’s 1.1M BTC\nOnce active coins are safe, the real ideological civil war begins. Three camps are staring each other down:\n• Do Nothing (Purists — Core, Paolo Ardoino): Absolute property rights, even if quantum loots Satoshi. Think Democratic\n• Hourglass V2 (Compromise — Hunter Beast, Samson Mow): Cap legacy P2PK spends at 1 BTC/block. No confiscation—turns a nuclear dump into a decades-long trickle. Think Republican\n• BIP-361 (Nuclear — Jameson Lopp, Saylor): A 5-year countdown to freeze unmigrated coins. Kills the overhang, risks Blocksize Wars 2.0.\n\nBitcoin evolves by separating engineering from politics: ship the conservative fix first, let the market price the civil war later.\n\nWatch Jan 2027.",
       "likes": 343,
-      "reposts": 40,
+      "reposts": 38,
       "replies": 55,
       "quotes": 3,
       "topic_tags": [
@@ -541,8 +541,8 @@
       "author_name": "Bitcoin Magazine",
       "created_at": "2026-12-09T15:35:14Z",
       "text": "JUST IN: A Bitcoin miner from 2009 has moved 19,300 BTC since December 3rd, but none went to exchanges, according to Cairos Research.\n\n\"Transfers appear consistent with moving coins into newer wallets amid quantum security concerns rather than an immediate exchange sell-off.\" 👏 https://t.co/fdUvPx5Cpy",
-      "likes": 515,
-      "reposts": 62,
+      "likes": 517,
+      "reposts": 63,
       "replies": 63,
       "quotes": 9,
       "topic_tags": [
@@ -792,10 +792,10 @@
       "author_name": "Bitcoin Magazine",
       "created_at": "2026-12-10T19:18:33Z",
       "text": "JUST IN: A Bitcoin Improvement Proposal for the post-quantum signature scheme SHRINCS has been submitted 👀 https://t.co/djALJhPglz",
-      "likes": 907,
-      "reposts": 111,
+      "likes": 925,
+      "reposts": 110,
       "replies": 59,
-      "quotes": 10,
+      "quotes": 12,
       "topic_tags": [
         "shrincs",
         "signatures"
@@ -858,7 +858,7 @@
       "author_name": "Cointelegraph",
       "created_at": "2026-12-10T15:20:29Z",
       "text": "⚡️ INSIGHT: Vitalik Buterin weighs in on Bitcoin’s post-quantum upgrade debate, advocating for SHRINCS signature support and user choice over mandatory security mechanisms. https://t.co/y84H0rQ9Vc",
-      "likes": 202,
+      "likes": 203,
       "reposts": 15,
       "replies": 23,
       "quotes": 0,
@@ -950,6 +950,13 @@
     }
   ],
   "news": [
+    {
+      "title": "Upbit Moves $4.24 Billion in Bitcoin to Secure New Wallets",
+      "url": "https://x.com/i/trending/2130939338200686777",
+      "source": "X",
+      "published_at": "2026-12-11T01:25:23Z",
+      "summary": "South Korea's biggest crypto exchange, Upbit, transferred 86,939 BTC—worth about $4.24 billion—from old addresses to 12 new cold-wallet ones as a proactive security upgrade ahead of changes in cryptography. The exchange called it an internal move with no impact on user balances, aligning with a joint industry push for post-quantum protections signed by 22 firms that day. This comes amid concerns that 34% of Bitcoin's supply has exposed public keys vulnerable to quantum risks, while Upbit keeps over 99% of customer assets in secure offline storage."
+    },
     {
       "title": "Coinbase to Make All Bitcoin Quantum-Resistant by January 2027",
       "url": "https://x.com/i/trending/2131035581828215041",
@@ -1082,13 +1089,6 @@
       "source": "X",
       "published_at": "2026-12-07T15:21:24Z",
       "summary": "Espresso Systems' Practical Quantum Safe Bitcoin (PQSB) method converts standard transactions into quantum-resistant ones with hash-based signatures that fit Bitcoin's current rules. The first such spend relayed through the mempool and got mined for just $2 in fees, taking about 20 seconds on a laptop. Independent developers boosted speeds up to 529 times faster, while projects like Quantum Grid's launchpad and Catena wallets make these tools accessible today. Though unaudited and costlier in fees, the advances offer a practical path forward amid rising quantum concerns."
-    },
-    {
-      "title": "Lil Pump Urges Bitcoin Post-Quantum Security Upgrades",
-      "url": "https://x.com/i/trending/2129160746688815378",
-      "source": "X",
-      "published_at": "2026-12-07T09:43:38Z",
-      "summary": "The rapper joined voices like Clavicular in pushing for urgent Bitcoin upgrades to counter risks from quantum computing and AI, as the price dipped below $43,000 amid extreme fear levels on the Fear & Greed Index. Michael Saylor pushed back, stressing Bitcoin's current security with no evidence of breaks and advocating a gradual quantum transition without immediate changes. The debate touched on Satoshi Nakamoto's 1 million coins and ongoing developer work on quantum-resistant options, amid heavy ETF outflows and market capitulation."
     }
   ]
 }
