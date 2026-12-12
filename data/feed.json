@@ -1,7 +1,7 @@
 {
   "sample": false,
   "schema_version": 1,
-  "updated_at": "2026-12-12T19:07:19Z",
+  "updated_at": "2026-12-12T19:30:45Z",
   "query_notes": "X search, no retweets: (bitcoin OR btc) + quantum/PQ terms (quantum, post-quantum, bip-360, bip-361, p2mr, shrincs, shrimps, qramp, checksigmux, tripwire, q-day, ml-dsa, sphincs, slh-dsa), relevancy-sorted over the last 14 days and recency-sorted over the last few hours; plus relevancy search of major bitcoin/crypto accounts over the last 5 days; engagement re-checked by id for existing posts; X news: bitcoin quantum. Engagement filter (Parker's rule): score = likes + 2*reposts + 2*quotes + replies, only posts with score >= 100 are included (no grace period for new posts); replies, other-chain quantum posts, and generic crypto-industry posts that do not concern Bitcoin are dropped; posts older than 14 days are dropped.",
   "posts": [
     {
@@ -138,7 +138,7 @@
       "author_name": "Bitcoin Magazine",
       "created_at": "2026-12-09T13:06:06Z",
       "text": "JUST IN: Google Quantum AI researchers estimate it would take 13 quantum computers (which do not currently exist) to crack a single Bitcoin key in about 21 seconds. 👀 https://t.co/sXXVTLYYK6",
-      "likes": 1437,
+      "likes": 1436,
       "reposts": 184,
       "replies": 187,
       "quotes": 62,
@@ -201,10 +201,10 @@
       "author_name": "Watcher Guru",
       "created_at": "2026-12-12T14:43:25Z",
       "text": "JUST IN: Tether CEO Paolo Ardoino says Bitcoin will soon support post-quantum cryptography.",
-      "likes": 3239,
-      "reposts": 254,
-      "replies": 207,
-      "quotes": 42,
+      "likes": 3325,
+      "reposts": 261,
+      "replies": 208,
+      "quotes": 41,
       "topic_tags": [
         "signatures"
       ]
@@ -997,6 +997,13 @@
   ],
   "news": [
     {
+      "title": "Bitcoin Developers Debate Secp256k1 Upgrades for Future Security",
+      "url": "https://x.com/i/trending/2131656818182979684",
+      "source": "X",
+      "published_at": "2026-12-12T18:08:58Z",
+      "summary": "Prominent developers, including Pieter Wuille, propose SHRINCS—a hash-based signature scheme using SHA-256—paired with the larger P-521 curve and a tripwire to disable risky paths if needed. Alternatives like James O'Beirne's minimal Hashcover add optional security without major changes, while analysts suggest a 'triple bag' layering secp256k1, P-521, and SHRINCS for defense in depth. Cryptographers like Adam Back highlight compatibility benefits of standardized curves, as the community pushes for draft BIPs by early 2027 amid big tech's recent cautions on elliptic curves."
+    },
+    {
       "title": "Tether CEO Paolo Ardoino states Bitcoin will soon support post-quantum cryptography",
       "url": "https://x.com/i/trending/2131771408552173948",
       "source": "X",
@@ -1128,13 +1135,6 @@
       "source": "X",
       "published_at": "2026-12-09T01:38:20Z",
       "summary": "In a recent Counterparty show interview, cryptocurrency researcher Kyle Soska downplayed fears of a massive sell-off from Satoshi's dormant coins, noting their $30,000-$40,000 per coin value would total less than major tech raises like Anthropic's IPO. He argued that absorbing this supply on exchanges like Coinbase could clear overhangs and rally the market toward a 'pristine' Bitcoin. While some worry about property rights, AI targeting keys, or price crashes from quantum threats, Soska sees it strengthening the asset long-term amid accelerating post-quantum upgrades by mid-2027."
-    },
-    {
-      "title": "Rasmr and Clavicular Stream Quantum Risks to Bitcoin",
-      "url": "https://x.com/i/trending/2130431039214645296",
-      "source": "X",
-      "published_at": "2026-12-09T01:33:35Z",
-      "summary": "Twitch streamer Rasmr, known for meme coin trading, hosted Clavicular—real name Braden Peters, a looksmaxxing influencer—for a December 8 discussion on quantum cryptography's potential dangers to Bitcoin. They addressed vulnerabilities in older wallets with exposed public keys, amid ongoing community talks about post-quantum upgrades, even as no large-scale quantum attacks exist yet. Reactions ranged from excitement over re-engaging everyday crypto participants to jokes about drinking games and intellectual role-play, with memes likening it to Socrates and Plato or Ali vs. Frazier."
     }
   ]
 }
