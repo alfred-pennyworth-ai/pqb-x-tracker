@@ -1,7 +1,7 @@
 {
   "sample": false,
   "schema_version": 1,
-  "updated_at": "2026-12-12T10:36:09Z",
+  "updated_at": "2026-12-12T11:05:27Z",
   "query_notes": "X search, no retweets: (bitcoin OR btc) + quantum/PQ terms (quantum, post-quantum, bip-360, bip-361, p2mr, shrincs, shrimps, qramp, checksigmux, tripwire, q-day, ml-dsa, sphincs, slh-dsa), relevancy-sorted over the last 14 days and recency-sorted over the last few hours; plus relevancy search of major bitcoin/crypto accounts over the last 5 days; engagement re-checked by id for existing posts; X news: bitcoin quantum. Engagement filter (Parker's rule): score = likes + 2*reposts + 2*quotes + replies, only posts with score >= 100 are included (no grace period for new posts); replies, other-chain quantum posts, and generic crypto-industry posts that do not concern Bitcoin are dropped; posts older than 14 days are dropped.",
   "posts": [
     {
@@ -11,8 +11,8 @@
       "author_name": "Solid Intel 📡",
       "created_at": "2026-12-09T11:22:27Z",
       "text": "INTEL: CRACKING A SINGLE BITCOIN KEY COULD REQUIRE 13 QUANTUM COMPUTERS WORKING IN PARALLEL USING TECHNOLOGY AND COMPUTING POWER THAT DOESN'T YET EXIST | PER GOOGLE QUANTUM AI https://t.co/DjdVPSXKN1",
-      "likes": 7955,
-      "reposts": 1428,
+      "likes": 7954,
+      "reposts": 1429,
       "replies": 377,
       "quotes": 662,
       "topic_tags": [
@@ -60,7 +60,7 @@
       "created_at": "2026-12-09T12:50:22Z",
       "text": "₿𝗥𝗘𝗔𝗞𝗜𝗡𝗚: Google researches discover it would take 13 quantum computers, that do not exist yet, connected together to break a single Bitcoin key. https://t.co/aC4EJIrvTA",
       "likes": 3809,
-      "reposts": 654,
+      "reposts": 655,
       "replies": 115,
       "quotes": 85,
       "topic_tags": [
@@ -328,7 +328,7 @@
       "author_name": "Cointelegraph",
       "created_at": "2026-12-09T13:33:31Z",
       "text": "🔥 LATEST: Adam Back says Bitcoin is ahead in quantum security, with quantum-resistant signatures already live on a Bitcoin layer 2 for nine months. https://t.co/hbZKow8gJb",
-      "likes": 982,
+      "likes": 983,
       "reposts": 91,
       "replies": 65,
       "quotes": 6,
@@ -714,7 +714,7 @@
       "created_at": "2026-12-09T13:21:11Z",
       "text": "Google proved they can crack Bitcoin's private keys in 21 seconds.\n\nBy parallelizing Shor’s algorithm, they dropped the online time to recover a private key from 292 seconds down to 21 seconds (and as low as 19 seconds with AI-assisted optimization).\n\nAnd you don’t even need a futuristic \"quantum internet\" to do it:\n\n- 13 quantum-linked machines, OR\n- 37 purely classically linked machines\n\nAnd the scariest part?\n\nYou only have to warm up the machine once.\n\nAn attacker pre-computes the quantum state and sits silently in the mempool. The exact second you hit \"send\" and expose your public key, they crack your private key in 21 seconds and front-run your transaction.\n\nThe warmed-up state isn't even consumed. They can just keep harvesting. Victim after victim. 21 seconds at a time.\n\nLook at what this does to the theoretical success rate of on-spend front-running attacks:\n\n- BTC / BCH: 61.4% → 96.6%\n- LTC: 14.2% → 87.0%\n- ZEC (transparent): 2.0% → 75.7%\n- DOGE: 0.8% → 70.6%\n- ETH: 0.0% → 9.8% (officially in range for the first time)\n\nThink Ethereum is safe because it produces a block every 12 seconds?\n\nThink again.\n\nThe paper spells out a brutal backdoor: MEV + quantum collusion.\n\nWhen enough money is on the line, a malicious validator or MEV builder doesn't need to beat the clock. They just deliberately hold your transaction for 2 blocks (24 seconds), giving their quantum rig all the time it needs to drain your wallet.\n\nTo be clear: fault-tolerant quantum computers at this scale don't exist yet.\n\nBut the math is now locked in.\n\nOne-time addresses won't save you. Private mempools won't save you. Faster block times won't save you.\n\nPost-quantum upgrades aren't a future roadmap item anymore. They’re a race against a 21-second clock.",
       "likes": 213,
-      "reposts": 60,
+      "reposts": 61,
       "replies": 47,
       "quotes": 16,
       "topic_tags": [
@@ -729,8 +729,8 @@
       "author_name": "Bitcoin Magazine",
       "created_at": "2026-12-11T18:11:52Z",
       "text": "JUST IN: Bitcoin Core contributor jarolrod says they completed what he believes is the first post-quantum SHRINCS multisig transaction 👀\n\nDevelopers are moving with insane speed 👏 https://t.co/0dqDCni2Lo",
-      "likes": 880,
-      "reposts": 135,
+      "likes": 889,
+      "reposts": 136,
       "replies": 52,
       "quotes": 19,
       "topic_tags": [
