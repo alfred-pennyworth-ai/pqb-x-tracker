@@ -1,7 +1,7 @@
 {
   "sample": false,
   "schema_version": 1,
-  "updated_at": "2026-12-12T21:06:58Z",
+  "updated_at": "2026-12-12T21:33:05Z",
   "query_notes": "X search, no retweets: (bitcoin OR btc) + quantum/PQ terms (quantum, post-quantum, bip-360, bip-361, p2mr, shrincs, shrimps, qramp, checksigmux, tripwire, q-day, ml-dsa, sphincs, slh-dsa), relevancy-sorted over the last 14 days and recency-sorted over the last few hours; plus relevancy search of major bitcoin/crypto accounts over the last 5 days; engagement re-checked by id for existing posts; X news: bitcoin quantum. Engagement filter (Parker's rule): score = likes + 2*reposts + 2*quotes + replies, only posts with score >= 100 are included (no grace period for new posts); replies, other-chain quantum posts, and generic crypto-industry posts that do not concern Bitcoin are dropped; posts older than 14 days are dropped.",
   "posts": [
     {
@@ -138,7 +138,7 @@
       "author_name": "Bitcoin Magazine",
       "created_at": "2026-12-09T13:06:06Z",
       "text": "JUST IN: Google Quantum AI researchers estimate it would take 13 quantum computers (which do not currently exist) to crack a single Bitcoin key in about 21 seconds. 👀 https://t.co/sXXVTLYYK6",
-      "likes": 1436,
+      "likes": 1437,
       "reposts": 184,
       "replies": 187,
       "quotes": 62,
@@ -201,9 +201,9 @@
       "author_name": "Watcher Guru",
       "created_at": "2026-12-12T14:43:25Z",
       "text": "JUST IN: Tether CEO Paolo Ardoino says Bitcoin will soon support post-quantum cryptography.",
-      "likes": 3583,
-      "reposts": 279,
-      "replies": 212,
+      "likes": 3647,
+      "reposts": 280,
+      "replies": 213,
       "quotes": 44,
       "topic_tags": [
         "signatures"
@@ -375,7 +375,7 @@
       "text": "🚨GOOGLE QUANTUM TEAM CUTS MODELED BITCOIN KEY RECOVERY TO ~21 SECONDS ON NETWORKED FUTURE HARDWARE!\n\nA new paper just dropped from the Google Quantum AI team. They show a network of future quantum computers could recover a Bitcoin/Ethereum private key in ~21 seconds once the public key appears in the mempool.\n\nThat would raise the modeled success rate of an on-spend attack on bitcoin:native from ~61% to ~96% and, for the first time, make the same window realistic for Ethereum.\n\nThis assumes advanced quantum hardware and networking that does not exist today.",
       "likes": 362,
       "reposts": 62,
-      "replies": 140,
+      "replies": 141,
       "quotes": 22,
       "topic_tags": [
         "q-day",
@@ -540,7 +540,7 @@
       "created_at": "2026-12-12T08:56:41Z",
       "text": "Have quantum computers broken Bitcoin? Public information has not confirmed that.\n\nBitcoin developers have prioritized post-quantum signatures and plan to propose related changes.\n\nThe debate is a reminder that both privacy and cryptographic upgrades matter. Zerokiosk focuses on zero-knowledge privacy applications; it does not present them as a quantum-resistant solution.",
       "likes": 320,
-      "reposts": 4,
+      "reposts": 5,
       "replies": 3,
       "quotes": 0,
       "topic_tags": [
@@ -744,7 +744,7 @@
       "author_name": "Bitcoin Magazine",
       "created_at": "2026-12-11T18:11:52Z",
       "text": "JUST IN: Bitcoin Core contributor jarolrod says they completed what he believes is the first post-quantum SHRINCS multisig transaction 👀\n\nDevelopers are moving with insane speed 👏 https://t.co/0dqDCni2Lo",
-      "likes": 954,
+      "likes": 956,
       "reposts": 150,
       "replies": 53,
       "quotes": 21,
@@ -839,8 +839,8 @@
       "author_name": "Wu Blockchain",
       "created_at": "2026-12-08T00:00:01Z",
       "text": "Quantus CEO:Why might Bitcoin be riskier than traditional banks with quantum computing?\n\nChristopher Smith @YuviLightman, founder and CEO of Quantus, told Wu Blockchain that banks rely on cryptography too, but they are already migrating to post-quantum. \n\nHe argues that a bank's ledger can be rolled back, and that there are other checks between a user and the bank, such as personal information — while Bitcoin relies only on cryptographic signatures: once the private key is compromised, the assets can be moved. He says the Bitcoin community should not wait for banks to upgrade first.\n\nFollow Wu Blockchain on YouTube for more crypto interviews, podcasts, and short videos\n\n(Christopher Smith is an early Bitcoin developer and the co-founder of a post-quantum blockchain project backed by Balaji Srinivasan and others.)",
-      "likes": 73,
-      "reposts": 18,
+      "likes": 72,
+      "reposts": 17,
       "replies": 27,
       "quotes": 3,
       "topic_tags": [
@@ -984,8 +984,8 @@
       "author_name": "Wu Blockchain",
       "created_at": "2026-12-11T00:00:00Z",
       "text": "Adam Back: Rushing Bitcoin's Post-Quantum Upgrade Could Introduce New Security Vulnerabilities\n\nOn December 5, Blockstream CEO Adam Back @adam3us said that Bitcoin's post-quantum upgrade requires careful planning. Rushing to adopt cryptographic schemes that have not been thoroughly tested could instead introduce new security risks. \n\nHe believes hash-based signature schemes such as SHRINCS are a more reliable choice than lattice-based cryptography. Their relatively simple mathematical structure leaves less room for AI to discover breakthrough mathematical patterns and makes it harder for quantum computers to gain an advantage by exploiting specific mathematical structures. Development of this technology has already reached a relatively advanced stage.",
-      "likes": 122,
-      "reposts": 20,
+      "likes": 121,
+      "reposts": 19,
       "replies": 19,
       "quotes": 3,
       "topic_tags": [
