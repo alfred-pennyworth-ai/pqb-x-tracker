@@ -1,7 +1,7 @@
 {
   "sample": false,
   "schema_version": 1,
-  "updated_at": "2026-12-12T06:00:20Z",
+  "updated_at": "2026-12-12T06:36:36Z",
   "query_notes": "X search, no retweets: (bitcoin OR btc) + quantum/PQ terms (quantum, post-quantum, bip-360, bip-361, p2mr, shrincs, shrimps, qramp, checksigmux, tripwire, q-day, ml-dsa, sphincs, slh-dsa), relevancy-sorted over the last 14 days and recency-sorted over the last few hours; plus relevancy search of major bitcoin/crypto accounts over the last 5 days; engagement re-checked by id for existing posts; X news: bitcoin quantum. Engagement filter (Parker's rule): score = likes + 2*reposts + 2*quotes + replies, only posts with score >= 100 are included (no grace period for new posts); replies, other-chain quantum posts, and generic crypto-industry posts that do not concern Bitcoin are dropped; posts older than 14 days are dropped.",
   "posts": [
     {
@@ -11,8 +11,8 @@
       "author_name": "Solid Intel 📡",
       "created_at": "2026-12-09T11:22:27Z",
       "text": "INTEL: CRACKING A SINGLE BITCOIN KEY COULD REQUIRE 13 QUANTUM COMPUTERS WORKING IN PARALLEL USING TECHNOLOGY AND COMPUTING POWER THAT DOESN'T YET EXIST | PER GOOGLE QUANTUM AI https://t.co/DjdVPSXKN1",
-      "likes": 7952,
-      "reposts": 1427,
+      "likes": 7953,
+      "reposts": 1428,
       "replies": 377,
       "quotes": 662,
       "topic_tags": [
@@ -91,7 +91,7 @@
       "author_name": "Documenting ₿itcoin 📄",
       "created_at": "2026-12-08T16:23:53Z",
       "text": "Bitcoin has updated its cryptography three times.\n\nIn 2012, to P2SH.\n\nIn 2017, to P2WPKH and P2WSH.\n\nIn 2022, to P2TR.\n\nNext, it can update to post-quantum. https://t.co/619CkHbARy",
-      "likes": 1597,
+      "likes": 1598,
       "reposts": 389,
       "replies": 48,
       "quotes": 24,
@@ -474,7 +474,7 @@
       "likes": 280,
       "reposts": 39,
       "replies": 8,
-      "quotes": 4,
+      "quotes": 5,
       "topic_tags": [
         "bip-360",
         "p2mr",
@@ -746,8 +746,8 @@
       "author_name": "Bitcoin Magazine",
       "created_at": "2026-12-11T18:11:52Z",
       "text": "JUST IN: Bitcoin Core contributor jarolrod says they completed what he believes is the first post-quantum SHRINCS multisig transaction 👀\n\nDevelopers are moving with insane speed 👏 https://t.co/0dqDCni2Lo",
-      "likes": 821,
-      "reposts": 127,
+      "likes": 829,
+      "reposts": 129,
       "replies": 50,
       "quotes": 17,
       "topic_tags": [
@@ -808,7 +808,7 @@
       "author_name": "Bitcoin Magazine",
       "created_at": "2026-12-10T19:18:33Z",
       "text": "JUST IN: A Bitcoin Improvement Proposal for the post-quantum signature scheme SHRINCS has been submitted 👀 https://t.co/djALJhPglz",
-      "likes": 1192,
+      "likes": 1193,
       "reposts": 144,
       "replies": 73,
       "quotes": 18,
@@ -986,7 +986,7 @@
       "author_name": "Wu Blockchain",
       "created_at": "2026-12-11T00:00:00Z",
       "text": "Adam Back: Rushing Bitcoin's Post-Quantum Upgrade Could Introduce New Security Vulnerabilities\n\nOn December 5, Blockstream CEO Adam Back @adam3us said that Bitcoin's post-quantum upgrade requires careful planning. Rushing to adopt cryptographic schemes that have not been thoroughly tested could instead introduce new security risks. \n\nHe believes hash-based signature schemes such as SHRINCS are a more reliable choice than lattice-based cryptography. Their relatively simple mathematical structure leaves less room for AI to discover breakthrough mathematical patterns and makes it harder for quantum computers to gain an advantage by exploiting specific mathematical structures. Development of this technology has already reached a relatively advanced stage.",
-      "likes": 117,
+      "likes": 118,
       "reposts": 19,
       "replies": 19,
       "quotes": 3,
@@ -998,6 +998,13 @@
     }
   ],
   "news": [
+    {
+      "title": "Crypto Developers Accelerate Quantum-Resistant Upgrades for Ethereum and Bitcoin",
+      "url": "https://x.com/i/trending/2130811871376667013",
+      "source": "X",
+      "published_at": "2026-12-12T06:00:59Z",
+      "summary": "At a recent All Core Devs call, Ethereum co-founder Vitalik Buterin announced plans to strip non-essential features from the Hegotá upgrade, paving the way for post-quantum and post-AI security by early 2027 using hash-based signatures. Bitcoin developers completed the first quantum-resistant multi-signature transaction on a testnet with schemes like SHRINCS, while figures like Bill Gates warned AI could break current crypto algorithms—though no breaks have occurred. Companies including Block, Binance, and others are ramping up preparations, sharing research and stressing that networks remain secure for now, with focus on coordinated standards and testing."
+    },
     {
       "title": "Hyperliquid Whale Opens $69 Million Bitcoin Long Position During Price Drop Below $45,000 Amid Quantum Computing Fears",
       "url": "https://x.com/i/trending/2131548855820787807",
@@ -1130,13 +1137,6 @@
       "source": "X",
       "published_at": "2026-12-08T22:54:14Z",
       "summary": "Lil Pump posted detailed arguments for urgent post-quantum signature upgrades in Bitcoin, criticizing Musk's view and aligning with calls for native protections against elliptic curve weaknesses exposed by AI advances. Musk responded that larger key sizes like 2,048 bits would suffice, emphasizing Bitcoin's ample time for changes via soft forks. The back-and-forth, complete with memes and a clever Lean programming language pun from Pump, highlighted industry pushes from BlackRock and Coinbase, amid Tesla and SpaceX's combined 30,221 BTC holdings."
-    },
-    {
-      "title": "Crypto Industry Advances Quantum-Resistant Upgrades After NSA Warnings",
-      "url": "https://x.com/i/trending/2130386851827687872",
-      "source": "X",
-      "published_at": "2026-12-08T19:55:25Z",
-      "summary": "Early December 2026 statements from the NSA and AI firms like Anthropic and OpenAI highlighted potential weaknesses in elliptic curve cryptography, though no immediate threats exist with quantum computers still years away. Binance leads with its Quantum-Resistance Initiative, moving $15 billion in Bitcoin to fresh addresses, pledging $10 million for researchers and tools, and planning Proof of Reserves updates. Bitcoin developers proposed a SHRINCS-based output type with a safety tripwire, while chains like Solana aim for mainnet upgrades by March 2027 and Ethereum by year-end, with tracking tools showing 34% of Bitcoin's supply still exposed."
     }
   ]
 }
