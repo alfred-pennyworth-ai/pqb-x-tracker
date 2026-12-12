@@ -1,7 +1,7 @@
 {
   "sample": false,
   "schema_version": 1,
-  "updated_at": "2026-12-12T00:35:41Z",
+  "updated_at": "2026-12-12T01:00:54Z",
   "query_notes": "X search, no retweets: (bitcoin OR btc) + quantum/PQ terms (quantum, post-quantum, bip-360, bip-361, p2mr, shrincs, shrimps, qramp, checksigmux, tripwire, q-day, ml-dsa, sphincs, slh-dsa), relevancy-sorted over the last 14 days and recency-sorted over the last few hours; plus relevancy search of major bitcoin/crypto accounts over the last 5 days; engagement re-checked by id for existing posts; X news: bitcoin quantum. Engagement filter (Parker's rule): score = likes + 2*reposts + 2*quotes + replies, only posts with score >= 100 are included (no grace period for new posts); replies, other-chain quantum posts, and generic crypto-industry posts that do not concern Bitcoin are dropped; posts older than 14 days are dropped.",
   "posts": [
     {
@@ -13,7 +13,7 @@
       "text": "INTEL: CRACKING A SINGLE BITCOIN KEY COULD REQUIRE 13 QUANTUM COMPUTERS WORKING IN PARALLEL USING TECHNOLOGY AND COMPUTING POWER THAT DOESN'T YET EXIST | PER GOOGLE QUANTUM AI https://t.co/DjdVPSXKN1",
       "likes": 7950,
       "reposts": 1427,
-      "replies": 376,
+      "replies": 377,
       "quotes": 662,
       "topic_tags": [
         "q-day",
@@ -43,7 +43,7 @@
       "author_name": "Adam Back",
       "created_at": "2026-12-07T23:09:48Z",
       "text": "reminder bitcoin signatures evolved in three major  times before: \n\n2012 introduction of p2sh better multisig, more complex spend scripts without huge addresses.\n\n2017 introduction of p2wsh with segwit. (important because with p2sh the script hash was ripeMD 160-bit. which is ok for single sig but technically 80-bit birthday vulnerable in multiparty protocols.\n\n2021 introduction of schnorr and taproot. schnorr has better algebraic properties (for musig, frost etc). conversation started in 2013) and better security proofs, and bare pubkeys (good for silent payments, convenient way to automate avoiding address reuse).\n\nand the future continues to evolve:\n\n2028 SHRINCS taprootv2 (PTRv2 or other TBD) Post-Quantum and AI robust signature, with opt-in ECC deprecation\n\nSHRINCS related R&D started summer 2025 with @blockstream research @blksresearch and other collaborators. https://t.co/06NhdjJvPA",
-      "likes": 3764,
+      "likes": 3765,
       "reposts": 482,
       "replies": 152,
       "quotes": 53,
@@ -75,7 +75,7 @@
       "author_name": "Solid Intel 📡",
       "created_at": "2026-12-02T01:33:00Z",
       "text": "INTEL: NEW RESEARCH ENABLES QUANTUM-RESISTANT BITCOIN TRANSACTIONS WITHOUT A NETWORK UPGRADE https://t.co/2X4BqKOrOs",
-      "likes": 1646,
+      "likes": 1645,
       "reposts": 274,
       "replies": 55,
       "quotes": 98,
@@ -156,7 +156,7 @@
       "text": "🚨 LATEST: Michael Saylor says \"Bitcoin is secure today\" and the Quantum Transition aims to give holders new ways to protect their BTC, not force a migration. https://t.co/oAbOK7TLNK",
       "likes": 1082,
       "reposts": 94,
-      "replies": 93,
+      "replies": 92,
       "quotes": 13,
       "topic_tags": [
         "signatures"
@@ -234,7 +234,7 @@
       "author_name": "Bitcoin News",
       "created_at": "2026-12-09T03:57:00Z",
       "text": "BITCOIN DEVELOPERS REVISE CRYPTOGRAPHIC UPGRADE PROPOSAL TO RETAIN SATOSHI’S ORIGINAL ELLIPTIC CURVE\n\nFollowing community pushback against the exclusion of secp256k1, the ten Bitcoin developers behind yesterday’s proposed cryptographic upgrade have revised their design to incorporate Bitcoin’s battle-tested elliptic curve.\n\nThe updated proposal introduces two additional hybrid signature options:\n\nP-521 + secp256k1\nSHRINCS + P-521 + secp256k1\n\nThe developers acknowledged that while their original objective was to move away from secp256k1 amid declining confidence in its security, excluding hybrid signature schemes incorporating the curve was an oversight.\n\nThe first option provides a more practical way to continue using Bitcoin’s existing cryptography alongside a larger elliptic curve.\n\nThe second incorporates hash-based, post-quantum SHRINCS signatures as an additional layer of security.\n\nThe developers explained that SHRINCS is intended as a long-term secure backup option but remains impractical for widespread use due to its signature size and lack of support for BIP32 extended public keys, among other limitations.\n\nThe revision addresses concerns raised by several prominent Bitcoiners about prematurely abandoning the cryptography that has secured the network since its inception, while maintaining a pathway toward post-quantum security.",
-      "likes": 739,
+      "likes": 740,
       "reposts": 123,
       "replies": 50,
       "quotes": 23,
@@ -343,7 +343,7 @@
       "author_name": "Cointelegraph",
       "created_at": "2026-12-07T15:25:52Z",
       "text": "🔥 BIG: The Bitcoin Security Consortium, backed by BlackRock, Coinbase and Fidelity, will fund and test Bitcoin developers’ post-quantum signature proposal.",
-      "likes": 456,
+      "likes": 455,
       "reposts": 59,
       "replies": 53,
       "quotes": 8,
@@ -746,9 +746,9 @@
       "author_name": "Bitcoin Magazine",
       "created_at": "2026-12-11T18:11:52Z",
       "text": "JUST IN: Bitcoin Core contributor jarolrod says they completed what he believes is the first post-quantum SHRINCS multisig transaction 👀\n\nDevelopers are moving with insane speed 👏 https://t.co/0dqDCni2Lo",
-      "likes": 671,
-      "reposts": 106,
-      "replies": 43,
+      "likes": 688,
+      "reposts": 110,
+      "replies": 44,
       "quotes": 13,
       "topic_tags": [
         "shrincs",
@@ -764,7 +764,7 @@
       "text": "Binance Moves $15 Billion in BTC to New SegWit Addresses as Quantum-Exposed Bitcoin Falls 3.7% in a Week\n\nAccording to Galaxy Research, Bitcoin holders are moving their assets to hashed addresses where public keys have not been exposed to mitigate quantum computing and AI threats. In addition to early miners, Binance has moved 340,525.76 BTC (worth approximately $15 billion) into eight new hashed SegWit addresses. The amount of quantum-exposed BTC has declined by 3.7% over the past week to less than 7 million BTC.",
       "likes": 105,
       "reposts": 17,
-      "replies": 35,
+      "replies": 34,
       "quotes": 3,
       "topic_tags": [
         "research"
@@ -808,8 +808,8 @@
       "author_name": "Bitcoin Magazine",
       "created_at": "2026-12-10T19:18:33Z",
       "text": "JUST IN: A Bitcoin Improvement Proposal for the post-quantum signature scheme SHRINCS has been submitted 👀 https://t.co/djALJhPglz",
-      "likes": 1191,
-      "reposts": 143,
+      "likes": 1192,
+      "reposts": 144,
       "replies": 73,
       "quotes": 18,
       "topic_tags": [
@@ -955,8 +955,8 @@
       "author_name": "Bitcoin News",
       "created_at": "2026-12-11T01:50:49Z",
       "text": "BLOCK ACCELERATES POST-QUANTUM CRYPTOGRAPHIC UPGRADES\n\nJack Dorsey’s Block is accelerating post-quantum preparations across Cash App, Square, Bitkey, Proto and its corporate infrastructure.\n\n- Block will prioritize external network communications to protect customers against “Harvest Now, Decrypt Later” attacks.\n\n- Square is already using hybrid post-quantum key exchange in one of its hardware provisioning systems.\n\n- Block welcomes Bitcoin developers’ recently published cryptographic upgrade proposal and is evaluating it alongside industry partners.\n\n- Its teams are examining the implications for Bitcoin wallets, hardware, Lightning, transaction costs, recovery, signing performance and storage requirements.\n\n- Block emphasizes preserving existing cryptographic protections while introducing new ones.\n\n“Public review, testing and broad adoption across bitcoin will be essential before any proposal becomes part of the network.”",
-      "likes": 154,
-      "reposts": 23,
+      "likes": 156,
+      "reposts": 24,
       "replies": 9,
       "quotes": 1,
       "topic_tags": [
@@ -998,6 +998,13 @@
     }
   ],
   "news": [
+    {
+      "title": "Hyperliquid Whale Opens $69 Million Bitcoin Long Position During Price Drop Below $45,000 Amid Quantum Computing Fears",
+      "url": "https://x.com/i/trending/2131548855820787807",
+      "source": "X",
+      "published_at": "2026-12-12T00:43:29Z",
+      "summary": "A Hyperliquid whale initiated a $69 million BTC long position when Bitcoin dropped below $45,000 due to quantum computing fears, already profiting nearly $6 million while holding. Hyperliquid implemented post-quantum signatures on HyperEVM and urged wallet migrations to quantum-safe cryptography. Hyperliquid plans a full transition with a technical proposal in Q1 2027, followed by testnet and mainnet releases while maintaining Ethereum and EVM compatibility."
+    },
     {
       "title": "Bitcoin Core contributor jarolrod completes first post-quantum SHRINCS multisig transaction on test network",
       "url": "https://x.com/i/trending/2131466570006224900",
@@ -1130,13 +1137,6 @@
       "source": "X",
       "published_at": "2026-12-08T19:55:25Z",
       "summary": "Early December 2026 statements from the NSA and AI firms like Anthropic and OpenAI highlighted potential weaknesses in elliptic curve cryptography, though no immediate threats exist with quantum computers still years away. Binance leads with its Quantum-Resistance Initiative, moving $15 billion in Bitcoin to fresh addresses, pledging $10 million for researchers and tools, and planning Proof of Reserves updates. Bitcoin developers proposed a SHRINCS-based output type with a safety tripwire, while chains like Solana aim for mainnet upgrades by March 2027 and Ethereum by year-end, with tracking tools showing 34% of Bitcoin's supply still exposed."
-    },
-    {
-      "title": "Nic Carter Warns of Quantum Clock Ticking on Bitcoin Security",
-      "url": "https://x.com/i/trending/2130058655336976673",
-      "source": "X",
-      "published_at": "2026-12-08T01:15:29Z",
-      "summary": "In a December 7 interview on the Counterparty show, Castle Island Ventures partner Nic Carter urged faster migration from vulnerable cryptography, estimating just 18 months before certain quantum attacks become cheaper. He addressed the 1.1 million unmoved bitcoins linked to Satoshi Nakamoto, noting community resistance to freezing them but warning that could shift if wallets move. Carter proposed ideas like recycling those coins into block rewards or a 'Satoshi Prize' for security, while praising recent developer focus on post-quantum upgrades amid broader governance debates."
     }
   ]
 }
