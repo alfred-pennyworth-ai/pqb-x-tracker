@@ -1,7 +1,7 @@
 {
   "sample": false,
   "schema_version": 1,
-  "updated_at": "2026-12-12T16:08:59Z",
+  "updated_at": "2026-12-12T16:33:26Z",
   "query_notes": "X search, no retweets: (bitcoin OR btc) + quantum/PQ terms (quantum, post-quantum, bip-360, bip-361, p2mr, shrincs, shrimps, qramp, checksigmux, tripwire, q-day, ml-dsa, sphincs, slh-dsa), relevancy-sorted over the last 14 days and recency-sorted over the last few hours; plus relevancy search of major bitcoin/crypto accounts over the last 5 days; engagement re-checked by id for existing posts; X news: bitcoin quantum. Engagement filter (Parker's rule): score = likes + 2*reposts + 2*quotes + replies, only posts with score >= 100 are included (no grace period for new posts); replies, other-chain quantum posts, and generic crypto-industry posts that do not concern Bitcoin are dropped; posts older than 14 days are dropped.",
   "posts": [
     {
@@ -91,7 +91,7 @@
       "author_name": "Documenting ₿itcoin 📄",
       "created_at": "2026-12-08T16:23:53Z",
       "text": "Bitcoin has updated its cryptography three times.\n\nIn 2012, to P2SH.\n\nIn 2017, to P2WPKH and P2WSH.\n\nIn 2022, to P2TR.\n\nNext, it can update to post-quantum. https://t.co/619CkHbARy",
-      "likes": 1606,
+      "likes": 1607,
       "reposts": 389,
       "replies": 48,
       "quotes": 24,
@@ -140,7 +140,7 @@
       "text": "JUST IN: Google Quantum AI researchers estimate it would take 13 quantum computers (which do not currently exist) to crack a single Bitcoin key in about 21 seconds. 👀 https://t.co/sXXVTLYYK6",
       "likes": 1437,
       "reposts": 184,
-      "replies": 186,
+      "replies": 187,
       "quotes": 62,
       "topic_tags": [
         "q-day",
@@ -201,10 +201,10 @@
       "author_name": "Watcher Guru",
       "created_at": "2026-12-12T14:43:25Z",
       "text": "JUST IN: Tether CEO Paolo Ardoino says Bitcoin will soon support post-quantum cryptography.",
-      "likes": 2191,
-      "reposts": 180,
-      "replies": 183,
-      "quotes": 31,
+      "likes": 2449,
+      "reposts": 194,
+      "replies": 191,
+      "quotes": 34,
       "topic_tags": [
         "signatures"
       ]
@@ -744,8 +744,8 @@
       "author_name": "Bitcoin Magazine",
       "created_at": "2026-12-11T18:11:52Z",
       "text": "JUST IN: Bitcoin Core contributor jarolrod says they completed what he believes is the first post-quantum SHRINCS multisig transaction 👀\n\nDevelopers are moving with insane speed 👏 https://t.co/0dqDCni2Lo",
-      "likes": 928,
-      "reposts": 144,
+      "likes": 933,
+      "reposts": 145,
       "replies": 53,
       "quotes": 21,
       "topic_tags": [
