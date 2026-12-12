@@ -1,7 +1,7 @@
 {
   "sample": false,
   "schema_version": 1,
-  "updated_at": "2026-12-12T16:33:26Z",
+  "updated_at": "2026-12-12T17:02:17Z",
   "query_notes": "X search, no retweets: (bitcoin OR btc) + quantum/PQ terms (quantum, post-quantum, bip-360, bip-361, p2mr, shrincs, shrimps, qramp, checksigmux, tripwire, q-day, ml-dsa, sphincs, slh-dsa), relevancy-sorted over the last 14 days and recency-sorted over the last few hours; plus relevancy search of major bitcoin/crypto accounts over the last 5 days; engagement re-checked by id for existing posts; X news: bitcoin quantum. Engagement filter (Parker's rule): score = likes + 2*reposts + 2*quotes + replies, only posts with score >= 100 are included (no grace period for new posts); replies, other-chain quantum posts, and generic crypto-industry posts that do not concern Bitcoin are dropped; posts older than 14 days are dropped.",
   "posts": [
     {
@@ -59,7 +59,7 @@
       "author_name": "Documenting ₿itcoin 📄",
       "created_at": "2026-12-09T12:50:22Z",
       "text": "₿𝗥𝗘𝗔𝗞𝗜𝗡𝗚: Google researches discover it would take 13 quantum computers, that do not exist yet, connected together to break a single Bitcoin key. https://t.co/aC4EJIrvTA",
-      "likes": 3810,
+      "likes": 3811,
       "reposts": 654,
       "replies": 115,
       "quotes": 85,
@@ -91,8 +91,8 @@
       "author_name": "Documenting ₿itcoin 📄",
       "created_at": "2026-12-08T16:23:53Z",
       "text": "Bitcoin has updated its cryptography three times.\n\nIn 2012, to P2SH.\n\nIn 2017, to P2WPKH and P2WSH.\n\nIn 2022, to P2TR.\n\nNext, it can update to post-quantum. https://t.co/619CkHbARy",
-      "likes": 1607,
-      "reposts": 389,
+      "likes": 1608,
+      "reposts": 390,
       "replies": 48,
       "quotes": 24,
       "topic_tags": [
@@ -201,10 +201,10 @@
       "author_name": "Watcher Guru",
       "created_at": "2026-12-12T14:43:25Z",
       "text": "JUST IN: Tether CEO Paolo Ardoino says Bitcoin will soon support post-quantum cryptography.",
-      "likes": 2449,
-      "reposts": 194,
-      "replies": 191,
-      "quotes": 34,
+      "likes": 2671,
+      "reposts": 210,
+      "replies": 198,
+      "quotes": 36,
       "topic_tags": [
         "signatures"
       ]
@@ -232,7 +232,7 @@
       "author_name": "Joe Burnett",
       "created_at": "2026-11-29T14:07:20Z",
       "text": "Bitcoin is already one of the most secure systems in the world.\n\nI think a proposed upgrade called P2MR (BIP 360), paired with post-quantum signatures, could make it the most secure system in the world.\n\nAs I wrote in a previous post, many bitcoin already sit behind two layers of cryptographic protection.\n\nThe first is a hash that keeps your public key hidden until you spend. The second is a signature that proves you can spend the coins.\n\nThat first layer buys time. If AI researchers discover a way to derive a private key from an exposed public key, coins whose public keys are still hidden retain a layer of protection. That could give Bitcoin time to adopt an upgrade that lets owners move those coins safely.\n\nP2MR takes this idea further. It would let you keep your public keys hidden behind a hash and choose the rules for spending your bitcoin.\n\nIf Bitcoin also adopts a post-quantum signature algorithm, you could require both a Schnorr signature and a post-quantum signature to move your coins.\n\nNow imagine a quantum computer breaks Schnorr. Even with your Schnorr private key in hand, an attacker would still need your post-quantum signature.\n\nAnd if AI finds a flaw in the post-quantum algorithm first, the attacker would still need your Schnorr signature.\n\nIn either case, breaking one signature algorithm alone would be insufficient to steal bitcoin secured by both.\n\nOver time, Bitcoin could support more signature algorithms built on different mathematical assumptions. You could require several of them together. If one weakens, the others could continue protecting your coins while you move them to stronger rules.\n\nThat’s how I think Bitcoin could become virtually unbreakable. Even a historic breakthrough in cryptography could leave your bitcoin secure.",
-      "likes": 798,
+      "likes": 799,
       "reposts": 81,
       "replies": 50,
       "quotes": 11,
@@ -744,8 +744,8 @@
       "author_name": "Bitcoin Magazine",
       "created_at": "2026-12-11T18:11:52Z",
       "text": "JUST IN: Bitcoin Core contributor jarolrod says they completed what he believes is the first post-quantum SHRINCS multisig transaction 👀\n\nDevelopers are moving with insane speed 👏 https://t.co/0dqDCni2Lo",
-      "likes": 933,
-      "reposts": 145,
+      "likes": 938,
+      "reposts": 147,
       "replies": 53,
       "quotes": 21,
       "topic_tags": [
