@@ -1,7 +1,7 @@
 {
   "sample": false,
   "schema_version": 1,
-  "updated_at": "2026-12-12T04:02:22Z",
+  "updated_at": "2026-12-12T04:32:32Z",
   "query_notes": "X search, no retweets: (bitcoin OR btc) + quantum/PQ terms (quantum, post-quantum, bip-360, bip-361, p2mr, shrincs, shrimps, qramp, checksigmux, tripwire, q-day, ml-dsa, sphincs, slh-dsa), relevancy-sorted over the last 14 days and recency-sorted over the last few hours; plus relevancy search of major bitcoin/crypto accounts over the last 5 days; engagement re-checked by id for existing posts; X news: bitcoin quantum. Engagement filter (Parker's rule): score = likes + 2*reposts + 2*quotes + replies, only posts with score >= 100 are included (no grace period for new posts); replies, other-chain quantum posts, and generic crypto-industry posts that do not concern Bitcoin are dropped; posts older than 14 days are dropped.",
   "posts": [
     {
@@ -138,7 +138,7 @@
       "author_name": "Bitcoin Magazine",
       "created_at": "2026-12-09T13:06:06Z",
       "text": "JUST IN: Google Quantum AI researchers estimate it would take 13 quantum computers (which do not currently exist) to crack a single Bitcoin key in about 21 seconds. 👀 https://t.co/sXXVTLYYK6",
-      "likes": 1438,
+      "likes": 1437,
       "reposts": 183,
       "replies": 186,
       "quotes": 62,
@@ -510,7 +510,7 @@
       "text": "GOOGLE QUANTUM PAPER FAR BEYOND ANY REAL HARDWARE — STRIVE CEO\n\n\"An initial quantum-resistant upgrade design for Bitcoin is already public, with draft proposals targeted for the end of January.\" https://t.co/5GrHzVpDzV",
       "likes": 421,
       "reposts": 47,
-      "replies": 32,
+      "replies": 31,
       "quotes": 4,
       "topic_tags": [
         "signatures",
@@ -746,9 +746,9 @@
       "author_name": "Bitcoin Magazine",
       "created_at": "2026-12-11T18:11:52Z",
       "text": "JUST IN: Bitcoin Core contributor jarolrod says they completed what he believes is the first post-quantum SHRINCS multisig transaction 👀\n\nDevelopers are moving with insane speed 👏 https://t.co/0dqDCni2Lo",
-      "likes": 788,
+      "likes": 800,
       "reposts": 124,
-      "replies": 49,
+      "replies": 50,
       "quotes": 17,
       "topic_tags": [
         "shrincs",
