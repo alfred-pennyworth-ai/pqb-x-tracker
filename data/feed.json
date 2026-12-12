@@ -1,7 +1,7 @@
 {
   "sample": false,
   "schema_version": 1,
-  "updated_at": "2026-12-12T13:03:16Z",
+  "updated_at": "2026-12-12T13:38:29Z",
   "query_notes": "X search, no retweets: (bitcoin OR btc) + quantum/PQ terms (quantum, post-quantum, bip-360, bip-361, p2mr, shrincs, shrimps, qramp, checksigmux, tripwire, q-day, ml-dsa, sphincs, slh-dsa), relevancy-sorted over the last 14 days and recency-sorted over the last few hours; plus relevancy search of major bitcoin/crypto accounts over the last 5 days; engagement re-checked by id for existing posts; X news: bitcoin quantum. Engagement filter (Parker's rule): score = likes + 2*reposts + 2*quotes + replies, only posts with score >= 100 are included (no grace period for new posts); replies, other-chain quantum posts, and generic crypto-industry posts that do not concern Bitcoin are dropped; posts older than 14 days are dropped.",
   "posts": [
     {
@@ -11,9 +11,9 @@
       "author_name": "Solid Intel 📡",
       "created_at": "2026-12-09T11:22:27Z",
       "text": "INTEL: CRACKING A SINGLE BITCOIN KEY COULD REQUIRE 13 QUANTUM COMPUTERS WORKING IN PARALLEL USING TECHNOLOGY AND COMPUTING POWER THAT DOESN'T YET EXIST | PER GOOGLE QUANTUM AI https://t.co/DjdVPSXKN1",
-      "likes": 7955,
-      "reposts": 1429,
-      "replies": 377,
+      "likes": 7957,
+      "reposts": 1430,
+      "replies": 376,
       "quotes": 662,
       "topic_tags": [
         "q-day",
@@ -106,7 +106,7 @@
       "author_name": "Adam Back",
       "created_at": "2026-12-09T13:15:00Z",
       "text": "for investors interested in bitcoin security, follow the industry association providing guidance and information on bitcoin security, post-quantum, AI from an institutional outlook. follow @BTCconsortium launch members were @strategy @BlackRock @Blockstream @DigitalAssets @arkinvest @galaxyhq @coinbase @blocks @Anchorage",
-      "likes": 2235,
+      "likes": 2234,
       "reposts": 259,
       "replies": 116,
       "quotes": 19,
@@ -138,7 +138,7 @@
       "author_name": "Bitcoin Magazine",
       "created_at": "2026-12-09T13:06:06Z",
       "text": "JUST IN: Google Quantum AI researchers estimate it would take 13 quantum computers (which do not currently exist) to crack a single Bitcoin key in about 21 seconds. 👀 https://t.co/sXXVTLYYK6",
-      "likes": 1438,
+      "likes": 1437,
       "reposts": 184,
       "replies": 186,
       "quotes": 62,
@@ -170,7 +170,7 @@
       "created_at": "2026-12-02T16:22:49Z",
       "text": "JUST IN: Fireblocks introduces a Post-Quantum Bitcoin framework that protects transactions from a quantum attack without the need of a network softfork 👀 https://t.co/p4BtfHu44n",
       "likes": 956,
-      "reposts": 157,
+      "reposts": 156,
       "replies": 76,
       "quotes": 14,
       "topic_tags": [
@@ -541,7 +541,7 @@
       "created_at": "2026-12-09T15:35:14Z",
       "text": "JUST IN: A Bitcoin miner from 2009 has moved 19,300 BTC since December 3rd, but none went to exchanges, according to Cairos Research.\n\n\"Transfers appear consistent with moving coins into newer wallets amid quantum security concerns rather than an immediate exchange sell-off.\" 👏 https://t.co/fdUvPx5Cpy",
       "likes": 521,
-      "reposts": 63,
+      "reposts": 62,
       "replies": 66,
       "quotes": 9,
       "topic_tags": [
@@ -714,7 +714,7 @@
       "created_at": "2026-12-09T13:21:11Z",
       "text": "Google proved they can crack Bitcoin's private keys in 21 seconds.\n\nBy parallelizing Shor’s algorithm, they dropped the online time to recover a private key from 292 seconds down to 21 seconds (and as low as 19 seconds with AI-assisted optimization).\n\nAnd you don’t even need a futuristic \"quantum internet\" to do it:\n\n- 13 quantum-linked machines, OR\n- 37 purely classically linked machines\n\nAnd the scariest part?\n\nYou only have to warm up the machine once.\n\nAn attacker pre-computes the quantum state and sits silently in the mempool. The exact second you hit \"send\" and expose your public key, they crack your private key in 21 seconds and front-run your transaction.\n\nThe warmed-up state isn't even consumed. They can just keep harvesting. Victim after victim. 21 seconds at a time.\n\nLook at what this does to the theoretical success rate of on-spend front-running attacks:\n\n- BTC / BCH: 61.4% → 96.6%\n- LTC: 14.2% → 87.0%\n- ZEC (transparent): 2.0% → 75.7%\n- DOGE: 0.8% → 70.6%\n- ETH: 0.0% → 9.8% (officially in range for the first time)\n\nThink Ethereum is safe because it produces a block every 12 seconds?\n\nThink again.\n\nThe paper spells out a brutal backdoor: MEV + quantum collusion.\n\nWhen enough money is on the line, a malicious validator or MEV builder doesn't need to beat the clock. They just deliberately hold your transaction for 2 blocks (24 seconds), giving their quantum rig all the time it needs to drain your wallet.\n\nTo be clear: fault-tolerant quantum computers at this scale don't exist yet.\n\nBut the math is now locked in.\n\nOne-time addresses won't save you. Private mempools won't save you. Faster block times won't save you.\n\nPost-quantum upgrades aren't a future roadmap item anymore. They’re a race against a 21-second clock.",
       "likes": 213,
-      "reposts": 61,
+      "reposts": 60,
       "replies": 47,
       "quotes": 16,
       "topic_tags": [
@@ -729,7 +729,7 @@
       "author_name": "Bitcoin Magazine",
       "created_at": "2026-12-11T18:11:52Z",
       "text": "JUST IN: Bitcoin Core contributor jarolrod says they completed what he believes is the first post-quantum SHRINCS multisig transaction 👀\n\nDevelopers are moving with insane speed 👏 https://t.co/0dqDCni2Lo",
-      "likes": 908,
+      "likes": 915,
       "reposts": 138,
       "replies": 52,
       "quotes": 21,
