@@ -1,7 +1,7 @@
 {
   "sample": false,
   "schema_version": 1,
-  "updated_at": "2026-12-12T12:31:40Z",
+  "updated_at": "2026-12-12T13:03:16Z",
   "query_notes": "X search, no retweets: (bitcoin OR btc) + quantum/PQ terms (quantum, post-quantum, bip-360, bip-361, p2mr, shrincs, shrimps, qramp, checksigmux, tripwire, q-day, ml-dsa, sphincs, slh-dsa), relevancy-sorted over the last 14 days and recency-sorted over the last few hours; plus relevancy search of major bitcoin/crypto accounts over the last 5 days; engagement re-checked by id for existing posts; X news: bitcoin quantum. Engagement filter (Parker's rule): score = likes + 2*reposts + 2*quotes + replies, only posts with score >= 100 are included (no grace period for new posts); replies, other-chain quantum posts, and generic crypto-industry posts that do not concern Bitcoin are dropped; posts older than 14 days are dropped.",
   "posts": [
     {
@@ -11,7 +11,7 @@
       "author_name": "Solid Intel 📡",
       "created_at": "2026-12-09T11:22:27Z",
       "text": "INTEL: CRACKING A SINGLE BITCOIN KEY COULD REQUIRE 13 QUANTUM COMPUTERS WORKING IN PARALLEL USING TECHNOLOGY AND COMPUTING POWER THAT DOESN'T YET EXIST | PER GOOGLE QUANTUM AI https://t.co/DjdVPSXKN1",
-      "likes": 7954,
+      "likes": 7955,
       "reposts": 1429,
       "replies": 377,
       "quotes": 662,
@@ -266,8 +266,8 @@
       "author_name": "Bitcoin Magazine",
       "created_at": "2026-12-09T12:13:32Z",
       "text": "JUST IN: Bitcoin developers release a revised quantum upgrade plan, to keep the original secp256k1 curve in hybrid signatures for \"additive security\" 👀 https://t.co/FDNUyzONq6",
-      "likes": 913,
-      "reposts": 137,
+      "likes": 914,
+      "reposts": 138,
       "replies": 71,
       "quotes": 12,
       "topic_tags": [
@@ -298,7 +298,7 @@
       "created_at": "2026-12-09T01:31:35Z",
       "text": "Testing Bitcoins post quantum signature candidate on XRP Ledger! Pay attention.\n\nOn the XRP Ledger post quantum test net we are testing the PQ signature SHRINKS, Shrunken SPHINCS. A hash based sig.\n\nThis is currently a hot candidate by Bitcoin core developers for Bitcoin, endorsed by Adam Back and others. \n\nIt's similar to leanSPHINCS which is the candidate for Ethereum.",
       "likes": 660,
-      "reposts": 114,
+      "reposts": 113,
       "replies": 38,
       "quotes": 20,
       "topic_tags": [
@@ -729,10 +729,10 @@
       "author_name": "Bitcoin Magazine",
       "created_at": "2026-12-11T18:11:52Z",
       "text": "JUST IN: Bitcoin Core contributor jarolrod says they completed what he believes is the first post-quantum SHRINCS multisig transaction 👀\n\nDevelopers are moving with insane speed 👏 https://t.co/0dqDCni2Lo",
-      "likes": 902,
+      "likes": 908,
       "reposts": 138,
       "replies": 52,
-      "quotes": 20,
+      "quotes": 21,
       "topic_tags": [
         "shrincs",
         "signatures"
@@ -792,7 +792,7 @@
       "created_at": "2026-12-10T19:18:33Z",
       "text": "JUST IN: A Bitcoin Improvement Proposal for the post-quantum signature scheme SHRINCS has been submitted 👀 https://t.co/djALJhPglz",
       "likes": 1194,
-      "reposts": 144,
+      "reposts": 143,
       "replies": 73,
       "quotes": 18,
       "topic_tags": [
@@ -938,8 +938,8 @@
       "author_name": "Bitcoin News",
       "created_at": "2026-12-11T01:50:49Z",
       "text": "BLOCK ACCELERATES POST-QUANTUM CRYPTOGRAPHIC UPGRADES\n\nJack Dorsey’s Block is accelerating post-quantum preparations across Cash App, Square, Bitkey, Proto and its corporate infrastructure.\n\n- Block will prioritize external network communications to protect customers against “Harvest Now, Decrypt Later” attacks.\n\n- Square is already using hybrid post-quantum key exchange in one of its hardware provisioning systems.\n\n- Block welcomes Bitcoin developers’ recently published cryptographic upgrade proposal and is evaluating it alongside industry partners.\n\n- Its teams are examining the implications for Bitcoin wallets, hardware, Lightning, transaction costs, recovery, signing performance and storage requirements.\n\n- Block emphasizes preserving existing cryptographic protections while introducing new ones.\n\n“Public review, testing and broad adoption across bitcoin will be essential before any proposal becomes part of the network.”",
-      "likes": 158,
-      "reposts": 25,
+      "likes": 159,
+      "reposts": 26,
       "replies": 10,
       "quotes": 1,
       "topic_tags": [
