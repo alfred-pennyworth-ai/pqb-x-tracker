@@ -1,7 +1,7 @@
 {
   "sample": false,
   "schema_version": 1,
-  "updated_at": "2026-12-12T17:36:22Z",
+  "updated_at": "2026-12-12T18:04:38Z",
   "query_notes": "X search, no retweets: (bitcoin OR btc) + quantum/PQ terms (quantum, post-quantum, bip-360, bip-361, p2mr, shrincs, shrimps, qramp, checksigmux, tripwire, q-day, ml-dsa, sphincs, slh-dsa), relevancy-sorted over the last 14 days and recency-sorted over the last few hours; plus relevancy search of major bitcoin/crypto accounts over the last 5 days; engagement re-checked by id for existing posts; X news: bitcoin quantum. Engagement filter (Parker's rule): score = likes + 2*reposts + 2*quotes + replies, only posts with score >= 100 are included (no grace period for new posts); replies, other-chain quantum posts, and generic crypto-industry posts that do not concern Bitcoin are dropped; posts older than 14 days are dropped.",
   "posts": [
     {
@@ -188,7 +188,7 @@
       "likes": 941,
       "reposts": 158,
       "replies": 59,
-      "quotes": 32,
+      "quotes": 34,
       "topic_tags": [
         "signatures",
         "research"
@@ -201,10 +201,10 @@
       "author_name": "Watcher Guru",
       "created_at": "2026-12-12T14:43:25Z",
       "text": "JUST IN: Tether CEO Paolo Ardoino says Bitcoin will soon support post-quantum cryptography.",
-      "likes": 2876,
-      "reposts": 226,
-      "replies": 203,
-      "quotes": 39,
+      "likes": 2990,
+      "reposts": 235,
+      "replies": 205,
+      "quotes": 40,
       "topic_tags": [
         "signatures"
       ]
@@ -744,8 +744,8 @@
       "author_name": "Bitcoin Magazine",
       "created_at": "2026-12-11T18:11:52Z",
       "text": "JUST IN: Bitcoin Core contributor jarolrod says they completed what he believes is the first post-quantum SHRINCS multisig transaction 👀\n\nDevelopers are moving with insane speed 👏 https://t.co/0dqDCni2Lo",
-      "likes": 943,
-      "reposts": 148,
+      "likes": 948,
+      "reposts": 149,
       "replies": 53,
       "quotes": 21,
       "topic_tags": [
@@ -806,8 +806,8 @@
       "author_name": "Bitcoin Magazine",
       "created_at": "2026-12-10T19:18:33Z",
       "text": "JUST IN: A Bitcoin Improvement Proposal for the post-quantum signature scheme SHRINCS has been submitted 👀 https://t.co/djALJhPglz",
-      "likes": 1196,
-      "reposts": 143,
+      "likes": 1198,
+      "reposts": 144,
       "replies": 73,
       "quotes": 18,
       "topic_tags": [
