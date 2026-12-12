@@ -1,7 +1,7 @@
 {
   "sample": false,
   "schema_version": 1,
-  "updated_at": "2026-12-12T09:01:06Z",
+  "updated_at": "2026-12-12T09:39:50Z",
   "query_notes": "X search, no retweets: (bitcoin OR btc) + quantum/PQ terms (quantum, post-quantum, bip-360, bip-361, p2mr, shrincs, shrimps, qramp, checksigmux, tripwire, q-day, ml-dsa, sphincs, slh-dsa), relevancy-sorted over the last 14 days and recency-sorted over the last few hours; plus relevancy search of major bitcoin/crypto accounts over the last 5 days; engagement re-checked by id for existing posts; X news: bitcoin quantum. Engagement filter (Parker's rule): score = likes + 2*reposts + 2*quotes + replies, only posts with score >= 100 are included (no grace period for new posts); replies, other-chain quantum posts, and generic crypto-industry posts that do not concern Bitcoin are dropped; posts older than 14 days are dropped.",
   "posts": [
     {
@@ -11,7 +11,7 @@
       "author_name": "Solid Intel 📡",
       "created_at": "2026-12-09T11:22:27Z",
       "text": "INTEL: CRACKING A SINGLE BITCOIN KEY COULD REQUIRE 13 QUANTUM COMPUTERS WORKING IN PARALLEL USING TECHNOLOGY AND COMPUTING POWER THAT DOESN'T YET EXIST | PER GOOGLE QUANTUM AI https://t.co/DjdVPSXKN1",
-      "likes": 7952,
+      "likes": 7953,
       "reposts": 1428,
       "replies": 377,
       "quotes": 662,
@@ -27,7 +27,7 @@
       "author_name": "Adam Back",
       "created_at": "2026-11-30T14:15:48Z",
       "text": "bitcoiners unaffected: BTC doesn't use NIST lattice-based ML-DSA (if that's even affected by leaked title rumor paper). quantum computers remain experimental for now. plus bitcoin's PQ signature proposal uses the more conservative hash based SLH-DSA optimized for bitcoin: SHRINCS",
-      "likes": 5175,
+      "likes": 5176,
       "reposts": 661,
       "replies": 165,
       "quotes": 73,
@@ -44,7 +44,7 @@
       "created_at": "2026-12-07T23:09:48Z",
       "text": "reminder bitcoin signatures evolved in three major  times before: \n\n2012 introduction of p2sh better multisig, more complex spend scripts without huge addresses.\n\n2017 introduction of p2wsh with segwit. (important because with p2sh the script hash was ripeMD 160-bit. which is ok for single sig but technically 80-bit birthday vulnerable in multiparty protocols.\n\n2021 introduction of schnorr and taproot. schnorr has better algebraic properties (for musig, frost etc). conversation started in 2013) and better security proofs, and bare pubkeys (good for silent payments, convenient way to automate avoiding address reuse).\n\nand the future continues to evolve:\n\n2028 SHRINCS taprootv2 (PTRv2 or other TBD) Post-Quantum and AI robust signature, with opt-in ECC deprecation\n\nSHRINCS related R&D started summer 2025 with @blockstream research @blksresearch and other collaborators. https://t.co/06NhdjJvPA",
       "likes": 3763,
-      "reposts": 482,
+      "reposts": 481,
       "replies": 151,
       "quotes": 53,
       "topic_tags": [
@@ -59,7 +59,7 @@
       "author_name": "Documenting ₿itcoin 📄",
       "created_at": "2026-12-09T12:50:22Z",
       "text": "₿𝗥𝗘𝗔𝗞𝗜𝗡𝗚: Google researches discover it would take 13 quantum computers, that do not exist yet, connected together to break a single Bitcoin key. https://t.co/aC4EJIrvTA",
-      "likes": 3810,
+      "likes": 3809,
       "reposts": 654,
       "replies": 115,
       "quotes": 85,
@@ -281,7 +281,7 @@
       "author_name": "Documenting ₿itcoin 📄",
       "created_at": "2026-12-09T11:44:45Z",
       "text": "₿𝗥𝗘𝗔𝗞𝗜𝗡𝗚: 5,000 new quantum secure Bitcoin transactions have been sent on the blockchain.",
-      "likes": 1224,
+      "likes": 1223,
       "reposts": 96,
       "replies": 40,
       "quotes": 3,
@@ -328,7 +328,7 @@
       "author_name": "Cointelegraph",
       "created_at": "2026-12-09T13:33:31Z",
       "text": "🔥 LATEST: Adam Back says Bitcoin is ahead in quantum security, with quantum-resistant signatures already live on a Bitcoin layer 2 for nine months. https://t.co/hbZKow8gJb",
-      "likes": 983,
+      "likes": 982,
       "reposts": 91,
       "replies": 65,
       "quotes": 6,
@@ -524,30 +524,13 @@
       "author_name": "Zerokiosk",
       "created_at": "2026-12-12T08:56:41Z",
       "text": "Have quantum computers broken Bitcoin? Public information has not confirmed that.\n\nBitcoin developers have prioritized post-quantum signatures and plan to propose related changes.\n\nThe debate is a reminder that both privacy and cryptographic upgrades matter. Zerokiosk focuses on zero-knowledge privacy applications; it does not present them as a quantum-resistant solution.",
-      "likes": 335,
-      "reposts": 1,
-      "replies": 0,
+      "likes": 336,
+      "reposts": 3,
+      "replies": 3,
       "quotes": 0,
       "topic_tags": [
         "signatures",
         "q-day"
-      ]
-    },
-    {
-      "id": "2126611304974880888",
-      "url": "https://x.com/QuintenFrancois/status/2126611304974880888",
-      "author_handle": "QuintenFrancois",
-      "author_name": "Quinten",
-      "created_at": "2026-11-28T09:37:00Z",
-      "text": "Chamath’s latest article on why Bitcoin could go to zero because of AI is technically misleading.\n\nA few things conveniently missing from his narrative:\n\n• Solving the Riemann hypothesis does not break Bitcoin’s cryptography.\n\n• AI attacking a deliberately weakened version of AES is not the same as breaking SHA-256. Bitcoin doesn’t even use AES in its consensus protocol.\n\n• Bitcoin’s security is far more than SHA-256. It includes ECDSA, Schnorr signatures, elliptic curve cryptography, public key hashing, Proof of Work and independently enforced consensus rules.\n\n• Many Bitcoin addresses conceal public keys behind cryptographic hashes until the coins are spent.\n\n• Breaking Bitcoin’s signature algorithm would not automatically allow someone to rewrite its blockchain or create unlimited Bitcoin.\n\n• AI and quantum computing are two fundamentally different threats.\n\n• Bitcoin is not static software. SegWit and Taproot already demonstrated that a decentralized network can implement major protocol upgrades.\n\n• Post-quantum security proposals, including BIP-360 and BIP-361, are already being discussed.\n\n• Even if ECDSA were broken, developers are researching zero-knowledge recovery proofs that allow legitimate owners to prove ownership through their seed phrase without revealing it. Cracking a private key does not automatically reveal the original seed phrase.\n\n• Commit-reveal schemes could also allow owners to securely migrate vulnerable Bitcoin before attackers can exploit newly exposed public keys.\n\n• AI accelerates cryptographic research on both sides. Not just attacks, but defenses too.\n\n• There is currently no demonstrated practical AI attack that breaks Bitcoin’s underlying cryptography.\n\nIf AI fundamentally breaks modern cryptography, the implications for global banking, stock exchanges, military infrastructure, government databases and the entire internet could be far more catastrophic than for Bitcoin alone.\n\nBut what I find particularly funny is how Chamath and his Silicon Valley friends, who supposedly sit at the forefront of the greatest wealth creation opportunity in human history, can’t stop talking about an asset they think is going to zero.\n\nMaybe they just hate the fact that the most disruptive monetary technology of our lifetime is something they can’t own, control, dilute or sell you at a ridiculous venture capital valuation.",
-      "likes": 252,
-      "reposts": 27,
-      "replies": 22,
-      "quotes": 2,
-      "topic_tags": [
-        "bip-360",
-        "bip-361",
-        "signatures"
       ]
     },
     {
@@ -619,28 +602,12 @@
       "author_name": "The Wolf Of All Streets",
       "created_at": "2026-12-09T13:11:04Z",
       "text": "GOOGLE QUANTUM AI RESEARCHERS ESTIMATE 13 NETWORKED QUANTUM COMPUTERS COULD CRACK A BITCOIN $BTC PRIVATE KEY IN ABOUT 21 SECONDS\n\nNO MACHINE CAPABLE OF THE ATTACK EXISTS TODAY https://t.co/lpS4qfUxQK",
-      "likes": 238,
+      "likes": 237,
       "reposts": 18,
       "replies": 64,
       "quotes": 6,
       "topic_tags": [
         "q-day",
-        "research"
-      ]
-    },
-    {
-      "id": "2126605255282499972",
-      "url": "https://x.com/martypartymusic/status/2126605255282499972",
-      "author_handle": "martypartymusic",
-      "author_name": "MartyParty",
-      "created_at": "2026-11-28T09:12:57Z",
-      "text": "To @chamath from a scientist - me.\n\nThat last point is the one to put to Chamath: a vulnerability that the protocol can soft-fork around, on the same clock as every bank and TLS connection on earth, is a migration project not a structural flaw unique to Bitcoin.\n\nThe key move is that signature security doesn't depend on quantum computers being impossible it depends on being able to swap the hard problem before a quantum machine can solve the current one. Here's the mechanism.\n\nWhat quantum actually breaks. Shor's algorithm efficiently solves integer factorization and discrete logarithms which is exactly what RSA and elliptic-curve signatures (ECDSA, the scheme Bitcoin and most of the web use) rest on. That's the real exposure. Hashing is different: Grover's algorithm only gives a quadratic speedup, so SHA-256 drops from 256 to ~128 bits of effective security, which is still safe. So the thing that has to evolve is the signature, not the hash.\n\nYou move to problems Shor doesn't touch. Post-quantum signatures are built on math with no known efficient quantum attack:\n\nLattice-based (ML-DSA, formerly Dilithium; and FALCON)  security rests on finding short vectors in high-dimensional lattices. These are now NIST standards (FIPS 204) and are the general-purpose default: reasonable key and signature sizes, fast.\n\nHash-based (SLH-DSA/SPHINCS+, and the stateful XMSS/LMS) the most conservative option, because their only assumption is that a hash function is secure, which we already trust for everything else. The tradeoff is larger signatures. This matters for the Chamath argument: a hash-based signature is quantum-safe using the very primitive he's worried about.\n\nThese are already standardized and shipping NSA's CNSA 2.0 guidance is pushing federal systems onto them this decade.\n\nHow you stay ahead rather than behind comes down to three design principles:\n\nCrypto-agility : build the protocol so the algorithm is negotiable and replaceable, not hard-wired. Then migration is a parameter change, not a redesign.\n\nHybrid signatures : require both a classical and a post-quantum signature to validate. You're protected as long as either scheme holds, which hedges against a new PQC scheme being broken classically (as happened to the isogeny scheme SIKE). TLS already does this for key exchange.\n\nLead time is observable : a cryptographically relevant quantum computer needs on the order of millions of physical qubits with low error rates to break 256-bit ECC. That capability develops measurably qubit counts, error-correction thresholds, logical-qubit demonstrations are all public. You don't wake up to it; you watch it approach and migrate during the runway.\n\nThe signature-specific nuance is when the public key is exposed. A signature forged in 2040 is useless against a transaction already confirmed. The danger is a reusable public key sitting exposed in the open, where an attacker with a future quantum computer could derive the private key and sign new transactions. That's why the migration target is: get value behind quantum-safe keys before the key material is exposed to a capable adversary.\n\nWhy this sinks the \"hack to zero\" framing for Bitcoin specifically: Bitcoin addresses hash the public key, so for an unspent, unreused address the public key isn't even visible on-chain — there's nothing for Shor to attack until you spend. And the network can soft-fork in a post-quantum signature type, letting people move coins to quantum-safe outputs on the normal migration timeline the rest of the banking stack is already on. The upgrade path exists; it's governance and coordination, not a cryptographic dead end.\n\nArgue me @chamath or shut the f up. @kostascrypto lets get @chamath on a Space and destroy him for good.",
-      "likes": 199,
-      "reposts": 19,
-      "replies": 16,
-      "quotes": 4,
-      "topic_tags": [
-        "signatures",
         "research"
       ]
     },
@@ -762,10 +729,10 @@
       "author_name": "Bitcoin Magazine",
       "created_at": "2026-12-11T18:11:52Z",
       "text": "JUST IN: Bitcoin Core contributor jarolrod says they completed what he believes is the first post-quantum SHRINCS multisig transaction 👀\n\nDevelopers are moving with insane speed 👏 https://t.co/0dqDCni2Lo",
-      "likes": 863,
-      "reposts": 132,
+      "likes": 874,
+      "reposts": 135,
       "replies": 53,
-      "quotes": 17,
+      "quotes": 19,
       "topic_tags": [
         "shrincs",
         "signatures"
