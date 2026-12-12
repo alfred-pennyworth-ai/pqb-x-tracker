@@ -1,7 +1,7 @@
 {
   "sample": false,
   "schema_version": 1,
-  "updated_at": "2026-12-12T15:02:00Z",
+  "updated_at": "2026-12-12T15:32:30Z",
   "query_notes": "X search, no retweets: (bitcoin OR btc) + quantum/PQ terms (quantum, post-quantum, bip-360, bip-361, p2mr, shrincs, shrimps, qramp, checksigmux, tripwire, q-day, ml-dsa, sphincs, slh-dsa), relevancy-sorted over the last 14 days and recency-sorted over the last few hours; plus relevancy search of major bitcoin/crypto accounts over the last 5 days; engagement re-checked by id for existing posts; X news: bitcoin quantum. Engagement filter (Parker's rule): score = likes + 2*reposts + 2*quotes + replies, only posts with score >= 100 are included (no grace period for new posts); replies, other-chain quantum posts, and generic crypto-industry posts that do not concern Bitcoin are dropped; posts older than 14 days are dropped.",
   "posts": [
     {
@@ -201,10 +201,10 @@
       "author_name": "Watcher Guru",
       "created_at": "2026-12-12T14:43:25Z",
       "text": "JUST IN: Tether CEO Paolo Ardoino says Bitcoin will soon support post-quantum cryptography.",
-      "likes": 906,
-      "reposts": 84,
-      "replies": 112,
-      "quotes": 16,
+      "likes": 1665,
+      "reposts": 142,
+      "replies": 154,
+      "quotes": 26,
       "topic_tags": [
         "signatures"
       ]
@@ -539,7 +539,7 @@
       "author_name": "Zerokiosk",
       "created_at": "2026-12-12T08:56:41Z",
       "text": "Have quantum computers broken Bitcoin? Public information has not confirmed that.\n\nBitcoin developers have prioritized post-quantum signatures and plan to propose related changes.\n\nThe debate is a reminder that both privacy and cryptographic upgrades matter. Zerokiosk focuses on zero-knowledge privacy applications; it does not present them as a quantum-resistant solution.",
-      "likes": 322,
+      "likes": 321,
       "reposts": 4,
       "replies": 3,
       "quotes": 0,
@@ -555,7 +555,7 @@
       "author_name": "Bitcoin Magazine",
       "created_at": "2026-12-09T15:35:14Z",
       "text": "JUST IN: A Bitcoin miner from 2009 has moved 19,300 BTC since December 3rd, but none went to exchanges, according to Cairos Research.\n\n\"Transfers appear consistent with moving coins into newer wallets amid quantum security concerns rather than an immediate exchange sell-off.\" 👏 https://t.co/fdUvPx5Cpy",
-      "likes": 521,
+      "likes": 520,
       "reposts": 62,
       "replies": 66,
       "quotes": 9,
@@ -744,7 +744,7 @@
       "author_name": "Bitcoin Magazine",
       "created_at": "2026-12-11T18:11:52Z",
       "text": "JUST IN: Bitcoin Core contributor jarolrod says they completed what he believes is the first post-quantum SHRINCS multisig transaction 👀\n\nDevelopers are moving with insane speed 👏 https://t.co/0dqDCni2Lo",
-      "likes": 923,
+      "likes": 924,
       "reposts": 140,
       "replies": 52,
       "quotes": 21,
@@ -997,6 +997,13 @@
   ],
   "news": [
     {
+      "title": "Tether CEO Paolo Ardoino states Bitcoin will soon support post-quantum cryptography",
+      "url": "https://x.com/i/trending/2131771408552173948",
+      "source": "X",
+      "published_at": "2026-12-12T15:27:37Z",
+      "summary": "Tether CEO Paolo Ardoino announced that Bitcoin will soon implement post-quantum cryptography to protect against future quantum computing threats. He emphasized that no one disputes the need for this upgrade and that the crypto industry is actively preparing with developers working toward strict timelines."
+    },
+    {
       "title": "Binance Launches Post-Quantum Security Hub with $10 Million Funding and Moves 340,525 BTC to New Cold Wallets",
       "url": "https://x.com/i/trending/2131667648890954114",
       "source": "X",
@@ -1128,13 +1135,6 @@
       "source": "X",
       "published_at": "2026-12-09T01:33:35Z",
       "summary": "Twitch streamer Rasmr, known for meme coin trading, hosted Clavicular—real name Braden Peters, a looksmaxxing influencer—for a December 8 discussion on quantum cryptography's potential dangers to Bitcoin. They addressed vulnerabilities in older wallets with exposed public keys, amid ongoing community talks about post-quantum upgrades, even as no large-scale quantum attacks exist yet. Reactions ranged from excitement over re-engaging everyday crypto participants to jokes about drinking games and intellectual role-play, with memes likening it to Socrates and Plato or Ali vs. Frazier."
-    },
-    {
-      "title": "Lil Pump Claims Lyrics Reference Lean Verification Language in Bitcoin Chat",
-      "url": "https://x.com/i/trending/2130452408794861734",
-      "source": "X",
-      "published_at": "2026-12-09T00:17:08Z",
-      "summary": "On December 8, the rapper joined a discussion with Clavicular on Bitcoin's need for post-quantum upgrades to counter AI and quantum threats. He backed calls for native signatures, closing Taproot gaps, and a migration window for older coins. Memes flooded in, from circuit board images to Lean-style theorems joking about 'lean' costs, blending humor with real talks on formal verification and crypto security."
     }
   ]
 }
