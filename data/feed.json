@@ -1,7 +1,7 @@
 {
   "sample": false,
   "schema_version": 1,
-  "updated_at": "2026-12-12T17:02:17Z",
+  "updated_at": "2026-12-12T17:36:22Z",
   "query_notes": "X search, no retweets: (bitcoin OR btc) + quantum/PQ terms (quantum, post-quantum, bip-360, bip-361, p2mr, shrincs, shrimps, qramp, checksigmux, tripwire, q-day, ml-dsa, sphincs, slh-dsa), relevancy-sorted over the last 14 days and recency-sorted over the last few hours; plus relevancy search of major bitcoin/crypto accounts over the last 5 days; engagement re-checked by id for existing posts; X news: bitcoin quantum. Engagement filter (Parker's rule): score = likes + 2*reposts + 2*quotes + replies, only posts with score >= 100 are included (no grace period for new posts); replies, other-chain quantum posts, and generic crypto-industry posts that do not concern Bitcoin are dropped; posts older than 14 days are dropped.",
   "posts": [
     {
@@ -91,10 +91,10 @@
       "author_name": "Documenting ₿itcoin 📄",
       "created_at": "2026-12-08T16:23:53Z",
       "text": "Bitcoin has updated its cryptography three times.\n\nIn 2012, to P2SH.\n\nIn 2017, to P2WPKH and P2WSH.\n\nIn 2022, to P2TR.\n\nNext, it can update to post-quantum. https://t.co/619CkHbARy",
-      "likes": 1608,
+      "likes": 1609,
       "reposts": 390,
       "replies": 48,
-      "quotes": 24,
+      "quotes": 25,
       "topic_tags": [
         "signatures"
       ]
@@ -121,7 +121,7 @@
       "author_name": "Bitcoin Security Consortium",
       "created_at": "2026-11-30T16:47:58Z",
       "text": "On the reported AI cryptography result:\n\n- Bitcoin is unaffected.\n- Bitcoin doesn't use lattice cryptography. Its signatures are ECDSA and Schnorr on secp256k1.\n- The result is reportedly a quantum algorithm against module lattices, the type used in NIST's ML-DSA and ML-KEM.\n- It's quantum-only and nothing changes against today's computers. Quantum computers that could run it don't exist.\n- If it holds up, lattice-based post-quantum schemes may be at risk. Hash-based ones, like NIST's SLH-DSA and SHRINCS, rely only on hash functions and are unaffected.\n- Little immediate practical impact, but worth taking seriously for other systems than Bitcoin, contemplating using lattice based signatures.\n\nResearch on alternatives like hash-based signatures is a sensible response and the Bitcoin community continues exactly this such work.",
-      "likes": 1151,
+      "likes": 1150,
       "reposts": 226,
       "replies": 42,
       "quotes": 30,
@@ -201,10 +201,10 @@
       "author_name": "Watcher Guru",
       "created_at": "2026-12-12T14:43:25Z",
       "text": "JUST IN: Tether CEO Paolo Ardoino says Bitcoin will soon support post-quantum cryptography.",
-      "likes": 2671,
-      "reposts": 210,
-      "replies": 198,
-      "quotes": 36,
+      "likes": 2876,
+      "reposts": 226,
+      "replies": 203,
+      "quotes": 39,
       "topic_tags": [
         "signatures"
       ]
@@ -744,8 +744,8 @@
       "author_name": "Bitcoin Magazine",
       "created_at": "2026-12-11T18:11:52Z",
       "text": "JUST IN: Bitcoin Core contributor jarolrod says they completed what he believes is the first post-quantum SHRINCS multisig transaction 👀\n\nDevelopers are moving with insane speed 👏 https://t.co/0dqDCni2Lo",
-      "likes": 938,
-      "reposts": 147,
+      "likes": 943,
+      "reposts": 148,
       "replies": 53,
       "quotes": 21,
       "topic_tags": [
@@ -984,7 +984,7 @@
       "author_name": "Wu Blockchain",
       "created_at": "2026-12-11T00:00:00Z",
       "text": "Adam Back: Rushing Bitcoin's Post-Quantum Upgrade Could Introduce New Security Vulnerabilities\n\nOn December 5, Blockstream CEO Adam Back @adam3us said that Bitcoin's post-quantum upgrade requires careful planning. Rushing to adopt cryptographic schemes that have not been thoroughly tested could instead introduce new security risks. \n\nHe believes hash-based signature schemes such as SHRINCS are a more reliable choice than lattice-based cryptography. Their relatively simple mathematical structure leaves less room for AI to discover breakthrough mathematical patterns and makes it harder for quantum computers to gain an advantage by exploiting specific mathematical structures. Development of this technology has already reached a relatively advanced stage.",
-      "likes": 120,
+      "likes": 121,
       "reposts": 20,
       "replies": 19,
       "quotes": 3,
