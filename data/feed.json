@@ -1,7 +1,7 @@
 {
   "sample": false,
   "schema_version": 1,
-  "updated_at": "2026-12-12T08:09:36Z",
+  "updated_at": "2026-12-12T08:33:39Z",
   "query_notes": "X search, no retweets: (bitcoin OR btc) + quantum/PQ terms (quantum, post-quantum, bip-360, bip-361, p2mr, shrincs, shrimps, qramp, checksigmux, tripwire, q-day, ml-dsa, sphincs, slh-dsa), relevancy-sorted over the last 14 days and recency-sorted over the last few hours; plus relevancy search of major bitcoin/crypto accounts over the last 5 days; engagement re-checked by id for existing posts; X news: bitcoin quantum. Engagement filter (Parker's rule): score = likes + 2*reposts + 2*quotes + replies, only posts with score >= 100 are included (no grace period for new posts); replies, other-chain quantum posts, and generic crypto-industry posts that do not concern Bitcoin are dropped; posts older than 14 days are dropped.",
   "posts": [
     {
@@ -281,7 +281,7 @@
       "author_name": "Documenting ₿itcoin 📄",
       "created_at": "2026-12-09T11:44:45Z",
       "text": "₿𝗥𝗘𝗔𝗞𝗜𝗡𝗚: 5,000 new quantum secure Bitcoin transactions have been sent on the blockchain.",
-      "likes": 1225,
+      "likes": 1224,
       "reposts": 96,
       "replies": 40,
       "quotes": 3,
@@ -746,9 +746,9 @@
       "author_name": "Bitcoin Magazine",
       "created_at": "2026-12-11T18:11:52Z",
       "text": "JUST IN: Bitcoin Core contributor jarolrod says they completed what he believes is the first post-quantum SHRINCS multisig transaction 👀\n\nDevelopers are moving with insane speed 👏 https://t.co/0dqDCni2Lo",
-      "likes": 850,
-      "reposts": 131,
-      "replies": 51,
+      "likes": 857,
+      "reposts": 132,
+      "replies": 53,
       "quotes": 17,
       "topic_tags": [
         "shrincs",
@@ -987,7 +987,7 @@
       "created_at": "2026-12-11T00:00:00Z",
       "text": "Adam Back: Rushing Bitcoin's Post-Quantum Upgrade Could Introduce New Security Vulnerabilities\n\nOn December 5, Blockstream CEO Adam Back @adam3us said that Bitcoin's post-quantum upgrade requires careful planning. Rushing to adopt cryptographic schemes that have not been thoroughly tested could instead introduce new security risks. \n\nHe believes hash-based signature schemes such as SHRINCS are a more reliable choice than lattice-based cryptography. Their relatively simple mathematical structure leaves less room for AI to discover breakthrough mathematical patterns and makes it harder for quantum computers to gain an advantage by exploiting specific mathematical structures. Development of this technology has already reached a relatively advanced stage.",
       "likes": 119,
-      "reposts": 19,
+      "reposts": 20,
       "replies": 19,
       "quotes": 3,
       "topic_tags": [
@@ -998,6 +998,13 @@
     }
   ],
   "news": [
+    {
+      "title": "Binance Launches Post-Quantum Security Hub with $10 Million Funding and Moves 340,525 BTC to New Cold Wallets",
+      "url": "https://x.com/i/trending/2131667648890954114",
+      "source": "X",
+      "published_at": "2026-12-12T08:33:20Z",
+      "summary": "Binance announced a Post-Quantum Security Hub, committing at least $10 million to open-source research for Bitcoin Core, Ethereum, and other chains. The exchange migrated 340,525 BTC to fresh cold wallets with unexposed public keys and plans updated Proof of Reserves. These actions address long-term quantum computing risks, with support for ecosystem projects including technical assessments and key migrations under independent oversight."
+    },
     {
       "title": "Bill Gates warns on CNBC that AI enables breaking Bitcoin's cryptography as Binance invests $10 million in post-quantum crypto security",
       "url": "https://x.com/i/trending/2131617457429508474",
@@ -1130,13 +1137,6 @@
       "source": "X",
       "published_at": "2026-12-09T00:17:08Z",
       "summary": "On December 8, the rapper joined a discussion with Clavicular on Bitcoin's need for post-quantum upgrades to counter AI and quantum threats. He backed calls for native signatures, closing Taproot gaps, and a migration window for older coins. Memes flooded in, from circuit board images to Lean-style theorems joking about 'lean' costs, blending humor with real talks on formal verification and crypto security."
-    },
-    {
-      "title": "The Economist Questions Bitcoin's Survival Amid Quantum Fears",
-      "url": "https://x.com/i/trending/2130436485555843378",
-      "source": "X",
-      "published_at": "2026-12-08T23:15:29Z",
-      "summary": "The magazine revives its Bitcoin skepticism, warning that cryptography breakthroughs from AI and quantum advances could crack vulnerable addresses, including 30% of the supply with exposed public keys. Researcher Kyle Soska downplays the impact, noting a potential 2 million Bitcoin sell-off would be smaller than major AI IPOs and could clear fast. Bitcoin fans see it as another failed obituary, citing the asset's history of bouncing back amid ETF inflows and ongoing quantum-resistant upgrades, with price holding near $47,400 on December 8."
     }
   ]
 }
