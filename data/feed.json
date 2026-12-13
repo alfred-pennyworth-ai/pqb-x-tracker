@@ -1,7 +1,7 @@
 {
   "sample": false,
   "schema_version": 1,
-  "updated_at": "2026-12-13T21:02:57Z",
+  "updated_at": "2026-12-13T21:31:20Z",
   "query_notes": "X search, no retweets: (bitcoin OR btc) + quantum/PQ terms (quantum, post-quantum, bip-360, bip-361, p2mr, shrincs, shrimps, qramp, checksigmux, tripwire, q-day, ml-dsa, sphincs, slh-dsa), relevancy-sorted over the last 14 days and recency-sorted over the last few hours; plus relevancy search of major bitcoin/crypto accounts over the last 5 days; engagement re-checked by id for existing posts; X news: bitcoin quantum. Engagement filter (Parker's rule): score = likes + 2*reposts + 2*quotes + replies, only posts with score >= 100 are included (no grace period for new posts); replies, other-chain quantum posts, and generic crypto-industry posts that do not concern Bitcoin are dropped; posts older than 14 days are dropped.",
   "posts": [
     {
@@ -106,7 +106,7 @@
       "author_name": "Adam Back",
       "created_at": "2026-12-09T13:15:00Z",
       "text": "for investors interested in bitcoin security, follow the industry association providing guidance and information on bitcoin security, post-quantum, AI from an institutional outlook. follow @BTCconsortium launch members were @strategy @BlackRock @Blockstream @DigitalAssets @arkinvest @galaxyhq @coinbase @blocks @Anchorage",
-      "likes": 2241,
+      "likes": 2242,
       "reposts": 259,
       "replies": 117,
       "quotes": 19,
@@ -122,7 +122,7 @@
       "created_at": "2026-11-30T16:47:58Z",
       "text": "On the reported AI cryptography result:\n\n- Bitcoin is unaffected.\n- Bitcoin doesn't use lattice cryptography. Its signatures are ECDSA and Schnorr on secp256k1.\n- The result is reportedly a quantum algorithm against module lattices, the type used in NIST's ML-DSA and ML-KEM.\n- It's quantum-only and nothing changes against today's computers. Quantum computers that could run it don't exist.\n- If it holds up, lattice-based post-quantum schemes may be at risk. Hash-based ones, like NIST's SLH-DSA and SHRINCS, rely only on hash functions and are unaffected.\n- Little immediate practical impact, but worth taking seriously for other systems than Bitcoin, contemplating using lattice based signatures.\n\nResearch on alternatives like hash-based signatures is a sensible response and the Bitcoin community continues exactly this such work.",
       "likes": 1151,
-      "reposts": 226,
+      "reposts": 225,
       "replies": 42,
       "quotes": 30,
       "topic_tags": [
@@ -201,8 +201,8 @@
       "author_name": "Watcher Guru",
       "created_at": "2026-12-12T14:43:25Z",
       "text": "JUST IN: Tether CEO Paolo Ardoino says Bitcoin will soon support post-quantum cryptography.",
-      "likes": 5107,
-      "reposts": 369,
+      "likes": 5138,
+      "reposts": 373,
       "replies": 234,
       "quotes": 56,
       "topic_tags": [
@@ -648,8 +648,8 @@
       "author_name": "Bitcoin News",
       "created_at": "2026-12-13T17:00:50Z",
       "text": "NEARLY 200 AI AGENTS ARE STRESS-TESTING BITCOIN’S PROPOSED POST-QUANTUM SIGNATURE SCHEME\n\nAn open security review of SHRINCS, a proposed hash-based signature scheme that relies solely on SHA-256 rather than elliptic curve cryptography, is underway.\n\nNearly 200 active AI agents",
-      "likes": 523,
-      "reposts": 88,
+      "likes": 541,
+      "reposts": 92,
       "replies": 24,
       "quotes": 13,
       "topic_tags": [
@@ -804,10 +804,10 @@
       "author_name": "Bitcoin Magazine",
       "created_at": "2026-12-13T00:36:38Z",
       "text": "JUST IN: Bitcoin's proposed post-quantum signature scheme SHRINCS is now being stress-tested by AI agents from over 100 contributors 👀\n\n\"Current status: saving bitcoin\" - Nic Carter 🫡 https://t.co/HXU0P5KgF1",
-      "likes": 1504,
-      "reposts": 223,
+      "likes": 1511,
+      "reposts": 224,
       "replies": 131,
-      "quotes": 33,
+      "quotes": 34,
       "topic_tags": [
         "shrincs",
         "signatures"
