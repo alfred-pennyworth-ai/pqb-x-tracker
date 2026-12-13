@@ -1,7 +1,7 @@
 {
   "sample": false,
   "schema_version": 1,
-  "updated_at": "2026-12-13T04:37:27Z",
+  "updated_at": "2026-12-13T05:06:28Z",
   "query_notes": "X search, no retweets: (bitcoin OR btc) + quantum/PQ terms (quantum, post-quantum, bip-360, bip-361, p2mr, shrincs, shrimps, qramp, checksigmux, tripwire, q-day, ml-dsa, sphincs, slh-dsa), relevancy-sorted over the last 14 days and recency-sorted over the last few hours; plus relevancy search of major bitcoin/crypto accounts over the last 5 days; engagement re-checked by id for existing posts; X news: bitcoin quantum. Engagement filter (Parker's rule): score = likes + 2*reposts + 2*quotes + replies, only posts with score >= 100 are included (no grace period for new posts); replies, other-chain quantum posts, and generic crypto-industry posts that do not concern Bitcoin are dropped; posts older than 14 days are dropped.",
   "posts": [
     {
@@ -91,7 +91,7 @@
       "author_name": "Documenting ₿itcoin 📄",
       "created_at": "2026-12-08T16:23:53Z",
       "text": "Bitcoin has updated its cryptography three times.\n\nIn 2012, to P2SH.\n\nIn 2017, to P2WPKH and P2WSH.\n\nIn 2022, to P2TR.\n\nNext, it can update to post-quantum. https://t.co/619CkHbARy",
-      "likes": 1615,
+      "likes": 1616,
       "reposts": 391,
       "replies": 48,
       "quotes": 25,
@@ -108,7 +108,7 @@
       "text": "for investors interested in bitcoin security, follow the industry association providing guidance and information on bitcoin security, post-quantum, AI from an institutional outlook. follow @BTCconsortium launch members were @strategy @BlackRock @Blockstream @DigitalAssets @arkinvest @galaxyhq @coinbase @blocks @Anchorage",
       "likes": 2240,
       "reposts": 260,
-      "replies": 116,
+      "replies": 117,
       "quotes": 19,
       "topic_tags": [
         "research"
@@ -201,9 +201,9 @@
       "author_name": "Watcher Guru",
       "created_at": "2026-12-12T14:43:25Z",
       "text": "JUST IN: Tether CEO Paolo Ardoino says Bitcoin will soon support post-quantum cryptography.",
-      "likes": 4330,
-      "reposts": 324,
-      "replies": 225,
+      "likes": 4350,
+      "reposts": 327,
+      "replies": 226,
       "quotes": 48,
       "topic_tags": [
         "signatures"
@@ -540,7 +540,7 @@
       "created_at": "2026-12-12T08:56:41Z",
       "text": "Have quantum computers broken Bitcoin? Public information has not confirmed that.\n\nBitcoin developers have prioritized post-quantum signatures and plan to propose related changes.\n\nThe debate is a reminder that both privacy and cryptographic upgrades matter. Zerokiosk focuses on zero-knowledge privacy applications; it does not present them as a quantum-resistant solution.",
       "likes": 320,
-      "reposts": 18,
+      "reposts": 19,
       "replies": 3,
       "quotes": 0,
       "topic_tags": [
@@ -822,10 +822,10 @@
       "author_name": "Bitcoin Magazine",
       "created_at": "2026-12-13T00:36:38Z",
       "text": "JUST IN: Bitcoin's proposed post-quantum signature scheme SHRINCS is now being stress-tested by AI agents from over 100 contributors 👀\n\n\"Current status: saving bitcoin\" - Nic Carter 🫡 https://t.co/HXU0P5KgF1",
-      "likes": 651,
-      "reposts": 96,
-      "replies": 61,
-      "quotes": 18,
+      "likes": 687,
+      "reposts": 99,
+      "replies": 65,
+      "quotes": 19,
       "topic_tags": [
         "shrincs",
         "signatures"
@@ -1013,6 +1013,13 @@
   ],
   "news": [
     {
+      "title": "BlackRock and Fidelity Join Bitcoin Security Consortium to Defend Against AI and Quantum Threats Amid Satoshi Nakamoto Coins Debate",
+      "url": "https://x.com/i/trending/2131971211777241117",
+      "source": "X",
+      "published_at": "2026-12-13T05:02:57Z",
+      "summary": "BlackRock, Fidelity, Coinbase, Galaxy Digital, and Strategy formed the Bitcoin Security Consortium to invest $15 million in security research addressing AI and quantum computing risks to Bitcoin transactions. The effort sparks debate over disabling legacy authorization methods, which could freeze approximately 1.1 million BTC believed to belong to Satoshi Nakamoto, versus leaving them vulnerable to potential future hacks. Chainalysis reported over $30 billion in Bitcoin moved from quantum-exposed addresses in about a week following an NSA warning, involving over 610,000 transactions and reducing the exposed share from 35.9% to 33%."
+    },
+    {
       "title": "Over $30 Billion in Bitcoin Moved from Quantum-Vulnerable Addresses in One Week Following NSA Warning",
       "url": "https://x.com/i/trending/2131920535495836034",
       "source": "X",
@@ -1144,13 +1151,6 @@
       "source": "X",
       "published_at": "2026-12-09T13:52:07Z",
       "summary": "Bitcoin took early action with an 18-month R&D push, deploying the SHRINCS post-quantum signature scheme on its Liquid Layer 2 network since March. A group of developers updated plans for the main network, keeping Satoshi's original curve while adding hybrid options with P-521 and SHRINCS after community input. Nine major firms like BlackRock and Coinbase formed a consortium to fund and test proposals by January, as Back noted plenty of time for users to prepare since real quantum risks are years away."
-    },
-    {
-      "title": "Binance Launches Quantum-Resistant Security Upgrades and $10M Program",
-      "url": "https://x.com/i/trending/2130551592889831879",
-      "source": "X",
-      "published_at": "2026-12-09T06:51:34Z",
-      "summary": "The exchange is restructuring its cold wallets by transferring assets in batches to new, unused public keys, followed by an updated Proof of Reserves for users to verify. They're also kicking off a Post-Quantum Support Program with at least $10 million to fund open-source developers, researchers, and projects like Bitcoin Core and Ethereum for post-quantum upgrades, selected by an independent expert committee with full transparency. Community members appreciate the proactive, collaborative steps, and stress that no user action is needed since current quantum tech poses no threat."
     }
   ]
 }
