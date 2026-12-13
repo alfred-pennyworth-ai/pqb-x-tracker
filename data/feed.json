@@ -1,7 +1,7 @@
 {
   "sample": false,
   "schema_version": 1,
-  "updated_at": "2026-12-13T00:37:39Z",
+  "updated_at": "2026-12-13T01:01:17Z",
   "query_notes": "X search, no retweets: (bitcoin OR btc) + quantum/PQ terms (quantum, post-quantum, bip-360, bip-361, p2mr, shrincs, shrimps, qramp, checksigmux, tripwire, q-day, ml-dsa, sphincs, slh-dsa), relevancy-sorted over the last 14 days and recency-sorted over the last few hours; plus relevancy search of major bitcoin/crypto accounts over the last 5 days; engagement re-checked by id for existing posts; X news: bitcoin quantum. Engagement filter (Parker's rule): score = likes + 2*reposts + 2*quotes + replies, only posts with score >= 100 are included (no grace period for new posts); replies, other-chain quantum posts, and generic crypto-industry posts that do not concern Bitcoin are dropped; posts older than 14 days are dropped.",
   "posts": [
     {
@@ -201,7 +201,7 @@
       "author_name": "Watcher Guru",
       "created_at": "2026-12-12T14:43:25Z",
       "text": "JUST IN: Tether CEO Paolo Ardoino says Bitcoin will soon support post-quantum cryptography.",
-      "likes": 4079,
+      "likes": 4117,
       "reposts": 310,
       "replies": 220,
       "quotes": 45,
@@ -810,6 +810,22 @@
       "reposts": 144,
       "replies": 73,
       "quotes": 18,
+      "topic_tags": [
+        "shrincs",
+        "signatures"
+      ]
+    },
+    {
+      "id": "2131911137671434263",
+      "url": "https://x.com/BitcoinMagazine/status/2131911137671434263",
+      "author_handle": "BitcoinMagazine",
+      "author_name": "Bitcoin Magazine",
+      "created_at": "2026-12-13T00:36:38Z",
+      "text": "JUST IN: Bitcoin's proposed post-quantum signature scheme SHRINCS is now being stress-tested by AI agents from over 100 contributors 👀\n\n\"Current status: saving bitcoin\" - Nic Carter 🫡 https://t.co/HXU0P5KgF1",
+      "likes": 91,
+      "reposts": 18,
+      "replies": 17,
+      "quotes": 1,
       "topic_tags": [
         "shrincs",
         "signatures"
