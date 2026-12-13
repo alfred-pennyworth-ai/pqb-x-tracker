@@ -1,7 +1,7 @@
 {
   "sample": false,
   "schema_version": 1,
-  "updated_at": "2026-12-13T09:04:40Z",
+  "updated_at": "2026-12-13T09:35:41Z",
   "query_notes": "X search, no retweets: (bitcoin OR btc) + quantum/PQ terms (quantum, post-quantum, bip-360, bip-361, p2mr, shrincs, shrimps, qramp, checksigmux, tripwire, q-day, ml-dsa, sphincs, slh-dsa), relevancy-sorted over the last 14 days and recency-sorted over the last few hours; plus relevancy search of major bitcoin/crypto accounts over the last 5 days; engagement re-checked by id for existing posts; X news: bitcoin quantum. Engagement filter (Parker's rule): score = likes + 2*reposts + 2*quotes + replies, only posts with score >= 100 are included (no grace period for new posts); replies, other-chain quantum posts, and generic crypto-industry posts that do not concern Bitcoin are dropped; posts older than 14 days are dropped.",
   "posts": [
     {
@@ -75,7 +75,7 @@
       "author_name": "Solid Intel 📡",
       "created_at": "2026-12-02T01:33:00Z",
       "text": "INTEL: NEW RESEARCH ENABLES QUANTUM-RESISTANT BITCOIN TRANSACTIONS WITHOUT A NETWORK UPGRADE https://t.co/2X4BqKOrOs",
-      "likes": 1644,
+      "likes": 1643,
       "reposts": 274,
       "replies": 55,
       "quotes": 98,
@@ -91,7 +91,7 @@
       "author_name": "Documenting ₿itcoin 📄",
       "created_at": "2026-12-08T16:23:53Z",
       "text": "Bitcoin has updated its cryptography three times.\n\nIn 2012, to P2SH.\n\nIn 2017, to P2WPKH and P2WSH.\n\nIn 2022, to P2TR.\n\nNext, it can update to post-quantum. https://t.co/619CkHbARy",
-      "likes": 1628,
+      "likes": 1631,
       "reposts": 393,
       "replies": 48,
       "quotes": 25,
@@ -201,8 +201,8 @@
       "author_name": "Watcher Guru",
       "created_at": "2026-12-12T14:43:25Z",
       "text": "JUST IN: Tether CEO Paolo Ardoino says Bitcoin will soon support post-quantum cryptography.",
-      "likes": 4533,
-      "reposts": 337,
+      "likes": 4550,
+      "reposts": 338,
       "replies": 229,
       "quotes": 50,
       "topic_tags": [
@@ -540,7 +540,7 @@
       "created_at": "2026-12-12T08:56:41Z",
       "text": "Have quantum computers broken Bitcoin? Public information has not confirmed that.\n\nBitcoin developers have prioritized post-quantum signatures and plan to propose related changes.\n\nThe debate is a reminder that both privacy and cryptographic upgrades matter. Zerokiosk focuses on zero-knowledge privacy applications; it does not present them as a quantum-resistant solution.",
       "likes": 317,
-      "reposts": 30,
+      "reposts": 32,
       "replies": 3,
       "quotes": 0,
       "topic_tags": [
@@ -822,10 +822,10 @@
       "author_name": "Bitcoin Magazine",
       "created_at": "2026-12-13T00:36:38Z",
       "text": "JUST IN: Bitcoin's proposed post-quantum signature scheme SHRINCS is now being stress-tested by AI agents from over 100 contributors 👀\n\n\"Current status: saving bitcoin\" - Nic Carter 🫡 https://t.co/HXU0P5KgF1",
-      "likes": 1027,
-      "reposts": 141,
-      "replies": 93,
-      "quotes": 26,
+      "likes": 1077,
+      "reposts": 145,
+      "replies": 98,
+      "quotes": 27,
       "topic_tags": [
         "shrincs",
         "signatures"
@@ -1017,9 +1017,9 @@
       "author_name": "IFreqs",
       "created_at": "2026-12-13T08:53:25Z",
       "text": "Quantum-exposed $BTC just fell by 914,000 coins in nine days. That's the fastest drop on record.\n\n\"Exposed\" means the public key is already visible onchain. A strong enough quantum computer could use it to find the private key. No known machine can today.\n\nPer @glassnode:\n\nDec 3: 7.27M BTC (36% of supply)\nDec 12: 6.36M BTC (32%)\n\nExchanges made up about 69% of the drop. On Dec 5, Binance said it's moving cold wallets to fresh addresses.\n\nBut old coins can't all follow. 1.95M BTC has been exposed since before 2015, including about 1.1M linked to Satoshi.\n\nCaveat: a fresh address isn't quantum-proof. Its key shows up once you spend from it.\n\nNext check: the 1.83M BTC still exposed on exchanges.\n\nShould coins that never move be frozen, or left alone?",
-      "likes": 106,
+      "likes": 149,
       "reposts": 0,
-      "replies": 2,
+      "replies": 21,
       "quotes": 0,
       "topic_tags": [
         "freeze",
