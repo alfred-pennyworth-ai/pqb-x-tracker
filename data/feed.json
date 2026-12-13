@@ -1,7 +1,7 @@
 {
   "sample": false,
   "schema_version": 1,
-  "updated_at": "2026-12-13T07:01:17Z",
+  "updated_at": "2026-12-13T07:35:46Z",
   "query_notes": "X search, no retweets: (bitcoin OR btc) + quantum/PQ terms (quantum, post-quantum, bip-360, bip-361, p2mr, shrincs, shrimps, qramp, checksigmux, tripwire, q-day, ml-dsa, sphincs, slh-dsa), relevancy-sorted over the last 14 days and recency-sorted over the last few hours; plus relevancy search of major bitcoin/crypto accounts over the last 5 days; engagement re-checked by id for existing posts; X news: bitcoin quantum. Engagement filter (Parker's rule): score = likes + 2*reposts + 2*quotes + replies, only posts with score >= 100 are included (no grace period for new posts); replies, other-chain quantum posts, and generic crypto-industry posts that do not concern Bitcoin are dropped; posts older than 14 days are dropped.",
   "posts": [
     {
@@ -91,7 +91,7 @@
       "author_name": "Documenting ₿itcoin 📄",
       "created_at": "2026-12-08T16:23:53Z",
       "text": "Bitcoin has updated its cryptography three times.\n\nIn 2012, to P2SH.\n\nIn 2017, to P2WPKH and P2WSH.\n\nIn 2022, to P2TR.\n\nNext, it can update to post-quantum. https://t.co/619CkHbARy",
-      "likes": 1623,
+      "likes": 1626,
       "reposts": 393,
       "replies": 48,
       "quotes": 25,
@@ -201,9 +201,9 @@
       "author_name": "Watcher Guru",
       "created_at": "2026-12-12T14:43:25Z",
       "text": "JUST IN: Tether CEO Paolo Ardoino says Bitcoin will soon support post-quantum cryptography.",
-      "likes": 4439,
+      "likes": 4468,
       "reposts": 335,
-      "replies": 226,
+      "replies": 227,
       "quotes": 50,
       "topic_tags": [
         "signatures"
@@ -540,7 +540,7 @@
       "created_at": "2026-12-12T08:56:41Z",
       "text": "Have quantum computers broken Bitcoin? Public information has not confirmed that.\n\nBitcoin developers have prioritized post-quantum signatures and plan to propose related changes.\n\nThe debate is a reminder that both privacy and cryptographic upgrades matter. Zerokiosk focuses on zero-knowledge privacy applications; it does not present them as a quantum-resistant solution.",
       "likes": 320,
-      "reposts": 24,
+      "reposts": 26,
       "replies": 3,
       "quotes": 0,
       "topic_tags": [
@@ -790,7 +790,7 @@
       "author_name": "BSCN",
       "created_at": "2026-12-02T05:43:10Z",
       "text": "BREAKING: New Fireblocks research enables quantum-resistant Bitcoin $BTC transactions without requiring a network upgrade.",
-      "likes": 139,
+      "likes": 138,
       "reposts": 14,
       "replies": 6,
       "quotes": 1,
@@ -822,10 +822,10 @@
       "author_name": "Bitcoin Magazine",
       "created_at": "2026-12-13T00:36:38Z",
       "text": "JUST IN: Bitcoin's proposed post-quantum signature scheme SHRINCS is now being stress-tested by AI agents from over 100 contributors 👀\n\n\"Current status: saving bitcoin\" - Nic Carter 🫡 https://t.co/HXU0P5KgF1",
-      "likes": 843,
-      "reposts": 121,
-      "replies": 80,
-      "quotes": 24,
+      "likes": 903,
+      "reposts": 125,
+      "replies": 81,
+      "quotes": 25,
       "topic_tags": [
         "shrincs",
         "signatures"
@@ -1013,6 +1013,13 @@
   ],
   "news": [
     {
+      "title": "Bitcoin's Proposed Post-Quantum SHRINCS Signature Scheme Stress-Tested by AI Agents from Over 100 Contributors",
+      "url": "https://x.com/i/trending/2132009854089019665",
+      "source": "X",
+      "published_at": "2026-12-13T07:15:28Z",
+      "summary": "Bitcoin Magazine reported that Bitcoin's proposed post-quantum signature scheme SHRINCS is undergoing stress-testing by AI agents from over 100 contributors. Nic Carter commented on its status as saving Bitcoin. Discussions highlight quantum threats to exposed public keys holding 6.04 million BTC, which is 30.2% of the supply."
+    },
+    {
       "title": "BlackRock and Fidelity Join Bitcoin Security Consortium to Defend Against AI and Quantum Threats Amid Satoshi Nakamoto Coins Debate",
       "url": "https://x.com/i/trending/2131971211777241117",
       "source": "X",
@@ -1144,13 +1151,6 @@
       "source": "X",
       "published_at": "2026-12-09T15:21:04Z",
       "summary": "Researchers from Google Quantum AI, including Tanuj Khattar and Ryan Babbush, calculated that networked quantum machines could theoretically crack Bitcoin and Ethereum's secp256k1 cryptography in about 21 seconds—fitting within block times—but stressed no such machines exist yet, with current chips at just 105 qubits. Bitcoin jumped above $50,000 and Ethereum topped $1,500 as markets rebounded, while developers noted quantum-resistant upgrades are already testing on Layer 2s and formal proposals are coming by early 2027. Experts like Adam Back and the Bitcoin Security Consortium emphasized the community is prepared, with real threats not expected until the 2030s."
-    },
-    {
-      "title": "Bitcoin Leads with Post-Quantum Security on Layer 2",
-      "url": "https://x.com/i/trending/2130658714373746918",
-      "source": "X",
-      "published_at": "2026-12-09T13:52:07Z",
-      "summary": "Bitcoin took early action with an 18-month R&D push, deploying the SHRINCS post-quantum signature scheme on its Liquid Layer 2 network since March. A group of developers updated plans for the main network, keeping Satoshi's original curve while adding hybrid options with P-521 and SHRINCS after community input. Nine major firms like BlackRock and Coinbase formed a consortium to fund and test proposals by January, as Back noted plenty of time for users to prepare since real quantum risks are years away."
     }
   ]
 }
