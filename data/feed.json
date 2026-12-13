@@ -1,7 +1,7 @@
 {
   "sample": false,
   "schema_version": 1,
-  "updated_at": "2026-12-13T01:01:17Z",
+  "updated_at": "2026-12-13T01:35:38Z",
   "query_notes": "X search, no retweets: (bitcoin OR btc) + quantum/PQ terms (quantum, post-quantum, bip-360, bip-361, p2mr, shrincs, shrimps, qramp, checksigmux, tripwire, q-day, ml-dsa, sphincs, slh-dsa), relevancy-sorted over the last 14 days and recency-sorted over the last few hours; plus relevancy search of major bitcoin/crypto accounts over the last 5 days; engagement re-checked by id for existing posts; X news: bitcoin quantum. Engagement filter (Parker's rule): score = likes + 2*reposts + 2*quotes + replies, only posts with score >= 100 are included (no grace period for new posts); replies, other-chain quantum posts, and generic crypto-industry posts that do not concern Bitcoin are dropped; posts older than 14 days are dropped.",
   "posts": [
     {
@@ -201,9 +201,9 @@
       "author_name": "Watcher Guru",
       "created_at": "2026-12-12T14:43:25Z",
       "text": "JUST IN: Tether CEO Paolo Ardoino says Bitcoin will soon support post-quantum cryptography.",
-      "likes": 4117,
-      "reposts": 310,
-      "replies": 220,
+      "likes": 4146,
+      "reposts": 312,
+      "replies": 221,
       "quotes": 45,
       "topic_tags": [
         "signatures"
@@ -282,7 +282,7 @@
       "created_at": "2026-12-09T12:13:32Z",
       "text": "JUST IN: Bitcoin developers release a revised quantum upgrade plan, to keep the original secp256k1 curve in hybrid signatures for \"additive security\" 👀 https://t.co/FDNUyzONq6",
       "likes": 915,
-      "reposts": 139,
+      "reposts": 138,
       "replies": 71,
       "quotes": 12,
       "topic_tags": [
@@ -358,7 +358,7 @@
       "author_name": "Cointelegraph",
       "created_at": "2026-12-07T15:25:52Z",
       "text": "🔥 BIG: The Bitcoin Security Consortium, backed by BlackRock, Coinbase and Fidelity, will fund and test Bitcoin developers’ post-quantum signature proposal.",
-      "likes": 456,
+      "likes": 455,
       "reposts": 58,
       "replies": 53,
       "quotes": 8,
@@ -540,7 +540,7 @@
       "created_at": "2026-12-12T08:56:41Z",
       "text": "Have quantum computers broken Bitcoin? Public information has not confirmed that.\n\nBitcoin developers have prioritized post-quantum signatures and plan to propose related changes.\n\nThe debate is a reminder that both privacy and cryptographic upgrades matter. Zerokiosk focuses on zero-knowledge privacy applications; it does not present them as a quantum-resistant solution.",
       "likes": 320,
-      "reposts": 10,
+      "reposts": 11,
       "replies": 3,
       "quotes": 0,
       "topic_tags": [
@@ -822,10 +822,10 @@
       "author_name": "Bitcoin Magazine",
       "created_at": "2026-12-13T00:36:38Z",
       "text": "JUST IN: Bitcoin's proposed post-quantum signature scheme SHRINCS is now being stress-tested by AI agents from over 100 contributors 👀\n\n\"Current status: saving bitcoin\" - Nic Carter 🫡 https://t.co/HXU0P5KgF1",
-      "likes": 91,
-      "reposts": 18,
-      "replies": 17,
-      "quotes": 1,
+      "likes": 229,
+      "reposts": 35,
+      "replies": 37,
+      "quotes": 11,
       "topic_tags": [
         "shrincs",
         "signatures"
@@ -1013,6 +1013,13 @@
   ],
   "news": [
     {
+      "title": "Over $30 Billion in Bitcoin Moved from Quantum-Vulnerable Addresses in One Week Following NSA Warning",
+      "url": "https://x.com/i/trending/2131920535495836034",
+      "source": "X",
+      "published_at": "2026-12-13T01:33:36Z",
+      "summary": "Chainalysis reported that more than $30 billion worth of Bitcoin was transferred out of addresses vulnerable to quantum computing attacks via over 610,000 transactions in roughly one week after an NSA advisory on post-quantum cryptography. Bitcoin developers tested a quantum-resistant multi-sig transaction on a testnet."
+    },
+    {
       "title": "Bitcoin Developers Debate Secp256k1 Upgrades for Future Security",
       "url": "https://x.com/i/trending/2131656818182979684",
       "source": "X",
@@ -1144,13 +1151,6 @@
       "source": "X",
       "published_at": "2026-12-09T06:51:34Z",
       "summary": "The exchange is restructuring its cold wallets by transferring assets in batches to new, unused public keys, followed by an updated Proof of Reserves for users to verify. They're also kicking off a Post-Quantum Support Program with at least $10 million to fund open-source developers, researchers, and projects like Bitcoin Core and Ethereum for post-quantum upgrades, selected by an independent expert committee with full transparency. Community members appreciate the proactive, collaborative steps, and stress that no user action is needed since current quantum tech poses no threat."
-    },
-    {
-      "title": "Bitcoin Community Debates Satoshi's Dormant Coins Amid Quantum Fears",
-      "url": "https://x.com/i/trending/2130364396098486440",
-      "source": "X",
-      "published_at": "2026-12-09T01:38:20Z",
-      "summary": "In a recent Counterparty show interview, cryptocurrency researcher Kyle Soska downplayed fears of a massive sell-off from Satoshi's dormant coins, noting their $30,000-$40,000 per coin value would total less than major tech raises like Anthropic's IPO. He argued that absorbing this supply on exchanges like Coinbase could clear overhangs and rally the market toward a 'pristine' Bitcoin. While some worry about property rights, AI targeting keys, or price crashes from quantum threats, Soska sees it strengthening the asset long-term amid accelerating post-quantum upgrades by mid-2027."
     }
   ]
 }
