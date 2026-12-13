@@ -1,7 +1,7 @@
 {
   "sample": false,
   "schema_version": 1,
-  "updated_at": "2026-12-13T05:31:55Z",
+  "updated_at": "2026-12-13T06:10:03Z",
   "query_notes": "X search, no retweets: (bitcoin OR btc) + quantum/PQ terms (quantum, post-quantum, bip-360, bip-361, p2mr, shrincs, shrimps, qramp, checksigmux, tripwire, q-day, ml-dsa, sphincs, slh-dsa), relevancy-sorted over the last 14 days and recency-sorted over the last few hours; plus relevancy search of major bitcoin/crypto accounts over the last 5 days; engagement re-checked by id for existing posts; X news: bitcoin quantum. Engagement filter (Parker's rule): score = likes + 2*reposts + 2*quotes + replies, only posts with score >= 100 are included (no grace period for new posts); replies, other-chain quantum posts, and generic crypto-industry posts that do not concern Bitcoin are dropped; posts older than 14 days are dropped.",
   "posts": [
     {
@@ -14,7 +14,7 @@
       "likes": 7959,
       "reposts": 1430,
       "replies": 377,
-      "quotes": 662,
+      "quotes": 663,
       "topic_tags": [
         "q-day",
         "research"
@@ -91,8 +91,8 @@
       "author_name": "Documenting ₿itcoin 📄",
       "created_at": "2026-12-08T16:23:53Z",
       "text": "Bitcoin has updated its cryptography three times.\n\nIn 2012, to P2SH.\n\nIn 2017, to P2WPKH and P2WSH.\n\nIn 2022, to P2TR.\n\nNext, it can update to post-quantum. https://t.co/619CkHbARy",
-      "likes": 1618,
-      "reposts": 391,
+      "likes": 1620,
+      "reposts": 392,
       "replies": 48,
       "quotes": 25,
       "topic_tags": [
@@ -106,7 +106,7 @@
       "author_name": "Adam Back",
       "created_at": "2026-12-09T13:15:00Z",
       "text": "for investors interested in bitcoin security, follow the industry association providing guidance and information on bitcoin security, post-quantum, AI from an institutional outlook. follow @BTCconsortium launch members were @strategy @BlackRock @Blockstream @DigitalAssets @arkinvest @galaxyhq @coinbase @blocks @Anchorage",
-      "likes": 2241,
+      "likes": 2240,
       "reposts": 260,
       "replies": 117,
       "quotes": 19,
@@ -201,10 +201,10 @@
       "author_name": "Watcher Guru",
       "created_at": "2026-12-12T14:43:25Z",
       "text": "JUST IN: Tether CEO Paolo Ardoino says Bitcoin will soon support post-quantum cryptography.",
-      "likes": 4371,
-      "reposts": 331,
+      "likes": 4398,
+      "reposts": 333,
       "replies": 226,
-      "quotes": 49,
+      "quotes": 50,
       "topic_tags": [
         "signatures"
       ]
@@ -540,7 +540,7 @@
       "created_at": "2026-12-12T08:56:41Z",
       "text": "Have quantum computers broken Bitcoin? Public information has not confirmed that.\n\nBitcoin developers have prioritized post-quantum signatures and plan to propose related changes.\n\nThe debate is a reminder that both privacy and cryptographic upgrades matter. Zerokiosk focuses on zero-knowledge privacy applications; it does not present them as a quantum-resistant solution.",
       "likes": 320,
-      "reposts": 20,
+      "reposts": 22,
       "replies": 3,
       "quotes": 0,
       "topic_tags": [
@@ -744,7 +744,7 @@
       "author_name": "Bitcoin Magazine",
       "created_at": "2026-12-11T18:11:52Z",
       "text": "JUST IN: Bitcoin Core contributor jarolrod says they completed what he believes is the first post-quantum SHRINCS multisig transaction 👀\n\nDevelopers are moving with insane speed 👏 https://t.co/0dqDCni2Lo",
-      "likes": 965,
+      "likes": 964,
       "reposts": 152,
       "replies": 54,
       "quotes": 22,
@@ -822,10 +822,10 @@
       "author_name": "Bitcoin Magazine",
       "created_at": "2026-12-13T00:36:38Z",
       "text": "JUST IN: Bitcoin's proposed post-quantum signature scheme SHRINCS is now being stress-tested by AI agents from over 100 contributors 👀\n\n\"Current status: saving bitcoin\" - Nic Carter 🫡 https://t.co/HXU0P5KgF1",
-      "likes": 723,
-      "reposts": 104,
-      "replies": 67,
-      "quotes": 20,
+      "likes": 775,
+      "reposts": 110,
+      "replies": 74,
+      "quotes": 21,
       "topic_tags": [
         "shrincs",
         "signatures"
