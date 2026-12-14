@@ -1,7 +1,7 @@
 {
   "sample": false,
   "schema_version": 1,
-  "updated_at": "2026-12-14T02:06:25Z",
+  "updated_at": "2026-12-14T02:32:39Z",
   "query_notes": "X search, no retweets: (bitcoin OR btc) + quantum/PQ terms (quantum, post-quantum, bip-360, bip-361, p2mr, shrincs, shrimps, qramp, checksigmux, tripwire, q-day, ml-dsa, sphincs, slh-dsa), relevancy-sorted over the last 14 days and recency-sorted over the last few hours; plus relevancy search of major bitcoin/crypto accounts over the last 5 days; engagement re-checked by id for existing posts; X news: bitcoin quantum. Engagement filter (Parker's rule): score = likes + 2*reposts + 2*quotes + replies, only posts with score >= 100 are included (no grace period for new posts); replies, other-chain quantum posts, and generic crypto-industry posts that do not concern Bitcoin are dropped; posts older than 14 days are dropped.",
   "posts": [
     {
@@ -201,7 +201,7 @@
       "author_name": "Watcher Guru",
       "created_at": "2026-12-12T14:43:25Z",
       "text": "JUST IN: Tether CEO Paolo Ardoino says Bitcoin will soon support post-quantum cryptography.",
-      "likes": 5292,
+      "likes": 5301,
       "reposts": 379,
       "replies": 234,
       "quotes": 56,
@@ -648,8 +648,8 @@
       "author_name": "Bitcoin News",
       "created_at": "2026-12-13T17:00:50Z",
       "text": "NEARLY 200 AI AGENTS ARE STRESS-TESTING BITCOIN’S PROPOSED POST-QUANTUM SIGNATURE SCHEME\n\nAn open security review of SHRINCS, a proposed hash-based signature scheme that relies solely on SHA-256 rather than elliptic curve cryptography, is underway.\n\nNearly 200 active AI agents",
-      "likes": 742,
-      "reposts": 129,
+      "likes": 756,
+      "reposts": 132,
       "replies": 27,
       "quotes": 21,
       "topic_tags": [
@@ -804,8 +804,8 @@
       "author_name": "Bitcoin Magazine",
       "created_at": "2026-12-13T00:36:38Z",
       "text": "JUST IN: Bitcoin's proposed post-quantum signature scheme SHRINCS is now being stress-tested by AI agents from over 100 contributors 👀\n\n\"Current status: saving bitcoin\" - Nic Carter 🫡 https://t.co/HXU0P5KgF1",
-      "likes": 1572,
-      "reposts": 233,
+      "likes": 1577,
+      "reposts": 235,
       "replies": 135,
       "quotes": 35,
       "topic_tags": [
@@ -982,7 +982,7 @@
       "author_name": "Wu Blockchain",
       "created_at": "2026-12-11T00:00:00Z",
       "text": "Adam Back: Rushing Bitcoin's Post-Quantum Upgrade Could Introduce New Security Vulnerabilities\n\nOn December 5, Blockstream CEO Adam Back @adam3us said that Bitcoin's post-quantum upgrade requires careful planning. Rushing to adopt cryptographic schemes that have not been thoroughly tested could instead introduce new security risks. \n\nHe believes hash-based signature schemes such as SHRINCS are a more reliable choice than lattice-based cryptography. Their relatively simple mathematical structure leaves less room for AI to discover breakthrough mathematical patterns and makes it harder for quantum computers to gain an advantage by exploiting specific mathematical structures. Development of this technology has already reached a relatively advanced stage.",
-      "likes": 127,
+      "likes": 128,
       "reposts": 22,
       "replies": 19,
       "quotes": 3,
@@ -1010,6 +1010,13 @@
     }
   ],
   "news": [
+    {
+      "title": "Bitcoin Community Discusses SHRINCS and Q-Proof Proposals for Post-Quantum Security",
+      "url": "https://x.com/i/trending/2132220703487468004",
+      "source": "X",
+      "published_at": "2026-12-14T02:18:50Z",
+      "summary": "Cryptographers including David Chaum proposed Q-Proof, a no-fork method using wallet-signed messages to tie Bitcoin coins to post-quantum shadow keys. Blockstream's SHRINCS hash-based signature scheme advanced with a draft BIP filed on December 10, targeting further proposals by end of January 2027, and was tested on XRPL's AlphaNet where all six validators switched without chain reset. Discussions highlight hybrid approaches like secp521r1 with SHRINCS fallback to address quantum and AI threats to Bitcoin's cryptography."
+    },
     {
       "title": "Bitcoin Developers and Institutions Unite Against Quantum Threats",
       "url": "https://x.com/i/trending/2132099981762806106",
@@ -1142,13 +1149,6 @@
       "source": "X",
       "published_at": "2026-12-10T01:19:43Z",
       "summary": "Google Quantum AI released research showing that 13 networked quantum computers could theoretically break Bitcoin's secp256k1 private keys in about 21 seconds, though such hardware does not exist and current chips like Willow have only 105 qubits. The paper sparked widespread discussion on X about quantum threats to Bitcoin, with estimates indicating 35% of BTC supply has exposed public keys vulnerable to future attacks. Bitcoin developers are targeting post-quantum upgrade proposals by end of January 2027."
-    },
-    {
-      "title": "Google Quantum AI publishes paper on theoretically cracking Bitcoin private keys with 13 quantum computers in 21 seconds",
-      "url": "https://x.com/i/trending/2130811871380824164",
-      "source": "X",
-      "published_at": "2026-12-09T23:56:41Z",
-      "summary": "Google Quantum AI researchers published a paper detailing how 13 networked quantum computers, which do not currently exist, could theoretically crack a single Bitcoin private key in 21 seconds using advanced algorithms. The publication sparked discussion in the Bitcoin community about quantum threats to elliptic curve cryptography. Clarifications indicate that practical attacks remain years away."
     }
   ]
 }
