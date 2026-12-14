@@ -1,7 +1,7 @@
 {
   "sample": false,
   "schema_version": 1,
-  "updated_at": "2026-12-14T02:32:39Z",
+  "updated_at": "2026-12-14T03:08:29Z",
   "query_notes": "X search, no retweets: (bitcoin OR btc) + quantum/PQ terms (quantum, post-quantum, bip-360, bip-361, p2mr, shrincs, shrimps, qramp, checksigmux, tripwire, q-day, ml-dsa, sphincs, slh-dsa), relevancy-sorted over the last 14 days and recency-sorted over the last few hours; plus relevancy search of major bitcoin/crypto accounts over the last 5 days; engagement re-checked by id for existing posts; X news: bitcoin quantum. Engagement filter (Parker's rule): score = likes + 2*reposts + 2*quotes + replies, only posts with score >= 100 are included (no grace period for new posts); replies, other-chain quantum posts, and generic crypto-industry posts that do not concern Bitcoin are dropped; posts older than 14 days are dropped.",
   "posts": [
     {
@@ -59,8 +59,8 @@
       "author_name": "Documenting ₿itcoin 📄",
       "created_at": "2026-12-09T12:50:22Z",
       "text": "₿𝗥𝗘𝗔𝗞𝗜𝗡𝗚: Google researches discover it would take 13 quantum computers, that do not exist yet, connected together to break a single Bitcoin key. https://t.co/aC4EJIrvTA",
-      "likes": 3813,
-      "reposts": 654,
+      "likes": 3814,
+      "reposts": 655,
       "replies": 115,
       "quotes": 85,
       "topic_tags": [
@@ -138,7 +138,7 @@
       "author_name": "Bitcoin Magazine",
       "created_at": "2026-12-09T13:06:06Z",
       "text": "JUST IN: Google Quantum AI researchers estimate it would take 13 quantum computers (which do not currently exist) to crack a single Bitcoin key in about 21 seconds. 👀 https://t.co/sXXVTLYYK6",
-      "likes": 1435,
+      "likes": 1436,
       "reposts": 184,
       "replies": 187,
       "quotes": 62,
@@ -201,8 +201,8 @@
       "author_name": "Watcher Guru",
       "created_at": "2026-12-12T14:43:25Z",
       "text": "JUST IN: Tether CEO Paolo Ardoino says Bitcoin will soon support post-quantum cryptography.",
-      "likes": 5301,
-      "reposts": 379,
+      "likes": 5315,
+      "reposts": 380,
       "replies": 234,
       "quotes": 56,
       "topic_tags": [
@@ -264,7 +264,7 @@
       "author_name": "Bitcoin Magazine",
       "created_at": "2026-12-09T12:13:32Z",
       "text": "JUST IN: Bitcoin developers release a revised quantum upgrade plan, to keep the original secp256k1 curve in hybrid signatures for \"additive security\" 👀 https://t.co/FDNUyzONq6",
-      "likes": 912,
+      "likes": 913,
       "reposts": 137,
       "replies": 71,
       "quotes": 12,
@@ -279,7 +279,7 @@
       "author_name": "Documenting ₿itcoin 📄",
       "created_at": "2026-12-09T11:44:45Z",
       "text": "₿𝗥𝗘𝗔𝗞𝗜𝗡𝗚: 5,000 new quantum secure Bitcoin transactions have been sent on the blockchain.",
-      "likes": 1223,
+      "likes": 1224,
       "reposts": 96,
       "replies": 40,
       "quotes": 3,
@@ -454,8 +454,8 @@
       "author_name": "Documenting ₿itcoin 📄",
       "created_at": "2026-12-09T12:53:25Z",
       "text": "₿𝗥𝗘𝗔𝗞𝗜𝗡𝗚: Bitcoin developers updated their quantum plan after community feedback. They will keep Bitcoin’s original signature curve and add hybrid options that mix it with newer, more secure methods, including a quantum-resistant backup. https://t.co/1vycOmFhLq",
-      "likes": 509,
-      "reposts": 98,
+      "likes": 510,
+      "reposts": 99,
       "replies": 36,
       "quotes": 10,
       "topic_tags": [
@@ -521,8 +521,8 @@
       "author_name": "Bitcoin Magazine",
       "created_at": "2026-12-09T15:35:14Z",
       "text": "JUST IN: A Bitcoin miner from 2009 has moved 19,300 BTC since December 3rd, but none went to exchanges, according to Cairos Research.\n\n\"Transfers appear consistent with moving coins into newer wallets amid quantum security concerns rather than an immediate exchange sell-off.\" 👏 https://t.co/fdUvPx5Cpy",
-      "likes": 519,
-      "reposts": 63,
+      "likes": 520,
+      "reposts": 64,
       "replies": 66,
       "quotes": 10,
       "topic_tags": [
@@ -648,8 +648,8 @@
       "author_name": "Bitcoin News",
       "created_at": "2026-12-13T17:00:50Z",
       "text": "NEARLY 200 AI AGENTS ARE STRESS-TESTING BITCOIN’S PROPOSED POST-QUANTUM SIGNATURE SCHEME\n\nAn open security review of SHRINCS, a proposed hash-based signature scheme that relies solely on SHA-256 rather than elliptic curve cryptography, is underway.\n\nNearly 200 active AI agents",
-      "likes": 756,
-      "reposts": 132,
+      "likes": 769,
+      "reposts": 136,
       "replies": 27,
       "quotes": 21,
       "topic_tags": [
@@ -788,7 +788,7 @@
       "author_name": "Bitcoin Magazine",
       "created_at": "2026-12-10T19:18:33Z",
       "text": "JUST IN: A Bitcoin Improvement Proposal for the post-quantum signature scheme SHRINCS has been submitted 👀 https://t.co/djALJhPglz",
-      "likes": 1198,
+      "likes": 1199,
       "reposts": 143,
       "replies": 73,
       "quotes": 18,
@@ -804,8 +804,8 @@
       "author_name": "Bitcoin Magazine",
       "created_at": "2026-12-13T00:36:38Z",
       "text": "JUST IN: Bitcoin's proposed post-quantum signature scheme SHRINCS is now being stress-tested by AI agents from over 100 contributors 👀\n\n\"Current status: saving bitcoin\" - Nic Carter 🫡 https://t.co/HXU0P5KgF1",
-      "likes": 1577,
-      "reposts": 235,
+      "likes": 1580,
+      "reposts": 236,
       "replies": 135,
       "quotes": 35,
       "topic_tags": [
@@ -870,7 +870,7 @@
       "author_name": "Cointelegraph",
       "created_at": "2026-12-10T15:20:29Z",
       "text": "⚡️ INSIGHT: Vitalik Buterin weighs in on Bitcoin’s post-quantum upgrade debate, advocating for SHRINCS signature support and user choice over mandatory security mechanisms. https://t.co/y84H0rQ9Vc",
-      "likes": 306,
+      "likes": 307,
       "reposts": 19,
       "replies": 25,
       "quotes": 0,
@@ -951,7 +951,7 @@
       "author_name": "Bitcoin News",
       "created_at": "2026-12-11T01:50:49Z",
       "text": "BLOCK ACCELERATES POST-QUANTUM CRYPTOGRAPHIC UPGRADES\n\nJack Dorsey’s Block is accelerating post-quantum preparations across Cash App, Square, Bitkey, Proto and its corporate infrastructure.\n\n- Block will prioritize external network communications to protect customers against “Harvest Now, Decrypt Later” attacks.\n\n- Square is already using hybrid post-quantum key exchange in one of its hardware provisioning systems.\n\n- Block welcomes Bitcoin developers’ recently published cryptographic upgrade proposal and is evaluating it alongside industry partners.\n\n- Its teams are examining the implications for Bitcoin wallets, hardware, Lightning, transaction costs, recovery, signing performance and storage requirements.\n\n- Block emphasizes preserving existing cryptographic protections while introducing new ones.\n\n“Public review, testing and broad adoption across bitcoin will be essential before any proposal becomes part of the network.”",
-      "likes": 158,
+      "likes": 159,
       "reposts": 26,
       "replies": 10,
       "quotes": 1,
@@ -966,7 +966,7 @@
       "author_name": "Bitcoin News",
       "created_at": "2026-12-09T17:12:04Z",
       "text": "BITCOIN POST-QUANTUM PROPOSAL SEEKS TO PRESERVE USER CHOICE\n\nZEUS founder Evan Kaloudis has put forward a P2MR design that could bridge the divide between Bitcoin developers and community members by introducing post-quantum signatures while preserving the option to use secp256k1 https://t.co/yUF0XHgnhW https://t.co/Xh5ktTIIl5",
-      "likes": 68,
+      "likes": 69,
       "reposts": 8,
       "replies": 16,
       "quotes": 4,
@@ -1010,6 +1010,13 @@
     }
   ],
   "news": [
+    {
+      "title": "David Chaum Proposes Q-Proof to Secure Bitcoin Against Quantum Computing Threats Without Requiring a Protocol Fork",
+      "url": "https://x.com/i/trending/2132308893682507941",
+      "source": "X",
+      "published_at": "2026-12-14T03:03:04Z",
+      "summary": "Cryptographer David Chaum introduced Q-Proof, a method where Bitcoin wallets sign a message committing coins to a post-quantum shadow key using SLH-DSA based on SHA-256. The commitment is timestamped on Bitcoin's Timechain, allowing spends with the original key to confirm on-chain while wallets flag those lacking the post-quantum signature. Q-Proof supports legacy addresses starting with 1, 3, or bc1q, requires per-coin commitments, and includes a patent pledge for businesses holding no more than 10k BTC."
+    },
     {
       "title": "Bitcoin Community Discusses SHRINCS and Q-Proof Proposals for Post-Quantum Security",
       "url": "https://x.com/i/trending/2132220703487468004",
@@ -1142,13 +1149,6 @@
       "source": "X",
       "published_at": "2026-12-10T02:25:22Z",
       "summary": "Rob Hamilton of AnchorWatch completed a hybrid transaction using SHRINCS, P-521, and secp256k1 on a Ledger device, taking about one minute. Zach Herbert of Foundation signed a 96,000-sat transaction on a Passport Prime wallet in just 14.72 seconds via the SHRINCSnet test network. These tests on Blockstream's live signet show SHRINCS—a compact, hash-based scheme built on Bitcoin's SHA-256—running smoothly, as the community pushes for quantum-resistant upgrades through collaborative proposals and experiments."
-    },
-    {
-      "title": "Google Quantum AI Publishes Paper Estimating 13 Networked Quantum Computers Could Crack Bitcoin Private Key in 21 Seconds",
-      "url": "https://x.com/i/trending/2130832736118022391",
-      "source": "X",
-      "published_at": "2026-12-10T01:19:43Z",
-      "summary": "Google Quantum AI released research showing that 13 networked quantum computers could theoretically break Bitcoin's secp256k1 private keys in about 21 seconds, though such hardware does not exist and current chips like Willow have only 105 qubits. The paper sparked widespread discussion on X about quantum threats to Bitcoin, with estimates indicating 35% of BTC supply has exposed public keys vulnerable to future attacks. Bitcoin developers are targeting post-quantum upgrade proposals by end of January 2027."
     }
   ]
 }
