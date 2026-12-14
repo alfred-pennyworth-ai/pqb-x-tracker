@@ -1,7 +1,7 @@
 {
   "sample": false,
   "schema_version": 1,
-  "updated_at": "2026-12-14T21:33:48Z",
+  "updated_at": "2026-12-14T22:03:25Z",
   "query_notes": "X search, no retweets: (bitcoin OR btc) + quantum/PQ terms (quantum, post-quantum, bip-360, bip-361, p2mr, shrincs, shrimps, qramp, checksigmux, tripwire, q-day, ml-dsa, sphincs, slh-dsa), relevancy-sorted over the last 14 days and recency-sorted over the last few hours; plus relevancy search of major bitcoin/crypto accounts over the last 5 days; engagement re-checked by id for existing posts; X news: bitcoin quantum. Engagement filter (Parker's rule): score = likes + 2*reposts + 2*quotes + replies, only posts with score >= 100 are included (no grace period for new posts); replies, other-chain quantum posts, and generic crypto-industry posts that do not concern Bitcoin are dropped; posts older than 14 days are dropped.",
   "posts": [
     {
@@ -11,9 +11,9 @@
       "author_name": "Bitcoin Magazine",
       "created_at": "2026-12-14T13:42:26Z",
       "text": "JUST IN: Bitcoin's proposed post-quantum signature scheme SHRINCS is now being stress-tested by over 500 contributors using AI agents 👀\n\n1,192 findings accepted so far 🫡 https://t.co/ONHeP0OLty",
-      "likes": 1858,
-      "reposts": 240,
-      "replies": 89,
+      "likes": 1907,
+      "reposts": 246,
+      "replies": 91,
       "quotes": 25,
       "topic_tags": [
         "shrincs",
@@ -90,7 +90,7 @@
       "author_name": "Bitcoin Magazine",
       "created_at": "2026-12-13T00:36:38Z",
       "text": "JUST IN: Bitcoin's proposed post-quantum signature scheme SHRINCS is now being stress-tested by AI agents from over 100 contributors 👀\n\n\"Current status: saving bitcoin\" - Nic Carter 🫡 https://t.co/HXU0P5KgF1",
-      "likes": 1640,
+      "likes": 1639,
       "reposts": 244,
       "replies": 137,
       "quotes": 35,
@@ -106,8 +106,8 @@
       "author_name": "Watcher Guru",
       "created_at": "2026-12-12T14:43:25Z",
       "text": "JUST IN: Tether CEO Paolo Ardoino says Bitcoin will soon support post-quantum cryptography.",
-      "likes": 5515,
-      "reposts": 389,
+      "likes": 5516,
+      "reposts": 390,
       "replies": 237,
       "quotes": 57,
       "topic_tags": [
@@ -342,7 +342,7 @@
       "author_name": "Adam Back",
       "created_at": "2026-12-09T13:15:00Z",
       "text": "for investors interested in bitcoin security, follow the industry association providing guidance and information on bitcoin security, post-quantum, AI from an institutional outlook. follow @BTCconsortium launch members were @strategy @BlackRock @Blockstream @DigitalAssets @arkinvest @galaxyhq @coinbase @blocks @Anchorage",
-      "likes": 2242,
+      "likes": 2243,
       "reposts": 259,
       "replies": 117,
       "quotes": 19,
@@ -357,7 +357,7 @@
       "author_name": "The Wolf Of All Streets",
       "created_at": "2026-12-09T13:11:04Z",
       "text": "GOOGLE QUANTUM AI RESEARCHERS ESTIMATE 13 NETWORKED QUANTUM COMPUTERS COULD CRACK A BITCOIN $BTC PRIVATE KEY IN ABOUT 21 SECONDS\n\nNO MACHINE CAPABLE OF THE ATTACK EXISTS TODAY https://t.co/lpS4qfUxQK",
-      "likes": 238,
+      "likes": 237,
       "reposts": 18,
       "replies": 64,
       "quotes": 6,
@@ -686,7 +686,7 @@
       "author_name": "The Wolf Of All Streets",
       "created_at": "2026-12-07T15:47:35Z",
       "text": "BLACKROCK, COINBASE, FIDELITY AND STRATEGY BACK BITCOIN DEVELOPERS' PLAN TO PRIORITIZE POST-QUANTUM SIGNATURES FOR $BTC\n\nTHE BITCOIN SECURITY CONSORTIUM SAYS ITS MEMBERS WILL HELP FUND, REVIEW AND TEST THE PROPOSALS https://t.co/TRrbI4vteO",
-      "likes": 630,
+      "likes": 631,
       "reposts": 61,
       "replies": 38,
       "quotes": 2,
@@ -1041,6 +1041,13 @@
   ],
   "news": [
     {
+      "title": "David Chaum Releases Q-Proof Tool for Quantum-Resistant Bitcoin Protection and Bitcoin Holders Move $30 Billion from Vulnerable Addresses",
+      "url": "https://x.com/i/trending/2132591976310563264",
+      "source": "X",
+      "published_at": "2026-12-14T21:48:48Z",
+      "summary": "David Chaum introduced Q-Proof, an open-source tool that links Bitcoin holdings to a post-quantum shadow key via timestamped commitments without requiring a protocol fork, allowing wallets to flag spends lacking the shadow key signature. Chainalysis reported over $30 billion in Bitcoin moved from quantum-vulnerable addresses with exposed public keys in about a week, reducing the exposed native supply share from 35.9% to 33%, with most funds remaining in self-custody."
+    },
+    {
       "title": "Bitcoin Giants Fund $15 Million Push Against Quantum Threats",
       "url": "https://x.com/i/trending/2132099981762806106",
       "source": "X",
@@ -1172,13 +1179,6 @@
       "source": "X",
       "published_at": "2026-12-10T15:31:51Z",
       "summary": "The exchange plans to upgrade 100 percent of its stored Bitcoin to resist quantum and cryptographic attacks by January 19, 2027, with 85 percent of all platform assets following by February 28 and full coverage across protocols by year's end. This involves switching to single-use addresses for better security, starting with Bitcoin wallets in December and expanding to Ethereum and others, while most assets remain in cold storage. Over 80 organizations, including PayPal and Ripple, have joined a joint commitment to post-quantum research, reflecting proactive industry preparation amid government warnings—no current quantum computers pose an immediate threat."
-    },
-    {
-      "title": "Google Quantum AI publishes paper estimating 13 networked quantum computers could crack Bitcoin private key in 21 seconds",
-      "url": "https://x.com/i/trending/2131039900573090033",
-      "source": "X",
-      "published_at": "2026-12-10T15:02:47Z",
-      "summary": "Researchers from Google Quantum AI and KTH Royal Institute of Technology released a preprint estimating that 13 linked fault-tolerant quantum computers could derive a Bitcoin private key in approximately 21 seconds once the public key is exposed, such as during a transaction broadcast. The paper models a theoretical on-spend attack faster than Bitcoin's 10-minute block confirmation and emphasizes that such hardware does not exist today."
     }
   ]
 }
