@@ -1,7 +1,7 @@
 {
   "sample": false,
   "schema_version": 1,
-  "updated_at": "2026-12-14T14:07:29Z",
+  "updated_at": "2026-12-14T14:37:46Z",
   "query_notes": "X search, no retweets: (bitcoin OR btc) + quantum/PQ terms (quantum, post-quantum, bip-360, bip-361, p2mr, shrincs, shrimps, qramp, checksigmux, tripwire, q-day, ml-dsa, sphincs, slh-dsa), relevancy-sorted over the last 14 days and recency-sorted over the last few hours; plus relevancy search of major bitcoin/crypto accounts over the last 5 days; engagement re-checked by id for existing posts; X news: bitcoin quantum. Engagement filter (Parker's rule): score = likes + 2*reposts + 2*quotes + replies, only posts with score >= 100 are included (no grace period for new posts); replies, other-chain quantum posts, and generic crypto-industry posts that do not concern Bitcoin are dropped; posts older than 14 days are dropped.",
   "posts": [
     {
@@ -18,22 +18,6 @@
       "topic_tags": [
         "q-day",
         "research"
-      ]
-    },
-    {
-      "id": "2127406241932558499",
-      "url": "https://x.com/adam3us/status/2127406241932558499",
-      "author_handle": "adam3us",
-      "author_name": "Adam Back",
-      "created_at": "2026-11-30T14:15:48Z",
-      "text": "bitcoiners unaffected: BTC doesn't use NIST lattice-based ML-DSA (if that's even affected by leaked title rumor paper). quantum computers remain experimental for now. plus bitcoin's PQ signature proposal uses the more conservative hash based SLH-DSA optimized for bitcoin: SHRINCS",
-      "likes": 5176,
-      "reposts": 661,
-      "replies": 165,
-      "quotes": 73,
-      "topic_tags": [
-        "shrincs",
-        "signatures"
       ]
     },
     {
@@ -201,7 +185,7 @@
       "author_name": "Watcher Guru",
       "created_at": "2026-12-12T14:43:25Z",
       "text": "JUST IN: Tether CEO Paolo Ardoino says Bitcoin will soon support post-quantum cryptography.",
-      "likes": 5502,
+      "likes": 5509,
       "reposts": 388,
       "replies": 237,
       "quotes": 58,
@@ -438,10 +422,10 @@
       "author_name": "Bitcoin Magazine",
       "created_at": "2026-12-14T13:42:26Z",
       "text": "JUST IN: Bitcoin's proposed post-quantum signature scheme SHRINCS is now being stress-tested by over 500 contributors using AI agents 👀\n\n1,192 findings accepted so far 🫡 https://t.co/ONHeP0OLty",
-      "likes": 303,
-      "reposts": 37,
-      "replies": 24,
-      "quotes": 9,
+      "likes": 655,
+      "reposts": 83,
+      "replies": 38,
+      "quotes": 13,
       "topic_tags": [
         "shrincs",
         "signatures"
@@ -568,7 +552,7 @@
       "author_name": "Bitcoin News",
       "created_at": "2026-12-07T15:36:04Z",
       "text": "BITCOIN SECURITY CONSORTIUM BACKS POST-QUANTUM SIGNATURES\n\nBlackRock, Strategy, Fidelity, Coinbase, Blockstream, Block, Galaxy, ARK Invest and Anchorage Digital have pledged to support Bitcoin developers’ efforts to introduce post-quantum signatures.\n\nMembers will help fund, review and test proposals, commit engineering and cryptography resources, and prepare their infrastructure for an accelerated ecosystem-wide rollout of any changes that achieve consensus.\n\nThe consortium emphasized its commitment to respecting the independence of Bitcoin developers and the open development process.",
-      "likes": 228,
+      "likes": 229,
       "reposts": 32,
       "replies": 12,
       "quotes": 2,
@@ -664,10 +648,10 @@
       "author_name": "Bitcoin News",
       "created_at": "2026-12-13T17:00:50Z",
       "text": "NEARLY 200 AI AGENTS ARE STRESS-TESTING BITCOIN’S PROPOSED POST-QUANTUM SIGNATURE SCHEME\n\nAn open security review of SHRINCS, a proposed hash-based signature scheme that relies solely on SHA-256 rather than elliptic curve cryptography, is underway.\n\nNearly 200 active AI agents",
-      "likes": 944,
-      "reposts": 176,
+      "likes": 953,
+      "reposts": 177,
       "replies": 36,
-      "quotes": 27,
+      "quotes": 28,
       "topic_tags": [
         "shrincs",
         "signatures"
@@ -1031,7 +1015,7 @@
       "author_name": "Bitcoin News",
       "created_at": "2026-12-13T18:12:38Z",
       "text": "NEW: Kevin Loaec launches an interactive survey to gauge community sentiment on Bitcoin’s proposed cryptographic upgrades and identify areas of consensus.\n\nAmong the first 48 respondents:\n\n73% support adding quantum-resistant signatures in the next soft fork.\n\n67% don’t believe https://t.co/fVRG7Ndx48 https://t.co/fPZ9jWdQzI",
-      "likes": 72,
+      "likes": 73,
       "reposts": 12,
       "replies": 6,
       "quotes": 2,
