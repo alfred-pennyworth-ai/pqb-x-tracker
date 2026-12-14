@@ -1,7 +1,7 @@
 {
   "sample": false,
   "schema_version": 1,
-  "updated_at": "2026-12-14T13:36:55Z",
+  "updated_at": "2026-12-14T14:07:29Z",
   "query_notes": "X search, no retweets: (bitcoin OR btc) + quantum/PQ terms (quantum, post-quantum, bip-360, bip-361, p2mr, shrincs, shrimps, qramp, checksigmux, tripwire, q-day, ml-dsa, sphincs, slh-dsa), relevancy-sorted over the last 14 days and recency-sorted over the last few hours; plus relevancy search of major bitcoin/crypto accounts over the last 5 days; engagement re-checked by id for existing posts; X news: bitcoin quantum. Engagement filter (Parker's rule): score = likes + 2*reposts + 2*quotes + replies, only posts with score >= 100 are included (no grace period for new posts); replies, other-chain quantum posts, and generic crypto-industry posts that do not concern Bitcoin are dropped; posts older than 14 days are dropped.",
   "posts": [
     {
@@ -201,7 +201,7 @@
       "author_name": "Watcher Guru",
       "created_at": "2026-12-12T14:43:25Z",
       "text": "JUST IN: Tether CEO Paolo Ardoino says Bitcoin will soon support post-quantum cryptography.",
-      "likes": 5497,
+      "likes": 5502,
       "reposts": 388,
       "replies": 237,
       "quotes": 58,
@@ -248,7 +248,7 @@
       "author_name": "Bitcoin Archive",
       "created_at": "2026-12-07T20:30:13Z",
       "text": "COINBASE DONATES $1M TO LOCALHOST RESEARCH FOR BITCOIN SECURITY\n\n• Supports post-quantum and AI threat defense https://t.co/n12mQS7LIZ",
-      "likes": 797,
+      "likes": 798,
       "reposts": 73,
       "replies": 36,
       "quotes": 1,
@@ -264,7 +264,7 @@
       "author_name": "Bitcoin Magazine",
       "created_at": "2026-12-09T12:13:32Z",
       "text": "JUST IN: Bitcoin developers release a revised quantum upgrade plan, to keep the original secp256k1 curve in hybrid signatures for \"additive security\" 👀 https://t.co/FDNUyzONq6",
-      "likes": 912,
+      "likes": 913,
       "reposts": 137,
       "replies": 71,
       "quotes": 12,
@@ -428,6 +428,22 @@
       "replies": 11,
       "quotes": 9,
       "topic_tags": [
+        "signatures"
+      ]
+    },
+    {
+      "id": "2132471276459417695",
+      "url": "https://x.com/BitcoinMagazine/status/2132471276459417695",
+      "author_handle": "BitcoinMagazine",
+      "author_name": "Bitcoin Magazine",
+      "created_at": "2026-12-14T13:42:26Z",
+      "text": "JUST IN: Bitcoin's proposed post-quantum signature scheme SHRINCS is now being stress-tested by over 500 contributors using AI agents 👀\n\n1,192 findings accepted so far 🫡 https://t.co/ONHeP0OLty",
+      "likes": 303,
+      "reposts": 37,
+      "replies": 24,
+      "quotes": 9,
+      "topic_tags": [
+        "shrincs",
         "signatures"
       ]
     },
@@ -648,9 +664,9 @@
       "author_name": "Bitcoin News",
       "created_at": "2026-12-13T17:00:50Z",
       "text": "NEARLY 200 AI AGENTS ARE STRESS-TESTING BITCOIN’S PROPOSED POST-QUANTUM SIGNATURE SCHEME\n\nAn open security review of SHRINCS, a proposed hash-based signature scheme that relies solely on SHA-256 rather than elliptic curve cryptography, is underway.\n\nNearly 200 active AI agents",
-      "likes": 935,
-      "reposts": 172,
-      "replies": 35,
+      "likes": 944,
+      "reposts": 176,
+      "replies": 36,
       "quotes": 27,
       "topic_tags": [
         "shrincs",
@@ -726,7 +742,7 @@
       "author_name": "Bitcoin Magazine",
       "created_at": "2026-12-11T18:11:52Z",
       "text": "JUST IN: Bitcoin Core contributor jarolrod says they completed what he believes is the first post-quantum SHRINCS multisig transaction 👀\n\nDevelopers are moving with insane speed 👏 https://t.co/0dqDCni2Lo",
-      "likes": 972,
+      "likes": 973,
       "reposts": 151,
       "replies": 55,
       "quotes": 22,
@@ -804,9 +820,9 @@
       "author_name": "Bitcoin Magazine",
       "created_at": "2026-12-13T00:36:38Z",
       "text": "JUST IN: Bitcoin's proposed post-quantum signature scheme SHRINCS is now being stress-tested by AI agents from over 100 contributors 👀\n\n\"Current status: saving bitcoin\" - Nic Carter 🫡 https://t.co/HXU0P5KgF1",
-      "likes": 1637,
-      "reposts": 242,
-      "replies": 136,
+      "likes": 1638,
+      "reposts": 243,
+      "replies": 137,
       "quotes": 35,
       "topic_tags": [
         "shrincs",
@@ -982,7 +998,7 @@
       "author_name": "Wu Blockchain",
       "created_at": "2026-12-11T00:00:00Z",
       "text": "Adam Back: Rushing Bitcoin's Post-Quantum Upgrade Could Introduce New Security Vulnerabilities\n\nOn December 5, Blockstream CEO Adam Back @adam3us said that Bitcoin's post-quantum upgrade requires careful planning. Rushing to adopt cryptographic schemes that have not been thoroughly tested could instead introduce new security risks. \n\nHe believes hash-based signature schemes such as SHRINCS are a more reliable choice than lattice-based cryptography. Their relatively simple mathematical structure leaves less room for AI to discover breakthrough mathematical patterns and makes it harder for quantum computers to gain an advantage by exploiting specific mathematical structures. Development of this technology has already reached a relatively advanced stage.",
-      "likes": 129,
+      "likes": 130,
       "reposts": 22,
       "replies": 19,
       "quotes": 3,
@@ -1015,7 +1031,7 @@
       "author_name": "Bitcoin News",
       "created_at": "2026-12-13T18:12:38Z",
       "text": "NEW: Kevin Loaec launches an interactive survey to gauge community sentiment on Bitcoin’s proposed cryptographic upgrades and identify areas of consensus.\n\nAmong the first 48 respondents:\n\n73% support adding quantum-resistant signatures in the next soft fork.\n\n67% don’t believe https://t.co/fVRG7Ndx48 https://t.co/fPZ9jWdQzI",
-      "likes": 71,
+      "likes": 72,
       "reposts": 12,
       "replies": 6,
       "quotes": 2,
