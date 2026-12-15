@@ -1,7 +1,7 @@
 {
   "sample": false,
   "schema_version": 1,
-  "updated_at": "2026-12-15T22:36:18Z",
+  "updated_at": "2026-12-15T23:09:55Z",
   "query_notes": "X search, no retweets: (bitcoin OR btc) + quantum/PQ terms (quantum, post-quantum, bip-360, bip-361, p2mr, shrincs, shrimps, qramp, checksigmux, tripwire, q-day, ml-dsa, sphincs, slh-dsa), relevancy-sorted over the last 14 days and recency-sorted over the last few hours; plus relevancy search of major bitcoin/crypto accounts over the last 5 days; engagement re-checked by id for existing posts; X news: bitcoin quantum. Engagement filter (Parker's rule): score = likes + 2*reposts + 2*quotes + replies, only posts with score >= 100 are included (no grace period for new posts); replies, other-chain quantum posts, and generic crypto-industry posts that do not concern Bitcoin are dropped; posts older than 14 days are dropped.",
   "posts": [
     {
@@ -11,7 +11,7 @@
       "author_name": "Bitcoin Magazine",
       "created_at": "2026-12-14T13:42:26Z",
       "text": "JUST IN: Bitcoin's proposed post-quantum signature scheme SHRINCS is now being stress-tested by over 500 contributors using AI agents 👀\n\n1,192 findings accepted so far 🫡 https://t.co/ONHeP0OLty",
-      "likes": 2835,
+      "likes": 2839,
       "reposts": 390,
       "replies": 116,
       "quotes": 36,
@@ -27,10 +27,10 @@
       "author_name": "Bitcoin Magazine",
       "created_at": "2026-12-15T17:20:48Z",
       "text": "JUST IN: Post-quantum Bitcoin framework SHRINCS has been officially assigned BIP 363 👀\n\nThings are progressing quickly! 🚀 https://t.co/uPipfLUHyP",
-      "likes": 2517,
-      "reposts": 349,
-      "replies": 85,
-      "quotes": 33,
+      "likes": 2601,
+      "reposts": 357,
+      "replies": 87,
+      "quotes": 35,
       "topic_tags": [
         "shrincs",
         "signatures"
@@ -43,7 +43,7 @@
       "author_name": "Bitcoin News",
       "created_at": "2026-12-15T17:07:00Z",
       "text": "Post-quantum Bitcoin is moving forward faster than any bank. https://t.co/DkdFcRSHjC",
-      "likes": 314,
+      "likes": 326,
       "reposts": 20,
       "replies": 6,
       "quotes": 1,
@@ -264,8 +264,8 @@
       "author_name": "Binance",
       "created_at": "2026-12-15T14:04:17Z",
       "text": "Is Bitcoin ready for the quantum era?\n\nJoin Bitcoin developers, cryptography researchers and industry experts to explore Bitcoin's roadmap to quantum resistance and what it means for BTC holders.\n\n🎙️ Live on Binance Square &amp; X https://t.co/TY82U1WhiG",
-      "likes": 374,
-      "reposts": 61,
+      "likes": 376,
+      "reposts": 63,
       "replies": 74,
       "quotes": 10,
       "topic_tags": [
@@ -1090,7 +1090,7 @@
       "author_name": "Bitcoin News",
       "created_at": "2026-12-15T13:02:52Z",
       "text": "ECASH INVENTOR DAVID CHAUM RELEASES POST-QUANTUM BITCOIN SECURITY TOOL THAT REQUIRES NO FORK\n\nCryptographer David Chaum has released Q-Proof, an open-source tool that allows Bitcoin holders to associate their coins with a separate post-quantum \"shadow key.\"\n\nThe system uses SLH-DSA, a NIST-standardized hash-based signature scheme, and timestamps cryptographic commitments on the Bitcoin blockchain.\n\nParticipating wallets, exchanges and recipients could flag transactions that lack the corresponding post-quantum signature.\n\nHowever, Q-Proof does not change Bitcoin's consensus rules or prevent someone with a compromised Bitcoin private key from spending the coins.\n\nIts effectiveness depends on voluntary adoption by market participants.\n\nThe software has not undergone an independent security audit, and its experimental integrated wallet currently restricts spending to test networks.",
-      "likes": 53,
+      "likes": 54,
       "reposts": 17,
       "replies": 13,
       "quotes": 0,
