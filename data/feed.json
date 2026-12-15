@@ -1,7 +1,7 @@
 {
   "sample": false,
   "schema_version": 1,
-  "updated_at": "2026-12-15T16:34:48Z",
+  "updated_at": "2026-12-15T17:01:07Z",
   "query_notes": "X search, no retweets: (bitcoin OR btc) + quantum/PQ terms (quantum, post-quantum, bip-360, bip-361, p2mr, shrincs, shrimps, qramp, checksigmux, tripwire, q-day, ml-dsa, sphincs, slh-dsa), relevancy-sorted over the last 14 days and recency-sorted over the last few hours; plus relevancy search of major bitcoin/crypto accounts over the last 5 days; engagement re-checked by id for existing posts; X news: bitcoin quantum. Engagement filter (Parker's rule): score = likes + 2*reposts + 2*quotes + replies, only posts with score >= 100 are included (no grace period for new posts); replies, other-chain quantum posts, and generic crypto-industry posts that do not concern Bitcoin are dropped; posts older than 14 days are dropped.",
   "posts": [
     {
@@ -11,7 +11,7 @@
       "author_name": "Bitcoin Magazine",
       "created_at": "2026-12-14T13:42:26Z",
       "text": "JUST IN: Bitcoin's proposed post-quantum signature scheme SHRINCS is now being stress-tested by over 500 contributors using AI agents 👀\n\n1,192 findings accepted so far 🫡 https://t.co/ONHeP0OLty",
-      "likes": 2771,
+      "likes": 2778,
       "reposts": 381,
       "replies": 116,
       "quotes": 36,
@@ -137,7 +137,7 @@
       "author_name": "Zerokiosk",
       "created_at": "2026-12-12T08:56:41Z",
       "text": "Have quantum computers broken Bitcoin? Public information has not confirmed that.\n\nBitcoin developers have prioritized post-quantum signatures and plan to propose related changes.\n\nThe debate is a reminder that both privacy and cryptographic upgrades matter. Zerokiosk focuses on zero-knowledge privacy applications; it does not present them as a quantum-resistant solution.",
-      "likes": 346,
+      "likes": 345,
       "reposts": 71,
       "replies": 46,
       "quotes": 0,
@@ -233,10 +233,10 @@
       "author_name": "Binance",
       "created_at": "2026-12-15T14:04:17Z",
       "text": "Is Bitcoin ready for the quantum era?\n\nJoin Bitcoin developers, cryptography researchers and industry experts to explore Bitcoin's roadmap to quantum resistance and what it means for BTC holders.\n\n🎙️ Live on Binance Square &amp; X https://t.co/TY82U1WhiG",
-      "likes": 328,
+      "likes": 334,
       "reposts": 56,
       "replies": 69,
-      "quotes": 4,
+      "quotes": 6,
       "topic_tags": [
         "research"
       ]
@@ -655,7 +655,7 @@
       "created_at": "2026-12-07T23:09:48Z",
       "text": "reminder bitcoin signatures evolved in three major  times before: \n\n2012 introduction of p2sh better multisig, more complex spend scripts without huge addresses.\n\n2017 introduction of p2wsh with segwit. (important because with p2sh the script hash was ripeMD 160-bit. which is ok for single sig but technically 80-bit birthday vulnerable in multiparty protocols.\n\n2021 introduction of schnorr and taproot. schnorr has better algebraic properties (for musig, frost etc). conversation started in 2013) and better security proofs, and bare pubkeys (good for silent payments, convenient way to automate avoiding address reuse).\n\nand the future continues to evolve:\n\n2028 SHRINCS taprootv2 (PTRv2 or other TBD) Post-Quantum and AI robust signature, with opt-in ECC deprecation\n\nSHRINCS related R&D started summer 2025 with @blockstream research @blksresearch and other collaborators. https://t.co/06NhdjJvPA",
       "likes": 3767,
-      "reposts": 481,
+      "reposts": 482,
       "replies": 151,
       "quotes": 53,
       "topic_tags": [
