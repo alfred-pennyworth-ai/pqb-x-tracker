@@ -1,7 +1,7 @@
 {
   "sample": false,
   "schema_version": 1,
-  "updated_at": "2026-12-15T05:37:21Z",
+  "updated_at": "2026-12-15T06:02:12Z",
   "query_notes": "X search, no retweets: (bitcoin OR btc) + quantum/PQ terms (quantum, post-quantum, bip-360, bip-361, p2mr, shrincs, shrimps, qramp, checksigmux, tripwire, q-day, ml-dsa, sphincs, slh-dsa), relevancy-sorted over the last 14 days and recency-sorted over the last few hours; plus relevancy search of major bitcoin/crypto accounts over the last 5 days; engagement re-checked by id for existing posts; X news: bitcoin quantum. Engagement filter (Parker's rule): score = likes + 2*reposts + 2*quotes + replies, only posts with score >= 100 are included (no grace period for new posts); replies, other-chain quantum posts, and generic crypto-industry posts that do not concern Bitcoin are dropped; posts older than 14 days are dropped.",
   "posts": [
     {
@@ -11,8 +11,8 @@
       "author_name": "Bitcoin Magazine",
       "created_at": "2026-12-14T13:42:26Z",
       "text": "JUST IN: Bitcoin's proposed post-quantum signature scheme SHRINCS is now being stress-tested by over 500 contributors using AI agents 👀\n\n1,192 findings accepted so far 🫡 https://t.co/ONHeP0OLty",
-      "likes": 2491,
-      "reposts": 332,
+      "likes": 2509,
+      "reposts": 334,
       "replies": 102,
       "quotes": 33,
       "topic_tags": [
@@ -139,7 +139,7 @@
       "text": "Have quantum computers broken Bitcoin? Public information has not confirmed that.\n\nBitcoin developers have prioritized post-quantum signatures and plan to propose related changes.\n\nThe debate is a reminder that both privacy and cryptographic upgrades matter. Zerokiosk focuses on zero-knowledge privacy applications; it does not present them as a quantum-resistant solution.",
       "likes": 349,
       "reposts": 70,
-      "replies": 7,
+      "replies": 8,
       "quotes": 0,
       "topic_tags": [
         "signatures",
@@ -264,7 +264,7 @@
       "author_name": "Bitcoin Archive",
       "created_at": "2026-12-09T13:59:42Z",
       "text": "GOOGLE QUANTUM PAPER FAR BEYOND ANY REAL HARDWARE — STRIVE CEO\n\n\"An initial quantum-resistant upgrade design for Bitcoin is already public, with draft proposals targeted for the end of January.\" https://t.co/5GrHzVpDzV",
-      "likes": 420,
+      "likes": 419,
       "reposts": 47,
       "replies": 31,
       "quotes": 4,
@@ -311,8 +311,8 @@
       "author_name": "Cointelegraph",
       "created_at": "2026-12-09T13:33:31Z",
       "text": "🔥 LATEST: Adam Back says Bitcoin is ahead in quantum security, with quantum-resistant signatures already live on a Bitcoin layer 2 for nine months. https://t.co/hbZKow8gJb",
-      "likes": 984,
-      "reposts": 91,
+      "likes": 983,
+      "reposts": 90,
       "replies": 65,
       "quotes": 6,
       "topic_tags": [
@@ -1041,6 +1041,13 @@
   ],
   "news": [
     {
+      "title": "Developer Sends First Quantum-Proof Bitcoin Transaction Using $5 Hardware Wallet",
+      "url": "https://x.com/i/trending/2132715272842727514",
+      "source": "X",
+      "published_at": "2026-12-15T05:57:50Z",
+      "summary": "A developer demonstrated the first quantum-proof Bitcoin transaction using a low-cost $5 hardware wallet. The demonstration occurs amid discussions on quantum computing risks to Bitcoin's elliptic curve cryptography, including 6.04 million BTC in exposed public keys and mass migrations of 824,000 BTC from vulnerable addresses in 30 days."
+    },
+    {
       "title": "David Chaum Releases Q-Proof Tool for Quantum-Resistant Bitcoin Protection and Bitcoin Holders Move $30 Billion from Vulnerable Addresses",
       "url": "https://x.com/i/trending/2132591976310563264",
       "source": "X",
@@ -1172,13 +1179,6 @@
       "source": "X",
       "published_at": "2026-12-11T01:25:23Z",
       "summary": "South Korea's biggest crypto exchange, Upbit, transferred 86,939 BTC—worth about $4.24 billion—from old addresses to 12 new cold-wallet ones as a proactive security upgrade ahead of changes in cryptography. The exchange called it an internal move with no impact on user balances, aligning with a joint industry push for post-quantum protections signed by 22 firms that day. This comes amid concerns that 34% of Bitcoin's supply has exposed public keys vulnerable to quantum risks, while Upbit keeps over 99% of customer assets in secure offline storage."
-    },
-    {
-      "title": "Google Study Models Quantum Threat to Bitcoin Keys",
-      "url": "https://x.com/i/trending/2131039900573090033",
-      "source": "X",
-      "published_at": "2026-12-10T16:46:24Z",
-      "summary": "A Google Quantum AI preprint with Sweden’s KTH Royal Institute estimates future fault-tolerant quantum systems could parallelize Shor’s algorithm to break Bitcoin’s elliptic curve cryptography, slashing attack time from 292 seconds on one machine to 21 seconds across 13. This boosts the modeled odds of stealing funds before a 10-minute block confirmation from 61% to 96.6%, though the required hardware and networking do not exist. Observers highlighted the gap between theory and reality, with Bitcoin prices dipping briefly below $41,000 before rebounding above $50,000 as details sank in; developers are already planning post-quantum upgrades by January 2027."
     }
   ]
 }
