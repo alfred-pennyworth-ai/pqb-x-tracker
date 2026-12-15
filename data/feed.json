@@ -1,7 +1,7 @@
 {
   "sample": false,
   "schema_version": 1,
-  "updated_at": "2026-12-15T23:09:55Z",
+  "updated_at": "2026-12-15T23:30:55Z",
   "query_notes": "X search, no retweets: (bitcoin OR btc) + quantum/PQ terms (quantum, post-quantum, bip-360, bip-361, p2mr, shrincs, shrimps, qramp, checksigmux, tripwire, q-day, ml-dsa, sphincs, slh-dsa), relevancy-sorted over the last 14 days and recency-sorted over the last few hours; plus relevancy search of major bitcoin/crypto accounts over the last 5 days; engagement re-checked by id for existing posts; X news: bitcoin quantum. Engagement filter (Parker's rule): score = likes + 2*reposts + 2*quotes + replies, only posts with score >= 100 are included (no grace period for new posts); replies, other-chain quantum posts, and generic crypto-industry posts that do not concern Bitcoin are dropped; posts older than 14 days are dropped.",
   "posts": [
     {
@@ -11,7 +11,7 @@
       "author_name": "Bitcoin Magazine",
       "created_at": "2026-12-14T13:42:26Z",
       "text": "JUST IN: Bitcoin's proposed post-quantum signature scheme SHRINCS is now being stress-tested by over 500 contributors using AI agents 👀\n\n1,192 findings accepted so far 🫡 https://t.co/ONHeP0OLty",
-      "likes": 2839,
+      "likes": 2840,
       "reposts": 390,
       "replies": 116,
       "quotes": 36,
@@ -27,10 +27,10 @@
       "author_name": "Bitcoin Magazine",
       "created_at": "2026-12-15T17:20:48Z",
       "text": "JUST IN: Post-quantum Bitcoin framework SHRINCS has been officially assigned BIP 363 👀\n\nThings are progressing quickly! 🚀 https://t.co/uPipfLUHyP",
-      "likes": 2601,
-      "reposts": 357,
+      "likes": 2629,
+      "reposts": 359,
       "replies": 87,
-      "quotes": 35,
+      "quotes": 37,
       "topic_tags": [
         "shrincs",
         "signatures"
@@ -43,8 +43,8 @@
       "author_name": "Bitcoin News",
       "created_at": "2026-12-15T17:07:00Z",
       "text": "Post-quantum Bitcoin is moving forward faster than any bank. https://t.co/DkdFcRSHjC",
-      "likes": 326,
-      "reposts": 20,
+      "likes": 338,
+      "reposts": 21,
       "replies": 6,
       "quotes": 1,
       "topic_tags": [
@@ -170,7 +170,7 @@
       "text": "Have quantum computers broken Bitcoin? Public information has not confirmed that.\n\nBitcoin developers have prioritized post-quantum signatures and plan to propose related changes.\n\nThe debate is a reminder that both privacy and cryptographic upgrades matter. Zerokiosk focuses on zero-knowledge privacy applications; it does not present them as a quantum-resistant solution.",
       "likes": 344,
       "reposts": 71,
-      "replies": 49,
+      "replies": 50,
       "quotes": 0,
       "topic_tags": [
         "signatures",
@@ -264,10 +264,10 @@
       "author_name": "Binance",
       "created_at": "2026-12-15T14:04:17Z",
       "text": "Is Bitcoin ready for the quantum era?\n\nJoin Bitcoin developers, cryptography researchers and industry experts to explore Bitcoin's roadmap to quantum resistance and what it means for BTC holders.\n\n🎙️ Live on Binance Square &amp; X https://t.co/TY82U1WhiG",
-      "likes": 376,
+      "likes": 379,
       "reposts": 63,
       "replies": 74,
-      "quotes": 10,
+      "quotes": 9,
       "topic_tags": [
         "research"
       ]
@@ -310,7 +310,7 @@
       "author_name": "Bitcoin Archive",
       "created_at": "2026-12-09T13:59:42Z",
       "text": "GOOGLE QUANTUM PAPER FAR BEYOND ANY REAL HARDWARE — STRIVE CEO\n\n\"An initial quantum-resistant upgrade design for Bitcoin is already public, with draft proposals targeted for the end of January.\" https://t.co/5GrHzVpDzV",
-      "likes": 419,
+      "likes": 418,
       "reposts": 47,
       "replies": 31,
       "quotes": 4,
@@ -513,10 +513,10 @@
       "author_name": "Bitcoin Security Consortium",
       "created_at": "2026-12-09T11:09:07Z",
       "text": "On December 8, researchers at Google Quantum AI published a paper estimating how a network of quantum computers could shorten an attack on elliptic curve cryptography, including the secp256k1 curve Bitcoin uses.\n\nThe paper is a theoretical resource estimate that includes no new machine or experiment, and nothing changes for Bitcoin today.\n\nThe paper shows a way to split the computation across multiple quantum machines. The authors estimate that 13 fault-tolerant quantum computers linked by a quantum network, or 37 linked classically, could recover a private key in about 21 seconds instead of several minutes. In their model, that raises the success rate of intercepting a pending Bitcoin transaction from about 61% to about 96%.\n\nThose numbers describe an attacker who already has that fleet of quantum machines built and primed. Not even one such machine is known to exist today, and most expert estimates do not expect one before the 2030s.\n\nThe technique requires more hardware than earlier estimates, and the 13-machine version depends on quantum networking, which the authors describe as an unresolved technological challenge.\n\nThe durable answer for Bitcoin is hash-based post-quantum signatures. Bitcoin developers have made this their top priority and work is already under way, with an initial design published and draft proposals targeted for the end of January.\n\nHash-based signatures rely only on hash functions, so they are not affected by this result or by recent AI-assisted findings.",
-      "likes": 945,
+      "likes": 946,
       "reposts": 158,
       "replies": 59,
-      "quotes": 35,
+      "quotes": 36,
       "topic_tags": [
         "signatures",
         "research"
@@ -840,7 +840,7 @@
       "author_name": "Cointelegraph",
       "created_at": "2026-12-07T01:30:57Z",
       "text": "🚨 LATEST: Michael Saylor says \"Bitcoin is secure today\" and the Quantum Transition aims to give holders new ways to protect their BTC, not force a migration. https://t.co/oAbOK7TLNK",
-      "likes": 1078,
+      "likes": 1077,
       "reposts": 91,
       "replies": 92,
       "quotes": 13,
@@ -1090,7 +1090,7 @@
       "author_name": "Bitcoin News",
       "created_at": "2026-12-15T13:02:52Z",
       "text": "ECASH INVENTOR DAVID CHAUM RELEASES POST-QUANTUM BITCOIN SECURITY TOOL THAT REQUIRES NO FORK\n\nCryptographer David Chaum has released Q-Proof, an open-source tool that allows Bitcoin holders to associate their coins with a separate post-quantum \"shadow key.\"\n\nThe system uses SLH-DSA, a NIST-standardized hash-based signature scheme, and timestamps cryptographic commitments on the Bitcoin blockchain.\n\nParticipating wallets, exchanges and recipients could flag transactions that lack the corresponding post-quantum signature.\n\nHowever, Q-Proof does not change Bitcoin's consensus rules or prevent someone with a compromised Bitcoin private key from spending the coins.\n\nIts effectiveness depends on voluntary adoption by market participants.\n\nThe software has not undergone an independent security audit, and its experimental integrated wallet currently restricts spending to test networks.",
-      "likes": 54,
+      "likes": 55,
       "reposts": 17,
       "replies": 13,
       "quotes": 0,
