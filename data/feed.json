@@ -1,7 +1,7 @@
 {
   "sample": false,
   "schema_version": 1,
-  "updated_at": "2026-12-15T14:08:51Z",
+  "updated_at": "2026-12-15T14:36:51Z",
   "query_notes": "X search, no retweets: (bitcoin OR btc) + quantum/PQ terms (quantum, post-quantum, bip-360, bip-361, p2mr, shrincs, shrimps, qramp, checksigmux, tripwire, q-day, ml-dsa, sphincs, slh-dsa), relevancy-sorted over the last 14 days and recency-sorted over the last few hours; plus relevancy search of major bitcoin/crypto accounts over the last 5 days; engagement re-checked by id for existing posts; X news: bitcoin quantum. Engagement filter (Parker's rule): score = likes + 2*reposts + 2*quotes + replies, only posts with score >= 100 are included (no grace period for new posts); replies, other-chain quantum posts, and generic crypto-industry posts that do not concern Bitcoin are dropped; posts older than 14 days are dropped.",
   "posts": [
     {
@@ -11,8 +11,8 @@
       "author_name": "Bitcoin Magazine",
       "created_at": "2026-12-14T13:42:26Z",
       "text": "JUST IN: Bitcoin's proposed post-quantum signature scheme SHRINCS is now being stress-tested by over 500 contributors using AI agents 👀\n\n1,192 findings accepted so far 🫡 https://t.co/ONHeP0OLty",
-      "likes": 2735,
-      "reposts": 375,
+      "likes": 2744,
+      "reposts": 378,
       "replies": 115,
       "quotes": 35,
       "topic_tags": [
@@ -91,7 +91,7 @@
       "created_at": "2026-12-13T00:36:38Z",
       "text": "JUST IN: Bitcoin's proposed post-quantum signature scheme SHRINCS is now being stress-tested by AI agents from over 100 contributors 👀\n\n\"Current status: saving bitcoin\" - Nic Carter 🫡 https://t.co/HXU0P5KgF1",
       "likes": 1639,
-      "reposts": 244,
+      "reposts": 245,
       "replies": 137,
       "quotes": 35,
       "topic_tags": [
@@ -139,7 +139,7 @@
       "text": "Have quantum computers broken Bitcoin? Public information has not confirmed that.\n\nBitcoin developers have prioritized post-quantum signatures and plan to propose related changes.\n\nThe debate is a reminder that both privacy and cryptographic upgrades matter. Zerokiosk focuses on zero-knowledge privacy applications; it does not present them as a quantum-resistant solution.",
       "likes": 346,
       "reposts": 71,
-      "replies": 42,
+      "replies": 44,
       "quotes": 0,
       "topic_tags": [
         "signatures",
@@ -233,10 +233,10 @@
       "author_name": "Binance",
       "created_at": "2026-12-15T14:04:17Z",
       "text": "Is Bitcoin ready for the quantum era?\n\nJoin Bitcoin developers, cryptography researchers and industry experts to explore Bitcoin's roadmap to quantum resistance and what it means for BTC holders.\n\n🎙️ Live on Binance Square &amp; X https://t.co/TY82U1WhiG",
-      "likes": 57,
-      "reposts": 14,
-      "replies": 19,
-      "quotes": 3,
+      "likes": 162,
+      "reposts": 28,
+      "replies": 43,
+      "quotes": 1,
       "topic_tags": [
         "research"
       ]
@@ -265,7 +265,7 @@
       "created_at": "2026-12-09T15:35:14Z",
       "text": "JUST IN: A Bitcoin miner from 2009 has moved 19,300 BTC since December 3rd, but none went to exchanges, according to Cairos Research.\n\n\"Transfers appear consistent with moving coins into newer wallets amid quantum security concerns rather than an immediate exchange sell-off.\" 👏 https://t.co/fdUvPx5Cpy",
       "likes": 520,
-      "reposts": 65,
+      "reposts": 66,
       "replies": 66,
       "quotes": 10,
       "topic_tags": [
@@ -592,7 +592,7 @@
       "author_name": "Documenting ₿itcoin 📄",
       "created_at": "2026-12-08T16:23:53Z",
       "text": "Bitcoin has updated its cryptography three times.\n\nIn 2012, to P2SH.\n\nIn 2017, to P2WPKH and P2WSH.\n\nIn 2022, to P2TR.\n\nNext, it can update to post-quantum. https://t.co/619CkHbARy",
-      "likes": 1667,
+      "likes": 1668,
       "reposts": 399,
       "replies": 48,
       "quotes": 27,
@@ -1071,6 +1071,13 @@
   ],
   "news": [
     {
+      "title": "Bitcoin Community Debates Quantum Computing Threats to Cryptography and Potential Freezing of Satoshi Nakamoto's Dormant Coins",
+      "url": "https://x.com/i/trending/2132845429704503591",
+      "source": "X",
+      "published_at": "2026-12-15T14:36:17Z",
+      "summary": "Discussions in the Bitcoin community highlight concerns over quantum computers potentially breaking Bitcoin's elliptic curve cryptography, prompting migrations of 900,000 BTC from vulnerable addresses and development of quantum-resistant solutions such as hardware wallets and code upgrades. A key debate focuses on whether to freeze Satoshi Nakamoto's approximately 1.1 million BTC in older addresses to prevent potential dumps if compromised, versus preserving Bitcoin's censorship resistance."
+    },
+    {
       "title": "Developer Sends First Quantum-Proof Bitcoin Transaction Using $5 Hardware Wallet",
       "url": "https://x.com/i/trending/2132715272842727514",
       "source": "X",
@@ -1202,13 +1209,6 @@
       "source": "X",
       "published_at": "2026-12-11T12:00:42Z",
       "summary": "Adam Back announced Bitcoin's post-quantum cryptography upgrade could go live in as little as 90 days, potentially Q1 2027, following draft proposals targeted for end-January 2027 using hash-based SHRINCS signatures. Major exchanges including Binance, Coinbase, and Upbit moved Bitcoin from exposed public key addresses to fresh ones, reducing quantum-exposed supply from 36% to 33% with over 600,000 BTC relocated. Binance launched a $10 million post-quantum initiative for developers, while 83 crypto firms including Trust Wallet, Coinbase, and Ripple signed a joint post-quantum readiness statement."
-    },
-    {
-      "title": "Upbit Moves $4.24 Billion in Bitcoin to Secure New Wallets",
-      "url": "https://x.com/i/trending/2130939338200686777",
-      "source": "X",
-      "published_at": "2026-12-11T01:25:23Z",
-      "summary": "South Korea's biggest crypto exchange, Upbit, transferred 86,939 BTC—worth about $4.24 billion—from old addresses to 12 new cold-wallet ones as a proactive security upgrade ahead of changes in cryptography. The exchange called it an internal move with no impact on user balances, aligning with a joint industry push for post-quantum protections signed by 22 firms that day. This comes amid concerns that 34% of Bitcoin's supply has exposed public keys vulnerable to quantum risks, while Upbit keeps over 99% of customer assets in secure offline storage."
     }
   ]
 }
