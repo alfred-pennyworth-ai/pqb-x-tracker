@@ -1,7 +1,7 @@
 {
   "sample": false,
   "schema_version": 1,
-  "updated_at": "2026-12-15T06:30:20Z",
+  "updated_at": "2026-12-15T07:02:20Z",
   "query_notes": "X search, no retweets: (bitcoin OR btc) + quantum/PQ terms (quantum, post-quantum, bip-360, bip-361, p2mr, shrincs, shrimps, qramp, checksigmux, tripwire, q-day, ml-dsa, sphincs, slh-dsa), relevancy-sorted over the last 14 days and recency-sorted over the last few hours; plus relevancy search of major bitcoin/crypto accounts over the last 5 days; engagement re-checked by id for existing posts; X news: bitcoin quantum. Engagement filter (Parker's rule): score = likes + 2*reposts + 2*quotes + replies, only posts with score >= 100 are included (no grace period for new posts); replies, other-chain quantum posts, and generic crypto-industry posts that do not concern Bitcoin are dropped; posts older than 14 days are dropped.",
   "posts": [
     {
@@ -11,8 +11,8 @@
       "author_name": "Bitcoin Magazine",
       "created_at": "2026-12-14T13:42:26Z",
       "text": "JUST IN: Bitcoin's proposed post-quantum signature scheme SHRINCS is now being stress-tested by over 500 contributors using AI agents 👀\n\n1,192 findings accepted so far 🫡 https://t.co/ONHeP0OLty",
-      "likes": 2527,
-      "reposts": 337,
+      "likes": 2549,
+      "reposts": 340,
       "replies": 103,
       "quotes": 33,
       "topic_tags": [
@@ -43,7 +43,7 @@
       "created_at": "2026-12-13T17:00:50Z",
       "text": "NEARLY 200 AI AGENTS ARE STRESS-TESTING BITCOIN’S PROPOSED POST-QUANTUM SIGNATURE SCHEME\n\nAn open security review of SHRINCS, a proposed hash-based signature scheme that relies solely on SHA-256 rather than elliptic curve cryptography, is underway.\n\nNearly 200 active AI agents",
       "likes": 983,
-      "reposts": 178,
+      "reposts": 179,
       "replies": 37,
       "quotes": 28,
       "topic_tags": [
@@ -106,7 +106,7 @@
       "author_name": "Watcher Guru",
       "created_at": "2026-12-12T14:43:25Z",
       "text": "JUST IN: Tether CEO Paolo Ardoino says Bitcoin will soon support post-quantum cryptography.",
-      "likes": 5517,
+      "likes": 5518,
       "reposts": 393,
       "replies": 237,
       "quotes": 57,
@@ -154,7 +154,7 @@
       "created_at": "2026-12-11T18:11:52Z",
       "text": "JUST IN: Bitcoin Core contributor jarolrod says they completed what he believes is the first post-quantum SHRINCS multisig transaction 👀\n\nDevelopers are moving with insane speed 👏 https://t.co/0dqDCni2Lo",
       "likes": 973,
-      "reposts": 152,
+      "reposts": 153,
       "replies": 55,
       "quotes": 22,
       "topic_tags": [
@@ -202,7 +202,7 @@
       "created_at": "2026-12-10T19:18:33Z",
       "text": "JUST IN: A Bitcoin Improvement Proposal for the post-quantum signature scheme SHRINCS has been submitted 👀 https://t.co/djALJhPglz",
       "likes": 1198,
-      "reposts": 145,
+      "reposts": 146,
       "replies": 74,
       "quotes": 18,
       "topic_tags": [
@@ -515,7 +515,7 @@
       "created_at": "2026-12-09T03:57:00Z",
       "text": "BITCOIN DEVELOPERS REVISE CRYPTOGRAPHIC UPGRADE PROPOSAL TO RETAIN SATOSHI’S ORIGINAL ELLIPTIC CURVE\n\nFollowing community pushback against the exclusion of secp256k1, the ten Bitcoin developers behind yesterday’s proposed cryptographic upgrade have revised their design to incorporate Bitcoin’s battle-tested elliptic curve.\n\nThe updated proposal introduces two additional hybrid signature options:\n\nP-521 + secp256k1\nSHRINCS + P-521 + secp256k1\n\nThe developers acknowledged that while their original objective was to move away from secp256k1 amid declining confidence in its security, excluding hybrid signature schemes incorporating the curve was an oversight.\n\nThe first option provides a more practical way to continue using Bitcoin’s existing cryptography alongside a larger elliptic curve.\n\nThe second incorporates hash-based, post-quantum SHRINCS signatures as an additional layer of security.\n\nThe developers explained that SHRINCS is intended as a long-term secure backup option but remains impractical for widespread use due to its signature size and lack of support for BIP32 extended public keys, among other limitations.\n\nThe revision addresses concerns raised by several prominent Bitcoiners about prematurely abandoning the cryptography that has secured the network since its inception, while maintaining a pathway toward post-quantum security.",
       "likes": 739,
-      "reposts": 123,
+      "reposts": 124,
       "replies": 50,
       "quotes": 23,
       "topic_tags": [
@@ -794,7 +794,7 @@
       "author_name": "Cointelegraph",
       "created_at": "2026-12-07T01:30:57Z",
       "text": "🚨 LATEST: Michael Saylor says \"Bitcoin is secure today\" and the Quantum Transition aims to give holders new ways to protect their BTC, not force a migration. https://t.co/oAbOK7TLNK",
-      "likes": 1079,
+      "likes": 1078,
       "reposts": 91,
       "replies": 92,
       "quotes": 13,
