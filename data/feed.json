@@ -1,7 +1,7 @@
 {
   "sample": false,
   "schema_version": 1,
-  "updated_at": "2026-12-15T16:03:39Z",
+  "updated_at": "2026-12-15T16:34:48Z",
   "query_notes": "X search, no retweets: (bitcoin OR btc) + quantum/PQ terms (quantum, post-quantum, bip-360, bip-361, p2mr, shrincs, shrimps, qramp, checksigmux, tripwire, q-day, ml-dsa, sphincs, slh-dsa), relevancy-sorted over the last 14 days and recency-sorted over the last few hours; plus relevancy search of major bitcoin/crypto accounts over the last 5 days; engagement re-checked by id for existing posts; X news: bitcoin quantum. Engagement filter (Parker's rule): score = likes + 2*reposts + 2*quotes + replies, only posts with score >= 100 are included (no grace period for new posts); replies, other-chain quantum posts, and generic crypto-industry posts that do not concern Bitcoin are dropped; posts older than 14 days are dropped.",
   "posts": [
     {
@@ -11,10 +11,10 @@
       "author_name": "Bitcoin Magazine",
       "created_at": "2026-12-14T13:42:26Z",
       "text": "JUST IN: Bitcoin's proposed post-quantum signature scheme SHRINCS is now being stress-tested by over 500 contributors using AI agents 👀\n\n1,192 findings accepted so far 🫡 https://t.co/ONHeP0OLty",
-      "likes": 2762,
-      "reposts": 378,
+      "likes": 2771,
+      "reposts": 381,
       "replies": 116,
-      "quotes": 35,
+      "quotes": 36,
       "topic_tags": [
         "shrincs",
         "signatures"
@@ -106,7 +106,7 @@
       "author_name": "Watcher Guru",
       "created_at": "2026-12-12T14:43:25Z",
       "text": "JUST IN: Tether CEO Paolo Ardoino says Bitcoin will soon support post-quantum cryptography.",
-      "likes": 5516,
+      "likes": 5517,
       "reposts": 394,
       "replies": 238,
       "quotes": 57,
@@ -139,7 +139,7 @@
       "text": "Have quantum computers broken Bitcoin? Public information has not confirmed that.\n\nBitcoin developers have prioritized post-quantum signatures and plan to propose related changes.\n\nThe debate is a reminder that both privacy and cryptographic upgrades matter. Zerokiosk focuses on zero-knowledge privacy applications; it does not present them as a quantum-resistant solution.",
       "likes": 346,
       "reposts": 71,
-      "replies": 45,
+      "replies": 46,
       "quotes": 0,
       "topic_tags": [
         "signatures",
@@ -233,9 +233,9 @@
       "author_name": "Binance",
       "created_at": "2026-12-15T14:04:17Z",
       "text": "Is Bitcoin ready for the quantum era?\n\nJoin Bitcoin developers, cryptography researchers and industry experts to explore Bitcoin's roadmap to quantum resistance and what it means for BTC holders.\n\n🎙️ Live on Binance Square &amp; X https://t.co/TY82U1WhiG",
-      "likes": 320,
+      "likes": 328,
       "reposts": 56,
-      "replies": 68,
+      "replies": 69,
       "quotes": 4,
       "topic_tags": [
         "research"
@@ -264,7 +264,7 @@
       "author_name": "Bitcoin Magazine",
       "created_at": "2026-12-09T15:35:14Z",
       "text": "JUST IN: A Bitcoin miner from 2009 has moved 19,300 BTC since December 3rd, but none went to exchanges, according to Cairos Research.\n\n\"Transfers appear consistent with moving coins into newer wallets amid quantum security concerns rather than an immediate exchange sell-off.\" 👏 https://t.co/fdUvPx5Cpy",
-      "likes": 520,
+      "likes": 519,
       "reposts": 66,
       "replies": 66,
       "quotes": 10,
@@ -1032,22 +1032,6 @@
       "reposts": 9,
       "replies": 7,
       "quotes": 1,
-      "topic_tags": [
-        "signatures",
-        "research"
-      ]
-    },
-    {
-      "id": "2127799776175665600",
-      "url": "https://x.com/BitcoinMagazine/status/2127799776175665600",
-      "author_handle": "BitcoinMagazine",
-      "author_name": "Bitcoin Magazine",
-      "created_at": "2026-12-01T16:19:33Z",
-      "text": "JUST IN: PQB: Efficient Post-Quantum Bitcoin Transactions Without Softforks released today by Oren Yomtov 👀\n\n\"This is still a research-grade solution, ready for the brave advanced users with a higher risk tolerance who like to explore the boundaries of Bitcoin's abilities.\" https://t.co/AYPqHR3J6M",
-      "likes": 719,
-      "reposts": 108,
-      "replies": 62,
-      "quotes": 29,
       "topic_tags": [
         "signatures",
         "research"
