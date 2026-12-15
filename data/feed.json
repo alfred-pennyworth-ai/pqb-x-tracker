@@ -1,7 +1,7 @@
 {
   "sample": false,
   "schema_version": 1,
-  "updated_at": "2026-12-14T23:33:35Z",
+  "updated_at": "2026-12-15T00:01:50Z",
   "query_notes": "X search, no retweets: (bitcoin OR btc) + quantum/PQ terms (quantum, post-quantum, bip-360, bip-361, p2mr, shrincs, shrimps, qramp, checksigmux, tripwire, q-day, ml-dsa, sphincs, slh-dsa), relevancy-sorted over the last 14 days and recency-sorted over the last few hours; plus relevancy search of major bitcoin/crypto accounts over the last 5 days; engagement re-checked by id for existing posts; X news: bitcoin quantum. Engagement filter (Parker's rule): score = likes + 2*reposts + 2*quotes + replies, only posts with score >= 100 are included (no grace period for new posts); replies, other-chain quantum posts, and generic crypto-industry posts that do not concern Bitcoin are dropped; posts older than 14 days are dropped.",
   "posts": [
     {
@@ -11,9 +11,9 @@
       "author_name": "Bitcoin Magazine",
       "created_at": "2026-12-14T13:42:26Z",
       "text": "JUST IN: Bitcoin's proposed post-quantum signature scheme SHRINCS is now being stress-tested by over 500 contributors using AI agents 👀\n\n1,192 findings accepted so far 🫡 https://t.co/ONHeP0OLty",
-      "likes": 2035,
-      "reposts": 266,
-      "replies": 92,
+      "likes": 2070,
+      "reposts": 273,
+      "replies": 94,
       "quotes": 27,
       "topic_tags": [
         "shrincs",
@@ -107,7 +107,7 @@
       "created_at": "2026-12-12T14:43:25Z",
       "text": "JUST IN: Tether CEO Paolo Ardoino says Bitcoin will soon support post-quantum cryptography.",
       "likes": 5516,
-      "reposts": 390,
+      "reposts": 391,
       "replies": 237,
       "quotes": 57,
       "topic_tags": [
@@ -123,7 +123,7 @@
       "text": "83 crypto heavyweights just signed a joint pledge to prepare for quantum computing\n\nWe're talking about names like @coinbase, @PayPal, @blocks, @Ripple, @krakenfx, @okx, @cryptocom, @Anchorage, @BitGo, @MetaMask, @phantom, @aave, @Uniswap, @Grayscale, @paradigm, @PanteraCapital,",
       "likes": 65,
       "reposts": 1,
-      "replies": 75,
+      "replies": 74,
       "quotes": 0,
       "topic_tags": [
         "news",
@@ -139,7 +139,7 @@
       "text": "Have quantum computers broken Bitcoin? Public information has not confirmed that.\n\nBitcoin developers have prioritized post-quantum signatures and plan to propose related changes.\n\nThe debate is a reminder that both privacy and cryptographic upgrades matter. Zerokiosk focuses on zero-knowledge privacy applications; it does not present them as a quantum-resistant solution.",
       "likes": 351,
       "reposts": 70,
-      "replies": 5,
+      "replies": 6,
       "quotes": 0,
       "topic_tags": [
         "signatures",
@@ -451,7 +451,7 @@
       "author_name": "Solid Intel 📡",
       "created_at": "2026-12-09T11:22:27Z",
       "text": "INTEL: CRACKING A SINGLE BITCOIN KEY COULD REQUIRE 13 QUANTUM COMPUTERS WORKING IN PARALLEL USING TECHNOLOGY AND COMPUTING POWER THAT DOESN'T YET EXIST | PER GOOGLE QUANTUM AI https://t.co/DjdVPSXKN1",
-      "likes": 7971,
+      "likes": 7972,
       "reposts": 1435,
       "replies": 380,
       "quotes": 663,
@@ -577,7 +577,7 @@
       "author_name": "Documenting ₿itcoin 📄",
       "created_at": "2026-12-08T16:23:53Z",
       "text": "Bitcoin has updated its cryptography three times.\n\nIn 2012, to P2SH.\n\nIn 2017, to P2WPKH and P2WSH.\n\nIn 2022, to P2TR.\n\nNext, it can update to post-quantum. https://t.co/619CkHbARy",
-      "likes": 1660,
+      "likes": 1661,
       "reposts": 398,
       "replies": 48,
       "quotes": 27,
@@ -625,7 +625,7 @@
       "created_at": "2026-12-08T00:00:01Z",
       "text": "Quantus CEO:Why might Bitcoin be riskier than traditional banks with quantum computing?\n\nChristopher Smith @YuviLightman, founder and CEO of Quantus, told Wu Blockchain that banks rely on cryptography too, but they are already migrating to post-quantum. \n\nHe argues that a bank's ledger can be rolled back, and that there are other checks between a user and the bank, such as personal information — while Bitcoin relies only on cryptographic signatures: once the private key is compromised, the assets can be moved. He says the Bitcoin community should not wait for banks to upgrade first.\n\nFollow Wu Blockchain on YouTube for more crypto interviews, podcasts, and short videos\n\n(Christopher Smith is an early Bitcoin developer and the co-founder of a post-quantum blockchain project backed by Balaji Srinivasan and others.)",
       "likes": 73,
-      "reposts": 18,
+      "reposts": 17,
       "replies": 27,
       "quotes": 3,
       "topic_tags": [
@@ -639,7 +639,7 @@
       "author_name": "Adam Back",
       "created_at": "2026-12-07T23:09:48Z",
       "text": "reminder bitcoin signatures evolved in three major  times before: \n\n2012 introduction of p2sh better multisig, more complex spend scripts without huge addresses.\n\n2017 introduction of p2wsh with segwit. (important because with p2sh the script hash was ripeMD 160-bit. which is ok for single sig but technically 80-bit birthday vulnerable in multiparty protocols.\n\n2021 introduction of schnorr and taproot. schnorr has better algebraic properties (for musig, frost etc). conversation started in 2013) and better security proofs, and bare pubkeys (good for silent payments, convenient way to automate avoiding address reuse).\n\nand the future continues to evolve:\n\n2028 SHRINCS taprootv2 (PTRv2 or other TBD) Post-Quantum and AI robust signature, with opt-in ECC deprecation\n\nSHRINCS related R&D started summer 2025 with @blockstream research @blksresearch and other collaborators. https://t.co/06NhdjJvPA",
-      "likes": 3765,
+      "likes": 3764,
       "reposts": 482,
       "replies": 151,
       "quotes": 53,
@@ -717,7 +717,7 @@
       "created_at": "2026-12-07T15:25:52Z",
       "text": "🔥 BIG: The Bitcoin Security Consortium, backed by BlackRock, Coinbase and Fidelity, will fund and test Bitcoin developers’ post-quantum signature proposal.",
       "likes": 455,
-      "reposts": 59,
+      "reposts": 58,
       "replies": 53,
       "quotes": 8,
       "topic_tags": [
