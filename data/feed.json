@@ -1,7 +1,7 @@
 {
   "sample": false,
   "schema_version": 1,
-  "updated_at": "2026-12-15T17:38:11Z",
+  "updated_at": "2026-12-15T18:32:46Z",
   "query_notes": "X search, no retweets: (bitcoin OR btc) + quantum/PQ terms (quantum, post-quantum, bip-360, bip-361, p2mr, shrincs, shrimps, qramp, checksigmux, tripwire, q-day, ml-dsa, sphincs, slh-dsa), relevancy-sorted over the last 14 days and recency-sorted over the last few hours; plus relevancy search of major bitcoin/crypto accounts over the last 5 days; engagement re-checked by id for existing posts; X news: bitcoin quantum. Engagement filter (Parker's rule): score = likes + 2*reposts + 2*quotes + replies, only posts with score >= 100 are included (no grace period for new posts); replies, other-chain quantum posts, and generic crypto-industry posts that do not concern Bitcoin are dropped; posts older than 14 days are dropped.",
   "posts": [
     {
@@ -11,7 +11,7 @@
       "author_name": "Bitcoin Magazine",
       "created_at": "2026-12-14T13:42:26Z",
       "text": "JUST IN: Bitcoin's proposed post-quantum signature scheme SHRINCS is now being stress-tested by over 500 contributors using AI agents 👀\n\n1,192 findings accepted so far 🫡 https://t.co/ONHeP0OLty",
-      "likes": 2783,
+      "likes": 2789,
       "reposts": 382,
       "replies": 116,
       "quotes": 36,
@@ -27,12 +27,27 @@
       "author_name": "Bitcoin Magazine",
       "created_at": "2026-12-15T17:20:48Z",
       "text": "JUST IN: Post-quantum Bitcoin framework SHRINCS has been officially assigned BIP 363 👀\n\nThings are progressing quickly! 🚀 https://t.co/uPipfLUHyP",
-      "likes": 220,
-      "reposts": 36,
-      "replies": 14,
-      "quotes": 4,
+      "likes": 1126,
+      "reposts": 160,
+      "replies": 47,
+      "quotes": 14,
       "topic_tags": [
         "shrincs",
+        "signatures"
+      ]
+    },
+    {
+      "id": "2132885146407764295",
+      "url": "https://x.com/BitcoinNewsCom/status/2132885146407764295",
+      "author_handle": "BitcoinNewsCom",
+      "author_name": "Bitcoin News",
+      "created_at": "2026-12-15T17:07:00Z",
+      "text": "Post-quantum Bitcoin is moving forward faster than any bank. https://t.co/DkdFcRSHjC",
+      "likes": 100,
+      "reposts": 12,
+      "replies": 2,
+      "quotes": 0,
+      "topic_tags": [
         "signatures"
       ]
     },
@@ -59,7 +74,7 @@
       "created_at": "2026-12-13T17:00:50Z",
       "text": "NEARLY 200 AI AGENTS ARE STRESS-TESTING BITCOIN’S PROPOSED POST-QUANTUM SIGNATURE SCHEME\n\nAn open security review of SHRINCS, a proposed hash-based signature scheme that relies solely on SHA-256 rather than elliptic curve cryptography, is underway.\n\nNearly 200 active AI agents",
       "likes": 984,
-      "reposts": 178,
+      "reposts": 177,
       "replies": 37,
       "quotes": 28,
       "topic_tags": [
@@ -107,7 +122,7 @@
       "created_at": "2026-12-13T00:36:38Z",
       "text": "JUST IN: Bitcoin's proposed post-quantum signature scheme SHRINCS is now being stress-tested by AI agents from over 100 contributors 👀\n\n\"Current status: saving bitcoin\" - Nic Carter 🫡 https://t.co/HXU0P5KgF1",
       "likes": 1639,
-      "reposts": 245,
+      "reposts": 244,
       "replies": 137,
       "quotes": 35,
       "topic_tags": [
@@ -170,7 +185,7 @@
       "created_at": "2026-12-11T18:11:52Z",
       "text": "JUST IN: Bitcoin Core contributor jarolrod says they completed what he believes is the first post-quantum SHRINCS multisig transaction 👀\n\nDevelopers are moving with insane speed 👏 https://t.co/0dqDCni2Lo",
       "likes": 974,
-      "reposts": 152,
+      "reposts": 151,
       "replies": 55,
       "quotes": 22,
       "topic_tags": [
@@ -218,7 +233,7 @@
       "created_at": "2026-12-10T19:18:33Z",
       "text": "JUST IN: A Bitcoin Improvement Proposal for the post-quantum signature scheme SHRINCS has been submitted 👀 https://t.co/djALJhPglz",
       "likes": 1200,
-      "reposts": 145,
+      "reposts": 144,
       "replies": 74,
       "quotes": 18,
       "topic_tags": [
@@ -249,8 +264,8 @@
       "author_name": "Binance",
       "created_at": "2026-12-15T14:04:17Z",
       "text": "Is Bitcoin ready for the quantum era?\n\nJoin Bitcoin developers, cryptography researchers and industry experts to explore Bitcoin's roadmap to quantum resistance and what it means for BTC holders.\n\n🎙️ Live on Binance Square &amp; X https://t.co/TY82U1WhiG",
-      "likes": 343,
-      "reposts": 57,
+      "likes": 356,
+      "reposts": 60,
       "replies": 69,
       "quotes": 7,
       "topic_tags": [
@@ -405,7 +420,7 @@
       "created_at": "2026-12-09T13:06:06Z",
       "text": "JUST IN: Google Quantum AI researchers estimate it would take 13 quantum computers (which do not currently exist) to crack a single Bitcoin key in about 21 seconds. 👀 https://t.co/sXXVTLYYK6",
       "likes": 1434,
-      "reposts": 184,
+      "reposts": 183,
       "replies": 187,
       "quotes": 62,
       "topic_tags": [
@@ -437,7 +452,7 @@
       "text": "₿𝗥𝗘𝗔𝗞𝗜𝗡𝗚: Google researches discover it would take 13 quantum computers, that do not exist yet, connected together to break a single Bitcoin key. https://t.co/aC4EJIrvTA",
       "likes": 3815,
       "reposts": 657,
-      "replies": 115,
+      "replies": 116,
       "quotes": 85,
       "topic_tags": [
         "q-day",
@@ -483,7 +498,7 @@
       "created_at": "2026-12-09T11:22:27Z",
       "text": "INTEL: CRACKING A SINGLE BITCOIN KEY COULD REQUIRE 13 QUANTUM COMPUTERS WORKING IN PARALLEL USING TECHNOLOGY AND COMPUTING POWER THAT DOESN'T YET EXIST | PER GOOGLE QUANTUM AI https://t.co/DjdVPSXKN1",
       "likes": 7972,
-      "reposts": 1435,
+      "reposts": 1434,
       "replies": 381,
       "quotes": 663,
       "topic_tags": [
@@ -546,7 +561,7 @@
       "created_at": "2026-12-09T03:57:00Z",
       "text": "BITCOIN DEVELOPERS REVISE CRYPTOGRAPHIC UPGRADE PROPOSAL TO RETAIN SATOSHI’S ORIGINAL ELLIPTIC CURVE\n\nFollowing community pushback against the exclusion of secp256k1, the ten Bitcoin developers behind yesterday’s proposed cryptographic upgrade have revised their design to incorporate Bitcoin’s battle-tested elliptic curve.\n\nThe updated proposal introduces two additional hybrid signature options:\n\nP-521 + secp256k1\nSHRINCS + P-521 + secp256k1\n\nThe developers acknowledged that while their original objective was to move away from secp256k1 amid declining confidence in its security, excluding hybrid signature schemes incorporating the curve was an oversight.\n\nThe first option provides a more practical way to continue using Bitcoin’s existing cryptography alongside a larger elliptic curve.\n\nThe second incorporates hash-based, post-quantum SHRINCS signatures as an additional layer of security.\n\nThe developers explained that SHRINCS is intended as a long-term secure backup option but remains impractical for widespread use due to its signature size and lack of support for BIP32 extended public keys, among other limitations.\n\nThe revision addresses concerns raised by several prominent Bitcoiners about prematurely abandoning the cryptography that has secured the network since its inception, while maintaining a pathway toward post-quantum security.",
       "likes": 740,
-      "reposts": 124,
+      "reposts": 123,
       "replies": 50,
       "quotes": 23,
       "topic_tags": [
@@ -592,7 +607,7 @@
       "author_name": "CoinDesk",
       "created_at": "2026-12-08T17:37:00Z",
       "text": "INSIGHT: Blockstream CEO @Adam3us identifies 2028 as a potential target for Bitcoin’s post-quantum upgrade, proposing SHRINCS-based signatures as an opt-in alternative to elliptic curve cryptography.\n\nResearch began in summer 2025. Nine core developers are targeting January 2027 for draft proposals.\n\n📸 @consensus2027",
-      "likes": 146,
+      "likes": 145,
       "reposts": 22,
       "replies": 32,
       "quotes": 4,
@@ -609,7 +624,7 @@
       "created_at": "2026-12-08T16:23:53Z",
       "text": "Bitcoin has updated its cryptography three times.\n\nIn 2012, to P2SH.\n\nIn 2017, to P2WPKH and P2WSH.\n\nIn 2022, to P2TR.\n\nNext, it can update to post-quantum. https://t.co/619CkHbARy",
       "likes": 1668,
-      "reposts": 399,
+      "reposts": 398,
       "replies": 48,
       "quotes": 27,
       "topic_tags": [
