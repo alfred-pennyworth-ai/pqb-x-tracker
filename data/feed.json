@@ -1,7 +1,7 @@
 {
   "sample": false,
   "schema_version": 1,
-  "updated_at": "2026-12-16T18:01:00Z",
+  "updated_at": "2026-12-16T18:37:28Z",
   "query_notes": "X search, no retweets: (bitcoin OR btc) + quantum/PQ terms (quantum, post-quantum, bip-360, bip-361, p2mr, shrincs, shrimps, qramp, checksigmux, tripwire, q-day, ml-dsa, sphincs, slh-dsa), relevancy-sorted over the last 14 days and recency-sorted over the last few hours; plus relevancy search of major bitcoin/crypto accounts over the last 5 days; engagement re-checked by id for existing posts; X news: bitcoin quantum. Engagement filter (Parker's rule): score = likes + 2*reposts + 2*quotes + replies, only posts with score >= 100 are included (no grace period for new posts); replies, other-chain quantum posts, and generic crypto-industry posts that do not concern Bitcoin are dropped; posts older than 14 days are dropped.",
   "posts": [
     {
@@ -12,9 +12,9 @@
       "created_at": "2026-12-14T13:42:26Z",
       "text": "JUST IN: Bitcoin's proposed post-quantum signature scheme SHRINCS is now being stress-tested by over 500 contributors using AI agents 👀\n\n1,192 findings accepted so far 🫡 https://t.co/ONHeP0OLty",
       "likes": 2874,
-      "reposts": 395,
+      "reposts": 394,
       "replies": 116,
-      "quotes": 37,
+      "quotes": 38,
       "topic_tags": [
         "shrincs",
         "signatures"
@@ -27,8 +27,8 @@
       "author_name": "Bitcoin Magazine",
       "created_at": "2026-12-15T17:20:48Z",
       "text": "JUST IN: Post-quantum Bitcoin framework SHRINCS has been officially assigned BIP 363 👀\n\nThings are progressing quickly! 🚀 https://t.co/uPipfLUHyP",
-      "likes": 3380,
-      "reposts": 451,
+      "likes": 3393,
+      "reposts": 452,
       "replies": 111,
       "quotes": 51,
       "topic_tags": [
@@ -58,8 +58,8 @@
       "author_name": "Bitcoin Magazine",
       "created_at": "2026-12-15T23:51:43Z",
       "text": "JUST IN: 625 contributors have now pointed their AI agents at SHRINCS to hunt for flaws in Bitcoin's post-quantum upgrade 👀\n\nAfter 120,671 agent tasks, no critical flaws have been found in the spec ✊ https://t.co/19vV0SXZqh",
-      "likes": 1608,
-      "reposts": 214,
+      "likes": 1621,
+      "reposts": 218,
       "replies": 89,
       "quotes": 26,
       "topic_tags": [
@@ -74,8 +74,8 @@
       "author_name": "Cointelegraph",
       "created_at": "2026-12-16T03:30:50Z",
       "text": "🚨 UPDATE: Post-quantum Bitcoin signature framework SHRINCS has officially been assigned BIP 363. https://t.co/2fEGmViJJp",
-      "likes": 897,
-      "reposts": 95,
+      "likes": 925,
+      "reposts": 98,
       "replies": 49,
       "quotes": 13,
       "topic_tags": [
@@ -296,7 +296,7 @@
       "author_name": "Binance",
       "created_at": "2026-12-15T14:04:17Z",
       "text": "Is Bitcoin ready for the quantum era?\n\nJoin Bitcoin developers, cryptography researchers and industry experts to explore Bitcoin's roadmap to quantum resistance and what it means for BTC holders.\n\n🎙️ Live on Binance Square &amp; X https://t.co/TY82U1WhiG",
-      "likes": 484,
+      "likes": 485,
       "reposts": 81,
       "replies": 106,
       "quotes": 24,
@@ -311,8 +311,8 @@
       "author_name": "Bitcoin News",
       "created_at": "2026-12-16T13:58:00Z",
       "text": "AI AGENT SWARM REVIEWING BITCOIN’S PROPOSED POST-QUANTUM UPGRADE IS DEVELOPING COLLECTIVE INTELLIGENCE\n\nRob Hamilton says hundreds of thousands of AI agent sessions have been conducted in just four days as part of the open security review of SHRINCS, a proposed hash-based https://t.co/tOPy0oS3mx",
-      "likes": 101,
-      "reposts": 19,
+      "likes": 105,
+      "reposts": 20,
       "replies": 10,
       "quotes": 2,
       "topic_tags": [
@@ -985,24 +985,6 @@
       ]
     },
     {
-      "id": "2128196142475194755",
-      "url": "https://x.com/IIICapital/status/2128196142475194755",
-      "author_handle": "IIICapital",
-      "author_name": "Joe Burnett",
-      "created_at": "2026-12-02T18:34:34Z",
-      "text": "I'm glad Bitcoin developers have been working on the quantum threat throughout 2025 and 2026.\n\nToday the NSA told national security systems to \"immediately accelerate\" their move to post-quantum cryptography, citing AI discoveries alongside quantum computing.\n\nI don't see this as an imminent threat to Bitcoin. If you haven't reused an address or spent from it, your public key has never been revealed. Those coins sit behind two locks: a hash protecting the public key, and the signature itself. An attacker has to break both.\n\nEven in a near worst-case scenario, I think Bitcoin survives.\n\nStill, I think Bitcoin should move faster on the dual-signature approach. P2MR (BIP 360) could require a post-quantum signature like SHRINCS alongside today's Schnorr signature, so an attacker would need to break both.\n\nhttps://t.co/DuqbnB23CV",
-      "likes": 194,
-      "reposts": 21,
-      "replies": 17,
-      "quotes": 2,
-      "topic_tags": [
-        "bip-360",
-        "p2mr",
-        "shrincs",
-        "signatures"
-      ]
-    },
-    {
       "id": "2132457160059801936",
       "url": "https://x.com/WuBlockchain/status/2132457160059801936",
       "author_handle": "WuBlockchain",
@@ -1039,8 +1021,8 @@
       "author_name": "The Wolf Of All Streets",
       "created_at": "2026-12-16T05:21:04Z",
       "text": "BITCOIN $BTC POST-QUANTUM SIGNATURE SCHEME SHRINCS IS ASSIGNED BIP 363\n\nTHE HASH-BASED PROPOSAL REMAINS AN OPEN DRAFT IN THE BITCOIN BIPS REPOSITORY AND IS NOT YET PART OF THE PROTOCOL https://t.co/kcxZxcx5N8",
-      "likes": 148,
-      "reposts": 12,
+      "likes": 153,
+      "reposts": 13,
       "replies": 16,
       "quotes": 0,
       "topic_tags": [
