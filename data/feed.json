@@ -1,7 +1,7 @@
 {
   "sample": false,
   "schema_version": 1,
-  "updated_at": "2026-12-16T03:32:23Z",
+  "updated_at": "2026-12-16T04:05:47Z",
   "query_notes": "X search, no retweets: (bitcoin OR btc) + quantum/PQ terms (quantum, post-quantum, bip-360, bip-361, p2mr, shrincs, shrimps, qramp, checksigmux, tripwire, q-day, ml-dsa, sphincs, slh-dsa), relevancy-sorted over the last 14 days and recency-sorted over the last few hours; plus relevancy search of major bitcoin/crypto accounts over the last 5 days; engagement re-checked by id for existing posts; X news: bitcoin quantum. Engagement filter (Parker's rule): score = likes + 2*reposts + 2*quotes + replies, only posts with score >= 100 are included (no grace period for new posts); replies, other-chain quantum posts, and generic crypto-industry posts that do not concern Bitcoin are dropped; posts older than 14 days are dropped.",
   "posts": [
     {
@@ -27,10 +27,10 @@
       "author_name": "Bitcoin Magazine",
       "created_at": "2026-12-15T17:20:48Z",
       "text": "JUST IN: Post-quantum Bitcoin framework SHRINCS has been officially assigned BIP 363 👀\n\nThings are progressing quickly! 🚀 https://t.co/uPipfLUHyP",
-      "likes": 2897,
-      "reposts": 396,
-      "replies": 92,
-      "quotes": 41,
+      "likes": 2918,
+      "reposts": 402,
+      "replies": 94,
+      "quotes": 42,
       "topic_tags": [
         "shrincs",
         "signatures"
@@ -43,7 +43,7 @@
       "author_name": "Bitcoin News",
       "created_at": "2026-12-15T17:07:00Z",
       "text": "Post-quantum Bitcoin is moving forward faster than any bank. https://t.co/DkdFcRSHjC",
-      "likes": 402,
+      "likes": 405,
       "reposts": 25,
       "replies": 6,
       "quotes": 1,
@@ -58,10 +58,26 @@
       "author_name": "Bitcoin Magazine",
       "created_at": "2026-12-15T23:51:43Z",
       "text": "JUST IN: 625 contributors have now pointed their AI agents at SHRINCS to hunt for flaws in Bitcoin's post-quantum upgrade 👀\n\nAfter 120,671 agent tasks, no critical flaws have been found in the spec ✊ https://t.co/19vV0SXZqh",
-      "likes": 760,
-      "reposts": 118,
-      "replies": 52,
+      "likes": 827,
+      "reposts": 123,
+      "replies": 56,
       "quotes": 10,
+      "topic_tags": [
+        "shrincs",
+        "signatures"
+      ]
+    },
+    {
+      "id": "2133042139755868227",
+      "url": "https://x.com/Cointelegraph/status/2133042139755868227",
+      "author_handle": "Cointelegraph",
+      "author_name": "Cointelegraph",
+      "created_at": "2026-12-16T03:30:50Z",
+      "text": "🚨 UPDATE: Post-quantum Bitcoin signature framework SHRINCS has officially been assigned BIP 363. https://t.co/2fEGmViJJp",
+      "likes": 83,
+      "reposts": 8,
+      "replies": 21,
+      "quotes": 2,
       "topic_tags": [
         "shrincs",
         "signatures"
@@ -280,7 +296,7 @@
       "author_name": "Binance",
       "created_at": "2026-12-15T14:04:17Z",
       "text": "Is Bitcoin ready for the quantum era?\n\nJoin Bitcoin developers, cryptography researchers and industry experts to explore Bitcoin's roadmap to quantum resistance and what it means for BTC holders.\n\n🎙️ Live on Binance Square &amp; X https://t.co/TY82U1WhiG",
-      "likes": 428,
+      "likes": 430,
       "reposts": 71,
       "replies": 100,
       "quotes": 12,
@@ -1035,21 +1051,6 @@
       "topic_tags": [
         "signatures",
         "research"
-      ]
-    },
-    {
-      "id": "2127976053830230259",
-      "url": "https://x.com/WuBlockchain/status/2127976053830230259",
-      "author_handle": "WuBlockchain",
-      "author_name": "Wu Blockchain",
-      "created_at": "2026-12-02T04:00:01Z",
-      "text": "Quantus CEO: Should Satoshi's Bitcoin Be Frozen?\n\nChristopher Smith @YuviLightman  , founder and CEO of the post-quantum blockchain Quantus, said in an interview with Wu Blockchain that the public keys of Satoshi's early Bitcoin addresses sit directly on-chain, making those coins the easiest targets for a quantum attack. The holding is worth roughly $50 to $60 billion. A theft followed by a market dump would hit the whole market. He said freezing or burning those assets would set a dangerous precedent, but that if it were up to him he would freeze them, set a migration deadline for users, and raise the block size.\n\nFollow Wu Blockchain on YouTube for more crypto interviews, podcasts, and short videos\n\n(Christopher Smith is an early Bitcoin developer and the co-founder of a post-quantum blockchain project backed by Balaji Srinivasan and others.)",
-      "likes": 57,
-      "reposts": 12,
-      "replies": 31,
-      "quotes": 0,
-      "topic_tags": [
-        "freeze"
       ]
     },
     {
