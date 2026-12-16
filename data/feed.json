@@ -1,7 +1,7 @@
 {
   "sample": false,
   "schema_version": 1,
-  "updated_at": "2026-12-16T12:09:29Z",
+  "updated_at": "2026-12-16T12:33:00Z",
   "query_notes": "X search, no retweets: (bitcoin OR btc) + quantum/PQ terms (quantum, post-quantum, bip-360, bip-361, p2mr, shrincs, shrimps, qramp, checksigmux, tripwire, q-day, ml-dsa, sphincs, slh-dsa), relevancy-sorted over the last 14 days and recency-sorted over the last few hours; plus relevancy search of major bitcoin/crypto accounts over the last 5 days; engagement re-checked by id for existing posts; X news: bitcoin quantum. Engagement filter (Parker's rule): score = likes + 2*reposts + 2*quotes + replies, only posts with score >= 100 are included (no grace period for new posts); replies, other-chain quantum posts, and generic crypto-industry posts that do not concern Bitcoin are dropped; posts older than 14 days are dropped.",
   "posts": [
     {
@@ -11,8 +11,8 @@
       "author_name": "Bitcoin Magazine",
       "created_at": "2026-12-14T13:42:26Z",
       "text": "JUST IN: Bitcoin's proposed post-quantum signature scheme SHRINCS is now being stress-tested by over 500 contributors using AI agents 👀\n\n1,192 findings accepted so far 🫡 https://t.co/ONHeP0OLty",
-      "likes": 2870,
-      "reposts": 394,
+      "likes": 2872,
+      "reposts": 395,
       "replies": 116,
       "quotes": 37,
       "topic_tags": [
@@ -27,7 +27,7 @@
       "author_name": "Bitcoin Magazine",
       "created_at": "2026-12-15T17:20:48Z",
       "text": "JUST IN: Post-quantum Bitcoin framework SHRINCS has been officially assigned BIP 363 👀\n\nThings are progressing quickly! 🚀 https://t.co/uPipfLUHyP",
-      "likes": 3208,
+      "likes": 3218,
       "reposts": 438,
       "replies": 104,
       "quotes": 48,
@@ -43,7 +43,7 @@
       "author_name": "Bitcoin News",
       "created_at": "2026-12-15T17:07:00Z",
       "text": "Post-quantum Bitcoin is moving forward faster than any bank. https://t.co/DkdFcRSHjC",
-      "likes": 443,
+      "likes": 446,
       "reposts": 29,
       "replies": 6,
       "quotes": 1,
@@ -58,8 +58,8 @@
       "author_name": "Bitcoin Magazine",
       "created_at": "2026-12-15T23:51:43Z",
       "text": "JUST IN: 625 contributors have now pointed their AI agents at SHRINCS to hunt for flaws in Bitcoin's post-quantum upgrade 👀\n\nAfter 120,671 agent tasks, no critical flaws have been found in the spec ✊ https://t.co/19vV0SXZqh",
-      "likes": 1405,
-      "reposts": 190,
+      "likes": 1425,
+      "reposts": 194,
       "replies": 82,
       "quotes": 24,
       "topic_tags": [
@@ -74,10 +74,10 @@
       "author_name": "Cointelegraph",
       "created_at": "2026-12-16T03:30:50Z",
       "text": "🚨 UPDATE: Post-quantum Bitcoin signature framework SHRINCS has officially been assigned BIP 363. https://t.co/2fEGmViJJp",
-      "likes": 567,
-      "reposts": 63,
+      "likes": 595,
+      "reposts": 65,
       "replies": 43,
-      "quotes": 8,
+      "quotes": 10,
       "topic_tags": [
         "shrincs",
         "signatures"
@@ -296,7 +296,7 @@
       "author_name": "Binance",
       "created_at": "2026-12-15T14:04:17Z",
       "text": "Is Bitcoin ready for the quantum era?\n\nJoin Bitcoin developers, cryptography researchers and industry experts to explore Bitcoin's roadmap to quantum resistance and what it means for BTC holders.\n\n🎙️ Live on Binance Square &amp; X https://t.co/TY82U1WhiG",
-      "likes": 472,
+      "likes": 474,
       "reposts": 79,
       "replies": 104,
       "quotes": 16,
@@ -639,7 +639,7 @@
       "author_name": "CoinDesk",
       "created_at": "2026-12-08T17:37:00Z",
       "text": "INSIGHT: Blockstream CEO @Adam3us identifies 2028 as a potential target for Bitcoin’s post-quantum upgrade, proposing SHRINCS-based signatures as an opt-in alternative to elliptic curve cryptography.\n\nResearch began in summer 2025. Nine core developers are targeting January 2027 for draft proposals.\n\n📸 @consensus2027",
-      "likes": 145,
+      "likes": 144,
       "reposts": 21,
       "replies": 32,
       "quotes": 4,
@@ -1003,23 +1003,6 @@
       ]
     },
     {
-      "id": "2128104217550192916",
-      "url": "https://x.com/BitcoinNewsCom/status/2128104217550192916",
-      "author_handle": "BitcoinNewsCom",
-      "author_name": "Bitcoin News",
-      "created_at": "2026-12-02T12:29:18Z",
-      "text": "NEW: Researchers at Localhost propose NAEST, a post-quantum signature scheme for Bitcoin built on FAEST, which rests on AES instead of hash trees.\n\nTheir case: hash-based designs like SHRINCS are conservative but make watch-only wallets, stealth addresses and threshold signing hard to keep.\n\nIn their benchmarks FAEST-128f signs in 0.3 milliseconds versus 27 to 122 for stateless SHRINCS, though verification can be slower.\n\nIt still needs security review and a BIP. \"If there is a time to discuss alternatives, it's now,\" Localhost writes.",
-      "likes": 109,
-      "reposts": 13,
-      "replies": 5,
-      "quotes": 2,
-      "topic_tags": [
-        "shrincs",
-        "signatures",
-        "research"
-      ]
-    },
-    {
       "id": "2132457160059801936",
       "url": "https://x.com/WuBlockchain/status/2132457160059801936",
       "author_handle": "WuBlockchain",
@@ -1056,7 +1039,7 @@
       "author_name": "The Wolf Of All Streets",
       "created_at": "2026-12-16T05:21:04Z",
       "text": "BITCOIN $BTC POST-QUANTUM SIGNATURE SCHEME SHRINCS IS ASSIGNED BIP 363\n\nTHE HASH-BASED PROPOSAL REMAINS AN OPEN DRAFT IN THE BITCOIN BIPS REPOSITORY AND IS NOT YET PART OF THE PROTOCOL https://t.co/kcxZxcx5N8",
-      "likes": 112,
+      "likes": 114,
       "reposts": 10,
       "replies": 11,
       "quotes": 0,
