@@ -1,7 +1,7 @@
 {
   "sample": false,
   "schema_version": 1,
-  "updated_at": "2026-12-15T23:30:55Z",
+  "updated_at": "2026-12-16T00:39:32Z",
   "query_notes": "X search, no retweets: (bitcoin OR btc) + quantum/PQ terms (quantum, post-quantum, bip-360, bip-361, p2mr, shrincs, shrimps, qramp, checksigmux, tripwire, q-day, ml-dsa, sphincs, slh-dsa), relevancy-sorted over the last 14 days and recency-sorted over the last few hours; plus relevancy search of major bitcoin/crypto accounts over the last 5 days; engagement re-checked by id for existing posts; X news: bitcoin quantum. Engagement filter (Parker's rule): score = likes + 2*reposts + 2*quotes + replies, only posts with score >= 100 are included (no grace period for new posts); replies, other-chain quantum posts, and generic crypto-industry posts that do not concern Bitcoin are dropped; posts older than 14 days are dropped.",
   "posts": [
     {
@@ -11,8 +11,8 @@
       "author_name": "Bitcoin Magazine",
       "created_at": "2026-12-14T13:42:26Z",
       "text": "JUST IN: Bitcoin's proposed post-quantum signature scheme SHRINCS is now being stress-tested by over 500 contributors using AI agents 👀\n\n1,192 findings accepted so far 🫡 https://t.co/ONHeP0OLty",
-      "likes": 2840,
-      "reposts": 390,
+      "likes": 2847,
+      "reposts": 391,
       "replies": 116,
       "quotes": 36,
       "topic_tags": [
@@ -27,9 +27,9 @@
       "author_name": "Bitcoin Magazine",
       "created_at": "2026-12-15T17:20:48Z",
       "text": "JUST IN: Post-quantum Bitcoin framework SHRINCS has been officially assigned BIP 363 👀\n\nThings are progressing quickly! 🚀 https://t.co/uPipfLUHyP",
-      "likes": 2629,
-      "reposts": 359,
-      "replies": 87,
+      "likes": 2735,
+      "reposts": 376,
+      "replies": 88,
       "quotes": 37,
       "topic_tags": [
         "shrincs",
@@ -43,11 +43,27 @@
       "author_name": "Bitcoin News",
       "created_at": "2026-12-15T17:07:00Z",
       "text": "Post-quantum Bitcoin is moving forward faster than any bank. https://t.co/DkdFcRSHjC",
-      "likes": 338,
-      "reposts": 21,
+      "likes": 357,
+      "reposts": 22,
       "replies": 6,
       "quotes": 1,
       "topic_tags": [
+        "signatures"
+      ]
+    },
+    {
+      "id": "2132986996058685849",
+      "url": "https://x.com/BitcoinMagazine/status/2132986996058685849",
+      "author_handle": "BitcoinMagazine",
+      "author_name": "Bitcoin Magazine",
+      "created_at": "2026-12-15T23:51:43Z",
+      "text": "JUST IN: 625 contributors have now pointed their AI agents at SHRINCS to hunt for flaws in Bitcoin's post-quantum upgrade 👀\n\nAfter 120,671 agent tasks, no critical flaws have been found in the spec ✊ https://t.co/19vV0SXZqh",
+      "likes": 259,
+      "reposts": 49,
+      "replies": 32,
+      "quotes": 3,
+      "topic_tags": [
+        "shrincs",
         "signatures"
       ]
     },
@@ -170,7 +186,7 @@
       "text": "Have quantum computers broken Bitcoin? Public information has not confirmed that.\n\nBitcoin developers have prioritized post-quantum signatures and plan to propose related changes.\n\nThe debate is a reminder that both privacy and cryptographic upgrades matter. Zerokiosk focuses on zero-knowledge privacy applications; it does not present them as a quantum-resistant solution.",
       "likes": 344,
       "reposts": 71,
-      "replies": 50,
+      "replies": 52,
       "quotes": 0,
       "topic_tags": [
         "signatures",
@@ -184,7 +200,7 @@
       "author_name": "Bitcoin Magazine",
       "created_at": "2026-12-11T18:11:52Z",
       "text": "JUST IN: Bitcoin Core contributor jarolrod says they completed what he believes is the first post-quantum SHRINCS multisig transaction 👀\n\nDevelopers are moving with insane speed 👏 https://t.co/0dqDCni2Lo",
-      "likes": 973,
+      "likes": 974,
       "reposts": 151,
       "replies": 55,
       "quotes": 22,
@@ -264,9 +280,9 @@
       "author_name": "Binance",
       "created_at": "2026-12-15T14:04:17Z",
       "text": "Is Bitcoin ready for the quantum era?\n\nJoin Bitcoin developers, cryptography researchers and industry experts to explore Bitcoin's roadmap to quantum resistance and what it means for BTC holders.\n\n🎙️ Live on Binance Square &amp; X https://t.co/TY82U1WhiG",
-      "likes": 379,
-      "reposts": 63,
-      "replies": 74,
+      "likes": 390,
+      "reposts": 64,
+      "replies": 80,
       "quotes": 9,
       "topic_tags": [
         "research"
@@ -592,7 +608,7 @@
       "author_name": "Cointelegraph",
       "created_at": "2026-12-09T01:30:31Z",
       "text": "🚨 TODAY: Cloudflare CEO Matthew Prince says \"I'm not short Bitcoin.\"\n\nHe warns that only crypto projects with plans to fork to post-quantum algorithms will survive the new attack on their core cryptography. https://t.co/Pg7mQcQb5t",
-      "likes": 358,
+      "likes": 357,
       "reposts": 24,
       "replies": 94,
       "quotes": 5,
@@ -962,7 +978,7 @@
       "created_at": "2026-12-02T16:22:49Z",
       "text": "JUST IN: Fireblocks introduces a Post-Quantum Bitcoin framework that protects transactions from a quantum attack without the need of a network softfork 👀 https://t.co/p4BtfHu44n",
       "likes": 956,
-      "reposts": 157,
+      "reposts": 156,
       "replies": 76,
       "quotes": 14,
       "topic_tags": [
@@ -1053,22 +1069,6 @@
       ]
     },
     {
-      "id": "2127918543706509698",
-      "url": "https://x.com/stutxo/status/2127918543706509698",
-      "author_handle": "stutxo",
-      "author_name": "stu 🥪🥞",
-      "created_at": "2026-12-02T00:11:30Z",
-      "text": "just 1 year later\n\nquantum computers: 0 \nquantum resistant bitcoin transactions: 22\n\ngg ez https://t.co/I2eQyMefTB https://t.co/eHFXKZzUNu",
-      "likes": 97,
-      "reposts": 9,
-      "replies": 7,
-      "quotes": 1,
-      "topic_tags": [
-        "signatures",
-        "research"
-      ]
-    },
-    {
       "id": "2132457160059801936",
       "url": "https://x.com/WuBlockchain/status/2132457160059801936",
       "author_handle": "WuBlockchain",
@@ -1090,7 +1090,7 @@
       "author_name": "Bitcoin News",
       "created_at": "2026-12-15T13:02:52Z",
       "text": "ECASH INVENTOR DAVID CHAUM RELEASES POST-QUANTUM BITCOIN SECURITY TOOL THAT REQUIRES NO FORK\n\nCryptographer David Chaum has released Q-Proof, an open-source tool that allows Bitcoin holders to associate their coins with a separate post-quantum \"shadow key.\"\n\nThe system uses SLH-DSA, a NIST-standardized hash-based signature scheme, and timestamps cryptographic commitments on the Bitcoin blockchain.\n\nParticipating wallets, exchanges and recipients could flag transactions that lack the corresponding post-quantum signature.\n\nHowever, Q-Proof does not change Bitcoin's consensus rules or prevent someone with a compromised Bitcoin private key from spending the coins.\n\nIts effectiveness depends on voluntary adoption by market participants.\n\nThe software has not undergone an independent security audit, and its experimental integrated wallet currently restricts spending to test networks.",
-      "likes": 55,
+      "likes": 56,
       "reposts": 17,
       "replies": 13,
       "quotes": 0,
@@ -1100,6 +1100,13 @@
     }
   ],
   "news": [
+    {
+      "title": "Eigen Labs Founder Sreeram Kannan Discusses Quantum and AI Threats to Bitcoin and Ethereum on The Rollup PQ AI Megastream",
+      "url": "https://x.com/i/trending/2132971295487009060",
+      "source": "X",
+      "published_at": "2026-12-16T00:17:26Z",
+      "summary": "Sreeram Kannan, founder of Eigen Labs, appeared on The Rollup's PQ AI megastream for Zama Privacy Day. He discussed quantum computing threats to cryptocurrencies like Bitcoin and Ethereum, stating that AI accelerates quantum timelines from 10 years to 2-3 years by enabling combination of smaller qubit computers. Kannan highlighted Yukon Research's optimization of Bitcoin's quantum-safe signature from 5.8 KB to 2.7 KB and Ethereum's research focus for post-quantum and post-AI challenges."
+    },
     {
       "title": "Bitcoin post-quantum signature framework SHRINCS assigned BIP 363",
       "url": "https://x.com/i/trending/2132907990013366753",
@@ -1232,13 +1239,6 @@
       "source": "X",
       "published_at": "2026-12-11T19:17:54Z",
       "summary": "Bitcoin Core contributor jarolrod successfully completed the first quantum-resistant multi-signature transaction using SHRINCS hash-based signatures on a Bitcoin test network. This achievement involves Bitcoin developers and represents a key step toward protecting Bitcoin from future quantum computing threats."
-    },
-    {
-      "title": "Bitcoin Developers Propose Quantum Tripwire Addresses",
-      "url": "https://x.com/i/trending/2131402506886345143",
-      "source": "X",
-      "published_at": "2026-12-11T18:48:02Z",
-      "summary": "The plan introduces 'z-addresses' that bundle quantum-resistant SHRINCS signatures alongside elliptic curve options, with a 'tripwire' on vulnerable paths that could be disabled later via soft fork. Matt Corallo explains it ensures a backup spending path exists from the start, avoiding rushed migrations or coin-freezing fights if threats emerge. Supporters praise the long-term protection without seizing funds, while critics like James O'Beirne argue it forces user actions based on unproven risks and limits choice. Ten Bitcoin Core contributors aim for draft proposals by early 2027, focusing only on new outputs."
     }
   ]
 }
