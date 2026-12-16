@@ -1,7 +1,7 @@
 {
   "sample": false,
   "schema_version": 1,
-  "updated_at": "2026-12-16T09:33:37Z",
+  "updated_at": "2026-12-16T10:04:28Z",
   "query_notes": "X search, no retweets: (bitcoin OR btc) + quantum/PQ terms (quantum, post-quantum, bip-360, bip-361, p2mr, shrincs, shrimps, qramp, checksigmux, tripwire, q-day, ml-dsa, sphincs, slh-dsa), relevancy-sorted over the last 14 days and recency-sorted over the last few hours; plus relevancy search of major bitcoin/crypto accounts over the last 5 days; engagement re-checked by id for existing posts; X news: bitcoin quantum. Engagement filter (Parker's rule): score = likes + 2*reposts + 2*quotes + replies, only posts with score >= 100 are included (no grace period for new posts); replies, other-chain quantum posts, and generic crypto-industry posts that do not concern Bitcoin are dropped; posts older than 14 days are dropped.",
   "posts": [
     {
@@ -27,9 +27,9 @@
       "author_name": "Bitcoin Magazine",
       "created_at": "2026-12-15T17:20:48Z",
       "text": "JUST IN: Post-quantum Bitcoin framework SHRINCS has been officially assigned BIP 363 👀\n\nThings are progressing quickly! 🚀 https://t.co/uPipfLUHyP",
-      "likes": 3131,
-      "reposts": 429,
-      "replies": 98,
+      "likes": 3156,
+      "reposts": 430,
+      "replies": 99,
       "quotes": 47,
       "topic_tags": [
         "shrincs",
@@ -43,7 +43,7 @@
       "author_name": "Bitcoin News",
       "created_at": "2026-12-15T17:07:00Z",
       "text": "Post-quantum Bitcoin is moving forward faster than any bank. https://t.co/DkdFcRSHjC",
-      "likes": 430,
+      "likes": 432,
       "reposts": 27,
       "replies": 6,
       "quotes": 1,
@@ -58,10 +58,10 @@
       "author_name": "Bitcoin Magazine",
       "created_at": "2026-12-15T23:51:43Z",
       "text": "JUST IN: 625 contributors have now pointed their AI agents at SHRINCS to hunt for flaws in Bitcoin's post-quantum upgrade 👀\n\nAfter 120,671 agent tasks, no critical flaws have been found in the spec ✊ https://t.co/19vV0SXZqh",
-      "likes": 1280,
-      "reposts": 176,
-      "replies": 74,
-      "quotes": 20,
+      "likes": 1311,
+      "reposts": 181,
+      "replies": 75,
+      "quotes": 21,
       "topic_tags": [
         "shrincs",
         "signatures"
@@ -74,10 +74,10 @@
       "author_name": "Cointelegraph",
       "created_at": "2026-12-16T03:30:50Z",
       "text": "🚨 UPDATE: Post-quantum Bitcoin signature framework SHRINCS has officially been assigned BIP 363. https://t.co/2fEGmViJJp",
-      "likes": 446,
-      "reposts": 53,
-      "replies": 34,
-      "quotes": 7,
+      "likes": 469,
+      "reposts": 54,
+      "replies": 35,
+      "quotes": 8,
       "topic_tags": [
         "shrincs",
         "signatures"
@@ -169,7 +169,7 @@
       "author_name": "Watcher Guru",
       "created_at": "2026-12-12T14:43:25Z",
       "text": "JUST IN: Tether CEO Paolo Ardoino says Bitcoin will soon support post-quantum cryptography.",
-      "likes": 5517,
+      "likes": 5518,
       "reposts": 393,
       "replies": 236,
       "quotes": 57,
@@ -296,8 +296,8 @@
       "author_name": "Binance",
       "created_at": "2026-12-15T14:04:17Z",
       "text": "Is Bitcoin ready for the quantum era?\n\nJoin Bitcoin developers, cryptography researchers and industry experts to explore Bitcoin's roadmap to quantum resistance and what it means for BTC holders.\n\n🎙️ Live on Binance Square &amp; X https://t.co/TY82U1WhiG",
-      "likes": 458,
-      "reposts": 77,
+      "likes": 463,
+      "reposts": 78,
       "replies": 103,
       "quotes": 14,
       "topic_tags": [
@@ -940,7 +940,7 @@
       "author_name": "Sky_Run ♟️",
       "created_at": "2026-12-04T09:54:02Z",
       "text": "There’s been a lot of talk about quantum threat on CT lately, but should Bitcoin holders actually be worried?\n\nThere’s a reason this conversation is getting louder.\n\nOn December 3, NIST urged organisations to speed up their move to post-quantum cryptography after recent research raised fresh concerns about existing encryption methods.\n\nThat warning also reached the crypto market, but there’s an important difference between preparing for a future threat and dealing with an attack that is already happening.\n\nLet’s break it down.\n\n⸻\n● What is the actual threat to crypto?\n\nBitcoin and Ethereum rely on cryptography to protect wallets and authorise transactions.\n\nThink of your wallet this way:\nYour public address is where people send you money. Your private key is what proves you own it and allows you to move it. A sufficiently powerful quantum computer could potentially use information from a public address to work out the private key.\n\nThat could allow someone to move funds without the owner’s permission. This is the concern behind the quantum discussion.\n\n⸻\n● Why are people talking about millions of exposed BTC?\n\nA report citing Glassnode estimates that around 7.2 million BTC are held in addresses where the public keys are already visible onchain.\n\nThat’s roughly one-third of Bitcoin’s circulating supply.\n\nWhy does this matter?\n\nThink about an old wallet that has held Bitcoin for years. Its owner may not have moved the funds in a long time. If a powerful enough quantum computer becomes available in the future, exposed public keys could create a way to attack some of these wallets.\n\nDon’t misunderstand it, this does not mean 7.2 million BTC can be stolen today. It represents potential future exposure if the technology becomes powerful enough.\n\nIt also raises a difficult question: what happens to Bitcoin in wallets whose owners can no longer move their funds or access their wallets again?\n\n⸻\n● Are Bitcoin and Ethereum doing anything about it?\nYes, but they have different challenges.\n\nEthereum already has a dedicated team working on post quantum security. The work includes finding safer ways to approve transactions and protect the network.\n\nThe Ethereum Foundation has discussed a roadmap targeting broader post-quantum readiness around 2029. That is a target, not a completed upgrade.\n\nBitcoin faces a different challenge.\nIts community needs to work out how to introduce safer cryptography without putting existing users and funds at risk. It also raises difficult questions around old wallets and coins that may never migrate.\n\nThese are not easy decisions because any major change has to consider millions of users and their funds.\n\n⸻\n● What does post-quantum cryptography actually mean?\n\nThe name sounds complicated, but the idea is simple.\nIt simply means developing new ways to protect digital information that are designed to remain secure even against future quantum computers.\n\nNIST has already published three important standards:\n    ❖ ML-KEM: helps systems establish secure encryption keys.\n    ❖ ML-DSA: provides a method for creating digital signatures.\n    ❖ SLH-DSA: offers another type of digital signature based on hash functions.\n\nThese standards give developers and organisations a starting point for upgrading systems before the threat becomes practical.\n\n⸻\n● Where could the opportunity be in crypto?\nThe opportunity may extend beyond building another blockchain with quantum-resistant branding.\n\nThink about the infrastructure needed to make the transition:\n    ❖ Wallets that support post-quantum security.\n    ❖ Better private-key management and custody.\n    ❖ Tools that help users migrate old wallets.\n    ❖ Security audits for protocols and smart contract infrastructure.\n    ❖ New ways to verify transactions.\n\nProjects exploring different parts of this space include @QANplatform, @StarkWareLtd, @ProjectEleven, @PQabelian, @BTQ_Tech\n\nTheir approaches are different, and being involved in quantum resistant technology does not automatically make every part of a project secure against quantum attacks.\n\n⸻\n● Which protocols already support PQC?\nSome crypto projects have already started preparing for the quantum era and they’re not all taking the same route.\n\nA few examples:\n    ❖ @mochimocrypto has used WOTS+, a hash-based signature system, since its mainnet launch in 2018.\n    ❖ @NEARProtocol supports additional account keys using ML-DSA-65, a post quantum signature standard.\n    ❖ @Algorand offers optional quantum resistant accounts using Falcon-1024.\n    ❖ @QRLedger uses XMSS, another hash-based signature system, and has been running its mainnet since 2018.\n    ❖ @Starknet uses STARK proofs, which rely on hash based cryptography, in its live proof system.\n\nThe important thing to understand is that using one quantum resistant technology doesn’t automatically make an entire blockchain safe from quantum attacks.\nDifferent parts of a network can rely on different cryptographic systems. Each part needs to be assessed and upgraded where necessary.\n\nMy takeaway\nI don’t think the current panic should be confused with an immediate threat to crypto but I also wouldn’t ignore the issue.\n\nThink about it this way: you don’t wait until someone breaks into your house before improving/changing the locks.\nThe same thinking applies to crypto security.\n\nThe industry has time to prepare, but upgrading the systems that protect billions of dollars won’t happen overnight.\nThe work needs to start now, before quantum computers become a practical threat.",
-      "likes": 148,
+      "likes": 147,
       "reposts": 7,
       "replies": 26,
       "quotes": 0,
@@ -1056,8 +1056,8 @@
       "author_name": "The Wolf Of All Streets",
       "created_at": "2026-12-16T05:21:04Z",
       "text": "BITCOIN $BTC POST-QUANTUM SIGNATURE SCHEME SHRINCS IS ASSIGNED BIP 363\n\nTHE HASH-BASED PROPOSAL REMAINS AN OPEN DRAFT IN THE BITCOIN BIPS REPOSITORY AND IS NOT YET PART OF THE PROTOCOL https://t.co/kcxZxcx5N8",
-      "likes": 91,
-      "reposts": 7,
+      "likes": 95,
+      "reposts": 8,
       "replies": 9,
       "quotes": 0,
       "topic_tags": [
@@ -1067,6 +1067,13 @@
     }
   ],
   "news": [
+    {
+      "title": "Bitcoin Crypto Holds Firm Amid New Algorithm Claims",
+      "url": "https://x.com/i/trending/2133010431967170983",
+      "source": "X",
+      "published_at": "2026-12-16T09:56:17Z",
+      "summary": "Kaiyi Zhang's preprint from Tsinghua University outlines a theoretical algorithm for elliptic curve discrete logarithms in subexponential time, aided by AI tools like OpenAI Codex, though it lacks human verification and practical edge over current attacks. Bitcoin developers dismissed it as far from usable on secp256k1, with Adam Back noting past upgrades and Layer 2 solutions already in place, while Coinbase shifts cold storage to safer addresses. Progress continues on post-quantum schemes like SHRINCS, now formally designated in BIP 363 after extensive AI stress-testing found no flaws, highlighting Bitcoin's steady adaptation to crypto challenges."
+    },
     {
       "title": "Eigen Labs Founder Sreeram Kannan Discusses Quantum and AI Threats to Bitcoin and Ethereum on The Rollup PQ AI Megastream",
       "url": "https://x.com/i/trending/2132971295487009060",
@@ -1199,13 +1206,6 @@
       "source": "X",
       "published_at": "2026-12-12T00:43:29Z",
       "summary": "A Hyperliquid whale initiated a $69 million BTC long position when Bitcoin dropped below $45,000 due to quantum computing fears, already profiting nearly $6 million while holding. Hyperliquid implemented post-quantum signatures on HyperEVM and urged wallet migrations to quantum-safe cryptography. Hyperliquid plans a full transition with a technical proposal in Q1 2027, followed by testnet and mainnet releases while maintaining Ethereum and EVM compatibility."
-    },
-    {
-      "title": "Bitcoin Core contributor jarolrod completes first post-quantum SHRINCS multisig transaction on test network",
-      "url": "https://x.com/i/trending/2131466570006224900",
-      "source": "X",
-      "published_at": "2026-12-11T19:17:54Z",
-      "summary": "Bitcoin Core contributor jarolrod successfully completed the first quantum-resistant multi-signature transaction using SHRINCS hash-based signatures on a Bitcoin test network. This achievement involves Bitcoin developers and represents a key step toward protecting Bitcoin from future quantum computing threats."
     }
   ]
 }
