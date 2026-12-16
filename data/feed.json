@@ -1,7 +1,7 @@
 {
   "sample": false,
   "schema_version": 1,
-  "updated_at": "2026-12-16T02:35:29Z",
+  "updated_at": "2026-12-16T03:01:36Z",
   "query_notes": "X search, no retweets: (bitcoin OR btc) + quantum/PQ terms (quantum, post-quantum, bip-360, bip-361, p2mr, shrincs, shrimps, qramp, checksigmux, tripwire, q-day, ml-dsa, sphincs, slh-dsa), relevancy-sorted over the last 14 days and recency-sorted over the last few hours; plus relevancy search of major bitcoin/crypto accounts over the last 5 days; engagement re-checked by id for existing posts; X news: bitcoin quantum. Engagement filter (Parker's rule): score = likes + 2*reposts + 2*quotes + replies, only posts with score >= 100 are included (no grace period for new posts); replies, other-chain quantum posts, and generic crypto-industry posts that do not concern Bitcoin are dropped; posts older than 14 days are dropped.",
   "posts": [
     {
@@ -11,7 +11,7 @@
       "author_name": "Bitcoin Magazine",
       "created_at": "2026-12-14T13:42:26Z",
       "text": "JUST IN: Bitcoin's proposed post-quantum signature scheme SHRINCS is now being stress-tested by over 500 contributors using AI agents 👀\n\n1,192 findings accepted so far 🫡 https://t.co/ONHeP0OLty",
-      "likes": 2861,
+      "likes": 2862,
       "reposts": 392,
       "replies": 116,
       "quotes": 36,
@@ -27,8 +27,8 @@
       "author_name": "Bitcoin Magazine",
       "created_at": "2026-12-15T17:20:48Z",
       "text": "JUST IN: Post-quantum Bitcoin framework SHRINCS has been officially assigned BIP 363 👀\n\nThings are progressing quickly! 🚀 https://t.co/uPipfLUHyP",
-      "likes": 2841,
-      "reposts": 390,
+      "likes": 2867,
+      "reposts": 392,
       "replies": 91,
       "quotes": 40,
       "topic_tags": [
@@ -43,8 +43,8 @@
       "author_name": "Bitcoin News",
       "created_at": "2026-12-15T17:07:00Z",
       "text": "Post-quantum Bitcoin is moving forward faster than any bank. https://t.co/DkdFcRSHjC",
-      "likes": 395,
-      "reposts": 24,
+      "likes": 398,
+      "reposts": 25,
       "replies": 6,
       "quotes": 1,
       "topic_tags": [
@@ -58,9 +58,9 @@
       "author_name": "Bitcoin Magazine",
       "created_at": "2026-12-15T23:51:43Z",
       "text": "JUST IN: 625 contributors have now pointed their AI agents at SHRINCS to hunt for flaws in Bitcoin's post-quantum upgrade 👀\n\nAfter 120,671 agent tasks, no critical flaws have been found in the spec ✊ https://t.co/19vV0SXZqh",
-      "likes": 619,
-      "reposts": 100,
-      "replies": 46,
+      "likes": 692,
+      "reposts": 111,
+      "replies": 50,
       "quotes": 9,
       "topic_tags": [
         "shrincs",
@@ -186,7 +186,7 @@
       "text": "Have quantum computers broken Bitcoin? Public information has not confirmed that.\n\nBitcoin developers have prioritized post-quantum signatures and plan to propose related changes.\n\nThe debate is a reminder that both privacy and cryptographic upgrades matter. Zerokiosk focuses on zero-knowledge privacy applications; it does not present them as a quantum-resistant solution.",
       "likes": 343,
       "reposts": 71,
-      "replies": 58,
+      "replies": 59,
       "quotes": 0,
       "topic_tags": [
         "signatures",
@@ -280,10 +280,10 @@
       "author_name": "Binance",
       "created_at": "2026-12-15T14:04:17Z",
       "text": "Is Bitcoin ready for the quantum era?\n\nJoin Bitcoin developers, cryptography researchers and industry experts to explore Bitcoin's roadmap to quantum resistance and what it means for BTC holders.\n\n🎙️ Live on Binance Square &amp; X https://t.co/TY82U1WhiG",
-      "likes": 424,
+      "likes": 426,
       "reposts": 70,
       "replies": 100,
-      "quotes": 11,
+      "quotes": 12,
       "topic_tags": [
         "research"
       ]
@@ -515,7 +515,7 @@
       "text": "INTEL: CRACKING A SINGLE BITCOIN KEY COULD REQUIRE 13 QUANTUM COMPUTERS WORKING IN PARALLEL USING TECHNOLOGY AND COMPUTING POWER THAT DOESN'T YET EXIST | PER GOOGLE QUANTUM AI https://t.co/DjdVPSXKN1",
       "likes": 7973,
       "reposts": 1434,
-      "replies": 381,
+      "replies": 380,
       "quotes": 663,
       "topic_tags": [
         "q-day",
@@ -639,7 +639,7 @@
       "author_name": "Documenting ₿itcoin 📄",
       "created_at": "2026-12-08T16:23:53Z",
       "text": "Bitcoin has updated its cryptography three times.\n\nIn 2012, to P2SH.\n\nIn 2017, to P2WPKH and P2WSH.\n\nIn 2022, to P2TR.\n\nNext, it can update to post-quantum. https://t.co/619CkHbARy",
-      "likes": 1668,
+      "likes": 1669,
       "reposts": 398,
       "replies": 48,
       "quotes": 27,
@@ -1074,7 +1074,7 @@
       "author_name": "Bitcoin News",
       "created_at": "2026-12-15T13:02:52Z",
       "text": "ECASH INVENTOR DAVID CHAUM RELEASES POST-QUANTUM BITCOIN SECURITY TOOL THAT REQUIRES NO FORK\n\nCryptographer David Chaum has released Q-Proof, an open-source tool that allows Bitcoin holders to associate their coins with a separate post-quantum \"shadow key.\"\n\nThe system uses SLH-DSA, a NIST-standardized hash-based signature scheme, and timestamps cryptographic commitments on the Bitcoin blockchain.\n\nParticipating wallets, exchanges and recipients could flag transactions that lack the corresponding post-quantum signature.\n\nHowever, Q-Proof does not change Bitcoin's consensus rules or prevent someone with a compromised Bitcoin private key from spending the coins.\n\nIts effectiveness depends on voluntary adoption by market participants.\n\nThe software has not undergone an independent security audit, and its experimental integrated wallet currently restricts spending to test networks.",
-      "likes": 59,
+      "likes": 60,
       "reposts": 20,
       "replies": 13,
       "quotes": 0,
