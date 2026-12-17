@@ -1,7 +1,7 @@
 {
   "sample": false,
   "schema_version": 1,
-  "updated_at": "2026-12-17T12:35:20Z",
+  "updated_at": "2026-12-17T13:09:58Z",
   "query_notes": "X search, no retweets: (bitcoin OR btc) + quantum/PQ terms (quantum, post-quantum, bip-360, bip-361, p2mr, shrincs, shrimps, qramp, checksigmux, tripwire, q-day, ml-dsa, sphincs, slh-dsa), relevancy-sorted over the last 14 days and recency-sorted over the last few hours; plus relevancy search of major bitcoin/crypto accounts over the last 5 days; engagement re-checked by id for existing posts; X news: bitcoin quantum. Engagement filter (Parker's rule): score = likes + 2*reposts + 2*quotes + replies, only posts with score >= 100 are included (no grace period for new posts); replies, other-chain quantum posts, and generic crypto-industry posts that do not concern Bitcoin are dropped; posts older than 14 days are dropped.",
   "posts": [
     {
@@ -11,8 +11,8 @@
       "author_name": "Bitcoin Magazine",
       "created_at": "2026-12-14T13:42:26Z",
       "text": "JUST IN: Bitcoin's proposed post-quantum signature scheme SHRINCS is now being stress-tested by over 500 contributors using AI agents 👀\n\n1,192 findings accepted so far 🫡 https://t.co/ONHeP0OLty",
-      "likes": 2875,
-      "reposts": 394,
+      "likes": 2876,
+      "reposts": 393,
       "replies": 116,
       "quotes": 38,
       "topic_tags": [
@@ -27,7 +27,7 @@
       "author_name": "Bitcoin Magazine",
       "created_at": "2026-12-15T17:20:48Z",
       "text": "JUST IN: Post-quantum Bitcoin framework SHRINCS has been officially assigned BIP 363 👀\n\nThings are progressing quickly! 🚀 https://t.co/uPipfLUHyP",
-      "likes": 3583,
+      "likes": 3588,
       "reposts": 482,
       "replies": 115,
       "quotes": 57,
@@ -58,7 +58,7 @@
       "author_name": "Bitcoin Magazine",
       "created_at": "2026-12-15T23:51:43Z",
       "text": "JUST IN: 625 contributors have now pointed their AI agents at SHRINCS to hunt for flaws in Bitcoin's post-quantum upgrade 👀\n\nAfter 120,671 agent tasks, no critical flaws have been found in the spec ✊ https://t.co/19vV0SXZqh",
-      "likes": 1868,
+      "likes": 1874,
       "reposts": 257,
       "replies": 93,
       "quotes": 29,
@@ -154,7 +154,7 @@
       "created_at": "2026-12-13T00:36:38Z",
       "text": "JUST IN: Bitcoin's proposed post-quantum signature scheme SHRINCS is now being stress-tested by AI agents from over 100 contributors 👀\n\n\"Current status: saving bitcoin\" - Nic Carter 🫡 https://t.co/HXU0P5KgF1",
       "likes": 1638,
-      "reposts": 244,
+      "reposts": 243,
       "replies": 136,
       "quotes": 35,
       "topic_tags": [
@@ -217,7 +217,7 @@
       "created_at": "2026-12-11T18:11:52Z",
       "text": "JUST IN: Bitcoin Core contributor jarolrod says they completed what he believes is the first post-quantum SHRINCS multisig transaction 👀\n\nDevelopers are moving with insane speed 👏 https://t.co/0dqDCni2Lo",
       "likes": 972,
-      "reposts": 151,
+      "reposts": 150,
       "replies": 55,
       "quotes": 22,
       "topic_tags": [
@@ -265,7 +265,7 @@
       "created_at": "2026-12-10T19:18:33Z",
       "text": "JUST IN: A Bitcoin Improvement Proposal for the post-quantum signature scheme SHRINCS has been submitted 👀 https://t.co/djALJhPglz",
       "likes": 1200,
-      "reposts": 144,
+      "reposts": 143,
       "replies": 74,
       "quotes": 18,
       "topic_tags": [
@@ -311,8 +311,8 @@
       "author_name": "Bitcoin News",
       "created_at": "2026-12-16T13:58:00Z",
       "text": "AI AGENT SWARM REVIEWING BITCOIN’S PROPOSED POST-QUANTUM UPGRADE IS DEVELOPING COLLECTIVE INTELLIGENCE\n\nRob Hamilton says hundreds of thousands of AI agent sessions have been conducted in just four days as part of the open security review of SHRINCS, a proposed hash-based https://t.co/tOPy0oS3mx",
-      "likes": 258,
-      "reposts": 40,
+      "likes": 263,
+      "reposts": 41,
       "replies": 15,
       "quotes": 3,
       "topic_tags": [
@@ -344,7 +344,7 @@
       "created_at": "2026-12-09T15:35:14Z",
       "text": "JUST IN: A Bitcoin miner from 2009 has moved 19,300 BTC since December 3rd, but none went to exchanges, according to Cairos Research.\n\n\"Transfers appear consistent with moving coins into newer wallets amid quantum security concerns rather than an immediate exchange sell-off.\" 👏 https://t.co/fdUvPx5Cpy",
       "likes": 517,
-      "reposts": 67,
+      "reposts": 66,
       "replies": 66,
       "quotes": 10,
       "topic_tags": [
@@ -468,7 +468,7 @@
       "created_at": "2026-12-09T13:06:06Z",
       "text": "JUST IN: Google Quantum AI researchers estimate it would take 13 quantum computers (which do not currently exist) to crack a single Bitcoin key in about 21 seconds. 👀 https://t.co/sXXVTLYYK6",
       "likes": 1432,
-      "reposts": 181,
+      "reposts": 180,
       "replies": 186,
       "quotes": 62,
       "topic_tags": [
@@ -515,7 +515,7 @@
       "created_at": "2026-12-09T12:13:32Z",
       "text": "JUST IN: Bitcoin developers release a revised quantum upgrade plan, to keep the original secp256k1 curve in hybrid signatures for \"additive security\" 👀 https://t.co/FDNUyzONq6",
       "likes": 913,
-      "reposts": 138,
+      "reposts": 137,
       "replies": 71,
       "quotes": 12,
       "topic_tags": [
