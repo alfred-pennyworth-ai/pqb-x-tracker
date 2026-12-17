@@ -1,7 +1,7 @@
 {
   "sample": false,
   "schema_version": 1,
-  "updated_at": "2026-12-17T18:09:45Z",
+  "updated_at": "2026-12-17T18:36:46Z",
   "query_notes": "X search, no retweets: (bitcoin OR btc) + quantum/PQ terms (quantum, post-quantum, bip-360, bip-361, p2mr, shrincs, shrimps, qramp, checksigmux, tripwire, q-day, ml-dsa, sphincs, slh-dsa), relevancy-sorted over the last 14 days and recency-sorted over the last few hours; plus relevancy search of major bitcoin/crypto accounts over the last 5 days; engagement re-checked by id for existing posts; X news: bitcoin quantum. Engagement filter (Parker's rule): score = likes + 2*reposts + 2*quotes + replies, only posts with score >= 100 are included (no grace period for new posts); replies, other-chain quantum posts, and generic crypto-industry posts that do not concern Bitcoin are dropped; posts older than 14 days are dropped.",
   "posts": [
     {
@@ -169,8 +169,8 @@
       "author_name": "Watcher Guru",
       "created_at": "2026-12-12T14:43:25Z",
       "text": "JUST IN: Tether CEO Paolo Ardoino says Bitcoin will soon support post-quantum cryptography.",
-      "likes": 5515,
-      "reposts": 392,
+      "likes": 5516,
+      "reposts": 393,
       "replies": 235,
       "quotes": 57,
       "topic_tags": [
@@ -810,7 +810,7 @@
       "author_name": "Cointelegraph",
       "created_at": "2026-12-07T15:25:52Z",
       "text": "🔥 BIG: The Bitcoin Security Consortium, backed by BlackRock, Coinbase and Fidelity, will fund and test Bitcoin developers’ post-quantum signature proposal.",
-      "likes": 455,
+      "likes": 454,
       "reposts": 58,
       "replies": 53,
       "quotes": 8,
