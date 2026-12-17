@@ -1,7 +1,7 @@
 {
   "sample": false,
   "schema_version": 1,
-  "updated_at": "2026-12-17T03:38:17Z",
+  "updated_at": "2026-12-17T04:05:54Z",
   "query_notes": "X search, no retweets: (bitcoin OR btc) + quantum/PQ terms (quantum, post-quantum, bip-360, bip-361, p2mr, shrincs, shrimps, qramp, checksigmux, tripwire, q-day, ml-dsa, sphincs, slh-dsa), relevancy-sorted over the last 14 days and recency-sorted over the last few hours; plus relevancy search of major bitcoin/crypto accounts over the last 5 days; engagement re-checked by id for existing posts; X news: bitcoin quantum. Engagement filter (Parker's rule): score = likes + 2*reposts + 2*quotes + replies, only posts with score >= 100 are included (no grace period for new posts); replies, other-chain quantum posts, and generic crypto-industry posts that do not concern Bitcoin are dropped; posts older than 14 days are dropped.",
   "posts": [
     {
@@ -27,7 +27,7 @@
       "author_name": "Bitcoin Magazine",
       "created_at": "2026-12-15T17:20:48Z",
       "text": "JUST IN: Post-quantum Bitcoin framework SHRINCS has been officially assigned BIP 363 👀\n\nThings are progressing quickly! 🚀 https://t.co/uPipfLUHyP",
-      "likes": 3510,
+      "likes": 3514,
       "reposts": 467,
       "replies": 114,
       "quotes": 53,
@@ -58,8 +58,8 @@
       "author_name": "Bitcoin Magazine",
       "created_at": "2026-12-15T23:51:43Z",
       "text": "JUST IN: 625 contributors have now pointed their AI agents at SHRINCS to hunt for flaws in Bitcoin's post-quantum upgrade 👀\n\nAfter 120,671 agent tasks, no critical flaws have been found in the spec ✊ https://t.co/19vV0SXZqh",
-      "likes": 1809,
-      "reposts": 244,
+      "likes": 1816,
+      "reposts": 245,
       "replies": 93,
       "quotes": 28,
       "topic_tags": [
@@ -74,7 +74,7 @@
       "author_name": "Cointelegraph",
       "created_at": "2026-12-16T03:30:50Z",
       "text": "🚨 UPDATE: Post-quantum Bitcoin signature framework SHRINCS has officially been assigned BIP 363. https://t.co/2fEGmViJJp",
-      "likes": 1185,
+      "likes": 1188,
       "reposts": 137,
       "replies": 51,
       "quotes": 15,
@@ -296,8 +296,8 @@
       "author_name": "Binance",
       "created_at": "2026-12-15T14:04:17Z",
       "text": "Is Bitcoin ready for the quantum era?\n\nJoin Bitcoin developers, cryptography researchers and industry experts to explore Bitcoin's roadmap to quantum resistance and what it means for BTC holders.\n\n🎙️ Live on Binance Square &amp; X https://t.co/TY82U1WhiG",
-      "likes": 491,
-      "reposts": 81,
+      "likes": 490,
+      "reposts": 80,
       "replies": 108,
       "quotes": 23,
       "topic_tags": [
@@ -311,8 +311,8 @@
       "author_name": "Bitcoin News",
       "created_at": "2026-12-16T13:58:00Z",
       "text": "AI AGENT SWARM REVIEWING BITCOIN’S PROPOSED POST-QUANTUM UPGRADE IS DEVELOPING COLLECTIVE INTELLIGENCE\n\nRob Hamilton says hundreds of thousands of AI agent sessions have been conducted in just four days as part of the open security review of SHRINCS, a proposed hash-based https://t.co/tOPy0oS3mx",
-      "likes": 203,
-      "reposts": 30,
+      "likes": 210,
+      "reposts": 32,
       "replies": 15,
       "quotes": 3,
       "topic_tags": [
