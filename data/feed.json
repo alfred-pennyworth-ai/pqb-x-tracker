@@ -1,7 +1,7 @@
 {
   "sample": false,
   "schema_version": 1,
-  "updated_at": "2026-12-18T17:01:33Z",
+  "updated_at": "2026-12-18T17:34:48Z",
   "query_notes": "X search, no retweets: (bitcoin OR btc) + quantum/PQ terms (quantum, post-quantum, bip-360, bip-361, p2mr, shrincs, shrimps, qramp, checksigmux, tripwire, q-day, ml-dsa, sphincs, slh-dsa), relevancy-sorted over the last 14 days and recency-sorted over the last few hours; plus relevancy search of major bitcoin/crypto accounts over the last 5 days; engagement re-checked by id for existing posts; X news: bitcoin quantum. Engagement filter (Parker's rule): score = likes + 2*reposts + 2*quotes + replies, only posts with score >= 100 are included (no grace period for new posts); replies, other-chain quantum posts, and generic crypto-industry posts that do not concern Bitcoin are dropped; posts older than 14 days are dropped.",
   "posts": [
     {
@@ -202,7 +202,7 @@
       "text": "Have quantum computers broken Bitcoin? Public information has not confirmed that.\n\nBitcoin developers have prioritized post-quantum signatures and plan to propose related changes.\n\nThe debate is a reminder that both privacy and cryptographic upgrades matter. Zerokiosk focuses on zero-knowledge privacy applications; it does not present them as a quantum-resistant solution.",
       "likes": 336,
       "reposts": 70,
-      "replies": 77,
+      "replies": 78,
       "quotes": 0,
       "topic_tags": [
         "signatures",
@@ -545,7 +545,7 @@
       "author_name": "Solid Intel 📡",
       "created_at": "2026-12-09T11:22:27Z",
       "text": "INTEL: CRACKING A SINGLE BITCOIN KEY COULD REQUIRE 13 QUANTUM COMPUTERS WORKING IN PARALLEL USING TECHNOLOGY AND COMPUTING POWER THAT DOESN'T YET EXIST | PER GOOGLE QUANTUM AI https://t.co/DjdVPSXKN1",
-      "likes": 7975,
+      "likes": 7977,
       "reposts": 1435,
       "replies": 381,
       "quotes": 664,
@@ -592,8 +592,8 @@
       "author_name": "Crypto Banter",
       "created_at": "2026-12-09T08:57:53Z",
       "text": "🚨GOOGLE QUANTUM TEAM CUTS MODELED BITCOIN KEY RECOVERY TO ~21 SECONDS ON NETWORKED FUTURE HARDWARE!\n\nA new paper just dropped from the Google Quantum AI team. They show a network of future quantum computers could recover a Bitcoin/Ethereum private key in ~21 seconds once the public key appears in the mempool.\n\nThat would raise the modeled success rate of an on-spend attack on bitcoin:native from ~61% to ~96% and, for the first time, make the same window realistic for Ethereum.\n\nThis assumes advanced quantum hardware and networking that does not exist today.",
-      "likes": 360,
-      "reposts": 60,
+      "likes": 361,
+      "reposts": 61,
       "replies": 140,
       "quotes": 22,
       "topic_tags": [
@@ -956,10 +956,10 @@
       "author_name": "YQ",
       "created_at": "2026-12-18T05:06:02Z",
       "text": "Which post-quantum signatures are chains choosing?\n\n@Ethereum and @Bitcoin lean hash-based: leanSPHINCS and leanXMSS for Ethereum, SHRINCS (draft BIP 363) for Bitcoin.\n\nML-DSA is the most chosen, by 26 of 34 chains. SLH-DSA follows with 20, Falcon with 6.\n\nhttps://t.co/K9gFvIXW4T https://t.co/M73igndrIU",
-      "likes": 99,
+      "likes": 102,
       "reposts": 14,
-      "replies": 16,
-      "quotes": 10,
+      "replies": 17,
+      "quotes": 9,
       "topic_tags": [
         "shrincs",
         "signatures"
@@ -1034,7 +1034,7 @@
       "author_name": "Bitcoin News",
       "created_at": "2026-12-18T01:14:22Z",
       "text": "BITCOIN DEVELOPERS UNVEIL “WAYSTONE,” A REVISED PROPOSAL TO UPGRADE BITCOIN’S CRYPTOGRAPHY\n\nFollowing community feedback, developers have dropped the controversial “Tripwire” mechanism that would have automatically disabled certain signature types if a cryptographic weakness was demonstrated.\n\nThe revised proposal prioritizes faster adoption of stronger cryptography amid growing concerns over the security of smaller elliptic curves.\n\nWaystone would introduce a new Bitcoin address type supporting three options:\n\n• P-521, a larger elliptic curve offering a greater security margin.\n• SHRINCS, a hash-based, post-quantum signature scheme.\n• A hybrid combining both.\n\nEach option could also be paired with Bitcoin’s existing cryptography, secp256k1, but none would rely on it alone.\n\nUnder the proposal, Bitcoin addresses beginning with “bc1z” would indicate that funds are protected against a potential compromise of secp256k1.\n\nThe upgrade remains a proposal and would require network consensus to activate.",
-      "likes": 73,
+      "likes": 75,
       "reposts": 15,
       "replies": 5,
       "quotes": 1,
@@ -1045,6 +1045,13 @@
     }
   ],
   "news": [
+    {
+      "title": "Jake Paul Sells All Bitcoin at $82,000 Over Quantum Hack Fears",
+      "url": "https://x.com/i/trending/2133975304461050009",
+      "source": "X",
+      "published_at": "2026-12-18T17:33:18Z",
+      "summary": "The boxer and YouTuber sold at around $82,000, explaining that perception often trumps facts amid rumors of future quantum computers breaking Bitcoin wallets. Bitcoin has since plunged over 60% to near $45,000 as of December 18, 2026, with experts noting no immediate quantum threat but developers prepping post-quantum upgrades by early 2027. Crypto circles buzzed with memes, some calling it a bottom signal while others mocked his timing and entertainment background."
+    },
     {
       "title": "Bitcoin Developers Update Waystone Proposal Without Tripwire Mechanism",
       "url": "https://x.com/i/trending/2133699317026242935",
@@ -1177,13 +1184,6 @@
       "source": "X",
       "published_at": "2026-12-12T15:27:37Z",
       "summary": "Tether CEO Paolo Ardoino announced that Bitcoin will soon implement post-quantum cryptography to protect against future quantum computing threats. He emphasized that no one disputes the need for this upgrade and that the crypto industry is actively preparing with developers working toward strict timelines."
-    },
-    {
-      "title": "Binance Launches Post-Quantum Security Hub with $10 Million Funding and Moves 340,525 BTC to New Cold Wallets",
-      "url": "https://x.com/i/trending/2131667648890954114",
-      "source": "X",
-      "published_at": "2026-12-12T08:33:20Z",
-      "summary": "Binance announced a Post-Quantum Security Hub, committing at least $10 million to open-source research for Bitcoin Core, Ethereum, and other chains. The exchange migrated 340,525 BTC to fresh cold wallets with unexposed public keys and plans updated Proof of Reserves. These actions address long-term quantum computing risks, with support for ecosystem projects including technical assessments and key migrations under independent oversight."
     }
   ]
 }
