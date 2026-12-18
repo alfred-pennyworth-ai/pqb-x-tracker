@@ -1,7 +1,7 @@
 {
   "sample": false,
   "schema_version": 1,
-  "updated_at": "2026-12-18T11:31:56Z",
+  "updated_at": "2026-12-18T12:01:14Z",
   "query_notes": "X search, no retweets: (bitcoin OR btc) + quantum/PQ terms (quantum, post-quantum, bip-360, bip-361, p2mr, shrincs, shrimps, qramp, checksigmux, tripwire, q-day, ml-dsa, sphincs, slh-dsa), relevancy-sorted over the last 14 days and recency-sorted over the last few hours; plus relevancy search of major bitcoin/crypto accounts over the last 5 days; engagement re-checked by id for existing posts; X news: bitcoin quantum. Engagement filter (Parker's rule): score = likes + 2*reposts + 2*quotes + replies, only posts with score >= 100 are included (no grace period for new posts); replies, other-chain quantum posts, and generic crypto-industry posts that do not concern Bitcoin are dropped; posts older than 14 days are dropped.",
   "posts": [
     {
@@ -795,7 +795,7 @@
       "author_name": "Bitcoin News",
       "created_at": "2026-12-07T15:36:04Z",
       "text": "BITCOIN SECURITY CONSORTIUM BACKS POST-QUANTUM SIGNATURES\n\nBlackRock, Strategy, Fidelity, Coinbase, Blockstream, Block, Galaxy, ARK Invest and Anchorage Digital have pledged to support Bitcoin developers’ efforts to introduce post-quantum signatures.\n\nMembers will help fund, review and test proposals, commit engineering and cryptography resources, and prepare their infrastructure for an accelerated ecosystem-wide rollout of any changes that achieve consensus.\n\nThe consortium emphasized its commitment to respecting the independence of Bitcoin developers and the open development process.",
-      "likes": 229,
+      "likes": 228,
       "reposts": 32,
       "replies": 12,
       "quotes": 2,
@@ -956,10 +956,10 @@
       "author_name": "YQ",
       "created_at": "2026-12-18T05:06:02Z",
       "text": "Which post-quantum signatures are chains choosing?\n\n@Ethereum and @Bitcoin lean hash-based: leanSPHINCS and leanXMSS for Ethereum, SHRINCS (draft BIP 363) for Bitcoin.\n\nML-DSA is the most chosen, by 26 of 34 chains. SLH-DSA follows with 20, Falcon with 6.\n\nhttps://t.co/K9gFvIXW4T https://t.co/M73igndrIU",
-      "likes": 62,
-      "reposts": 10,
-      "replies": 10,
-      "quotes": 7,
+      "likes": 68,
+      "reposts": 11,
+      "replies": 13,
+      "quotes": 8,
       "topic_tags": [
         "shrincs",
         "signatures"
@@ -1005,6 +1005,22 @@
       "likes": 192,
       "reposts": 16,
       "replies": 16,
+      "quotes": 0,
+      "topic_tags": [
+        "shrincs",
+        "signatures"
+      ]
+    },
+    {
+      "id": "2133732570919485788",
+      "url": "https://x.com/BitcoinNewsCom/status/2133732570919485788",
+      "author_handle": "BitcoinNewsCom",
+      "author_name": "Bitcoin News",
+      "created_at": "2026-12-18T01:14:22Z",
+      "text": "BITCOIN DEVELOPERS UNVEIL “WAYSTONE,” A REVISED PROPOSAL TO UPGRADE BITCOIN’S CRYPTOGRAPHY\n\nFollowing community feedback, developers have dropped the controversial “Tripwire” mechanism that would have automatically disabled certain signature types if a cryptographic weakness was demonstrated.\n\nThe revised proposal prioritizes faster adoption of stronger cryptography amid growing concerns over the security of smaller elliptic curves.\n\nWaystone would introduce a new Bitcoin address type supporting three options:\n\n• P-521, a larger elliptic curve offering a greater security margin.\n• SHRINCS, a hash-based, post-quantum signature scheme.\n• A hybrid combining both.\n\nEach option could also be paired with Bitcoin’s existing cryptography, secp256k1, but none would rely on it alone.\n\nUnder the proposal, Bitcoin addresses beginning with “bc1z” would indicate that funds are protected against a potential compromise of secp256k1.\n\nThe upgrade remains a proposal and would require network consensus to activate.",
+      "likes": 65,
+      "reposts": 15,
+      "replies": 5,
       "quotes": 0,
       "topic_tags": [
         "shrincs",
