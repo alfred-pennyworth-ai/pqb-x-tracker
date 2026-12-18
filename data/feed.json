@@ -1,7 +1,7 @@
 {
   "sample": false,
   "schema_version": 1,
-  "updated_at": "2026-12-18T18:37:47Z",
+  "updated_at": "2026-12-18T19:04:12Z",
   "query_notes": "X search, no retweets: (bitcoin OR btc) + quantum/PQ terms (quantum, post-quantum, bip-360, bip-361, p2mr, shrincs, shrimps, qramp, checksigmux, tripwire, q-day, ml-dsa, sphincs, slh-dsa), relevancy-sorted over the last 14 days and recency-sorted over the last few hours; plus relevancy search of major bitcoin/crypto accounts over the last 5 days; engagement re-checked by id for existing posts; X news: bitcoin quantum. Engagement filter (Parker's rule): score = likes + 2*reposts + 2*quotes + replies, only posts with score >= 100 are included (no grace period for new posts); replies, other-chain quantum posts, and generic crypto-industry posts that do not concern Bitcoin are dropped; posts older than 14 days are dropped.",
   "posts": [
     {
@@ -956,7 +956,7 @@
       "author_name": "YQ",
       "created_at": "2026-12-18T05:06:02Z",
       "text": "Which post-quantum signatures are chains choosing?\n\n@Ethereum and @Bitcoin lean hash-based: leanSPHINCS and leanXMSS for Ethereum, SHRINCS (draft BIP 363) for Bitcoin.\n\nML-DSA is the most chosen, by 26 of 34 chains. SLH-DSA follows with 20, Falcon with 6.\n\nhttps://t.co/K9gFvIXW4T https://t.co/M73igndrIU",
-      "likes": 110,
+      "likes": 112,
       "reposts": 18,
       "replies": 18,
       "quotes": 9,
@@ -972,7 +972,7 @@
       "author_name": "Bitcoin News",
       "created_at": "2026-12-18T03:40:46Z",
       "text": "⚡️ EXPERIMENTAL POST-QUANTUM LIGHTNING NODES ARE NOW RUNNING ON BITCOIN MAINNET\n\nResearcher Ahmet Kurt (@startimeahmet) and his team have developed PQLN, a modified version of Lightning that introduces quantum-resistant cryptography without requiring a Bitcoin soft fork.\n\nThe",
-      "likes": 57,
+      "likes": 58,
       "reposts": 13,
       "replies": 14,
       "quotes": 3,
@@ -1045,6 +1045,13 @@
     }
   ],
   "news": [
+    {
+      "title": "Anchorage Digital settles post-quantum Bitcoin transaction on mainnet without protocol upgrade",
+      "url": "https://x.com/i/trending/2133998537159614831",
+      "source": "X",
+      "published_at": "2026-12-18T19:01:22Z",
+      "summary": "Anchorage Digital successfully moved real Bitcoin through a quantum-resistant vault using hardware security modules, with cryptographic secrets never leaving the HSM. The tests included two methods: one taking 58 minutes with rented GPUs costing under $50, and another with Espresso Systems taking under 6 seconds without GPUs. The transactions were recorded in Bitcoin block 978,800 and emphasized as research proofs-of-concept, not production services."
+    },
     {
       "title": "Jake Paul Sells All Bitcoin at $82,000 Over Quantum Hack Fears",
       "url": "https://x.com/i/trending/2133975304461050009",
@@ -1177,13 +1184,6 @@
       "source": "X",
       "published_at": "2026-12-12T18:08:58Z",
       "summary": "Prominent developers, including Pieter Wuille, propose SHRINCS—a hash-based signature scheme using SHA-256—paired with the larger P-521 curve and a tripwire to disable risky paths if needed. Alternatives like James O'Beirne's minimal Hashcover add optional security without major changes, while analysts suggest a 'triple bag' layering secp256k1, P-521, and SHRINCS for defense in depth. Cryptographers like Adam Back highlight compatibility benefits of standardized curves, as the community pushes for draft BIPs by early 2027 amid big tech's recent cautions on elliptic curves."
-    },
-    {
-      "title": "Tether CEO Paolo Ardoino states Bitcoin will soon support post-quantum cryptography",
-      "url": "https://x.com/i/trending/2131771408552173948",
-      "source": "X",
-      "published_at": "2026-12-12T15:27:37Z",
-      "summary": "Tether CEO Paolo Ardoino announced that Bitcoin will soon implement post-quantum cryptography to protect against future quantum computing threats. He emphasized that no one disputes the need for this upgrade and that the crypto industry is actively preparing with developers working toward strict timelines."
     }
   ]
 }
