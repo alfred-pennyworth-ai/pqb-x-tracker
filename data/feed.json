@@ -1,7 +1,7 @@
 {
   "sample": false,
   "schema_version": 1,
-  "updated_at": "2026-12-18T18:04:38Z",
+  "updated_at": "2026-12-18T18:37:47Z",
   "query_notes": "X search, no retweets: (bitcoin OR btc) + quantum/PQ terms (quantum, post-quantum, bip-360, bip-361, p2mr, shrincs, shrimps, qramp, checksigmux, tripwire, q-day, ml-dsa, sphincs, slh-dsa), relevancy-sorted over the last 14 days and recency-sorted over the last few hours; plus relevancy search of major bitcoin/crypto accounts over the last 5 days; engagement re-checked by id for existing posts; X news: bitcoin quantum. Engagement filter (Parker's rule): score = likes + 2*reposts + 2*quotes + replies, only posts with score >= 100 are included (no grace period for new posts); replies, other-chain quantum posts, and generic crypto-industry posts that do not concern Bitcoin are dropped; posts older than 14 days are dropped.",
   "posts": [
     {
@@ -169,7 +169,7 @@
       "author_name": "Watcher Guru",
       "created_at": "2026-12-12T14:43:25Z",
       "text": "JUST IN: Tether CEO Paolo Ardoino says Bitcoin will soon support post-quantum cryptography.",
-      "likes": 5513,
+      "likes": 5512,
       "reposts": 392,
       "replies": 233,
       "quotes": 57,
@@ -202,7 +202,7 @@
       "text": "Have quantum computers broken Bitcoin? Public information has not confirmed that.\n\nBitcoin developers have prioritized post-quantum signatures and plan to propose related changes.\n\nThe debate is a reminder that both privacy and cryptographic upgrades matter. Zerokiosk focuses on zero-knowledge privacy applications; it does not present them as a quantum-resistant solution.",
       "likes": 336,
       "reposts": 70,
-      "replies": 78,
+      "replies": 79,
       "quotes": 0,
       "topic_tags": [
         "signatures",
@@ -247,8 +247,8 @@
       "author_name": "Wu Blockchain",
       "created_at": "2026-12-11T00:00:00Z",
       "text": "Adam Back: Rushing Bitcoin's Post-Quantum Upgrade Could Introduce New Security Vulnerabilities\n\nOn December 5, Blockstream CEO Adam Back @adam3us said that Bitcoin's post-quantum upgrade requires careful planning. Rushing to adopt cryptographic schemes that have not been thoroughly tested could instead introduce new security risks. \n\nHe believes hash-based signature schemes such as SHRINCS are a more reliable choice than lattice-based cryptography. Their relatively simple mathematical structure leaves less room for AI to discover breakthrough mathematical patterns and makes it harder for quantum computers to gain an advantage by exploiting specific mathematical structures. Development of this technology has already reached a relatively advanced stage.",
-      "likes": 130,
-      "reposts": 22,
+      "likes": 129,
+      "reposts": 21,
       "replies": 19,
       "quotes": 3,
       "topic_tags": [
@@ -498,7 +498,7 @@
       "author_name": "Documenting ₿itcoin 📄",
       "created_at": "2026-12-09T12:50:22Z",
       "text": "₿𝗥𝗘𝗔𝗞𝗜𝗡𝗚: Google researches discover it would take 13 quantum computers, that do not exist yet, connected together to break a single Bitcoin key. https://t.co/aC4EJIrvTA",
-      "likes": 3813,
+      "likes": 3814,
       "reposts": 657,
       "replies": 115,
       "quotes": 85,
@@ -626,7 +626,7 @@
       "text": "Testing Bitcoins post quantum signature candidate on XRP Ledger! Pay attention.\n\nOn the XRP Ledger post quantum test net we are testing the PQ signature SHRINKS, Shrunken SPHINCS. A hash based sig.\n\nThis is currently a hot candidate by Bitcoin core developers for Bitcoin, endorsed by Adam Back and others. \n\nIt's similar to leanSPHINCS which is the candidate for Ethereum.",
       "likes": 661,
       "reposts": 112,
-      "replies": 38,
+      "replies": 37,
       "quotes": 21,
       "topic_tags": [
         "shrincs",
@@ -956,9 +956,9 @@
       "author_name": "YQ",
       "created_at": "2026-12-18T05:06:02Z",
       "text": "Which post-quantum signatures are chains choosing?\n\n@Ethereum and @Bitcoin lean hash-based: leanSPHINCS and leanXMSS for Ethereum, SHRINCS (draft BIP 363) for Bitcoin.\n\nML-DSA is the most chosen, by 26 of 34 chains. SLH-DSA follows with 20, Falcon with 6.\n\nhttps://t.co/K9gFvIXW4T https://t.co/M73igndrIU",
-      "likes": 104,
-      "reposts": 14,
-      "replies": 17,
+      "likes": 110,
+      "reposts": 18,
+      "replies": 18,
       "quotes": 9,
       "topic_tags": [
         "shrincs",
@@ -1035,7 +1035,7 @@
       "created_at": "2026-12-18T01:14:22Z",
       "text": "BITCOIN DEVELOPERS UNVEIL “WAYSTONE,” A REVISED PROPOSAL TO UPGRADE BITCOIN’S CRYPTOGRAPHY\n\nFollowing community feedback, developers have dropped the controversial “Tripwire” mechanism that would have automatically disabled certain signature types if a cryptographic weakness was demonstrated.\n\nThe revised proposal prioritizes faster adoption of stronger cryptography amid growing concerns over the security of smaller elliptic curves.\n\nWaystone would introduce a new Bitcoin address type supporting three options:\n\n• P-521, a larger elliptic curve offering a greater security margin.\n• SHRINCS, a hash-based, post-quantum signature scheme.\n• A hybrid combining both.\n\nEach option could also be paired with Bitcoin’s existing cryptography, secp256k1, but none would rely on it alone.\n\nUnder the proposal, Bitcoin addresses beginning with “bc1z” would indicate that funds are protected against a potential compromise of secp256k1.\n\nThe upgrade remains a proposal and would require network consensus to activate.",
       "likes": 76,
-      "reposts": 15,
+      "reposts": 16,
       "replies": 5,
       "quotes": 1,
       "topic_tags": [
