@@ -1,7 +1,7 @@
 {
   "sample": false,
   "schema_version": 1,
-  "updated_at": "2026-12-18T11:08:24Z",
+  "updated_at": "2026-12-18T11:31:56Z",
   "query_notes": "X search, no retweets: (bitcoin OR btc) + quantum/PQ terms (quantum, post-quantum, bip-360, bip-361, p2mr, shrincs, shrimps, qramp, checksigmux, tripwire, q-day, ml-dsa, sphincs, slh-dsa), relevancy-sorted over the last 14 days and recency-sorted over the last few hours; plus relevancy search of major bitcoin/crypto accounts over the last 5 days; engagement re-checked by id for existing posts; X news: bitcoin quantum. Engagement filter (Parker's rule): score = likes + 2*reposts + 2*quotes + replies, only posts with score >= 100 are included (no grace period for new posts); replies, other-chain quantum posts, and generic crypto-industry posts that do not concern Bitcoin are dropped; posts older than 14 days are dropped.",
   "posts": [
     {
@@ -946,6 +946,22 @@
       "quotes": 3,
       "topic_tags": [
         "freeze",
+        "signatures"
+      ]
+    },
+    {
+      "id": "2133790870793224489",
+      "url": "https://x.com/yq_acc/status/2133790870793224489",
+      "author_handle": "yq_acc",
+      "author_name": "YQ",
+      "created_at": "2026-12-18T05:06:02Z",
+      "text": "Which post-quantum signatures are chains choosing?\n\n@Ethereum and @Bitcoin lean hash-based: leanSPHINCS and leanXMSS for Ethereum, SHRINCS (draft BIP 363) for Bitcoin.\n\nML-DSA is the most chosen, by 26 of 34 chains. SLH-DSA follows with 20, Falcon with 6.\n\nhttps://t.co/K9gFvIXW4T https://t.co/M73igndrIU",
+      "likes": 62,
+      "reposts": 10,
+      "replies": 10,
+      "quotes": 7,
+      "topic_tags": [
+        "shrincs",
         "signatures"
       ]
     },
