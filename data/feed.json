@@ -1,7 +1,7 @@
 {
   "sample": false,
   "schema_version": 1,
-  "updated_at": "2026-12-18T05:32:55Z",
+  "updated_at": "2026-12-18T06:03:56Z",
   "query_notes": "X search, no retweets: (bitcoin OR btc) + quantum/PQ terms (quantum, post-quantum, bip-360, bip-361, p2mr, shrincs, shrimps, qramp, checksigmux, tripwire, q-day, ml-dsa, sphincs, slh-dsa), relevancy-sorted over the last 14 days and recency-sorted over the last few hours; plus relevancy search of major bitcoin/crypto accounts over the last 5 days; engagement re-checked by id for existing posts; X news: bitcoin quantum. Engagement filter (Parker's rule): score = likes + 2*reposts + 2*quotes + replies, only posts with score >= 100 are included (no grace period for new posts); replies, other-chain quantum posts, and generic crypto-industry posts that do not concern Bitcoin are dropped; posts older than 14 days are dropped.",
   "posts": [
     {
@@ -27,8 +27,8 @@
       "author_name": "Bitcoin Magazine",
       "created_at": "2026-12-15T17:20:48Z",
       "text": "JUST IN: Post-quantum Bitcoin framework SHRINCS has been officially assigned BIP 363 👀\n\nThings are progressing quickly! 🚀 https://t.co/uPipfLUHyP",
-      "likes": 3601,
-      "reposts": 485,
+      "likes": 3603,
+      "reposts": 486,
       "replies": 115,
       "quotes": 57,
       "topic_tags": [
@@ -940,7 +940,7 @@
       "author_name": "Bitcoin News",
       "created_at": "2026-12-05T14:48:54Z",
       "text": "BITCOIN DEVELOPERS CLARIFY POST-QUANTUM PROPOSALS DO NOT INCLUDE FREEZING COINS\n\nMike Schmidt, executive director of Brink, a nonprofit dedicated to supporting open-source Bitcoin development, says Bitcoin Core developers are working on soft fork proposals to introduce hash-based signatures.\n\n“None of this work includes plans to freeze unmigrated coins.”\n\nBitcoin Core contributor and BIP editor Murch also emphasized that developing post-quantum cryptography (PQC) for Bitcoin does not require taking a position on migration timelines or whether to freeze vulnerable coins.\n\nThese are separate discussions that can take place independently of the development of post-quantum signatures.",
-      "likes": 263,
+      "likes": 264,
       "reposts": 31,
       "replies": 15,
       "quotes": 3,
