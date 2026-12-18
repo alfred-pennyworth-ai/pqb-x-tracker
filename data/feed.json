@@ -1,7 +1,7 @@
 {
   "sample": false,
   "schema_version": 1,
-  "updated_at": "2026-12-18T21:01:57Z",
+  "updated_at": "2026-12-18T21:37:13Z",
   "query_notes": "X search, no retweets: (bitcoin OR btc) + quantum/PQ terms (quantum, post-quantum, bip-360, bip-361, p2mr, shrincs, shrimps, qramp, checksigmux, tripwire, q-day, ml-dsa, sphincs, slh-dsa), relevancy-sorted over the last 14 days and recency-sorted over the last few hours; plus relevancy search of major bitcoin/crypto accounts over the last 5 days; engagement re-checked by id for existing posts; X news: bitcoin quantum. Engagement filter (Parker's rule): score = likes + 2*reposts + 2*quotes + replies, only posts with score >= 100 are included (no grace period for new posts); replies, other-chain quantum posts, and generic crypto-industry posts that do not concern Bitcoin are dropped; posts older than 14 days are dropped.",
   "posts": [
     {
@@ -12,7 +12,7 @@
       "created_at": "2026-12-14T13:42:26Z",
       "text": "JUST IN: Bitcoin's proposed post-quantum signature scheme SHRINCS is now being stress-tested by over 500 contributors using AI agents 👀\n\n1,192 findings accepted so far 🫡 https://t.co/ONHeP0OLty",
       "likes": 2877,
-      "reposts": 394,
+      "reposts": 395,
       "replies": 115,
       "quotes": 39,
       "topic_tags": [
@@ -44,7 +44,7 @@
       "created_at": "2026-12-15T17:07:00Z",
       "text": "Post-quantum Bitcoin is moving forward faster than any bank. https://t.co/DkdFcRSHjC",
       "likes": 494,
-      "reposts": 30,
+      "reposts": 31,
       "replies": 6,
       "quotes": 1,
       "topic_tags": [
@@ -202,7 +202,7 @@
       "text": "Have quantum computers broken Bitcoin? Public information has not confirmed that.\n\nBitcoin developers have prioritized post-quantum signatures and plan to propose related changes.\n\nThe debate is a reminder that both privacy and cryptographic upgrades matter. Zerokiosk focuses on zero-knowledge privacy applications; it does not present them as a quantum-resistant solution.",
       "likes": 336,
       "reposts": 69,
-      "replies": 82,
+      "replies": 85,
       "quotes": 0,
       "topic_tags": [
         "signatures",
@@ -296,7 +296,7 @@
       "author_name": "Binance",
       "created_at": "2026-12-15T14:04:17Z",
       "text": "Is Bitcoin ready for the quantum era?\n\nJoin Bitcoin developers, cryptography researchers and industry experts to explore Bitcoin's roadmap to quantum resistance and what it means for BTC holders.\n\n🎙️ Live on Binance Square &amp; X https://t.co/TY82U1WhiG",
-      "likes": 494,
+      "likes": 495,
       "reposts": 82,
       "replies": 107,
       "quotes": 24,
@@ -436,7 +436,7 @@
       "author_name": "Adam Back",
       "created_at": "2026-12-09T13:15:00Z",
       "text": "for investors interested in bitcoin security, follow the industry association providing guidance and information on bitcoin security, post-quantum, AI from an institutional outlook. follow @BTCconsortium launch members were @strategy @BlackRock @Blockstream @DigitalAssets @arkinvest @galaxyhq @coinbase @blocks @Anchorage",
-      "likes": 2242,
+      "likes": 2243,
       "reposts": 259,
       "replies": 116,
       "quotes": 20,
@@ -592,7 +592,7 @@
       "author_name": "Crypto Banter",
       "created_at": "2026-12-09T08:57:53Z",
       "text": "🚨GOOGLE QUANTUM TEAM CUTS MODELED BITCOIN KEY RECOVERY TO ~21 SECONDS ON NETWORKED FUTURE HARDWARE!\n\nA new paper just dropped from the Google Quantum AI team. They show a network of future quantum computers could recover a Bitcoin/Ethereum private key in ~21 seconds once the public key appears in the mempool.\n\nThat would raise the modeled success rate of an on-spend attack on bitcoin:native from ~61% to ~96% and, for the first time, make the same window realistic for Ethereum.\n\nThis assumes advanced quantum hardware and networking that does not exist today.",
-      "likes": 361,
+      "likes": 360,
       "reposts": 62,
       "replies": 140,
       "quotes": 22,
@@ -956,10 +956,10 @@
       "author_name": "YQ",
       "created_at": "2026-12-18T05:06:02Z",
       "text": "Which post-quantum signatures are chains choosing?\n\n@Ethereum and @Bitcoin lean hash-based: leanSPHINCS and leanXMSS for Ethereum, SHRINCS (draft BIP 363) for Bitcoin.\n\nML-DSA is the most chosen, by 26 of 34 chains. SLH-DSA follows with 20, Falcon with 6.\n\nhttps://t.co/K9gFvIXW4T https://t.co/M73igndrIU",
-      "likes": 115,
-      "reposts": 19,
+      "likes": 118,
+      "reposts": 20,
       "replies": 19,
-      "quotes": 9,
+      "quotes": 10,
       "topic_tags": [
         "shrincs",
         "signatures"
@@ -973,7 +973,7 @@
       "created_at": "2026-12-18T03:40:46Z",
       "text": "⚡️ EXPERIMENTAL POST-QUANTUM LIGHTNING NODES ARE NOW RUNNING ON BITCOIN MAINNET\n\nResearcher Ahmet Kurt (@startimeahmet) and his team have developed PQLN, a modified version of Lightning that introduces quantum-resistant cryptography without requiring a Bitcoin soft fork.\n\nThe",
       "likes": 61,
-      "reposts": 14,
+      "reposts": 15,
       "replies": 15,
       "quotes": 3,
       "topic_tags": [
@@ -988,9 +988,9 @@
       "author_name": "Bitcoin Magazine",
       "created_at": "2026-12-18T19:24:18Z",
       "text": "JUST IN: The odds of Bitcoin implementing a quantum-resistant upgrade by the end of 2027 hits an all-time high of 51% on Polymarket 🚀\n\nNever bet against Bitcoin devs. 👏 https://t.co/HLLBqtrPWY",
-      "likes": 363,
-      "reposts": 49,
-      "replies": 30,
+      "likes": 425,
+      "reposts": 54,
+      "replies": 33,
       "quotes": 1,
       "topic_tags": []
     },
