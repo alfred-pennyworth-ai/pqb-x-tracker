@@ -1,7 +1,7 @@
 {
   "sample": false,
   "schema_version": 1,
-  "updated_at": "2026-12-19T18:33:52Z",
+  "updated_at": "2026-12-19T19:08:11Z",
   "query_notes": "X search, no retweets: (bitcoin OR btc) + quantum/PQ terms (quantum, post-quantum, bip-360, bip-361, p2mr, shrincs, shrimps, qramp, checksigmux, tripwire, q-day, ml-dsa, sphincs, slh-dsa), relevancy-sorted over the last 14 days and recency-sorted over the last few hours; plus relevancy search of major bitcoin/crypto accounts over the last 5 days; engagement re-checked by id for existing posts; X news: bitcoin quantum. Engagement filter (Parker's rule): score = likes + 2*reposts + 2*quotes + replies, only posts with score >= 100 are included (no grace period for new posts); replies, other-chain quantum posts, and generic crypto-industry posts that do not concern Bitcoin are dropped; posts older than 14 days are dropped.",
   "posts": [
     {
@@ -200,7 +200,7 @@
       "author_name": "Zerokiosk",
       "created_at": "2026-12-12T08:56:41Z",
       "text": "Have quantum computers broken Bitcoin? Public information has not confirmed that.\n\nBitcoin developers have prioritized post-quantum signatures and plan to propose related changes.\n\nThe debate is a reminder that both privacy and cryptographic upgrades matter. Zerokiosk focuses on zero-knowledge privacy applications; it does not present them as a quantum-resistant solution.",
-      "likes": 330,
+      "likes": 331,
       "reposts": 67,
       "replies": 99,
       "quotes": 0,
@@ -702,7 +702,7 @@
       "author_name": "Bitcoin News",
       "created_at": "2026-12-08T13:01:12Z",
       "text": "BITCOIN COMMUNITY PUSHES BACK AGAINST DROPPING SATOSHI’S ORIGINAL ELLIPTIC CURVE\n\nFollowing last night’s proposed cryptographic upgrade by ten Bitcoin developers, several prominent voices are advocating retaining secp256k1, the elliptic curve Satoshi Nakamoto originally chose.\n\nThe proposed upgrade introduces hash-based, post-quantum signatures (SHRINCS) alongside a larger elliptic curve (P-521), leaving secp256k1 out of the new output type.\n\n- James O’Beirne warns that excluding secp256k1 could lead to its de facto retirement through institutional and regulatory pressure, arguing that users should be able to combine existing cryptography with newer signature schemes for additive security.\n\n- Dario Nakamoto argues that P-521 is an unnecessary intermediary. A fundamental break in elliptic curve cryptography would compromise both curves, while a break in 256-bit curves would warrant migrating directly to post-quantum signatures without adding permanent consensus complexity.\n\n- Rob Hamilton advocates preserving user choice, seeing no harm in keeping secp256k1 available and arguing that one of the world’s most battle-tested elliptic curves should not be abandoned on the basis of unverified claims.\n\nThe Bitcoin community overwhelmingly agrees that Bitcoin should adopt post-quantum signatures, but whether doing so requires abandoning the cryptography that has secured the network since its inception is less clear.",
-      "likes": 297,
+      "likes": 296,
       "reposts": 37,
       "replies": 21,
       "quotes": 9,
@@ -924,9 +924,9 @@
       "author_name": "YQ",
       "created_at": "2026-12-18T05:06:02Z",
       "text": "Which post-quantum signatures are chains choosing?\n\n@Ethereum and @Bitcoin lean hash-based: leanSPHINCS and leanXMSS for Ethereum, SHRINCS (draft BIP 363) for Bitcoin.\n\nML-DSA is the most chosen, by 26 of 34 chains. SLH-DSA follows with 20, Falcon with 6.\n\nhttps://t.co/K9gFvIXW4T https://t.co/M73igndrIU",
-      "likes": 146,
+      "likes": 147,
       "reposts": 24,
-      "replies": 24,
+      "replies": 25,
       "quotes": 15,
       "topic_tags": [
         "shrincs",
@@ -956,9 +956,9 @@
       "author_name": "Bitcoin Magazine",
       "created_at": "2026-12-18T19:24:18Z",
       "text": "JUST IN: The odds of Bitcoin implementing a quantum-resistant upgrade by the end of 2027 hits an all-time high of 51% on Polymarket 🚀\n\nNever bet against Bitcoin devs. 👏 https://t.co/HLLBqtrPWY",
-      "likes": 1651,
-      "reposts": 166,
-      "replies": 90,
+      "likes": 1680,
+      "reposts": 170,
+      "replies": 91,
       "quotes": 11,
       "topic_tags": []
     },
