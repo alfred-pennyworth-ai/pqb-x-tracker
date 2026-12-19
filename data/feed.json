@@ -1,7 +1,7 @@
 {
   "sample": false,
   "schema_version": 1,
-  "updated_at": "2026-12-19T13:35:49Z",
+  "updated_at": "2026-12-19T14:09:43Z",
   "query_notes": "X search, no retweets: (bitcoin OR btc) + quantum/PQ terms (quantum, post-quantum, bip-360, bip-361, p2mr, shrincs, shrimps, qramp, checksigmux, tripwire, q-day, ml-dsa, sphincs, slh-dsa), relevancy-sorted over the last 14 days and recency-sorted over the last few hours; plus relevancy search of major bitcoin/crypto accounts over the last 5 days; engagement re-checked by id for existing posts; X news: bitcoin quantum. Engagement filter (Parker's rule): score = likes + 2*reposts + 2*quotes + replies, only posts with score >= 100 are included (no grace period for new posts); replies, other-chain quantum posts, and generic crypto-industry posts that do not concern Bitcoin are dropped; posts older than 14 days are dropped.",
   "posts": [
     {
@@ -200,8 +200,8 @@
       "author_name": "Zerokiosk",
       "created_at": "2026-12-12T08:56:41Z",
       "text": "Have quantum computers broken Bitcoin? Public information has not confirmed that.\n\nBitcoin developers have prioritized post-quantum signatures and plan to propose related changes.\n\nThe debate is a reminder that both privacy and cryptographic upgrades matter. Zerokiosk focuses on zero-knowledge privacy applications; it does not present them as a quantum-resistant solution.",
-      "likes": 330,
-      "reposts": 68,
+      "likes": 329,
+      "reposts": 67,
       "replies": 99,
       "quotes": 0,
       "topic_tags": [
@@ -840,8 +840,8 @@
       "author_name": "2xnmore",
       "created_at": "2026-12-07T08:00:01Z",
       "text": "Elon just told Bitcoin holders to stop panicking about quantum.\n\nHe is right about the timing.\n\nHe left out the part that should bother you.\n\nRoughly a third of all bitcoin already has its public key visible on chain.\n\nIf a powerful quantum computer ever arrives, those coins are the first target.\n\nThe popular fix is also incomplete:\n\nLonger keys do not stop a quantum attack\nBitcoin needs entirely new signature math\nBigger signatures take more block space\n\nThe hard part is not physics, it is people:\n\nUpgrades take years to win consensus\nEvery wallet, exchange and custodian must migrate\nLost and abandoned coins have nobody to move them\n\nThe work has started.\n\nBIP 360, a quantum resistant address type, was merged in February.\n\nBIP 361, a phased retirement of old signatures, is still a debated draft because it can freeze coins that never move.\n\nCore developers are aiming for post quantum drafts by the end of January 2027.\n\nThe threat is distant and the fix is slow.\n\nThat gap is the risk. https://t.co/T88iBcvRNG",
-      "likes": 77,
-      "reposts": 9,
+      "likes": 78,
+      "reposts": 10,
       "replies": 10,
       "quotes": 0,
       "topic_tags": [
@@ -988,9 +988,9 @@
       "author_name": "Bitcoin Magazine",
       "created_at": "2026-12-18T19:24:18Z",
       "text": "JUST IN: The odds of Bitcoin implementing a quantum-resistant upgrade by the end of 2027 hits an all-time high of 51% on Polymarket 🚀\n\nNever bet against Bitcoin devs. 👏 https://t.co/HLLBqtrPWY",
-      "likes": 1403,
-      "reposts": 138,
-      "replies": 78,
+      "likes": 1444,
+      "reposts": 142,
+      "replies": 79,
       "quotes": 8,
       "topic_tags": []
     },
