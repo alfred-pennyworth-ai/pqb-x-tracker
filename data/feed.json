@@ -1,7 +1,7 @@
 {
   "sample": false,
   "schema_version": 1,
-  "updated_at": "2026-12-19T16:02:54Z",
+  "updated_at": "2026-12-19T16:33:22Z",
   "query_notes": "X search, no retweets: (bitcoin OR btc) + quantum/PQ terms (quantum, post-quantum, bip-360, bip-361, p2mr, shrincs, shrimps, qramp, checksigmux, tripwire, q-day, ml-dsa, sphincs, slh-dsa), relevancy-sorted over the last 14 days and recency-sorted over the last few hours; plus relevancy search of major bitcoin/crypto accounts over the last 5 days; engagement re-checked by id for existing posts; X news: bitcoin quantum. Engagement filter (Parker's rule): score = likes + 2*reposts + 2*quotes + replies, only posts with score >= 100 are included (no grace period for new posts); replies, other-chain quantum posts, and generic crypto-industry posts that do not concern Bitcoin are dropped; posts older than 14 days are dropped.",
   "posts": [
     {
@@ -437,7 +437,7 @@
       "created_at": "2026-12-09T13:15:00Z",
       "text": "for investors interested in bitcoin security, follow the industry association providing guidance and information on bitcoin security, post-quantum, AI from an institutional outlook. follow @BTCconsortium launch members were @strategy @BlackRock @Blockstream @DigitalAssets @arkinvest @galaxyhq @coinbase @blocks @Anchorage",
       "likes": 2246,
-      "reposts": 259,
+      "reposts": 258,
       "replies": 116,
       "quotes": 20,
       "topic_tags": [
@@ -918,22 +918,6 @@
       ]
     },
     {
-      "id": "2129247758951285043",
-      "url": "https://x.com/BitcoinNewsCom/status/2129247758951285043",
-      "author_handle": "BitcoinNewsCom",
-      "author_name": "Bitcoin News",
-      "created_at": "2026-12-05T16:13:19Z",
-      "text": "In our interview with @adam3us at Bitcoin 2026, Blockstream was already well advanced in its post-quantum signature research.\n\nSHRINCS builds on battle-tested hash-based cryptography dating back to 1979, rather than relying on novel cryptographic assumptions.\n\nBack explains why rushing untested cryptography into Bitcoin could introduce serious security risks and why a measured, security-first approach is essential.",
-      "likes": 220,
-      "reposts": 40,
-      "replies": 13,
-      "quotes": 3,
-      "topic_tags": [
-        "shrincs",
-        "signatures"
-      ]
-    },
-    {
       "id": "2133790870793224489",
       "url": "https://x.com/yq_acc/status/2133790870793224489",
       "author_handle": "yq_acc",
@@ -972,10 +956,10 @@
       "author_name": "Bitcoin Magazine",
       "created_at": "2026-12-18T19:24:18Z",
       "text": "JUST IN: The odds of Bitcoin implementing a quantum-resistant upgrade by the end of 2027 hits an all-time high of 51% on Polymarket 🚀\n\nNever bet against Bitcoin devs. 👏 https://t.co/HLLBqtrPWY",
-      "likes": 1541,
-      "reposts": 149,
-      "replies": 84,
-      "quotes": 8,
+      "likes": 1568,
+      "reposts": 151,
+      "replies": 88,
+      "quotes": 10,
       "topic_tags": []
     },
     {
