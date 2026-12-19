@@ -1,7 +1,7 @@
 {
   "sample": false,
   "schema_version": 1,
-  "updated_at": "2026-12-19T02:02:27Z",
+  "updated_at": "2026-12-19T02:37:24Z",
   "query_notes": "X search, no retweets: (bitcoin OR btc) + quantum/PQ terms (quantum, post-quantum, bip-360, bip-361, p2mr, shrincs, shrimps, qramp, checksigmux, tripwire, q-day, ml-dsa, sphincs, slh-dsa), relevancy-sorted over the last 14 days and recency-sorted over the last few hours; plus relevancy search of major bitcoin/crypto accounts over the last 5 days; engagement re-checked by id for existing posts; X news: bitcoin quantum. Engagement filter (Parker's rule): score = likes + 2*reposts + 2*quotes + replies, only posts with score >= 100 are included (no grace period for new posts); replies, other-chain quantum posts, and generic crypto-industry posts that do not concern Bitcoin are dropped; posts older than 14 days are dropped.",
   "posts": [
     {
@@ -972,8 +972,8 @@
       "author_name": "Bitcoin News",
       "created_at": "2026-12-18T03:40:46Z",
       "text": "⚡️ EXPERIMENTAL POST-QUANTUM LIGHTNING NODES ARE NOW RUNNING ON BITCOIN MAINNET\n\nResearcher Ahmet Kurt (@startimeahmet) and his team have developed PQLN, a modified version of Lightning that introduces quantum-resistant cryptography without requiring a Bitcoin soft fork.\n\nThe",
-      "likes": 73,
-      "reposts": 17,
+      "likes": 75,
+      "reposts": 18,
       "replies": 15,
       "quotes": 3,
       "topic_tags": [
@@ -988,10 +988,10 @@
       "author_name": "Bitcoin Magazine",
       "created_at": "2026-12-18T19:24:18Z",
       "text": "JUST IN: The odds of Bitcoin implementing a quantum-resistant upgrade by the end of 2027 hits an all-time high of 51% on Polymarket 🚀\n\nNever bet against Bitcoin devs. 👏 https://t.co/HLLBqtrPWY",
-      "likes": 747,
-      "reposts": 79,
-      "replies": 52,
-      "quotes": 3,
+      "likes": 798,
+      "reposts": 86,
+      "replies": 55,
+      "quotes": 4,
       "topic_tags": []
     },
     {
@@ -1058,6 +1058,13 @@
     }
   ],
   "news": [
+    {
+      "title": "Microsoft Speeds Up Post-Quantum Crypto Shift to 2027 Amid AI Risks",
+      "url": "https://x.com/i/trending/2134077315877597627",
+      "source": "X",
+      "published_at": "2026-12-19T00:13:38Z",
+      "summary": "Microsoft moved its post-quantum cryptography deadline for key products to the end of 2027, two years ahead of the original 2029 target, due to AI-driven threats like 'harvest now, decrypt later' attacks. The company will release tools in early 2027 to help organizations upgrade and joined the Linux Foundation's alliance for better standards. Meanwhile, Anchorage Digital demonstrated Bitcoin transactions using post-quantum signatures on the mainnet, proving resilience without network changes, as other firms like Amazon and Google also accelerate protections."
+    },
     {
       "title": "Anchorage Digital settles post-quantum Bitcoin transaction on mainnet without protocol upgrade",
       "url": "https://x.com/i/trending/2133998537159614831",
@@ -1190,13 +1197,6 @@
       "source": "X",
       "published_at": "2026-12-13T01:33:36Z",
       "summary": "Chainalysis reported that more than $30 billion worth of Bitcoin was transferred out of addresses vulnerable to quantum computing attacks via over 610,000 transactions in roughly one week after an NSA advisory on post-quantum cryptography. Bitcoin developers tested a quantum-resistant multi-sig transaction on a testnet."
-    },
-    {
-      "title": "Bitcoin Developers Debate Secp256k1 Upgrades for Future Security",
-      "url": "https://x.com/i/trending/2131656818182979684",
-      "source": "X",
-      "published_at": "2026-12-12T18:08:58Z",
-      "summary": "Prominent developers, including Pieter Wuille, propose SHRINCS—a hash-based signature scheme using SHA-256—paired with the larger P-521 curve and a tripwire to disable risky paths if needed. Alternatives like James O'Beirne's minimal Hashcover add optional security without major changes, while analysts suggest a 'triple bag' layering secp256k1, P-521, and SHRINCS for defense in depth. Cryptographers like Adam Back highlight compatibility benefits of standardized curves, as the community pushes for draft BIPs by early 2027 amid big tech's recent cautions on elliptic curves."
     }
   ]
 }
