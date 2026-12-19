@@ -1,7 +1,7 @@
 {
   "sample": false,
   "schema_version": 1,
-  "updated_at": "2026-12-19T12:30:30Z",
+  "updated_at": "2026-12-19T13:09:07Z",
   "query_notes": "X search, no retweets: (bitcoin OR btc) + quantum/PQ terms (quantum, post-quantum, bip-360, bip-361, p2mr, shrincs, shrimps, qramp, checksigmux, tripwire, q-day, ml-dsa, sphincs, slh-dsa), relevancy-sorted over the last 14 days and recency-sorted over the last few hours; plus relevancy search of major bitcoin/crypto accounts over the last 5 days; engagement re-checked by id for existing posts; X news: bitcoin quantum. Engagement filter (Parker's rule): score = likes + 2*reposts + 2*quotes + replies, only posts with score >= 100 are included (no grace period for new posts); replies, other-chain quantum posts, and generic crypto-industry posts that do not concern Bitcoin are dropped; posts older than 14 days are dropped.",
   "posts": [
     {
@@ -121,7 +121,7 @@
       "author_name": "Evan Luthra",
       "created_at": "2026-12-13T11:46:38Z",
       "text": "Could quantum FUD be Bitcoin’s biggest catalyst yet? \n\nFor years, quantum computing has been discussed as one of the biggest long-term threats to Bitcoin. \n\nNow, that same fear is pushing developers to take action faster.\n\nOn December 3, nine prominent Bitcoin developers made",
-      "likes": 163,
+      "likes": 162,
       "reposts": 2,
       "replies": 59,
       "quotes": 1,
@@ -169,7 +169,7 @@
       "author_name": "Watcher Guru",
       "created_at": "2026-12-12T14:43:25Z",
       "text": "JUST IN: Tether CEO Paolo Ardoino says Bitcoin will soon support post-quantum cryptography.",
-      "likes": 5513,
+      "likes": 5514,
       "reposts": 392,
       "replies": 233,
       "quotes": 57,
@@ -956,8 +956,8 @@
       "author_name": "YQ",
       "created_at": "2026-12-18T05:06:02Z",
       "text": "Which post-quantum signatures are chains choosing?\n\n@Ethereum and @Bitcoin lean hash-based: leanSPHINCS and leanXMSS for Ethereum, SHRINCS (draft BIP 363) for Bitcoin.\n\nML-DSA is the most chosen, by 26 of 34 chains. SLH-DSA follows with 20, Falcon with 6.\n\nhttps://t.co/K9gFvIXW4T https://t.co/M73igndrIU",
-      "likes": 146,
-      "reposts": 23,
+      "likes": 147,
+      "reposts": 24,
       "replies": 24,
       "quotes": 15,
       "topic_tags": [
@@ -988,9 +988,9 @@
       "author_name": "Bitcoin Magazine",
       "created_at": "2026-12-18T19:24:18Z",
       "text": "JUST IN: The odds of Bitcoin implementing a quantum-resistant upgrade by the end of 2027 hits an all-time high of 51% on Polymarket 🚀\n\nNever bet against Bitcoin devs. 👏 https://t.co/HLLBqtrPWY",
-      "likes": 1364,
-      "reposts": 133,
-      "replies": 77,
+      "likes": 1386,
+      "reposts": 135,
+      "replies": 78,
       "quotes": 8,
       "topic_tags": []
     },
