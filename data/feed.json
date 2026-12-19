@@ -1,7 +1,7 @@
 {
   "sample": false,
   "schema_version": 1,
-  "updated_at": "2026-12-19T09:07:23Z",
+  "updated_at": "2026-12-19T09:31:57Z",
   "query_notes": "X search, no retweets: (bitcoin OR btc) + quantum/PQ terms (quantum, post-quantum, bip-360, bip-361, p2mr, shrincs, shrimps, qramp, checksigmux, tripwire, q-day, ml-dsa, sphincs, slh-dsa), relevancy-sorted over the last 14 days and recency-sorted over the last few hours; plus relevancy search of major bitcoin/crypto accounts over the last 5 days; engagement re-checked by id for existing posts; X news: bitcoin quantum. Engagement filter (Parker's rule): score = likes + 2*reposts + 2*quotes + replies, only posts with score >= 100 are included (no grace period for new posts); replies, other-chain quantum posts, and generic crypto-industry posts that do not concern Bitcoin are dropped; posts older than 14 days are dropped.",
   "posts": [
     {
@@ -137,7 +137,7 @@
       "author_name": "IFreqs",
       "created_at": "2026-12-13T08:53:25Z",
       "text": "Quantum-exposed $BTC just fell by 914,000 coins in nine days. That's the fastest drop on record.\n\n\"Exposed\" means the public key is already visible onchain. A strong enough quantum computer could use it to find the private key. No known machine can today.\n\nPer @glassnode:\n\nDec 3: 7.27M BTC (36% of supply)\nDec 12: 6.36M BTC (32%)\n\nExchanges made up about 69% of the drop. On Dec 5, Binance said it's moving cold wallets to fresh addresses.\n\nBut old coins can't all follow. 1.95M BTC has been exposed since before 2015, including about 1.1M linked to Satoshi.\n\nCaveat: a fresh address isn't quantum-proof. Its key shows up once you spend from it.\n\nNext check: the 1.83M BTC still exposed on exchanges.\n\nShould coins that never move be frozen, or left alone?",
-      "likes": 238,
+      "likes": 239,
       "reposts": 1,
       "replies": 86,
       "quotes": 10,
@@ -200,7 +200,7 @@
       "author_name": "Zerokiosk",
       "created_at": "2026-12-12T08:56:41Z",
       "text": "Have quantum computers broken Bitcoin? Public information has not confirmed that.\n\nBitcoin developers have prioritized post-quantum signatures and plan to propose related changes.\n\nThe debate is a reminder that both privacy and cryptographic upgrades matter. Zerokiosk focuses on zero-knowledge privacy applications; it does not present them as a quantum-resistant solution.",
-      "likes": 330,
+      "likes": 329,
       "reposts": 68,
       "replies": 99,
       "quotes": 0,
@@ -642,7 +642,7 @@
       "text": "🚨 TODAY: Cloudflare CEO Matthew Prince says \"I'm not short Bitcoin.\"\n\nHe warns that only crypto projects with plans to fork to post-quantum algorithms will survive the new attack on their core cryptography. https://t.co/Pg7mQcQb5t",
       "likes": 354,
       "reposts": 24,
-      "replies": 94,
+      "replies": 93,
       "quotes": 5,
       "topic_tags": [
         "signatures"
@@ -825,7 +825,7 @@
       "author_name": "Solid Intel 📡",
       "created_at": "2026-12-07T15:13:20Z",
       "text": "INTEL: BITCOIN SECURITY CONSORTIUM, INCLUDING BLACKROCK, COINBASE, FIDELITY, GALAXY, STRATEGY AND ARK INVEST BACKS DEVELOPER PLAN FOR POST-QUANTUM SIGNATURES",
-      "likes": 329,
+      "likes": 330,
       "reposts": 34,
       "replies": 11,
       "quotes": 9,
@@ -959,7 +959,7 @@
       "likes": 144,
       "reposts": 22,
       "replies": 24,
-      "quotes": 14,
+      "quotes": 15,
       "topic_tags": [
         "shrincs",
         "signatures"
@@ -988,9 +988,9 @@
       "author_name": "Bitcoin Magazine",
       "created_at": "2026-12-18T19:24:18Z",
       "text": "JUST IN: The odds of Bitcoin implementing a quantum-resistant upgrade by the end of 2027 hits an all-time high of 51% on Polymarket 🚀\n\nNever bet against Bitcoin devs. 👏 https://t.co/HLLBqtrPWY",
-      "likes": 1167,
-      "reposts": 118,
-      "replies": 68,
+      "likes": 1196,
+      "reposts": 119,
+      "replies": 69,
       "quotes": 7,
       "topic_tags": []
     },
