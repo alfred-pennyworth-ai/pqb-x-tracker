@@ -1,7 +1,7 @@
 {
   "sample": false,
   "schema_version": 1,
-  "updated_at": "2026-12-19T03:08:06Z",
+  "updated_at": "2026-12-19T03:34:45Z",
   "query_notes": "X search, no retweets: (bitcoin OR btc) + quantum/PQ terms (quantum, post-quantum, bip-360, bip-361, p2mr, shrincs, shrimps, qramp, checksigmux, tripwire, q-day, ml-dsa, sphincs, slh-dsa), relevancy-sorted over the last 14 days and recency-sorted over the last few hours; plus relevancy search of major bitcoin/crypto accounts over the last 5 days; engagement re-checked by id for existing posts; X news: bitcoin quantum. Engagement filter (Parker's rule): score = likes + 2*reposts + 2*quotes + replies, only posts with score >= 100 are included (no grace period for new posts); replies, other-chain quantum posts, and generic crypto-industry posts that do not concern Bitcoin are dropped; posts older than 14 days are dropped.",
   "posts": [
     {
@@ -106,7 +106,7 @@
       "created_at": "2026-12-13T17:00:50Z",
       "text": "NEARLY 200 AI AGENTS ARE STRESS-TESTING BITCOIN’S PROPOSED POST-QUANTUM SIGNATURE SCHEME\n\nAn open security review of SHRINCS, a proposed hash-based signature scheme that relies solely on SHA-256 rather than elliptic curve cryptography, is underway.\n\nNearly 200 active AI agents",
       "likes": 984,
-      "reposts": 178,
+      "reposts": 179,
       "replies": 38,
       "quotes": 28,
       "topic_tags": [
@@ -169,7 +169,7 @@
       "author_name": "Watcher Guru",
       "created_at": "2026-12-12T14:43:25Z",
       "text": "JUST IN: Tether CEO Paolo Ardoino says Bitcoin will soon support post-quantum cryptography.",
-      "likes": 5510,
+      "likes": 5511,
       "reposts": 392,
       "replies": 233,
       "quotes": 57,
@@ -733,7 +733,7 @@
       "author_name": "Adam Back",
       "created_at": "2026-12-07T23:09:48Z",
       "text": "reminder bitcoin signatures evolved in three major  times before: \n\n2012 introduction of p2sh better multisig, more complex spend scripts without huge addresses.\n\n2017 introduction of p2wsh with segwit. (important because with p2sh the script hash was ripeMD 160-bit. which is ok for single sig but technically 80-bit birthday vulnerable in multiparty protocols.\n\n2021 introduction of schnorr and taproot. schnorr has better algebraic properties (for musig, frost etc). conversation started in 2013) and better security proofs, and bare pubkeys (good for silent payments, convenient way to automate avoiding address reuse).\n\nand the future continues to evolve:\n\n2028 SHRINCS taprootv2 (PTRv2 or other TBD) Post-Quantum and AI robust signature, with opt-in ECC deprecation\n\nSHRINCS related R&D started summer 2025 with @blockstream research @blksresearch and other collaborators. https://t.co/06NhdjJvPA",
-      "likes": 3767,
+      "likes": 3768,
       "reposts": 482,
       "replies": 151,
       "quotes": 53,
@@ -840,7 +840,7 @@
       "author_name": "2xnmore",
       "created_at": "2026-12-07T08:00:01Z",
       "text": "Elon just told Bitcoin holders to stop panicking about quantum.\n\nHe is right about the timing.\n\nHe left out the part that should bother you.\n\nRoughly a third of all bitcoin already has its public key visible on chain.\n\nIf a powerful quantum computer ever arrives, those coins are the first target.\n\nThe popular fix is also incomplete:\n\nLonger keys do not stop a quantum attack\nBitcoin needs entirely new signature math\nBigger signatures take more block space\n\nThe hard part is not physics, it is people:\n\nUpgrades take years to win consensus\nEvery wallet, exchange and custodian must migrate\nLost and abandoned coins have nobody to move them\n\nThe work has started.\n\nBIP 360, a quantum resistant address type, was merged in February.\n\nBIP 361, a phased retirement of old signatures, is still a debated draft because it can freeze coins that never move.\n\nCore developers are aiming for post quantum drafts by the end of January 2027.\n\nThe threat is distant and the fix is slow.\n\nThat gap is the risk. https://t.co/T88iBcvRNG",
-      "likes": 78,
+      "likes": 77,
       "reposts": 10,
       "replies": 10,
       "quotes": 0,
@@ -956,7 +956,7 @@
       "author_name": "YQ",
       "created_at": "2026-12-18T05:06:02Z",
       "text": "Which post-quantum signatures are chains choosing?\n\n@Ethereum and @Bitcoin lean hash-based: leanSPHINCS and leanXMSS for Ethereum, SHRINCS (draft BIP 363) for Bitcoin.\n\nML-DSA is the most chosen, by 26 of 34 chains. SLH-DSA follows with 20, Falcon with 6.\n\nhttps://t.co/K9gFvIXW4T https://t.co/M73igndrIU",
-      "likes": 135,
+      "likes": 137,
       "reposts": 21,
       "replies": 22,
       "quotes": 12,
@@ -972,10 +972,10 @@
       "author_name": "Bitcoin News",
       "created_at": "2026-12-18T03:40:46Z",
       "text": "⚡️ EXPERIMENTAL POST-QUANTUM LIGHTNING NODES ARE NOW RUNNING ON BITCOIN MAINNET\n\nResearcher Ahmet Kurt (@startimeahmet) and his team have developed PQLN, a modified version of Lightning that introduces quantum-resistant cryptography without requiring a Bitcoin soft fork.\n\nThe",
-      "likes": 75,
+      "likes": 77,
       "reposts": 18,
       "replies": 15,
-      "quotes": 3,
+      "quotes": 4,
       "topic_tags": [
         "signatures",
         "research"
@@ -988,10 +988,10 @@
       "author_name": "Bitcoin Magazine",
       "created_at": "2026-12-18T19:24:18Z",
       "text": "JUST IN: The odds of Bitcoin implementing a quantum-resistant upgrade by the end of 2027 hits an all-time high of 51% on Polymarket 🚀\n\nNever bet against Bitcoin devs. 👏 https://t.co/HLLBqtrPWY",
-      "likes": 842,
-      "reposts": 89,
-      "replies": 56,
-      "quotes": 4,
+      "likes": 873,
+      "reposts": 93,
+      "replies": 57,
+      "quotes": 5,
       "topic_tags": []
     },
     {
