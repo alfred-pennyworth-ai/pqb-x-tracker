@@ -1,7 +1,7 @@
 {
   "sample": false,
   "schema_version": 1,
-  "updated_at": "2026-12-19T14:37:02Z",
+  "updated_at": "2026-12-19T15:09:39Z",
   "query_notes": "X search, no retweets: (bitcoin OR btc) + quantum/PQ terms (quantum, post-quantum, bip-360, bip-361, p2mr, shrincs, shrimps, qramp, checksigmux, tripwire, q-day, ml-dsa, sphincs, slh-dsa), relevancy-sorted over the last 14 days and recency-sorted over the last few hours; plus relevancy search of major bitcoin/crypto accounts over the last 5 days; engagement re-checked by id for existing posts; X news: bitcoin quantum. Engagement filter (Parker's rule): score = likes + 2*reposts + 2*quotes + replies, only posts with score >= 100 are included (no grace period for new posts); replies, other-chain quantum posts, and generic crypto-industry posts that do not concern Bitcoin are dropped; posts older than 14 days are dropped.",
   "posts": [
     {
@@ -200,7 +200,7 @@
       "author_name": "Zerokiosk",
       "created_at": "2026-12-12T08:56:41Z",
       "text": "Have quantum computers broken Bitcoin? Public information has not confirmed that.\n\nBitcoin developers have prioritized post-quantum signatures and plan to propose related changes.\n\nThe debate is a reminder that both privacy and cryptographic upgrades matter. Zerokiosk focuses on zero-knowledge privacy applications; it does not present them as a quantum-resistant solution.",
-      "likes": 329,
+      "likes": 328,
       "reposts": 67,
       "replies": 99,
       "quotes": 0,
@@ -468,7 +468,7 @@
       "created_at": "2026-12-09T13:06:06Z",
       "text": "JUST IN: Google Quantum AI researchers estimate it would take 13 quantum computers (which do not currently exist) to crack a single Bitcoin key in about 21 seconds. 👀 https://t.co/sXXVTLYYK6",
       "likes": 1432,
-      "reposts": 180,
+      "reposts": 181,
       "replies": 186,
       "quotes": 62,
       "topic_tags": [
@@ -499,7 +499,7 @@
       "created_at": "2026-12-09T12:50:22Z",
       "text": "₿𝗥𝗘𝗔𝗞𝗜𝗡𝗚: Google researches discover it would take 13 quantum computers, that do not exist yet, connected together to break a single Bitcoin key. https://t.co/aC4EJIrvTA",
       "likes": 3813,
-      "reposts": 656,
+      "reposts": 657,
       "replies": 115,
       "quotes": 85,
       "topic_tags": [
@@ -640,7 +640,7 @@
       "author_name": "Cointelegraph",
       "created_at": "2026-12-09T01:30:31Z",
       "text": "🚨 TODAY: Cloudflare CEO Matthew Prince says \"I'm not short Bitcoin.\"\n\nHe warns that only crypto projects with plans to fork to post-quantum algorithms will survive the new attack on their core cryptography. https://t.co/Pg7mQcQb5t",
-      "likes": 354,
+      "likes": 353,
       "reposts": 24,
       "replies": 93,
       "quotes": 5,
@@ -934,29 +934,13 @@
       ]
     },
     {
-      "id": "2129226511672590782",
-      "url": "https://x.com/BitcoinNewsCom/status/2129226511672590782",
-      "author_handle": "BitcoinNewsCom",
-      "author_name": "Bitcoin News",
-      "created_at": "2026-12-05T14:48:54Z",
-      "text": "BITCOIN DEVELOPERS CLARIFY POST-QUANTUM PROPOSALS DO NOT INCLUDE FREEZING COINS\n\nMike Schmidt, executive director of Brink, a nonprofit dedicated to supporting open-source Bitcoin development, says Bitcoin Core developers are working on soft fork proposals to introduce hash-based signatures.\n\n“None of this work includes plans to freeze unmigrated coins.”\n\nBitcoin Core contributor and BIP editor Murch also emphasized that developing post-quantum cryptography (PQC) for Bitcoin does not require taking a position on migration timelines or whether to freeze vulnerable coins.\n\nThese are separate discussions that can take place independently of the development of post-quantum signatures.",
-      "likes": 264,
-      "reposts": 31,
-      "replies": 15,
-      "quotes": 3,
-      "topic_tags": [
-        "freeze",
-        "signatures"
-      ]
-    },
-    {
       "id": "2133790870793224489",
       "url": "https://x.com/yq_acc/status/2133790870793224489",
       "author_handle": "yq_acc",
       "author_name": "YQ",
       "created_at": "2026-12-18T05:06:02Z",
       "text": "Which post-quantum signatures are chains choosing?\n\n@Ethereum and @Bitcoin lean hash-based: leanSPHINCS and leanXMSS for Ethereum, SHRINCS (draft BIP 363) for Bitcoin.\n\nML-DSA is the most chosen, by 26 of 34 chains. SLH-DSA follows with 20, Falcon with 6.\n\nhttps://t.co/K9gFvIXW4T https://t.co/M73igndrIU",
-      "likes": 147,
+      "likes": 146,
       "reposts": 24,
       "replies": 24,
       "quotes": 15,
@@ -972,7 +956,7 @@
       "author_name": "Bitcoin News",
       "created_at": "2026-12-18T03:40:46Z",
       "text": "⚡️ EXPERIMENTAL POST-QUANTUM LIGHTNING NODES ARE NOW RUNNING ON BITCOIN MAINNET\n\nResearcher Ahmet Kurt (@startimeahmet) and his team have developed PQLN, a modified version of Lightning that introduces quantum-resistant cryptography without requiring a Bitcoin soft fork.\n\nThe",
-      "likes": 78,
+      "likes": 79,
       "reposts": 19,
       "replies": 15,
       "quotes": 4,
@@ -988,9 +972,9 @@
       "author_name": "Bitcoin Magazine",
       "created_at": "2026-12-18T19:24:18Z",
       "text": "JUST IN: The odds of Bitcoin implementing a quantum-resistant upgrade by the end of 2027 hits an all-time high of 51% on Polymarket 🚀\n\nNever bet against Bitcoin devs. 👏 https://t.co/HLLBqtrPWY",
-      "likes": 1471,
-      "reposts": 144,
-      "replies": 79,
+      "likes": 1495,
+      "reposts": 147,
+      "replies": 81,
       "quotes": 8,
       "topic_tags": []
     },
