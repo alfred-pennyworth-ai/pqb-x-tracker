@@ -1,7 +1,7 @@
 {
   "sample": false,
   "schema_version": 1,
-  "updated_at": "2026-12-19T13:09:07Z",
+  "updated_at": "2026-12-19T13:35:49Z",
   "query_notes": "X search, no retweets: (bitcoin OR btc) + quantum/PQ terms (quantum, post-quantum, bip-360, bip-361, p2mr, shrincs, shrimps, qramp, checksigmux, tripwire, q-day, ml-dsa, sphincs, slh-dsa), relevancy-sorted over the last 14 days and recency-sorted over the last few hours; plus relevancy search of major bitcoin/crypto accounts over the last 5 days; engagement re-checked by id for existing posts; X news: bitcoin quantum. Engagement filter (Parker's rule): score = likes + 2*reposts + 2*quotes + replies, only posts with score >= 100 are included (no grace period for new posts); replies, other-chain quantum posts, and generic crypto-industry posts that do not concern Bitcoin are dropped; posts older than 14 days are dropped.",
   "posts": [
     {
@@ -58,7 +58,7 @@
       "author_name": "Bitcoin Magazine",
       "created_at": "2026-12-15T23:51:43Z",
       "text": "JUST IN: 625 contributors have now pointed their AI agents at SHRINCS to hunt for flaws in Bitcoin's post-quantum upgrade 👀\n\nAfter 120,671 agent tasks, no critical flaws have been found in the spec ✊ https://t.co/19vV0SXZqh",
-      "likes": 1890,
+      "likes": 1889,
       "reposts": 260,
       "replies": 94,
       "quotes": 30,
@@ -216,7 +216,7 @@
       "author_name": "Bitcoin Magazine",
       "created_at": "2026-12-11T18:11:52Z",
       "text": "JUST IN: Bitcoin Core contributor jarolrod says they completed what he believes is the first post-quantum SHRINCS multisig transaction 👀\n\nDevelopers are moving with insane speed 👏 https://t.co/0dqDCni2Lo",
-      "likes": 973,
+      "likes": 972,
       "reposts": 153,
       "replies": 55,
       "quotes": 22,
@@ -840,8 +840,8 @@
       "author_name": "2xnmore",
       "created_at": "2026-12-07T08:00:01Z",
       "text": "Elon just told Bitcoin holders to stop panicking about quantum.\n\nHe is right about the timing.\n\nHe left out the part that should bother you.\n\nRoughly a third of all bitcoin already has its public key visible on chain.\n\nIf a powerful quantum computer ever arrives, those coins are the first target.\n\nThe popular fix is also incomplete:\n\nLonger keys do not stop a quantum attack\nBitcoin needs entirely new signature math\nBigger signatures take more block space\n\nThe hard part is not physics, it is people:\n\nUpgrades take years to win consensus\nEvery wallet, exchange and custodian must migrate\nLost and abandoned coins have nobody to move them\n\nThe work has started.\n\nBIP 360, a quantum resistant address type, was merged in February.\n\nBIP 361, a phased retirement of old signatures, is still a debated draft because it can freeze coins that never move.\n\nCore developers are aiming for post quantum drafts by the end of January 2027.\n\nThe threat is distant and the fix is slow.\n\nThat gap is the risk. https://t.co/T88iBcvRNG",
-      "likes": 78,
-      "reposts": 10,
+      "likes": 77,
+      "reposts": 9,
       "replies": 10,
       "quotes": 0,
       "topic_tags": [
@@ -888,7 +888,7 @@
       "author_name": "Cointelegraph",
       "created_at": "2026-12-07T01:30:57Z",
       "text": "🚨 LATEST: Michael Saylor says \"Bitcoin is secure today\" and the Quantum Transition aims to give holders new ways to protect their BTC, not force a migration. https://t.co/oAbOK7TLNK",
-      "likes": 1075,
+      "likes": 1074,
       "reposts": 90,
       "replies": 92,
       "quotes": 13,
@@ -988,8 +988,8 @@
       "author_name": "Bitcoin Magazine",
       "created_at": "2026-12-18T19:24:18Z",
       "text": "JUST IN: The odds of Bitcoin implementing a quantum-resistant upgrade by the end of 2027 hits an all-time high of 51% on Polymarket 🚀\n\nNever bet against Bitcoin devs. 👏 https://t.co/HLLBqtrPWY",
-      "likes": 1386,
-      "reposts": 135,
+      "likes": 1403,
+      "reposts": 138,
       "replies": 78,
       "quotes": 8,
       "topic_tags": []
