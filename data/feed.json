@@ -1,7 +1,7 @@
 {
   "sample": false,
   "schema_version": 1,
-  "updated_at": "2026-12-19T15:09:39Z",
+  "updated_at": "2026-12-19T16:02:54Z",
   "query_notes": "X search, no retweets: (bitcoin OR btc) + quantum/PQ terms (quantum, post-quantum, bip-360, bip-361, p2mr, shrincs, shrimps, qramp, checksigmux, tripwire, q-day, ml-dsa, sphincs, slh-dsa), relevancy-sorted over the last 14 days and recency-sorted over the last few hours; plus relevancy search of major bitcoin/crypto accounts over the last 5 days; engagement re-checked by id for existing posts; X news: bitcoin quantum. Engagement filter (Parker's rule): score = likes + 2*reposts + 2*quotes + replies, only posts with score >= 100 are included (no grace period for new posts); replies, other-chain quantum posts, and generic crypto-industry posts that do not concern Bitcoin are dropped; posts older than 14 days are dropped.",
   "posts": [
     {
@@ -137,7 +137,7 @@
       "author_name": "IFreqs",
       "created_at": "2026-12-13T08:53:25Z",
       "text": "Quantum-exposed $BTC just fell by 914,000 coins in nine days. That's the fastest drop on record.\n\n\"Exposed\" means the public key is already visible onchain. A strong enough quantum computer could use it to find the private key. No known machine can today.\n\nPer @glassnode:\n\nDec 3: 7.27M BTC (36% of supply)\nDec 12: 6.36M BTC (32%)\n\nExchanges made up about 69% of the drop. On Dec 5, Binance said it's moving cold wallets to fresh addresses.\n\nBut old coins can't all follow. 1.95M BTC has been exposed since before 2015, including about 1.1M linked to Satoshi.\n\nCaveat: a fresh address isn't quantum-proof. Its key shows up once you spend from it.\n\nNext check: the 1.83M BTC still exposed on exchanges.\n\nShould coins that never move be frozen, or left alone?",
-      "likes": 239,
+      "likes": 240,
       "reposts": 1,
       "replies": 86,
       "quotes": 10,
@@ -200,7 +200,7 @@
       "author_name": "Zerokiosk",
       "created_at": "2026-12-12T08:56:41Z",
       "text": "Have quantum computers broken Bitcoin? Public information has not confirmed that.\n\nBitcoin developers have prioritized post-quantum signatures and plan to propose related changes.\n\nThe debate is a reminder that both privacy and cryptographic upgrades matter. Zerokiosk focuses on zero-knowledge privacy applications; it does not present them as a quantum-resistant solution.",
-      "likes": 328,
+      "likes": 329,
       "reposts": 67,
       "replies": 99,
       "quotes": 0,
@@ -780,7 +780,7 @@
       "author_name": "The Wolf Of All Streets",
       "created_at": "2026-12-07T15:47:35Z",
       "text": "BLACKROCK, COINBASE, FIDELITY AND STRATEGY BACK BITCOIN DEVELOPERS' PLAN TO PRIORITIZE POST-QUANTUM SIGNATURES FOR $BTC\n\nTHE BITCOIN SECURITY CONSORTIUM SAYS ITS MEMBERS WILL HELP FUND, REVIEW AND TEST THE PROPOSALS https://t.co/TRrbI4vteO",
-      "likes": 630,
+      "likes": 629,
       "reposts": 60,
       "replies": 38,
       "quotes": 2,
@@ -904,7 +904,7 @@
       "created_at": "2026-12-06T22:13:00Z",
       "text": "Bitcoin will survive the quantum era.\n\nThis is the first existential stress-test of Bitcoin’s evolutionary mechanism—upgrading via rough consensus without breaking its social contract.\n\nBehind the bitcoin/bips PR noise, Bitcoin’s evolution is unfolding along two sequential paths—one happening now, one coming next:\n\n1️⃣ Now (2027): Technical Evolution — Stop the Bleed\nA conservative, opt-in, hash-only soft fork. Zero chain-split risk.\n• BIP-360 (P2MR) strips Taproot pubkey exposure, while Core’s old guard (Wuille, Corallo, Nick) targets a Jan 2027 draft for hash-only PQC (SHRINCS / SHA-256).\n• Challengers are pushing NIST Lattice for smaller sigs, but Core won’t bet a multi-trillion-dollar network on newer math.\n• Hash-only will win here IMO.\n\n2️⃣ Next (2028+): Governance Evolution — Satoshi’s 1.1M BTC\nOnce active coins are safe, the real ideological civil war begins. Three camps are staring each other down:\n• Do Nothing (Purists — Core, Paolo Ardoino): Absolute property rights, even if quantum loots Satoshi. Think Democratic\n• Hourglass V2 (Compromise — Hunter Beast, Samson Mow): Cap legacy P2PK spends at 1 BTC/block. No confiscation—turns a nuclear dump into a decades-long trickle. Think Republican\n• BIP-361 (Nuclear — Jameson Lopp, Saylor): A 5-year countdown to freeze unmigrated coins. Kills the overhang, risks Blocksize Wars 2.0.\n\nBitcoin evolves by separating engineering from politics: ship the conservative fix first, let the market price the civil war later.\n\nWatch Jan 2027.",
       "likes": 333,
-      "reposts": 37,
+      "reposts": 36,
       "replies": 55,
       "quotes": 3,
       "topic_tags": [
@@ -972,9 +972,9 @@
       "author_name": "Bitcoin Magazine",
       "created_at": "2026-12-18T19:24:18Z",
       "text": "JUST IN: The odds of Bitcoin implementing a quantum-resistant upgrade by the end of 2027 hits an all-time high of 51% on Polymarket 🚀\n\nNever bet against Bitcoin devs. 👏 https://t.co/HLLBqtrPWY",
-      "likes": 1495,
-      "reposts": 147,
-      "replies": 81,
+      "likes": 1541,
+      "reposts": 149,
+      "replies": 84,
       "quotes": 8,
       "topic_tags": []
     },
