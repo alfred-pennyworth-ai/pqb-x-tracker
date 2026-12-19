@@ -1,7 +1,7 @@
 {
   "sample": false,
   "schema_version": 1,
-  "updated_at": "2026-12-19T21:35:43Z",
+  "updated_at": "2026-12-19T22:04:02Z",
   "query_notes": "X search, no retweets: (bitcoin OR btc) + quantum/PQ terms (quantum, post-quantum, bip-360, bip-361, p2mr, shrincs, shrimps, qramp, checksigmux, tripwire, q-day, ml-dsa, sphincs, slh-dsa), relevancy-sorted over the last 14 days and recency-sorted over the last few hours; plus relevancy search of major bitcoin/crypto accounts over the last 5 days; engagement re-checked by id for existing posts; X news: bitcoin quantum. Engagement filter (Parker's rule): score = likes + 2*reposts + 2*quotes + replies, only posts with score >= 100 are included (no grace period for new posts); replies, other-chain quantum posts, and generic crypto-industry posts that do not concern Bitcoin are dropped; posts older than 14 days are dropped.",
   "posts": [
     {
@@ -405,7 +405,7 @@
       "author_name": "Cointelegraph",
       "created_at": "2026-12-09T13:33:31Z",
       "text": "🔥 LATEST: Adam Back says Bitcoin is ahead in quantum security, with quantum-resistant signatures already live on a Bitcoin layer 2 for nine months. https://t.co/hbZKow8gJb",
-      "likes": 984,
+      "likes": 983,
       "reposts": 91,
       "replies": 65,
       "quotes": 6,
@@ -956,8 +956,8 @@
       "author_name": "Bitcoin Magazine",
       "created_at": "2026-12-18T19:24:18Z",
       "text": "JUST IN: The odds of Bitcoin implementing a quantum-resistant upgrade by the end of 2027 hits an all-time high of 51% on Polymarket 🚀\n\nNever bet against Bitcoin devs. 👏 https://t.co/HLLBqtrPWY",
-      "likes": 1736,
-      "reposts": 177,
+      "likes": 1753,
+      "reposts": 181,
       "replies": 93,
       "quotes": 12,
       "topic_tags": []
