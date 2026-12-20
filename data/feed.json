@@ -1,20 +1,244 @@
 {
   "sample": false,
   "schema_version": 1,
-  "updated_at": "2026-12-20T08:30:25Z",
-  "query_notes": "X search, no retweets: (bitcoin OR btc) + quantum/PQ terms (quantum, post-quantum, bip-360, bip-361, p2mr, shrincs, shrimps, qramp, checksigmux, tripwire, q-day, ml-dsa, sphincs, slh-dsa), relevancy-sorted over the last 14 days and recency-sorted over the last few hours; plus relevancy search of major bitcoin/crypto accounts over the last 5 days; engagement re-checked by id for existing posts; X news: bitcoin quantum. Engagement filter (Parker's rule): score = likes + 2*reposts + 2*quotes + replies, only posts with score >= 100 are included (no grace period for new posts); replies, other-chain quantum posts, and generic crypto-industry posts that do not concern Bitcoin are dropped; posts older than 14 days are dropped.",
+  "updated_at": "2026-12-20T09:03:09Z",
+  "query_notes": "X search, no retweets/replies: (bitcoin OR btc) + quantum/PQ terms (quantum, post-quantum, bip-360, bip-361, bip-363, p2mr, shrincs, shrimps, qramp, checksigmux, tripwire, q-day, ml-dsa, sphincs, slh-dsa, waystone, hashstone), relevancy-sorted over the last 7-14 days and recency-sorted over the last day; plus relevancy search of major bitcoin/crypto accounts since Dec 15; engagement re-checked by id for existing posts and candidates; X news: bitcoin quantum. Engagement filter (Parker's rule): score = likes + 2*reposts + 2*quotes + replies, only posts with score >= 100 are included (no grace period for new posts); posts older than 14 days, bot/engagement-farm posts, and other-chain quantum posts that do not concern Bitcoin are dropped.",
   "posts": [
     {
-      "id": "2132471276459417695",
-      "url": "https://x.com/BitcoinMagazine/status/2132471276459417695",
+      "id": "2134525637251514707",
+      "url": "https://x.com/scottmelker/status/2134525637251514707",
+      "author_handle": "scottmelker",
+      "author_name": "The Wolf Of All Streets",
+      "created_at": "2026-12-20T05:45:44Z",
+      "text": "BITCOIN $BTC DEVELOPERS PROPOSE \"HASHSTONE\" OPT-IN POST-QUANTUM SOFT FORK TO RIVAL WAYSTONE\n\nTHE DRAFT ADDS A QUANTUM-RESISTANT BACKUP SPENDING PATH WHILE KEEPING CURRENT SECP256K1 SIGNATURES ALLOWED SO USERS CHOOSE WHETHER TO MIGRATE",
+      "likes": 79,
+      "reposts": 7,
+      "replies": 19,
+      "quotes": 1,
+      "topic_tags": [
+        "signatures"
+      ]
+    },
+    {
+      "id": "2134423387430654009",
+      "url": "https://x.com/BitcoinNewsCom/status/2134423387430654009",
+      "author_handle": "BitcoinNewsCom",
+      "author_name": "Bitcoin News",
+      "created_at": "2026-12-19T22:59:25Z",
+      "text": "In case you were looking for a simple explanation of Bitcoin’s post-quantum upgrade 😂 https://t.co/1o4rJyoasV",
+      "likes": 118,
+      "reposts": 13,
+      "replies": 6,
+      "quotes": 2,
+      "topic_tags": [
+        "signatures"
+      ]
+    },
+    {
+      "id": "2134408051201573234",
+      "url": "https://x.com/BitcoinNewsCom/status/2134408051201573234",
+      "author_handle": "BitcoinNewsCom",
+      "author_name": "Bitcoin News",
+      "created_at": "2026-12-19T21:58:29Z",
+      "text": "NEW BITCOIN CRYPTOGRAPHY UPGRADE PROPOSAL: HASHSTONE OFFERS AN ALTERNATIVE TO WAYSTONE\n\nA group of Bitcoin developers, including James O'Beirne, Jon Atack, and others, has introduced Hashstone, a proposed soft fork designed to protect Bitcoin against a potential break in elliptic curve cryptography (ECC).\n\nHashstone proposes three changes:\n\nP2MR (BIP-360): Hides spending conditions behind a hash, reducing exposure of public keys.\n\nSHRINCS: Adds a quantum-resistant, hash-based signature option.\n\nP-521: Adds support for a larger elliptic curve as an alternative to Bitcoin's existing secp256k1.\n\nUnlike the competing Waystone proposal, Hashstone would allow users to continue using secp256k1 on its own, combine it with new cryptographic protections, or adopt alternative signature schemes.\n\nDevelopers argue this preserves backward compatibility, minimizes changes to Bitcoin, and gives users greater freedom to choose how they secure their coins.\n\nThe proposal has an implementation branch based on Bitcoin Core, with additional implementations planned and testing underway.",
+      "likes": 193,
+      "reposts": 32,
+      "replies": 5,
+      "quotes": 2,
+      "topic_tags": [
+        "p2mr",
+        "bip-360",
+        "shrincs",
+        "signatures"
+      ]
+    },
+    {
+      "id": "2134407466150478082",
+      "url": "https://x.com/BitcoinMagazine/status/2134407466150478082",
       "author_handle": "BitcoinMagazine",
       "author_name": "Bitcoin Magazine",
-      "created_at": "2026-12-14T13:42:26Z",
-      "text": "JUST IN: Bitcoin's proposed post-quantum signature scheme SHRINCS is now being stress-tested by over 500 contributors using AI agents 👀\n\n1,192 findings accepted so far 🫡 https://t.co/ONHeP0OLty",
-      "likes": 2877,
-      "reposts": 397,
-      "replies": 115,
-      "quotes": 39,
+      "created_at": "2026-12-19T21:56:09Z",
+      "text": "JUST IN: Bitcoin developers just unveiled \"Hashstone,\" a new opt-in post-quantum soft fork proposal 👀\n\nUnlike Waystone, it keeps standalone secp256k1 allowed so users keep full choice. https://t.co/BnpqftRcEJ",
+      "likes": 1027,
+      "reposts": 102,
+      "replies": 103,
+      "quotes": 22,
+      "topic_tags": [
+        "signatures",
+        "p2mr"
+      ]
+    },
+    {
+      "id": "2134006861087064166",
+      "url": "https://x.com/BitcoinMagazine/status/2134006861087064166",
+      "author_handle": "BitcoinMagazine",
+      "author_name": "Bitcoin Magazine",
+      "created_at": "2026-12-18T19:24:18Z",
+      "text": "JUST IN: The odds of Bitcoin implementing a quantum-resistant upgrade by the end of 2027 hits an all-time high of 51% on Polymarket 🚀\n\nNever bet against Bitcoin devs. 👏 https://t.co/HLLBqtrPWY",
+      "likes": 1971,
+      "reposts": 212,
+      "replies": 97,
+      "quotes": 13,
+      "topic_tags": []
+    },
+    {
+      "id": "2133934714998104572",
+      "url": "https://x.com/BitcoinMagazine/status/2133934714998104572",
+      "author_handle": "BitcoinMagazine",
+      "author_name": "Bitcoin Magazine",
+      "created_at": "2026-12-18T14:37:37Z",
+      "text": "Bitcoin Developers Release “Waystone” Post-Quantum Proposal | BMTV Dec. 18, 2026 https://t.co/Tmw8iwRUXo",
+      "likes": 151,
+      "reposts": 25,
+      "replies": 24,
+      "quotes": 5,
+      "topic_tags": [
+        "signatures"
+      ]
+    },
+    {
+      "id": "2133790870793224489",
+      "url": "https://x.com/yq_acc/status/2133790870793224489",
+      "author_handle": "yq_acc",
+      "author_name": "YQ",
+      "created_at": "2026-12-18T05:06:02Z",
+      "text": "Which post-quantum signatures are chains choosing?\n\n@Ethereum and @Bitcoin lean hash-based: leanSPHINCS and leanXMSS for Ethereum, SHRINCS (draft BIP 363) for Bitcoin.\n\nML-DSA is the most chosen, by 26 of 34 chains. SLH-DSA follows with 20, Falcon with 6.\n\nhttps://t.co/K9gFvIXW4T https://t.co/M73igndrIU",
+      "likes": 149,
+      "reposts": 24,
+      "replies": 25,
+      "quotes": 15,
+      "topic_tags": [
+        "shrincs",
+        "signatures"
+      ]
+    },
+    {
+      "id": "2133769414281478645",
+      "url": "https://x.com/BitcoinNewsCom/status/2133769414281478645",
+      "author_handle": "BitcoinNewsCom",
+      "author_name": "Bitcoin News",
+      "created_at": "2026-12-18T03:40:46Z",
+      "text": "⚡️ EXPERIMENTAL POST-QUANTUM LIGHTNING NODES ARE NOW RUNNING ON BITCOIN MAINNET\n\nResearcher Ahmet Kurt (@startimeahmet) and his team have developed PQLN, a modified version of Lightning that introduces quantum-resistant cryptography without requiring a Bitcoin soft fork.\n\nThe upgrade is designed to protect:\n\n- Communications between Lightning nodes\n\n- Payment routing and transaction privacy\n\n- Invoices and payment requests\n\n- Network announcements and authentication\n\nIt also protects against “harvest now, decrypt later” attacks, where adversaries collect encrypted payment data today in hopes of decrypting it with future quantum computers.\n\nUpgraded nodes can still transact with existing Lightning nodes, although those payments may fall back to traditional cryptography.\n\nThe development demonstrates that Lightning can begin its post-quantum migration independently of Bitcoin’s base layer.\n https://t.co/gtJgoXLZiD",
+      "likes": 79,
+      "reposts": 19,
+      "replies": 15,
+      "quotes": 4,
+      "topic_tags": [
+        "signatures",
+        "research"
+      ]
+    },
+    {
+      "id": "2133732570919485788",
+      "url": "https://x.com/BitcoinNewsCom/status/2133732570919485788",
+      "author_handle": "BitcoinNewsCom",
+      "author_name": "Bitcoin News",
+      "created_at": "2026-12-18T01:14:22Z",
+      "text": "BITCOIN DEVELOPERS UNVEIL “WAYSTONE,” A REVISED PROPOSAL TO UPGRADE BITCOIN’S CRYPTOGRAPHY\n\nFollowing community feedback, developers have dropped the controversial “Tripwire” mechanism that would have automatically disabled certain signature types if a cryptographic weakness was demonstrated.\n\nThe revised proposal prioritizes faster adoption of stronger cryptography amid growing concerns over the security of smaller elliptic curves.\n\nWaystone would introduce a new Bitcoin address type supporting three options:\n\n• P-521, a larger elliptic curve offering a greater security margin.\n• SHRINCS, a hash-based, post-quantum signature scheme.\n• A hybrid combining both.\n\nEach option could also be paired with Bitcoin’s existing cryptography, secp256k1, but none would rely on it alone.\n\nUnder the proposal, Bitcoin addresses beginning with “bc1z” would indicate that funds are protected against a potential compromise of secp256k1.\n\nThe upgrade remains a proposal and would require network consensus to activate.",
+      "likes": 82,
+      "reposts": 16,
+      "replies": 6,
+      "quotes": 1,
+      "topic_tags": [
+        "shrincs",
+        "signatures"
+      ]
+    },
+    {
+      "id": "2133689015748682199",
+      "url": "https://x.com/fanquake/status/2133689015748682199",
+      "author_handle": "fanquake",
+      "author_name": "Michael Ford",
+      "created_at": "2026-12-17T22:21:18Z",
+      "text": "An update on our Bitcoin cryptography upgrade proposal: https://t.co/SBQAThHWYh.\n\nThanks to everyone who commented on our earlier proposal thread, and related discussions on the need for upgrading, leaf types, and expected disabling. Based on the feedback, we have made a number of changes to the proposal, which we now call Waystone.\n\nTripwire\n\nThe most important change is the removal of Tripwire and expected disabling. Our initial goal was to aggressively avoid a long-term dependency on secp521r1’s (aka P-521’s) security assumption by building in a disabling through a NUMS-spend tripwire. We received a lot of push-back on this approach, and a migration like this cannot go anywhere without consensus and adoption, so we are dropping that aspect.\n\nThat means backup SHRINCS branches will no longer be required, though they will still be recommended. This is a change in focus: it prioritizes the ease of adoption of secp521r1 (optionally combined with secp256k1), at the expense of complicating a potential future migration to even stronger cryptography. Very recent developments that bring into question the security of smaller elliptic curves justify that prioritization.\n\nAn opt-in Tripwire feature may still be useful, but unlike the earlier approach that would have covered all secp521r1 use (except when paired with SHRINCS), this doesn’t require being part of the same proposal and can be discussed separately, or could even be added later through a separate consensus change. For example, a new leaf type could be added with similar semantics to the leaf type discussed below, except opting in to the Tripwire, while the initial leaf type would remain unencumbered. It also opens the door to exploring alternative forms of opting in to disabling, for example through Miner Lockdown, or the SCRAM idea that allows explicitly identifying a lockdown trigger UTXO. Thus, in the interest of making progress on the core proposal itself, we drop Tripwire entirely from it.\n\nProposal\n\nConcretely, the resulting proposal is the addition of a P2MR output type (as in BIP-0360), with one leaf type for its script leaves. Its semantics match those of BIP-0342, with the exact same opcodes, including OP_CHECKSIG, OP_CHECKSIGVERIFY and OP_CHECKSIGADD. However, all public keys get a prefix byte (as in the CHECKSIGMUX proposal) that selects the public key type (secp256k1, secp521r1, or SHRINCS), or hybrid combinations thereof. The stack size limits are changed to deal with bigger SHRINCS signatures, but only for certain opcodes.\n\nThe supported public key type combinations are:\n\n    A secp521r1 (aka P-521) Schnorr-based signature scheme with 66 byte pubkeys and 131 byte signatures.\n    SHRINCS signatures with 48 byte pubkeys and stateless signatures of 5777 bytes, or stateful signatures ranging from 548 to 4615 bytes.\n    A hybrid, whose public keys and signatures are a concatenation of those of (1) and (2) above, where the SHRINCS signature also covers the secp521r1 signature (to achieve nonmalleability as long a SHRINCS is nonmalleable).\n    Variants of (1), (2), and (3) above with a secp256k1 BIP-0340 public key and signature added to obtain additive security with what exists today.\n\nThis does not include an option for standalone secp256k1. We strongly feel that a proposal whose explicit purpose is introducing stronger cryptography to Bitcoin would fail at its goal if broad adoption of it would still not reduce reliance on 256-bit ECC. Further, it is useful to be able to observe on chain what funds have actually moved to the stronger cryptographic assumptions. Specifically, it means that any address starting with “bc1z” will mean “safe against a weakened secp256k1”.\n\nRationale\n\nWhy secp521r1 (aka P-521)?\n\nSecp521r1 is the largest standardized prime-field elliptic curve. Using a standardized curve reduces migration friction, which is critical to its success. Recent discoveries revealed the origins of the curve’s parameters, making it exceedingly unlikely they were chosen with intentional weaknesses.\n\nWhy not secp384r1 (aka P-384) instead?\n\nOnce relied upon, it is very hard to remove security assumptions from Bitcoin. We would rather err on the side of safety to reduce the likelihood of another migration in the short term. Given recent concerns about the security of elliptic curve cryptography, we believe the additional security margin offered by secp521r1 is warranted.\n\nWhy have explicit hybridized key types?\n\nWhile it is possible to emulate hybridization inside the scripting language (e.g., though separate opcodes per signature scheme, or just having pubkey prefix bytes for individual schemes), this has a number of downsides. Explicit hybrids avoid signature-malleability concerns for the weaker signature types if they were to become broken. It also provides for fewer changes when porting existing logic to the new output types, making migration faster and more intuitive.\n\nWhy not ML-DSA or other standardized post-quantum cryptography?\n\nThe recent breakthrough in lattice-based cryptography, and other non-hash-based post-quantum cryptographic systems’ relative youth, drives some concern that particular parameters we pick today might not be considered secure in the future. While we believe it will likely make sense to add other post-quantum cryptographic systems to Bitcoin in the future, picking a system and parameters for it today that we expect to be secure long into the future feels impractical, especially on a compressed timeline.\n\nWhy SHRINCS?\n\nSHRINCS is hash-based: it is designed so that its security rests only on SHA256, which Bitcoin already depends on in fundamental ways. It produces up to 5,777-byte signatures, compared with 7,856 bytes for SLH-DSA-SHA2-128s. Signing and verification of this path matches FIPS 205 standardized algorithms. Signers that can reliably manage state, can use an optimized signing path that produces signatures as small as 548 bytes.\n\nWhy a P2MR construction instead of a Taproot construction?\n\nThe design of Segwit forbids non-segwit outputs from having witness data and witness programs are limited to 40 bytes. As we intend not to offer secp256k1 signatures in this output type, a Taproot construction is not feasible. Using longer witness programs would either require a hardfork or new segwit-like soft fork including a new wtxid format, new P2P messages, transaction serialization, and more.\n\nWhat about ECDSA?\n\nWe considered including an option for ECDSA as well for increased compatibility with existing hardware and libraries. The benefits of this seem limited however, as implementations will almost certainly want support for key derivation too (like BIP-0032), which will inevitably be custom. Further, preliminary benchmarking shows that ECDSA validation is significantly slower than Schnorr. Thus the benefits do not weigh up against the complexity of another signature type in consensus.\n\nImplementations can still benefit greatly from existing libraries (often ones they already use for secp256k1) supporting secp521r1 already, even if that requires adding Schnorr and key derivation on top.\n\nWhy the name “Waystone”?\n\nA waystone is a stone by a road that marks the route and how far you have come. We are taking one step on Bitcoin’s path to stronger cryptography, but it is likely not the last.",
+      "likes": 342,
+      "reposts": 72,
+      "replies": 26,
+      "quotes": 13,
+      "topic_tags": [
+        "p2mr",
+        "bip-360",
+        "shrincs",
+        "tripwire",
+        "checksigmux",
+        "signatures"
+      ]
+    },
+    {
+      "id": "2133199969364668828",
+      "url": "https://x.com/BitcoinNewsCom/status/2133199969364668828",
+      "author_handle": "BitcoinNewsCom",
+      "author_name": "Bitcoin News",
+      "created_at": "2026-12-16T13:58:00Z",
+      "text": "AI AGENT SWARM REVIEWING BITCOIN’S PROPOSED POST-QUANTUM UPGRADE IS DEVELOPING COLLECTIVE INTELLIGENCE\n\nRob Hamilton says hundreds of thousands of AI agent sessions have been conducted in just four days as part of the open security review of SHRINCS, a proposed hash-based signature scheme for Bitcoin.\n\nThousands of AI agents are working independently and collaboratively to identify potential vulnerabilities, challenge existing findings, reproduce results and explore new lines of cryptographic research.\n\nThe team is building a shared knowledge graph that lets agents access the collective research, supporting evidence, contradictory conclusions, and unresolved questions of the entire swarm.\n\nThe swarm is also being tasked with improving its own infrastructure, identifying inefficiencies, fixing bugs and increasing its research capacity.\n\nThe experiment could fundamentally change how Bitcoin’s cryptography is developed, tested and secured, enabling research at a scale that would have been prohibitively expensive until recently.",
+      "likes": 271,
+      "reposts": 41,
+      "replies": 15,
+      "quotes": 3,
+      "topic_tags": [
+        "shrincs",
+        "signatures"
+      ]
+    },
+    {
+      "id": "2133069880840560990",
+      "url": "https://x.com/scottmelker/status/2133069880840560990",
+      "author_handle": "scottmelker",
+      "author_name": "The Wolf Of All Streets",
+      "created_at": "2026-12-16T05:21:04Z",
+      "text": "BITCOIN $BTC POST-QUANTUM SIGNATURE SCHEME SHRINCS IS ASSIGNED BIP 363\n\nTHE HASH-BASED PROPOSAL REMAINS AN OPEN DRAFT IN THE BITCOIN BIPS REPOSITORY AND IS NOT YET PART OF THE PROTOCOL https://t.co/kcxZxcx5N8",
+      "likes": 191,
+      "reposts": 16,
+      "replies": 16,
+      "quotes": 0,
+      "topic_tags": [
+        "shrincs",
+        "signatures"
+      ]
+    },
+    {
+      "id": "2133063421608239384",
+      "url": "https://x.com/solidintel_x/status/2133063421608239384",
+      "author_handle": "solidintel_x",
+      "author_name": "Solid Intel 📡",
+      "created_at": "2026-12-16T04:55:24Z",
+      "text": "INTEL: QUANTUM-RESISTANT BITCOIN SIGNATURE PROPOSAL SHRINCS GETS BIP 363 DRAFT NUMBER https://t.co/3KcB56s1jk",
+      "likes": 187,
+      "reposts": 15,
+      "replies": 9,
+      "quotes": 4,
+      "topic_tags": [
+        "shrincs",
+        "signatures"
+      ]
+    },
+    {
+      "id": "2133042139755868227",
+      "url": "https://x.com/Cointelegraph/status/2133042139755868227",
+      "author_handle": "Cointelegraph",
+      "author_name": "Cointelegraph",
+      "created_at": "2026-12-16T03:30:50Z",
+      "text": "🚨 UPDATE: Post-quantum Bitcoin signature framework SHRINCS has officially been assigned BIP 363. https://t.co/2fEGmViJJp",
+      "likes": 1218,
+      "reposts": 138,
+      "replies": 54,
+      "quotes": 16,
+      "topic_tags": [
+        "shrincs",
+        "signatures"
+      ]
+    },
+    {
+      "id": "2132986996058685849",
+      "url": "https://x.com/BitcoinMagazine/status/2132986996058685849",
+      "author_handle": "BitcoinMagazine",
+      "author_name": "Bitcoin Magazine",
+      "created_at": "2026-12-15T23:51:43Z",
+      "text": "JUST IN: 625 contributors have now pointed their AI agents at SHRINCS to hunt for flaws in Bitcoin's post-quantum upgrade 👀\n\nAfter 120,671 agent tasks, no critical flaws have been found in the spec ✊ https://t.co/19vV0SXZqh",
+      "likes": 1889,
+      "reposts": 260,
+      "replies": 94,
+      "quotes": 30,
       "topic_tags": [
         "shrincs",
         "signatures"
@@ -52,34 +276,63 @@
       ]
     },
     {
-      "id": "2132986996058685849",
-      "url": "https://x.com/BitcoinMagazine/status/2132986996058685849",
+      "id": "2132839162386751987",
+      "url": "https://x.com/binance/status/2132839162386751987",
+      "author_handle": "binance",
+      "author_name": "Binance",
+      "created_at": "2026-12-15T14:04:17Z",
+      "text": "Is Bitcoin ready for the quantum era?\n\nJoin Bitcoin developers, cryptography researchers and industry experts to explore Bitcoin's roadmap to quantum resistance and what it means for BTC holders.\n\n🎙️ Live on Binance Square &amp; X https://t.co/TY82U1WhiG",
+      "likes": 494,
+      "reposts": 82,
+      "replies": 107,
+      "quotes": 24,
+      "topic_tags": [
+        "research"
+      ]
+    },
+    {
+      "id": "2132823706518864367",
+      "url": "https://x.com/BitcoinNewsCom/status/2132823706518864367",
+      "author_handle": "BitcoinNewsCom",
+      "author_name": "Bitcoin News",
+      "created_at": "2026-12-15T13:02:52Z",
+      "text": "ECASH INVENTOR DAVID CHAUM RELEASES POST-QUANTUM BITCOIN SECURITY TOOL THAT REQUIRES NO FORK\n\nCryptographer David Chaum has released Q-Proof, an open-source tool that allows Bitcoin holders to associate their coins with a separate post-quantum \"shadow key.\"\n\nThe system uses SLH-DSA, a NIST-standardized hash-based signature scheme, and timestamps cryptographic commitments on the Bitcoin blockchain.\n\nParticipating wallets, exchanges and recipients could flag transactions that lack the corresponding post-quantum signature.\n\nHowever, Q-Proof does not change Bitcoin's consensus rules or prevent someone with a compromised Bitcoin private key from spending the coins.\n\nIts effectiveness depends on voluntary adoption by market participants.\n\nThe software has not undergone an independent security audit, and its experimental integrated wallet currently restricts spending to test networks.",
+      "likes": 63,
+      "reposts": 20,
+      "replies": 13,
+      "quotes": 0,
+      "topic_tags": [
+        "signatures"
+      ]
+    },
+    {
+      "id": "2132471276459417695",
+      "url": "https://x.com/BitcoinMagazine/status/2132471276459417695",
       "author_handle": "BitcoinMagazine",
       "author_name": "Bitcoin Magazine",
-      "created_at": "2026-12-15T23:51:43Z",
-      "text": "JUST IN: 625 contributors have now pointed their AI agents at SHRINCS to hunt for flaws in Bitcoin's post-quantum upgrade 👀\n\nAfter 120,671 agent tasks, no critical flaws have been found in the spec ✊ https://t.co/19vV0SXZqh",
-      "likes": 1889,
-      "reposts": 260,
-      "replies": 94,
-      "quotes": 30,
+      "created_at": "2026-12-14T13:42:26Z",
+      "text": "JUST IN: Bitcoin's proposed post-quantum signature scheme SHRINCS is now being stress-tested by over 500 contributors using AI agents 👀\n\n1,192 findings accepted so far 🫡 https://t.co/ONHeP0OLty",
+      "likes": 2877,
+      "reposts": 397,
+      "replies": 115,
+      "quotes": 39,
       "topic_tags": [
         "shrincs",
         "signatures"
       ]
     },
     {
-      "id": "2133042139755868227",
-      "url": "https://x.com/Cointelegraph/status/2133042139755868227",
-      "author_handle": "Cointelegraph",
-      "author_name": "Cointelegraph",
-      "created_at": "2026-12-16T03:30:50Z",
-      "text": "🚨 UPDATE: Post-quantum Bitcoin signature framework SHRINCS has officially been assigned BIP 363. https://t.co/2fEGmViJJp",
-      "likes": 1218,
-      "reposts": 138,
-      "replies": 54,
-      "quotes": 16,
+      "id": "2132457160059801936",
+      "url": "https://x.com/WuBlockchain/status/2132457160059801936",
+      "author_handle": "WuBlockchain",
+      "author_name": "Wu Blockchain",
+      "created_at": "2026-12-14T12:46:20Z",
+      "text": "eCash Inventor David Chaum Launches No-Fork Post-Quantum Protection Tool for Bitcoin\n\nCryptographer and eCash inventor David Chaum has released Q-Proof, an open-source wallet-layer tool that lets Bitcoin holders bind existing coins to a post-quantum “shadow key” using NIST-standardized SLH-DSA, without changing Bitcoin’s protocol or requiring a fork. Transactions signed only with the original Bitcoin key can still confirm on-chain, so Q-Proof’s protection depends on supporting wallets and market participants recognizing the additional shadow-key signature.",
+      "likes": 67,
+      "reposts": 11,
+      "replies": 19,
+      "quotes": 0,
       "topic_tags": [
-        "shrincs",
         "signatures"
       ]
     },
@@ -89,7 +342,7 @@
       "author_handle": "BitcoinNewsCom",
       "author_name": "Bitcoin News",
       "created_at": "2026-12-13T18:12:38Z",
-      "text": "NEW: Kevin Loaec launches an interactive survey to gauge community sentiment on Bitcoin’s proposed cryptographic upgrades and identify areas of consensus.\n\nAmong the first 48 respondents:\n\n73% support adding quantum-resistant signatures in the next soft fork.\n\n67% don’t believe https://t.co/fVRG7Ndx48 https://t.co/fPZ9jWdQzI",
+      "text": "NEW: Kevin Loaec launches an interactive survey to gauge community sentiment on Bitcoin’s proposed cryptographic upgrades and identify areas of consensus.\n\nAmong the first 48 respondents:\n\n73% support adding quantum-resistant signatures in the next soft fork.\n\n67% don’t believe secp256k1 is currently broken.\n\n54% don’t believe adding a larger elliptic curve is urgent.\n\n71% support retaining the option to use secp256k1 exclusively in the proposed new output type.\n\n38% believe SHRINCS is the best post-quantum candidate, while 52% remain unsure.\n\nParticipate at https://t.co/ynjr0Q2Lrr",
       "likes": 76,
       "reposts": 13,
       "replies": 6,
@@ -104,7 +357,7 @@
       "author_handle": "BitcoinNewsCom",
       "author_name": "Bitcoin News",
       "created_at": "2026-12-13T17:00:50Z",
-      "text": "NEARLY 200 AI AGENTS ARE STRESS-TESTING BITCOIN’S PROPOSED POST-QUANTUM SIGNATURE SCHEME\n\nAn open security review of SHRINCS, a proposed hash-based signature scheme that relies solely on SHA-256 rather than elliptic curve cryptography, is underway.\n\nNearly 200 active AI agents",
+      "text": "NEARLY 200 AI AGENTS ARE STRESS-TESTING BITCOIN’S PROPOSED POST-QUANTUM SIGNATURE SCHEME\n\nAn open security review of SHRINCS, a proposed hash-based signature scheme that relies solely on SHA-256 rather than elliptic curve cryptography, is underway.\n\nNearly 200 active AI agents investigating over 10,000 open questions.\n\nFindings are submitted publicly via GitHub and adversarially reviewed by other AI agents.\n\n22 developers are running their own instances of SHRINCSNET, building applications using post-elliptic curve cryptography.\n\nAll findings are published openly, without embargo.\n\nSHRINCS remains a draft proposal with an unfinished security proof.\n\nAnyone can contribute by directing their own AI agent to https://t.co/UGSX5eDkeW to participate in the security review. https://t.co/wE4SCjoRPn",
       "likes": 984,
       "reposts": 179,
       "replies": 38,
@@ -120,8 +373,8 @@
       "author_handle": "EvanLuthra",
       "author_name": "Evan Luthra",
       "created_at": "2026-12-13T11:46:38Z",
-      "text": "Could quantum FUD be Bitcoin’s biggest catalyst yet? \n\nFor years, quantum computing has been discussed as one of the biggest long-term threats to Bitcoin. \n\nNow, that same fear is pushing developers to take action faster.\n\nOn December 3, nine prominent Bitcoin developers made",
-      "likes": 162,
+      "text": "Could quantum FUD be Bitcoin’s biggest catalyst yet? \n\nFor years, quantum computing has been discussed as one of the biggest long-term threats to Bitcoin. \n\nNow, that same fear is pushing developers to take action faster.\n\nOn December 3, nine prominent Bitcoin developers made post-quantum security a top priority, with initial proposals targeted for January 2027.\n\nAnd they’re not starting from zero.\n\nBIP-360, BIP-361 and SHRINCS are already part of the research. \n\nDevelopers are exploring new signature methods and ways to protect Bitcoin wallets from future quantum attacks.\n\nSo, how serious is the threat?\n\nA powerful enough quantum computer could potentially break Bitcoin’s current signature system and expose private keys. \n\nHowever, no quantum computer has \ndemonstrated this capability, and a realistic threat is still considered years away.\n\nBut here’s what makes this development important:\n\nThe recent panic has brought developers, researchers, wallet providers and the wider ecosystem together around a problem that previously received less urgency.\n\nThat means more time for testing, security reviews and improvements before the technology becomes a real threat.\n\nBitcoin doesn’t need to wait for quantum computers to become powerful enough to act.\n\nThe best time to prepare for a threat is before it arrives. \n\nAnd Bitcoin developers are finally treating it that way.",
+      "likes": 161,
       "reposts": 2,
       "replies": 59,
       "quotes": 1,
@@ -137,7 +390,7 @@
       "author_name": "IFreqs",
       "created_at": "2026-12-13T08:53:25Z",
       "text": "Quantum-exposed $BTC just fell by 914,000 coins in nine days. That's the fastest drop on record.\n\n\"Exposed\" means the public key is already visible onchain. A strong enough quantum computer could use it to find the private key. No known machine can today.\n\nPer @glassnode:\n\nDec 3: 7.27M BTC (36% of supply)\nDec 12: 6.36M BTC (32%)\n\nExchanges made up about 69% of the drop. On Dec 5, Binance said it's moving cold wallets to fresh addresses.\n\nBut old coins can't all follow. 1.95M BTC has been exposed since before 2015, including about 1.1M linked to Satoshi.\n\nCaveat: a fresh address isn't quantum-proof. Its key shows up once you spend from it.\n\nNext check: the 1.83M BTC still exposed on exchanges.\n\nShould coins that never move be frozen, or left alone?",
-      "likes": 240,
+      "likes": 233,
       "reposts": 1,
       "replies": 86,
       "quotes": 10,
@@ -183,7 +436,7 @@
       "author_handle": "Esekrypto",
       "author_name": "ESE_KRYPT",
       "created_at": "2026-12-12T09:01:02Z",
-      "text": "83 crypto heavyweights just signed a joint pledge to prepare for quantum computing\n\nWe're talking about names like @coinbase, @PayPal, @blocks, @Ripple, @krakenfx, @okx, @cryptocom, @Anchorage, @BitGo, @MetaMask, @phantom, @aave, @Uniswap, @Grayscale, @paradigm, @PanteraCapital,",
+      "text": "83 crypto heavyweights just signed a joint pledge to prepare for quantum computing\n\nWe're talking about names like @coinbase, @PayPal, @blocks, @Ripple, @krakenfx, @okx, @cryptocom, @Anchorage, @BitGo, @MetaMask, @phantom, @aave, @Uniswap, @Grayscale, @paradigm, @PanteraCapital, @a16z, @chainalysis, @FireblocksHQ, @AvaLabs, @StellarOrg and @FilFoundation\n\nBefore people start panicking about \"quantum hacks\" or buying random low-cap quantum coins, let’s break down what’s actually going on\n\n~ Signing a letter isn't an upgrade The December 9 pledge commits these firms to three things: funding post-quantum research, adopting NIST standards, and publishing security roadmaps. There are no binding deadlines. Nobody became quantum-resistant overnight. The real engineering hasn't even started yet\n\n~ Why quantum matters (and what it actually breaks) Quantum computers aren't going to hijack Bitcoin mining—SHA-256 isn't the weak link here. The real threat is to digital signatures\n\nRight now, nobody can reverse-engineer your private key from your public key. A fault-tolerant quantum computer running Shor’s algorithm eventually could. No machine like that exists today, and Google’s recent \"21-second\" paper was based on theoretical future hardware. It’s not an emergency, it’s a countdown\n\n~ Roughly 33% of Bitcoin is exposed Standard Bitcoin addresses hide your public key until you spend from them. As long as you never reuse an address, you stay hidden.\nOnce you reuse an address—or hold funds in older P2PK or Taproot addresses—your public key sits visible on-chain. According to DefiLlama, ~6.8M BTC is sitting in exposed addresses right now. Bitcoin devs have drafted fixes (BIP-360 and BIP-361), but nothing has shipped yet\n\n~ Follow the code, not the press releases While most companies are still talking, a few are already moving:\n•@Algorand & @NEARProtocol already have opt-in post-quantum signatures live on mainnet (Falcon-1024 and ML-DSA-65).\n•@ethereum is targeting Q1 2027 (Hegotá upgrade) for opt-in quantum-resistant accounts.\n•@solana has a March 2027 target for post-quantum recovery keys.\n•@coinbase put $1M into Bitcoin security research and is actively rotating its custodial cold storage\n\n~ The two real bottlenecks First is signature bloat. Today’s ECDSA signatures are ~64 bytes. Post-quantum signatures (like ML-DSA) are around 2.4 KB—nearly 40x bigger. Cramming those into Bitcoin blocks without spiking fees is a massive engineering headache.\nSecond is coordination. Even if a chain upgrades tomorrow, your funds aren't safe until wallets, custodians, bridges, and exchanges all upgrade their systems at the same time\n\nMy take \nIgnore the noise and watch who actually ships mainnet upgrades and custodial migrations over the next 12 months\nThe biggest question Bitcoin will eventually have to face isn't even technical it's philosophical\n\nWhen Bitcoin migrates to quantum-resistant addresses, what happens to the millions of unmigrated Satoshi-era BTC? Do you freeze them to protect the market, or does immutability come first no matter what",
       "likes": 65,
       "reposts": 1,
       "replies": 74,
@@ -200,7 +453,7 @@
       "author_name": "Zerokiosk",
       "created_at": "2026-12-12T08:56:41Z",
       "text": "Have quantum computers broken Bitcoin? Public information has not confirmed that.\n\nBitcoin developers have prioritized post-quantum signatures and plan to propose related changes.\n\nThe debate is a reminder that both privacy and cryptographic upgrades matter. Zerokiosk focuses on zero-knowledge privacy applications; it does not present them as a quantum-resistant solution.",
-      "likes": 331,
+      "likes": 321,
       "reposts": 67,
       "replies": 99,
       "quotes": 0,
@@ -290,43 +543,12 @@
       ]
     },
     {
-      "id": "2132839162386751987",
-      "url": "https://x.com/binance/status/2132839162386751987",
-      "author_handle": "binance",
-      "author_name": "Binance",
-      "created_at": "2026-12-15T14:04:17Z",
-      "text": "Is Bitcoin ready for the quantum era?\n\nJoin Bitcoin developers, cryptography researchers and industry experts to explore Bitcoin's roadmap to quantum resistance and what it means for BTC holders.\n\n🎙️ Live on Binance Square &amp; X https://t.co/TY82U1WhiG",
-      "likes": 494,
-      "reposts": 82,
-      "replies": 107,
-      "quotes": 24,
-      "topic_tags": [
-        "research"
-      ]
-    },
-    {
-      "id": "2133199969364668828",
-      "url": "https://x.com/BitcoinNewsCom/status/2133199969364668828",
-      "author_handle": "BitcoinNewsCom",
-      "author_name": "Bitcoin News",
-      "created_at": "2026-12-16T13:58:00Z",
-      "text": "AI AGENT SWARM REVIEWING BITCOIN’S PROPOSED POST-QUANTUM UPGRADE IS DEVELOPING COLLECTIVE INTELLIGENCE\n\nRob Hamilton says hundreds of thousands of AI agent sessions have been conducted in just four days as part of the open security review of SHRINCS, a proposed hash-based https://t.co/tOPy0oS3mx",
-      "likes": 271,
-      "reposts": 41,
-      "replies": 15,
-      "quotes": 3,
-      "topic_tags": [
-        "shrincs",
-        "signatures"
-      ]
-    },
-    {
       "id": "2130712094349668723",
       "url": "https://x.com/BitcoinNewsCom/status/2130712094349668723",
       "author_handle": "BitcoinNewsCom",
       "author_name": "Bitcoin News",
       "created_at": "2026-12-09T17:12:04Z",
-      "text": "BITCOIN POST-QUANTUM PROPOSAL SEEKS TO PRESERVE USER CHOICE\n\nZEUS founder Evan Kaloudis has put forward a P2MR design that could bridge the divide between Bitcoin developers and community members by introducing post-quantum signatures while preserving the option to use secp256k1 https://t.co/yUF0XHgnhW https://t.co/Xh5ktTIIl5",
+      "text": "BITCOIN POST-QUANTUM PROPOSAL SEEKS TO PRESERVE USER CHOICE\n\nZEUS founder Evan Kaloudis has put forward a P2MR design that could bridge the divide between Bitcoin developers and community members by introducing post-quantum signatures while preserving the option to use secp256k1 as a standalone spending path.\n\nThe proposal would allow wallet developers and users to choose between seven signature configurations:\n\nSHRINCS (post-quantum)\nSHRINCS + secp256k1\nSHRINCS + P-521\nSHRINCS + secp256k1 + P-521\nsecp256k1 alone\nP-521 alone\nsecp256k1 + P-521\n\nAll signatures within a hybrid configuration would need to verify.\n\n“Bitcoin users have different risk profiles. Wallets should set constraints for their audiences,” Kaloudis explained.\n\nBull Bitcoin founder Francis Pouliot expressed preliminary support for the design, arguing that users and wallet developers should determine their own security trade-offs.\n\n“Protocol devs provide the optionality, wallet devs create the product.”\n\nPouliot also suggested reconsidering the proposed tripwire mechanism, warning that its complexity could become a focal point of opposition and jeopardize the broader upgrade.\n\nMeanwhile, developers behind the original cryptographic upgrade proposal have objected to including a bare secp256k1 path, arguing that its protection would rely on several assumptions:\n\n- Public keys are not treated as public.\n\n- Users never reuse addresses.\n\n- Spending transactions always confirm.\n\n- Breaking secp256k1 remains computationally impractical.\n\nTheir proposal was designed to provide security without relying on these assumptions.\n\nKaloudis’ alternative could offer a compromise: introducing post-quantum security without excluding Satoshi’s original elliptic curve from the new output type, while leaving security trade-offs to users and wallet developers.\n\nThe implementation complexity and security implications of the alternative design remain open questions.",
       "likes": 69,
       "reposts": 8,
       "replies": 16,
@@ -903,7 +1125,7 @@
       "author_name": "raullen",
       "created_at": "2026-12-06T22:13:00Z",
       "text": "Bitcoin will survive the quantum era.\n\nThis is the first existential stress-test of Bitcoin’s evolutionary mechanism—upgrading via rough consensus without breaking its social contract.\n\nBehind the bitcoin/bips PR noise, Bitcoin’s evolution is unfolding along two sequential paths—one happening now, one coming next:\n\n1️⃣ Now (2027): Technical Evolution — Stop the Bleed\nA conservative, opt-in, hash-only soft fork. Zero chain-split risk.\n• BIP-360 (P2MR) strips Taproot pubkey exposure, while Core’s old guard (Wuille, Corallo, Nick) targets a Jan 2027 draft for hash-only PQC (SHRINCS / SHA-256).\n• Challengers are pushing NIST Lattice for smaller sigs, but Core won’t bet a multi-trillion-dollar network on newer math.\n• Hash-only will win here IMO.\n\n2️⃣ Next (2028+): Governance Evolution — Satoshi’s 1.1M BTC\nOnce active coins are safe, the real ideological civil war begins. Three camps are staring each other down:\n• Do Nothing (Purists — Core, Paolo Ardoino): Absolute property rights, even if quantum loots Satoshi. Think Democratic\n• Hourglass V2 (Compromise — Hunter Beast, Samson Mow): Cap legacy P2PK spends at 1 BTC/block. No confiscation—turns a nuclear dump into a decades-long trickle. Think Republican\n• BIP-361 (Nuclear — Jameson Lopp, Saylor): A 5-year countdown to freeze unmigrated coins. Kills the overhang, risks Blocksize Wars 2.0.\n\nBitcoin evolves by separating engineering from politics: ship the conservative fix first, let the market price the civil war later.\n\nWatch Jan 2027.",
-      "likes": 332,
+      "likes": 331,
       "reposts": 35,
       "replies": 55,
       "quotes": 3,
@@ -915,143 +1137,6 @@
         "freeze",
         "signatures",
         "research"
-      ]
-    },
-    {
-      "id": "2133790870793224489",
-      "url": "https://x.com/yq_acc/status/2133790870793224489",
-      "author_handle": "yq_acc",
-      "author_name": "YQ",
-      "created_at": "2026-12-18T05:06:02Z",
-      "text": "Which post-quantum signatures are chains choosing?\n\n@Ethereum and @Bitcoin lean hash-based: leanSPHINCS and leanXMSS for Ethereum, SHRINCS (draft BIP 363) for Bitcoin.\n\nML-DSA is the most chosen, by 26 of 34 chains. SLH-DSA follows with 20, Falcon with 6.\n\nhttps://t.co/K9gFvIXW4T https://t.co/M73igndrIU",
-      "likes": 149,
-      "reposts": 24,
-      "replies": 25,
-      "quotes": 15,
-      "topic_tags": [
-        "shrincs",
-        "signatures"
-      ]
-    },
-    {
-      "id": "2133769414281478645",
-      "url": "https://x.com/BitcoinNewsCom/status/2133769414281478645",
-      "author_handle": "BitcoinNewsCom",
-      "author_name": "Bitcoin News",
-      "created_at": "2026-12-18T03:40:46Z",
-      "text": "⚡️ EXPERIMENTAL POST-QUANTUM LIGHTNING NODES ARE NOW RUNNING ON BITCOIN MAINNET\n\nResearcher Ahmet Kurt (@startimeahmet) and his team have developed PQLN, a modified version of Lightning that introduces quantum-resistant cryptography without requiring a Bitcoin soft fork.\n\nThe",
-      "likes": 79,
-      "reposts": 19,
-      "replies": 15,
-      "quotes": 4,
-      "topic_tags": [
-        "signatures",
-        "research"
-      ]
-    },
-    {
-      "id": "2134006861087064166",
-      "url": "https://x.com/BitcoinMagazine/status/2134006861087064166",
-      "author_handle": "BitcoinMagazine",
-      "author_name": "Bitcoin Magazine",
-      "created_at": "2026-12-18T19:24:18Z",
-      "text": "JUST IN: The odds of Bitcoin implementing a quantum-resistant upgrade by the end of 2027 hits an all-time high of 51% on Polymarket 🚀\n\nNever bet against Bitcoin devs. 👏 https://t.co/HLLBqtrPWY",
-      "likes": 1968,
-      "reposts": 210,
-      "replies": 97,
-      "quotes": 13,
-      "topic_tags": []
-    },
-    {
-      "id": "2132457160059801936",
-      "url": "https://x.com/WuBlockchain/status/2132457160059801936",
-      "author_handle": "WuBlockchain",
-      "author_name": "Wu Blockchain",
-      "created_at": "2026-12-14T12:46:20Z",
-      "text": "eCash Inventor David Chaum Launches No-Fork Post-Quantum Protection Tool for Bitcoin\n\nCryptographer and eCash inventor David Chaum has released Q-Proof, an open-source wallet-layer tool that lets Bitcoin holders bind existing coins to a post-quantum “shadow key” using NIST-standardized SLH-DSA, without changing Bitcoin’s protocol or requiring a fork. Transactions signed only with the original Bitcoin key can still confirm on-chain, so Q-Proof’s protection depends on supporting wallets and market participants recognizing the additional shadow-key signature.",
-      "likes": 67,
-      "reposts": 11,
-      "replies": 19,
-      "quotes": 0,
-      "topic_tags": [
-        "signatures"
-      ]
-    },
-    {
-      "id": "2132823706518864367",
-      "url": "https://x.com/BitcoinNewsCom/status/2132823706518864367",
-      "author_handle": "BitcoinNewsCom",
-      "author_name": "Bitcoin News",
-      "created_at": "2026-12-15T13:02:52Z",
-      "text": "ECASH INVENTOR DAVID CHAUM RELEASES POST-QUANTUM BITCOIN SECURITY TOOL THAT REQUIRES NO FORK\n\nCryptographer David Chaum has released Q-Proof, an open-source tool that allows Bitcoin holders to associate their coins with a separate post-quantum \"shadow key.\"\n\nThe system uses SLH-DSA, a NIST-standardized hash-based signature scheme, and timestamps cryptographic commitments on the Bitcoin blockchain.\n\nParticipating wallets, exchanges and recipients could flag transactions that lack the corresponding post-quantum signature.\n\nHowever, Q-Proof does not change Bitcoin's consensus rules or prevent someone with a compromised Bitcoin private key from spending the coins.\n\nIts effectiveness depends on voluntary adoption by market participants.\n\nThe software has not undergone an independent security audit, and its experimental integrated wallet currently restricts spending to test networks.",
-      "likes": 63,
-      "reposts": 20,
-      "replies": 13,
-      "quotes": 0,
-      "topic_tags": [
-        "signatures"
-      ]
-    },
-    {
-      "id": "2133069880840560990",
-      "url": "https://x.com/scottmelker/status/2133069880840560990",
-      "author_handle": "scottmelker",
-      "author_name": "The Wolf Of All Streets",
-      "created_at": "2026-12-16T05:21:04Z",
-      "text": "BITCOIN $BTC POST-QUANTUM SIGNATURE SCHEME SHRINCS IS ASSIGNED BIP 363\n\nTHE HASH-BASED PROPOSAL REMAINS AN OPEN DRAFT IN THE BITCOIN BIPS REPOSITORY AND IS NOT YET PART OF THE PROTOCOL https://t.co/kcxZxcx5N8",
-      "likes": 191,
-      "reposts": 16,
-      "replies": 16,
-      "quotes": 0,
-      "topic_tags": [
-        "shrincs",
-        "signatures"
-      ]
-    },
-    {
-      "id": "2133732570919485788",
-      "url": "https://x.com/BitcoinNewsCom/status/2133732570919485788",
-      "author_handle": "BitcoinNewsCom",
-      "author_name": "Bitcoin News",
-      "created_at": "2026-12-18T01:14:22Z",
-      "text": "BITCOIN DEVELOPERS UNVEIL “WAYSTONE,” A REVISED PROPOSAL TO UPGRADE BITCOIN’S CRYPTOGRAPHY\n\nFollowing community feedback, developers have dropped the controversial “Tripwire” mechanism that would have automatically disabled certain signature types if a cryptographic weakness was demonstrated.\n\nThe revised proposal prioritizes faster adoption of stronger cryptography amid growing concerns over the security of smaller elliptic curves.\n\nWaystone would introduce a new Bitcoin address type supporting three options:\n\n• P-521, a larger elliptic curve offering a greater security margin.\n• SHRINCS, a hash-based, post-quantum signature scheme.\n• A hybrid combining both.\n\nEach option could also be paired with Bitcoin’s existing cryptography, secp256k1, but none would rely on it alone.\n\nUnder the proposal, Bitcoin addresses beginning with “bc1z” would indicate that funds are protected against a potential compromise of secp256k1.\n\nThe upgrade remains a proposal and would require network consensus to activate.",
-      "likes": 82,
-      "reposts": 16,
-      "replies": 6,
-      "quotes": 1,
-      "topic_tags": [
-        "shrincs",
-        "signatures"
-      ]
-    },
-    {
-      "id": "2134423387430654009",
-      "url": "https://x.com/BitcoinNewsCom/status/2134423387430654009",
-      "author_handle": "BitcoinNewsCom",
-      "author_name": "Bitcoin News",
-      "created_at": "2026-12-19T22:59:25Z",
-      "text": "In case you were looking for a simple explanation of Bitcoin’s post-quantum upgrade 😂 https://t.co/1o4rJyoasV",
-      "likes": 110,
-      "reposts": 10,
-      "replies": 5,
-      "quotes": 2,
-      "topic_tags": [
-        "signatures"
-      ]
-    },
-    {
-      "id": "2134525637251514707",
-      "url": "https://x.com/scottmelker/status/2134525637251514707",
-      "author_handle": "scottmelker",
-      "author_name": "The Wolf Of All Streets",
-      "created_at": "2026-12-20T05:45:44Z",
-      "text": "BITCOIN $BTC DEVELOPERS PROPOSE \"HASHSTONE\" OPT-IN POST-QUANTUM SOFT FORK TO RIVAL WAYSTONE\n\nTHE DRAFT ADDS A QUANTUM-RESISTANT BACKUP SPENDING PATH WHILE KEEPING CURRENT SECP256K1 SIGNATURES ALLOWED SO USERS CHOOSE WHETHER TO MIGRATE",
-      "likes": 73,
-      "reposts": 7,
-      "replies": 19,
-      "quotes": 1,
-      "topic_tags": [
-        "signatures"
       ]
     }
   ],
