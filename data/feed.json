@@ -1,7 +1,7 @@
 {
   "sample": false,
   "schema_version": 1,
-  "updated_at": "2026-12-20T12:04:22Z",
+  "updated_at": "2026-12-20T12:38:13Z",
   "query_notes": "X search, no retweets: (bitcoin OR btc) + quantum/PQ terms (quantum, post-quantum, bip-360, bip-361, p2mr, shrincs, shrimps, qramp, checksigmux, tripwire, q-day, ml-dsa, sphincs, slh-dsa), relevancy-sorted over the last 14 days and recency-sorted over the last few hours; plus relevancy search of major bitcoin/crypto accounts over the last 5 days; engagement re-checked by id for existing posts; X news: bitcoin quantum. Engagement filter (Parker's rule): score = likes + 2*reposts + 2*quotes + replies, only posts with score >= 100 are included (no grace period for new posts); replies, other-chain quantum posts, and generic crypto-industry posts that do not concern Bitcoin are dropped; posts older than 14 days are dropped.",
   "posts": [
     {
@@ -11,7 +11,7 @@
       "author_name": "The Wolf Of All Streets",
       "created_at": "2026-12-20T05:45:44Z",
       "text": "BITCOIN $BTC DEVELOPERS PROPOSE \"HASHSTONE\" OPT-IN POST-QUANTUM SOFT FORK TO RIVAL WAYSTONE\n\nTHE DRAFT ADDS A QUANTUM-RESISTANT BACKUP SPENDING PATH WHILE KEEPING CURRENT SECP256K1 SIGNATURES ALLOWED SO USERS CHOOSE WHETHER TO MIGRATE",
-      "likes": 108,
+      "likes": 110,
       "reposts": 7,
       "replies": 22,
       "quotes": 1,
@@ -26,8 +26,8 @@
       "author_name": "Bitcoin News",
       "created_at": "2026-12-19T22:59:25Z",
       "text": "In case you were looking for a simple explanation of Bitcoin’s post-quantum upgrade 😂 https://t.co/1o4rJyoasV",
-      "likes": 151,
-      "reposts": 17,
+      "likes": 154,
+      "reposts": 18,
       "replies": 9,
       "quotes": 2,
       "topic_tags": [
@@ -59,8 +59,8 @@
       "author_name": "Bitcoin Magazine",
       "created_at": "2026-12-19T21:56:09Z",
       "text": "JUST IN: Bitcoin developers just unveiled \"Hashstone,\" a new opt-in post-quantum soft fork proposal 👀\n\nUnlike Waystone, it keeps standalone secp256k1 allowed so users keep full choice. https://t.co/BnpqftRcEJ",
-      "likes": 1111,
-      "reposts": 112,
+      "likes": 1122,
+      "reposts": 113,
       "replies": 111,
       "quotes": 23,
       "topic_tags": [
@@ -75,8 +75,8 @@
       "author_name": "Bitcoin Magazine",
       "created_at": "2026-12-18T19:24:18Z",
       "text": "JUST IN: The odds of Bitcoin implementing a quantum-resistant upgrade by the end of 2027 hits an all-time high of 51% on Polymarket 🚀\n\nNever bet against Bitcoin devs. 👏 https://t.co/HLLBqtrPWY",
-      "likes": 1996,
-      "reposts": 214,
+      "likes": 2003,
+      "reposts": 215,
       "replies": 97,
       "quotes": 14,
       "topic_tags": []
@@ -453,7 +453,7 @@
       "author_name": "Zerokiosk",
       "created_at": "2026-12-12T08:56:41Z",
       "text": "Have quantum computers broken Bitcoin? Public information has not confirmed that.\n\nBitcoin developers have prioritized post-quantum signatures and plan to propose related changes.\n\nThe debate is a reminder that both privacy and cryptographic upgrades matter. Zerokiosk focuses on zero-knowledge privacy applications; it does not present them as a quantum-resistant solution.",
-      "likes": 318,
+      "likes": 319,
       "reposts": 66,
       "replies": 99,
       "quotes": 0,
@@ -1126,7 +1126,7 @@
       "created_at": "2026-12-06T22:13:00Z",
       "text": "Bitcoin will survive the quantum era.\n\nThis is the first existential stress-test of Bitcoin’s evolutionary mechanism—upgrading via rough consensus without breaking its social contract.\n\nBehind the bitcoin/bips PR noise, Bitcoin’s evolution is unfolding along two sequential paths—one happening now, one coming next:\n\n1️⃣ Now (2027): Technical Evolution — Stop the Bleed\nA conservative, opt-in, hash-only soft fork. Zero chain-split risk.\n• BIP-360 (P2MR) strips Taproot pubkey exposure, while Core’s old guard (Wuille, Corallo, Nick) targets a Jan 2027 draft for hash-only PQC (SHRINCS / SHA-256).\n• Challengers are pushing NIST Lattice for smaller sigs, but Core won’t bet a multi-trillion-dollar network on newer math.\n• Hash-only will win here IMO.\n\n2️⃣ Next (2028+): Governance Evolution — Satoshi’s 1.1M BTC\nOnce active coins are safe, the real ideological civil war begins. Three camps are staring each other down:\n• Do Nothing (Purists — Core, Paolo Ardoino): Absolute property rights, even if quantum loots Satoshi. Think Democratic\n• Hourglass V2 (Compromise — Hunter Beast, Samson Mow): Cap legacy P2PK spends at 1 BTC/block. No confiscation—turns a nuclear dump into a decades-long trickle. Think Republican\n• BIP-361 (Nuclear — Jameson Lopp, Saylor): A 5-year countdown to freeze unmigrated coins. Kills the overhang, risks Blocksize Wars 2.0.\n\nBitcoin evolves by separating engineering from politics: ship the conservative fix first, let the market price the civil war later.\n\nWatch Jan 2027.",
       "likes": 331,
-      "reposts": 35,
+      "reposts": 34,
       "replies": 55,
       "quotes": 3,
       "topic_tags": [
