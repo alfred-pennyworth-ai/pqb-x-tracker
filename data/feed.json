@@ -1,7 +1,7 @@
 {
   "sample": false,
   "schema_version": 1,
-  "updated_at": "2026-12-20T21:36:03Z",
+  "updated_at": "2026-12-20T22:06:36Z",
   "query_notes": "X search, no retweets: (bitcoin OR btc) + quantum/PQ terms (quantum, post-quantum, bip-360, bip-361, p2mr, shrincs, shrimps, qramp, checksigmux, tripwire, q-day, ml-dsa, sphincs, slh-dsa), relevancy-sorted over the last 14 days and recency-sorted over the last few hours; plus relevancy search of major bitcoin/crypto accounts over the last 5 days; engagement re-checked by id for existing posts; X news: bitcoin quantum. Engagement filter (Parker's rule): score = likes + 2*reposts + 2*quotes + replies, only posts with score >= 100 are included (no grace period for new posts); replies, other-chain quantum posts, and generic crypto-industry posts that do not concern Bitcoin are dropped; posts older than 14 days are dropped.",
   "posts": [
     {
@@ -11,10 +11,10 @@
       "author_name": "Bitcoin Magazine",
       "created_at": "2026-12-20T20:06:07Z",
       "text": "JUST IN: Michael Saylor lays out his rules for any post-quantum Bitcoin upgrade:\n\n• Options, not requirements • No hard forks • No forcing anyone to move coins • Upgrades as insurance\n\n\"There is no reason to rush post-quantum cryptography into Bitcoin.\" https://t.co/EGx2xAud39",
-      "likes": 367,
-      "reposts": 49,
-      "replies": 43,
-      "quotes": 2,
+      "likes": 414,
+      "reposts": 55,
+      "replies": 46,
+      "quotes": 3,
       "topic_tags": [
         "signatures"
       ]
@@ -26,7 +26,7 @@
       "author_name": "The Wolf Of All Streets",
       "created_at": "2026-12-20T05:45:44Z",
       "text": "BITCOIN $BTC DEVELOPERS PROPOSE \"HASHSTONE\" OPT-IN POST-QUANTUM SOFT FORK TO RIVAL WAYSTONE\n\nTHE DRAFT ADDS A QUANTUM-RESISTANT BACKUP SPENDING PATH WHILE KEEPING CURRENT SECP256K1 SIGNATURES ALLOWED SO USERS CHOOSE WHETHER TO MIGRATE",
-      "likes": 176,
+      "likes": 177,
       "reposts": 10,
       "replies": 28,
       "quotes": 2,
@@ -41,7 +41,7 @@
       "author_name": "Bitcoin News",
       "created_at": "2026-12-19T22:59:25Z",
       "text": "In case you were looking for a simple explanation of Bitcoin’s post-quantum upgrade 😂 https://t.co/1o4rJyoasV",
-      "likes": 235,
+      "likes": 237,
       "reposts": 33,
       "replies": 9,
       "quotes": 4,
@@ -56,7 +56,7 @@
       "author_name": "Bitcoin News",
       "created_at": "2026-12-19T21:58:29Z",
       "text": "NEW BITCOIN CRYPTOGRAPHY UPGRADE PROPOSAL: HASHSTONE OFFERS AN ALTERNATIVE TO WAYSTONE\n\nA group of Bitcoin developers, including James O'Beirne, Jon Atack, and others, has introduced Hashstone, a proposed soft fork designed to protect Bitcoin against a potential break in elliptic curve cryptography (ECC).\n\nHashstone proposes three changes:\n\nP2MR (BIP-360): Hides spending conditions behind a hash, reducing exposure of public keys.\n\nSHRINCS: Adds a quantum-resistant, hash-based signature option.\n\nP-521: Adds support for a larger elliptic curve as an alternative to Bitcoin's existing secp256k1.\n\nUnlike the competing Waystone proposal, Hashstone would allow users to continue using secp256k1 on its own, combine it with new cryptographic protections, or adopt alternative signature schemes.\n\nDevelopers argue this preserves backward compatibility, minimizes changes to Bitcoin, and gives users greater freedom to choose how they secure their coins.\n\nThe proposal has an implementation branch based on Bitcoin Core, with additional implementations planned and testing underway.",
-      "likes": 239,
+      "likes": 240,
       "reposts": 41,
       "replies": 8,
       "quotes": 3,
@@ -74,8 +74,8 @@
       "author_name": "Bitcoin Magazine",
       "created_at": "2026-12-19T21:56:09Z",
       "text": "JUST IN: Bitcoin developers just unveiled \"Hashstone,\" a new opt-in post-quantum soft fork proposal 👀\n\nUnlike Waystone, it keeps standalone secp256k1 allowed so users keep full choice. https://t.co/BnpqftRcEJ",
-      "likes": 1280,
-      "reposts": 137,
+      "likes": 1287,
+      "reposts": 139,
       "replies": 126,
       "quotes": 25,
       "topic_tags": [
@@ -134,8 +134,8 @@
       "author_name": "Bitcoin News",
       "created_at": "2026-12-18T03:40:46Z",
       "text": "⚡️ EXPERIMENTAL POST-QUANTUM LIGHTNING NODES ARE NOW RUNNING ON BITCOIN MAINNET\n\nResearcher Ahmet Kurt (@startimeahmet) and his team have developed PQLN, a modified version of Lightning that introduces quantum-resistant cryptography without requiring a Bitcoin soft fork.\n\nThe upgrade is designed to protect:\n\n- Communications between Lightning nodes\n\n- Payment routing and transaction privacy\n\n- Invoices and payment requests\n\n- Network announcements and authentication\n\nIt also protects against “harvest now, decrypt later” attacks, where adversaries collect encrypted payment data today in hopes of decrypting it with future quantum computers.\n\nUpgraded nodes can still transact with existing Lightning nodes, although those payments may fall back to traditional cryptography.\n\nThe development demonstrates that Lightning can begin its post-quantum migration independently of Bitcoin’s base layer.\n https://t.co/gtJgoXLZiD",
-      "likes": 79,
-      "reposts": 19,
+      "likes": 82,
+      "reposts": 20,
       "replies": 14,
       "quotes": 4,
       "topic_tags": [
@@ -150,8 +150,8 @@
       "author_name": "Alex 👽",
       "created_at": "2026-12-20T17:25:23Z",
       "text": "How should Bitcoin prepare for quantum computing?\n \nMichael Saylor's take:\n\n- Optional post-quantum signatures\n- No forced coin transfers\n- No hard fork needed\n- Keep existing signatures valid\n\nTreat upgrades as insurance. Take the time to get them right.\n\n66-second recap👇 https://t.co/2bmGWJSIYZ https://t.co/haXEoiKbSl",
-      "likes": 279,
-      "reposts": 43,
+      "likes": 282,
+      "reposts": 45,
       "replies": 24,
       "quotes": 3,
       "topic_tags": [
@@ -483,7 +483,7 @@
       "author_name": "Zerokiosk",
       "created_at": "2026-12-12T08:56:41Z",
       "text": "Have quantum computers broken Bitcoin? Public information has not confirmed that.\n\nBitcoin developers have prioritized post-quantum signatures and plan to propose related changes.\n\nThe debate is a reminder that both privacy and cryptographic upgrades matter. Zerokiosk focuses on zero-knowledge privacy applications; it does not present them as a quantum-resistant solution.",
-      "likes": 325,
+      "likes": 326,
       "reposts": 66,
       "replies": 99,
       "quotes": 0,
@@ -610,7 +610,7 @@
       "author_name": "Bitcoin Archive",
       "created_at": "2026-12-09T13:59:42Z",
       "text": "GOOGLE QUANTUM PAPER FAR BEYOND ANY REAL HARDWARE — STRIVE CEO\n\n\"An initial quantum-resistant upgrade design for Bitcoin is already public, with draft proposals targeted for the end of January.\" https://t.co/5GrHzVpDzV",
-      "likes": 420,
+      "likes": 419,
       "reposts": 47,
       "replies": 31,
       "quotes": 4,
@@ -1176,7 +1176,7 @@
       "author_name": "Wu Blockchain",
       "created_at": "2026-12-20T16:01:00Z",
       "text": "Michael Saylor: Bitcoin Needs No Rushed Post-Quantum Upgrade as \"Satoshi's Armor\" Holds\n\nMichael Saylor argued in a new article that Satoshi Nakamoto's ~1.1 million BTC, worth about $50 billion across 21,954 public keys, has remained unbroken for nearly 18 years, serving as Bitcoin's ultimate bounty and early warning beacon. Citing physical energy limits and economics, he said classical computers cannot break Bitcoin's cryptography, while quantum threats remain theoretical. Saylor warned against rushing post-quantum upgrades out of panic, favoring optional, non-hard-fork additions instead.",
-      "likes": 68,
+      "likes": 71,
       "reposts": 10,
       "replies": 22,
       "quotes": 1,
@@ -1186,6 +1186,13 @@
     }
   ],
   "news": [
+    {
+      "title": "Saylor Spotlights Satoshi's Uncracked 1.1 Million Bitcoin Armor",
+      "url": "https://x.com/i/trending/2134679368316100740",
+      "source": "X",
+      "published_at": "2026-12-20T21:35:26Z",
+      "summary": "Michael Saylor called these dormant coins 'Satoshi’s Armor,' proof of Bitcoin's rock-solid security that lets everyone 'sleep peacefully at night.' He argued against hasty post-quantum upgrades, viewing them as optional rather than urgent, while Adam Back hinted Satoshi might one day move the holdings with a playful 'I think he’ll move them :)' Saylor also shared Strategy’s Bitcoin buying chart, marking their 853,500 BTC holdings at $39.68 billion. The exchange highlights Bitcoin's battle-tested cryptography amid calm preparations for future threats."
+    },
     {
       "title": "Binance Unveils Post-Quantum Security Roadmap for Crypto Assets",
       "url": "https://x.com/i/trending/2134667200191754532",
@@ -1318,13 +1325,6 @@
       "source": "X",
       "published_at": "2026-12-14T02:18:50Z",
       "summary": "Cryptographers including David Chaum proposed Q-Proof, a no-fork method using wallet-signed messages to tie Bitcoin coins to post-quantum shadow keys. Blockstream's SHRINCS hash-based signature scheme advanced with a draft BIP filed on December 10, targeting further proposals by end of January 2027, and was tested on XRPL's AlphaNet where all six validators switched without chain reset. Discussions highlight hybrid approaches like secp521r1 with SHRINCS fallback to address quantum and AI threats to Bitcoin's cryptography."
-    },
-    {
-      "title": "Bitcoin's Proposed Post-Quantum SHRINCS Signature Scheme Stress-Tested by AI Agents from Over 100 Contributors",
-      "url": "https://x.com/i/trending/2132009854089019665",
-      "source": "X",
-      "published_at": "2026-12-13T07:15:28Z",
-      "summary": "Bitcoin Magazine reported that Bitcoin's proposed post-quantum signature scheme SHRINCS is undergoing stress-testing by AI agents from over 100 contributors. Nic Carter commented on its status as saving Bitcoin. Discussions highlight quantum threats to exposed public keys holding 6.04 million BTC, which is 30.2% of the supply."
     }
   ]
 }
