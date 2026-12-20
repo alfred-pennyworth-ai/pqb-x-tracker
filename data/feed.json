@@ -1,7 +1,7 @@
 {
   "sample": false,
   "schema_version": 1,
-  "updated_at": "2026-12-20T14:33:22Z",
+  "updated_at": "2026-12-20T15:02:46Z",
   "query_notes": "X search, no retweets: (bitcoin OR btc) + quantum/PQ terms (quantum, post-quantum, bip-360, bip-361, p2mr, shrincs, shrimps, qramp, checksigmux, tripwire, q-day, ml-dsa, sphincs, slh-dsa), relevancy-sorted over the last 14 days and recency-sorted over the last few hours; plus relevancy search of major bitcoin/crypto accounts over the last 5 days; engagement re-checked by id for existing posts; X news: bitcoin quantum. Engagement filter (Parker's rule): score = likes + 2*reposts + 2*quotes + replies, only posts with score >= 100 are included (no grace period for new posts); replies, other-chain quantum posts, and generic crypto-industry posts that do not concern Bitcoin are dropped; posts older than 14 days are dropped.",
   "posts": [
     {
@@ -11,7 +11,7 @@
       "author_name": "The Wolf Of All Streets",
       "created_at": "2026-12-20T05:45:44Z",
       "text": "BITCOIN $BTC DEVELOPERS PROPOSE \"HASHSTONE\" OPT-IN POST-QUANTUM SOFT FORK TO RIVAL WAYSTONE\n\nTHE DRAFT ADDS A QUANTUM-RESISTANT BACKUP SPENDING PATH WHILE KEEPING CURRENT SECP256K1 SIGNATURES ALLOWED SO USERS CHOOSE WHETHER TO MIGRATE",
-      "likes": 129,
+      "likes": 135,
       "reposts": 8,
       "replies": 27,
       "quotes": 1,
@@ -26,10 +26,10 @@
       "author_name": "Bitcoin News",
       "created_at": "2026-12-19T22:59:25Z",
       "text": "In case you were looking for a simple explanation of Bitcoin’s post-quantum upgrade 😂 https://t.co/1o4rJyoasV",
-      "likes": 181,
-      "reposts": 20,
+      "likes": 185,
+      "reposts": 21,
       "replies": 9,
-      "quotes": 3,
+      "quotes": 4,
       "topic_tags": [
         "signatures"
       ]
@@ -41,9 +41,9 @@
       "author_name": "Bitcoin News",
       "created_at": "2026-12-19T21:58:29Z",
       "text": "NEW BITCOIN CRYPTOGRAPHY UPGRADE PROPOSAL: HASHSTONE OFFERS AN ALTERNATIVE TO WAYSTONE\n\nA group of Bitcoin developers, including James O'Beirne, Jon Atack, and others, has introduced Hashstone, a proposed soft fork designed to protect Bitcoin against a potential break in elliptic curve cryptography (ECC).\n\nHashstone proposes three changes:\n\nP2MR (BIP-360): Hides spending conditions behind a hash, reducing exposure of public keys.\n\nSHRINCS: Adds a quantum-resistant, hash-based signature option.\n\nP-521: Adds support for a larger elliptic curve as an alternative to Bitcoin's existing secp256k1.\n\nUnlike the competing Waystone proposal, Hashstone would allow users to continue using secp256k1 on its own, combine it with new cryptographic protections, or adopt alternative signature schemes.\n\nDevelopers argue this preserves backward compatibility, minimizes changes to Bitcoin, and gives users greater freedom to choose how they secure their coins.\n\nThe proposal has an implementation branch based on Bitcoin Core, with additional implementations planned and testing underway.",
-      "likes": 221,
+      "likes": 225,
       "reposts": 38,
-      "replies": 6,
+      "replies": 7,
       "quotes": 2,
       "topic_tags": [
         "p2mr",
@@ -59,7 +59,7 @@
       "author_name": "Bitcoin Magazine",
       "created_at": "2026-12-19T21:56:09Z",
       "text": "JUST IN: Bitcoin developers just unveiled \"Hashstone,\" a new opt-in post-quantum soft fork proposal 👀\n\nUnlike Waystone, it keeps standalone secp256k1 allowed so users keep full choice. https://t.co/BnpqftRcEJ",
-      "likes": 1167,
+      "likes": 1177,
       "reposts": 122,
       "replies": 114,
       "quotes": 24,
@@ -75,7 +75,7 @@
       "author_name": "Bitcoin Magazine",
       "created_at": "2026-12-18T19:24:18Z",
       "text": "JUST IN: The odds of Bitcoin implementing a quantum-resistant upgrade by the end of 2027 hits an all-time high of 51% on Polymarket 🚀\n\nNever bet against Bitcoin devs. 👏 https://t.co/HLLBqtrPWY",
-      "likes": 2032,
+      "likes": 2036,
       "reposts": 216,
       "replies": 97,
       "quotes": 14,
@@ -453,7 +453,7 @@
       "author_name": "Zerokiosk",
       "created_at": "2026-12-12T08:56:41Z",
       "text": "Have quantum computers broken Bitcoin? Public information has not confirmed that.\n\nBitcoin developers have prioritized post-quantum signatures and plan to propose related changes.\n\nThe debate is a reminder that both privacy and cryptographic upgrades matter. Zerokiosk focuses on zero-knowledge privacy applications; it does not present them as a quantum-resistant solution.",
-      "likes": 320,
+      "likes": 321,
       "reposts": 66,
       "replies": 99,
       "quotes": 0,
