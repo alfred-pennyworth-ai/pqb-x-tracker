@@ -1,7 +1,7 @@
 {
   "sample": false,
   "schema_version": 1,
-  "updated_at": "2026-12-20T09:30:38Z",
+  "updated_at": "2026-12-20T10:01:26Z",
   "query_notes": "X search, no retweets: (bitcoin OR btc) + quantum/PQ terms (quantum, post-quantum, bip-360, bip-361, p2mr, shrincs, shrimps, qramp, checksigmux, tripwire, q-day, ml-dsa, sphincs, slh-dsa), relevancy-sorted over the last 14 days and recency-sorted over the last few hours; plus relevancy search of major bitcoin/crypto accounts over the last 5 days; engagement re-checked by id for existing posts; X news: bitcoin quantum. Engagement filter (Parker's rule): score = likes + 2*reposts + 2*quotes + replies, only posts with score >= 100 are included (no grace period for new posts); replies, other-chain quantum posts, and generic crypto-industry posts that do not concern Bitcoin are dropped; posts older than 14 days are dropped.",
   "posts": [
     {
@@ -11,7 +11,7 @@
       "author_name": "The Wolf Of All Streets",
       "created_at": "2026-12-20T05:45:44Z",
       "text": "BITCOIN $BTC DEVELOPERS PROPOSE \"HASHSTONE\" OPT-IN POST-QUANTUM SOFT FORK TO RIVAL WAYSTONE\n\nTHE DRAFT ADDS A QUANTUM-RESISTANT BACKUP SPENDING PATH WHILE KEEPING CURRENT SECP256K1 SIGNATURES ALLOWED SO USERS CHOOSE WHETHER TO MIGRATE",
-      "likes": 83,
+      "likes": 91,
       "reposts": 7,
       "replies": 19,
       "quotes": 1,
@@ -26,9 +26,9 @@
       "author_name": "Bitcoin News",
       "created_at": "2026-12-19T22:59:25Z",
       "text": "In case you were looking for a simple explanation of Bitcoin’s post-quantum upgrade 😂 https://t.co/1o4rJyoasV",
-      "likes": 125,
-      "reposts": 14,
-      "replies": 7,
+      "likes": 131,
+      "reposts": 16,
+      "replies": 8,
       "quotes": 2,
       "topic_tags": [
         "signatures"
@@ -41,7 +41,7 @@
       "author_name": "Bitcoin News",
       "created_at": "2026-12-19T21:58:29Z",
       "text": "NEW BITCOIN CRYPTOGRAPHY UPGRADE PROPOSAL: HASHSTONE OFFERS AN ALTERNATIVE TO WAYSTONE\n\nA group of Bitcoin developers, including James O'Beirne, Jon Atack, and others, has introduced Hashstone, a proposed soft fork designed to protect Bitcoin against a potential break in elliptic curve cryptography (ECC).\n\nHashstone proposes three changes:\n\nP2MR (BIP-360): Hides spending conditions behind a hash, reducing exposure of public keys.\n\nSHRINCS: Adds a quantum-resistant, hash-based signature option.\n\nP-521: Adds support for a larger elliptic curve as an alternative to Bitcoin's existing secp256k1.\n\nUnlike the competing Waystone proposal, Hashstone would allow users to continue using secp256k1 on its own, combine it with new cryptographic protections, or adopt alternative signature schemes.\n\nDevelopers argue this preserves backward compatibility, minimizes changes to Bitcoin, and gives users greater freedom to choose how they secure their coins.\n\nThe proposal has an implementation branch based on Bitcoin Core, with additional implementations planned and testing underway.",
-      "likes": 197,
+      "likes": 200,
       "reposts": 32,
       "replies": 5,
       "quotes": 2,
@@ -59,9 +59,9 @@
       "author_name": "Bitcoin Magazine",
       "created_at": "2026-12-19T21:56:09Z",
       "text": "JUST IN: Bitcoin developers just unveiled \"Hashstone,\" a new opt-in post-quantum soft fork proposal 👀\n\nUnlike Waystone, it keeps standalone secp256k1 allowed so users keep full choice. https://t.co/BnpqftRcEJ",
-      "likes": 1044,
-      "reposts": 105,
-      "replies": 104,
+      "likes": 1062,
+      "reposts": 106,
+      "replies": 106,
       "quotes": 24,
       "topic_tags": [
         "signatures",
@@ -75,7 +75,7 @@
       "author_name": "Bitcoin Magazine",
       "created_at": "2026-12-18T19:24:18Z",
       "text": "JUST IN: The odds of Bitcoin implementing a quantum-resistant upgrade by the end of 2027 hits an all-time high of 51% on Polymarket 🚀\n\nNever bet against Bitcoin devs. 👏 https://t.co/HLLBqtrPWY",
-      "likes": 1976,
+      "likes": 1978,
       "reposts": 212,
       "replies": 97,
       "quotes": 14,
@@ -90,8 +90,8 @@
       "text": "Bitcoin Developers Release “Waystone” Post-Quantum Proposal | BMTV Dec. 18, 2026 https://t.co/Tmw8iwRUXo",
       "likes": 151,
       "reposts": 25,
-      "replies": 25,
-      "quotes": 6,
+      "replies": 26,
+      "quotes": 7,
       "topic_tags": [
         "signatures"
       ]
@@ -235,10 +235,10 @@
       "author_name": "Bitcoin Magazine",
       "created_at": "2026-12-15T23:51:43Z",
       "text": "JUST IN: 625 contributors have now pointed their AI agents at SHRINCS to hunt for flaws in Bitcoin's post-quantum upgrade 👀\n\nAfter 120,671 agent tasks, no critical flaws have been found in the spec ✊ https://t.co/19vV0SXZqh",
-      "likes": 1889,
+      "likes": 1890,
       "reposts": 260,
       "replies": 94,
-      "quotes": 30,
+      "quotes": 31,
       "topic_tags": [
         "shrincs",
         "signatures"
@@ -283,7 +283,7 @@
       "created_at": "2026-12-15T14:04:17Z",
       "text": "Is Bitcoin ready for the quantum era?\n\nJoin Bitcoin developers, cryptography researchers and industry experts to explore Bitcoin's roadmap to quantum resistance and what it means for BTC holders.\n\n🎙️ Live on Binance Square &amp; X https://t.co/TY82U1WhiG",
       "likes": 494,
-      "reposts": 82,
+      "reposts": 83,
       "replies": 107,
       "quotes": 24,
       "topic_tags": [
@@ -390,7 +390,7 @@
       "author_name": "IFreqs",
       "created_at": "2026-12-13T08:53:25Z",
       "text": "Quantum-exposed $BTC just fell by 914,000 coins in nine days. That's the fastest drop on record.\n\n\"Exposed\" means the public key is already visible onchain. A strong enough quantum computer could use it to find the private key. No known machine can today.\n\nPer @glassnode:\n\nDec 3: 7.27M BTC (36% of supply)\nDec 12: 6.36M BTC (32%)\n\nExchanges made up about 69% of the drop. On Dec 5, Binance said it's moving cold wallets to fresh addresses.\n\nBut old coins can't all follow. 1.95M BTC has been exposed since before 2015, including about 1.1M linked to Satoshi.\n\nCaveat: a fresh address isn't quantum-proof. Its key shows up once you spend from it.\n\nNext check: the 1.83M BTC still exposed on exchanges.\n\nShould coins that never move be frozen, or left alone?",
-      "likes": 233,
+      "likes": 234,
       "reposts": 1,
       "replies": 86,
       "quotes": 10,
@@ -453,7 +453,7 @@
       "author_name": "Zerokiosk",
       "created_at": "2026-12-12T08:56:41Z",
       "text": "Have quantum computers broken Bitcoin? Public information has not confirmed that.\n\nBitcoin developers have prioritized post-quantum signatures and plan to propose related changes.\n\nThe debate is a reminder that both privacy and cryptographic upgrades matter. Zerokiosk focuses on zero-knowledge privacy applications; it does not present them as a quantum-resistant solution.",
-      "likes": 319,
+      "likes": 318,
       "reposts": 66,
       "replies": 99,
       "quotes": 0,
@@ -955,7 +955,7 @@
       "author_name": "Adam Back",
       "created_at": "2026-12-07T23:09:48Z",
       "text": "reminder bitcoin signatures evolved in three major  times before: \n\n2012 introduction of p2sh better multisig, more complex spend scripts without huge addresses.\n\n2017 introduction of p2wsh with segwit. (important because with p2sh the script hash was ripeMD 160-bit. which is ok for single sig but technically 80-bit birthday vulnerable in multiparty protocols.\n\n2021 introduction of schnorr and taproot. schnorr has better algebraic properties (for musig, frost etc). conversation started in 2013) and better security proofs, and bare pubkeys (good for silent payments, convenient way to automate avoiding address reuse).\n\nand the future continues to evolve:\n\n2028 SHRINCS taprootv2 (PTRv2 or other TBD) Post-Quantum and AI robust signature, with opt-in ECC deprecation\n\nSHRINCS related R&D started summer 2025 with @blockstream research @blksresearch and other collaborators. https://t.co/06NhdjJvPA",
-      "likes": 3769,
+      "likes": 3768,
       "reposts": 482,
       "replies": 151,
       "quotes": 53,
@@ -1142,6 +1142,13 @@
   ],
   "news": [
     {
+      "title": "Hashstone Proposal Adds Quantum-Resistant Options to Bitcoin",
+      "url": "https://x.com/i/trending/2134425431701164388",
+      "source": "X",
+      "published_at": "2026-12-20T09:06:51Z",
+      "summary": "Hashstone is an opt-in soft fork that introduces Pay-to-Merkle-Root outputs, SHRINCS hash-based signatures, and P-521 curve verification to guard against quantum threats and potential ECC weaknesses highlighted in December 2026 AI lab reports. Unlike the competing Waystone, it allows standalone use of Bitcoin's existing secp256k1 curve, hybrids, or the new options, prioritizing user choice. Developers like benthecarman switched support for its simplicity, though Matt Corallo worries it risks exposure by hiding keys instead of mandating stronger crypto upfront."
+    },
+    {
       "title": "Microsoft Speeds Up Post-Quantum Crypto Shift to 2027 Amid AI Risks",
       "url": "https://x.com/i/trending/2134077315877597627",
       "source": "X",
@@ -1273,13 +1280,6 @@
       "source": "X",
       "published_at": "2026-12-13T05:02:57Z",
       "summary": "BlackRock, Fidelity, Coinbase, Galaxy Digital, and Strategy formed the Bitcoin Security Consortium to invest $15 million in security research addressing AI and quantum computing risks to Bitcoin transactions. The effort sparks debate over disabling legacy authorization methods, which could freeze approximately 1.1 million BTC believed to belong to Satoshi Nakamoto, versus leaving them vulnerable to potential future hacks. Chainalysis reported over $30 billion in Bitcoin moved from quantum-exposed addresses in about a week following an NSA warning, involving over 610,000 transactions and reducing the exposed share from 35.9% to 33%."
-    },
-    {
-      "title": "Over $30 Billion in Bitcoin Moved from Quantum-Vulnerable Addresses in One Week Following NSA Warning",
-      "url": "https://x.com/i/trending/2131920535495836034",
-      "source": "X",
-      "published_at": "2026-12-13T01:33:36Z",
-      "summary": "Chainalysis reported that more than $30 billion worth of Bitcoin was transferred out of addresses vulnerable to quantum computing attacks via over 610,000 transactions in roughly one week after an NSA advisory on post-quantum cryptography. Bitcoin developers tested a quantum-resistant multi-sig transaction on a testnet."
     }
   ]
 }
