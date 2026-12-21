@@ -1,7 +1,7 @@
 {
   "sample": false,
   "schema_version": 1,
-  "updated_at": "2026-12-21T16:35:58Z",
+  "updated_at": "2026-12-21T17:07:29Z",
   "query_notes": "X search, no retweets: (bitcoin OR btc) + quantum/PQ terms (quantum, post-quantum, bip-360, bip-361, p2mr, shrincs, shrimps, qramp, checksigmux, tripwire, q-day, ml-dsa, sphincs, slh-dsa), relevancy-sorted over the last 14 days and recency-sorted over the last few hours; plus relevancy search of major bitcoin/crypto accounts over the last 5 days; engagement re-checked by id for existing posts; X news: bitcoin quantum. Engagement filter (Parker's rule): score = likes + 2*reposts + 2*quotes + replies, only posts with score >= 100 are included (no grace period for new posts); replies, other-chain quantum posts, and generic crypto-industry posts that do not concern Bitcoin are dropped; posts older than 14 days are dropped.",
   "posts": [
     {
@@ -11,10 +11,10 @@
       "author_name": "Bitcoin Magazine",
       "created_at": "2026-12-20T20:06:07Z",
       "text": "JUST IN: Michael Saylor lays out his rules for any post-quantum Bitcoin upgrade:\n\n• Options, not requirements • No hard forks • No forcing anyone to move coins • Upgrades as insurance\n\n\"There is no reason to rush post-quantum cryptography into Bitcoin.\" https://t.co/EGx2xAud39",
-      "likes": 1330,
-      "reposts": 162,
-      "replies": 112,
-      "quotes": 13,
+      "likes": 1346,
+      "reposts": 164,
+      "replies": 113,
+      "quotes": 14,
       "topic_tags": [
         "signatures"
       ]
@@ -74,7 +74,7 @@
       "author_name": "Bitcoin Magazine",
       "created_at": "2026-12-19T21:56:09Z",
       "text": "JUST IN: Bitcoin developers just unveiled \"Hashstone,\" a new opt-in post-quantum soft fork proposal 👀\n\nUnlike Waystone, it keeps standalone secp256k1 allowed so users keep full choice. https://t.co/BnpqftRcEJ",
-      "likes": 1342,
+      "likes": 1343,
       "reposts": 145,
       "replies": 131,
       "quotes": 28,
@@ -150,7 +150,7 @@
       "author_name": "Alex 👽",
       "created_at": "2026-12-20T17:25:23Z",
       "text": "How should Bitcoin prepare for quantum computing?\n \nMichael Saylor's take:\n\n- Optional post-quantum signatures\n- No forced coin transfers\n- No hard fork needed\n- Keep existing signatures valid\n\nTreat upgrades as insurance. Take the time to get them right.\n\n66-second recap👇 https://t.co/2bmGWJSIYZ https://t.co/haXEoiKbSl",
-      "likes": 368,
+      "likes": 370,
       "reposts": 54,
       "replies": 25,
       "quotes": 4,
@@ -404,7 +404,7 @@
       "author_name": "Evan Luthra",
       "created_at": "2026-12-13T11:46:38Z",
       "text": "Could quantum FUD be Bitcoin’s biggest catalyst yet? \n\nFor years, quantum computing has been discussed as one of the biggest long-term threats to Bitcoin. \n\nNow, that same fear is pushing developers to take action faster.\n\nOn December 3, nine prominent Bitcoin developers made post-quantum security a top priority, with initial proposals targeted for January 2027.\n\nAnd they’re not starting from zero.\n\nBIP-360, BIP-361 and SHRINCS are already part of the research. \n\nDevelopers are exploring new signature methods and ways to protect Bitcoin wallets from future quantum attacks.\n\nSo, how serious is the threat?\n\nA powerful enough quantum computer could potentially break Bitcoin’s current signature system and expose private keys. \n\nHowever, no quantum computer has \ndemonstrated this capability, and a realistic threat is still considered years away.\n\nBut here’s what makes this development important:\n\nThe recent panic has brought developers, researchers, wallet providers and the wider ecosystem together around a problem that previously received less urgency.\n\nThat means more time for testing, security reviews and improvements before the technology becomes a real threat.\n\nBitcoin doesn’t need to wait for quantum computers to become powerful enough to act.\n\nThe best time to prepare for a threat is before it arrives. \n\nAnd Bitcoin developers are finally treating it that way.",
-      "likes": 162,
+      "likes": 161,
       "reposts": 2,
       "replies": 59,
       "quotes": 1,
@@ -483,7 +483,7 @@
       "author_name": "Zerokiosk",
       "created_at": "2026-12-12T08:56:41Z",
       "text": "Have quantum computers broken Bitcoin? Public information has not confirmed that.\n\nBitcoin developers have prioritized post-quantum signatures and plan to propose related changes.\n\nThe debate is a reminder that both privacy and cryptographic upgrades matter. Zerokiosk focuses on zero-knowledge privacy applications; it does not present them as a quantum-resistant solution.",
-      "likes": 319,
+      "likes": 320,
       "reposts": 63,
       "replies": 99,
       "quotes": 0,
@@ -845,7 +845,7 @@
       "created_at": "2026-12-09T08:57:53Z",
       "text": "🚨GOOGLE QUANTUM TEAM CUTS MODELED BITCOIN KEY RECOVERY TO ~21 SECONDS ON NETWORKED FUTURE HARDWARE!\n\nA new paper just dropped from the Google Quantum AI team. They show a network of future quantum computers could recover a Bitcoin/Ethereum private key in ~21 seconds once the public key appears in the mempool.\n\nThat would raise the modeled success rate of an on-spend attack on bitcoin:native from ~61% to ~96% and, for the first time, make the same window realistic for Ethereum.\n\nThis assumes advanced quantum hardware and networking that does not exist today.",
       "likes": 359,
-      "reposts": 62,
+      "reposts": 61,
       "replies": 140,
       "quotes": 22,
       "topic_tags": [
