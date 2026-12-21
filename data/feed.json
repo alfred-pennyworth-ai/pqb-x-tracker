@@ -1,7 +1,7 @@
 {
   "sample": false,
   "schema_version": 1,
-  "updated_at": "2026-12-21T07:30:24Z",
+  "updated_at": "2026-12-21T08:05:32Z",
   "query_notes": "X search, no retweets: (bitcoin OR btc) + quantum/PQ terms (quantum, post-quantum, bip-360, bip-361, p2mr, shrincs, shrimps, qramp, checksigmux, tripwire, q-day, ml-dsa, sphincs, slh-dsa), relevancy-sorted over the last 14 days and recency-sorted over the last few hours; plus relevancy search of major bitcoin/crypto accounts over the last 5 days; engagement re-checked by id for existing posts; X news: bitcoin quantum. Engagement filter (Parker's rule): score = likes + 2*reposts + 2*quotes + replies, only posts with score >= 100 are included (no grace period for new posts); replies, other-chain quantum posts, and generic crypto-industry posts that do not concern Bitcoin are dropped; posts older than 14 days are dropped.",
   "posts": [
     {
@@ -11,10 +11,10 @@
       "author_name": "Bitcoin Magazine",
       "created_at": "2026-12-20T20:06:07Z",
       "text": "JUST IN: Michael Saylor lays out his rules for any post-quantum Bitcoin upgrade:\n\n• Options, not requirements • No hard forks • No forcing anyone to move coins • Upgrades as insurance\n\n\"There is no reason to rush post-quantum cryptography into Bitcoin.\" https://t.co/EGx2xAud39",
-      "likes": 975,
-      "reposts": 117,
-      "replies": 92,
-      "quotes": 8,
+      "likes": 1003,
+      "reposts": 120,
+      "replies": 93,
+      "quotes": 10,
       "topic_tags": [
         "signatures"
       ]
@@ -74,7 +74,7 @@
       "author_name": "Bitcoin Magazine",
       "created_at": "2026-12-19T21:56:09Z",
       "text": "JUST IN: Bitcoin developers just unveiled \"Hashstone,\" a new opt-in post-quantum soft fork proposal 👀\n\nUnlike Waystone, it keeps standalone secp256k1 allowed so users keep full choice. https://t.co/BnpqftRcEJ",
-      "likes": 1330,
+      "likes": 1331,
       "reposts": 142,
       "replies": 129,
       "quotes": 26,
@@ -150,10 +150,10 @@
       "author_name": "Alex 👽",
       "created_at": "2026-12-20T17:25:23Z",
       "text": "How should Bitcoin prepare for quantum computing?\n \nMichael Saylor's take:\n\n- Optional post-quantum signatures\n- No forced coin transfers\n- No hard fork needed\n- Keep existing signatures valid\n\nTreat upgrades as insurance. Take the time to get them right.\n\n66-second recap👇 https://t.co/2bmGWJSIYZ https://t.co/haXEoiKbSl",
-      "likes": 335,
+      "likes": 336,
       "reposts": 49,
       "replies": 24,
-      "quotes": 3,
+      "quotes": 4,
       "topic_tags": [
         "signatures"
       ]
@@ -312,7 +312,7 @@
       "author_name": "Binance",
       "created_at": "2026-12-15T14:04:17Z",
       "text": "Is Bitcoin ready for the quantum era?\n\nJoin Bitcoin developers, cryptography researchers and industry experts to explore Bitcoin's roadmap to quantum resistance and what it means for BTC holders.\n\n🎙️ Live on Binance Square &amp; X https://t.co/TY82U1WhiG",
-      "likes": 496,
+      "likes": 495,
       "reposts": 84,
       "replies": 107,
       "quotes": 23,
@@ -483,7 +483,7 @@
       "author_name": "Zerokiosk",
       "created_at": "2026-12-12T08:56:41Z",
       "text": "Have quantum computers broken Bitcoin? Public information has not confirmed that.\n\nBitcoin developers have prioritized post-quantum signatures and plan to propose related changes.\n\nThe debate is a reminder that both privacy and cryptographic upgrades matter. Zerokiosk focuses on zero-knowledge privacy applications; it does not present them as a quantum-resistant solution.",
-      "likes": 327,
+      "likes": 329,
       "reposts": 63,
       "replies": 99,
       "quotes": 0,
@@ -1086,31 +1086,13 @@
       ]
     },
     {
-      "id": "2129848389995041249",
-      "url": "https://x.com/2xnmore/status/2129848389995041249",
-      "author_handle": "2xnmore",
-      "author_name": "2xnmore",
-      "created_at": "2026-12-07T08:00:01Z",
-      "text": "Elon just told Bitcoin holders to stop panicking about quantum.\n\nHe is right about the timing.\n\nHe left out the part that should bother you.\n\nRoughly a third of all bitcoin already has its public key visible on chain.\n\nIf a powerful quantum computer ever arrives, those coins are the first target.\n\nThe popular fix is also incomplete:\n\nLonger keys do not stop a quantum attack\nBitcoin needs entirely new signature math\nBigger signatures take more block space\n\nThe hard part is not physics, it is people:\n\nUpgrades take years to win consensus\nEvery wallet, exchange and custodian must migrate\nLost and abandoned coins have nobody to move them\n\nThe work has started.\n\nBIP 360, a quantum resistant address type, was merged in February.\n\nBIP 361, a phased retirement of old signatures, is still a debated draft because it can freeze coins that never move.\n\nCore developers are aiming for post quantum drafts by the end of January 2027.\n\nThe threat is distant and the fix is slow.\n\nThat gap is the risk. https://t.co/T88iBcvRNG",
-      "likes": 77,
-      "reposts": 9,
-      "replies": 10,
-      "quotes": 0,
-      "topic_tags": [
-        "bip-360",
-        "bip-361",
-        "freeze",
-        "signatures"
-      ]
-    },
-    {
       "id": "2134680474912236026",
       "url": "https://x.com/WuBlockchain/status/2134680474912236026",
       "author_handle": "WuBlockchain",
       "author_name": "Wu Blockchain",
       "created_at": "2026-12-20T16:01:00Z",
       "text": "Michael Saylor: Bitcoin Needs No Rushed Post-Quantum Upgrade as \"Satoshi's Armor\" Holds\n\nMichael Saylor argued in a new article that Satoshi Nakamoto's ~1.1 million BTC, worth about $50 billion across 21,954 public keys, has remained unbroken for nearly 18 years, serving as Bitcoin's ultimate bounty and early warning beacon. Citing physical energy limits and economics, he said classical computers cannot break Bitcoin's cryptography, while quantum threats remain theoretical. Saylor warned against rushing post-quantum upgrades out of panic, favoring optional, non-hard-fork additions instead.",
-      "likes": 100,
+      "likes": 101,
       "reposts": 11,
       "replies": 22,
       "quotes": 3,
