@@ -1,7 +1,7 @@
 {
   "sample": false,
   "schema_version": 1,
-  "updated_at": "2026-12-21T17:07:29Z",
+  "updated_at": "2026-12-21T17:30:22Z",
   "query_notes": "X search, no retweets: (bitcoin OR btc) + quantum/PQ terms (quantum, post-quantum, bip-360, bip-361, p2mr, shrincs, shrimps, qramp, checksigmux, tripwire, q-day, ml-dsa, sphincs, slh-dsa), relevancy-sorted over the last 14 days and recency-sorted over the last few hours; plus relevancy search of major bitcoin/crypto accounts over the last 5 days; engagement re-checked by id for existing posts; X news: bitcoin quantum. Engagement filter (Parker's rule): score = likes + 2*reposts + 2*quotes + replies, only posts with score >= 100 are included (no grace period for new posts); replies, other-chain quantum posts, and generic crypto-industry posts that do not concern Bitcoin are dropped; posts older than 14 days are dropped.",
   "posts": [
     {
@@ -11,9 +11,9 @@
       "author_name": "Bitcoin Magazine",
       "created_at": "2026-12-20T20:06:07Z",
       "text": "JUST IN: Michael Saylor lays out his rules for any post-quantum Bitcoin upgrade:\n\n• Options, not requirements • No hard forks • No forcing anyone to move coins • Upgrades as insurance\n\n\"There is no reason to rush post-quantum cryptography into Bitcoin.\" https://t.co/EGx2xAud39",
-      "likes": 1346,
-      "reposts": 164,
-      "replies": 113,
+      "likes": 1354,
+      "reposts": 166,
+      "replies": 114,
       "quotes": 14,
       "topic_tags": [
         "signatures"
@@ -41,7 +41,7 @@
       "author_name": "Bitcoin News",
       "created_at": "2026-12-19T22:59:25Z",
       "text": "In case you were looking for a simple explanation of Bitcoin’s post-quantum upgrade 😂 https://t.co/1o4rJyoasV",
-      "likes": 275,
+      "likes": 276,
       "reposts": 39,
       "replies": 10,
       "quotes": 5,
@@ -150,7 +150,7 @@
       "author_name": "Alex 👽",
       "created_at": "2026-12-20T17:25:23Z",
       "text": "How should Bitcoin prepare for quantum computing?\n \nMichael Saylor's take:\n\n- Optional post-quantum signatures\n- No forced coin transfers\n- No hard fork needed\n- Keep existing signatures valid\n\nTreat upgrades as insurance. Take the time to get them right.\n\n66-second recap👇 https://t.co/2bmGWJSIYZ https://t.co/haXEoiKbSl",
-      "likes": 370,
+      "likes": 371,
       "reposts": 54,
       "replies": 25,
       "quotes": 4,
@@ -1043,6 +1043,13 @@
   ],
   "news": [
     {
+      "title": "Coinbase Shields 92% of Bitcoin from Quantum Risks",
+      "url": "https://x.com/i/trending/2135037837829714398",
+      "source": "X",
+      "published_at": "2026-12-21T15:50:31Z",
+      "summary": "Jeff Lunglhofer, Coinbase's chief information security officer, announced that all cold wallets use single-use keys, with every outgoing transaction shifting funds to fresh addresses. The remaining Bitcoin upgrades will wrap up by January 19, 2027, while 76% of total assets hit quantum resistance, aiming for 85% by February 28. Industry-wide, exposed Bitcoin supply has fallen by 1.6 million BTC since late November, as exchanges and holders migrate voluntarily, with markets now pricing in post-quantum upgrades by 2027."
+    },
+    {
       "title": "Coinbase Shields 92% of Bitcoin from Quantum Threats",
       "url": "https://x.com/i/trending/2135033555306881419",
       "source": "X",
@@ -1174,13 +1181,6 @@
       "source": "X",
       "published_at": "2026-12-14T09:19:13Z",
       "summary": "David Chaum, known as the father of digital cash, introduced Q-Proof, where users sign a single message with their wallet to bind Bitcoin outputs to a post-quantum shadow key timestamped on the blockchain. If coins are stolen via quantum attack on ECDSA keys, participating wallets and exchanges flag the tainted funds based on the prior ownership proof. The proposal avoids protocol changes and relies on voluntary adoption by wallet providers."
-    },
-    {
-      "title": "David Chaum Proposes Q-Proof to Secure Bitcoin Against Quantum Computing Threats Without Requiring a Protocol Fork",
-      "url": "https://x.com/i/trending/2132308893682507941",
-      "source": "X",
-      "published_at": "2026-12-14T03:03:04Z",
-      "summary": "Cryptographer David Chaum introduced Q-Proof, a method where Bitcoin wallets sign a message committing coins to a post-quantum shadow key using SLH-DSA based on SHA-256. The commitment is timestamped on Bitcoin's Timechain, allowing spends with the original key to confirm on-chain while wallets flag those lacking the post-quantum signature. Q-Proof supports legacy addresses starting with 1, 3, or bc1q, requires per-coin commitments, and includes a patent pledge for businesses holding no more than 10k BTC."
     }
   ]
 }
