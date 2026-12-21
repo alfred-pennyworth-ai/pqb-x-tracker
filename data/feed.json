@@ -1,7 +1,7 @@
 {
   "sample": false,
   "schema_version": 1,
-  "updated_at": "2026-12-21T11:06:31Z",
+  "updated_at": "2026-12-21T11:39:44Z",
   "query_notes": "X search, no retweets: (bitcoin OR btc) + quantum/PQ terms (quantum, post-quantum, bip-360, bip-361, p2mr, shrincs, shrimps, qramp, checksigmux, tripwire, q-day, ml-dsa, sphincs, slh-dsa), relevancy-sorted over the last 14 days and recency-sorted over the last few hours; plus relevancy search of major bitcoin/crypto accounts over the last 5 days; engagement re-checked by id for existing posts; X news: bitcoin quantum. Engagement filter (Parker's rule): score = likes + 2*reposts + 2*quotes + replies, only posts with score >= 100 are included (no grace period for new posts); replies, other-chain quantum posts, and generic crypto-industry posts that do not concern Bitcoin are dropped; posts older than 14 days are dropped.",
   "posts": [
     {
@@ -11,10 +11,10 @@
       "author_name": "Bitcoin Magazine",
       "created_at": "2026-12-20T20:06:07Z",
       "text": "JUST IN: Michael Saylor lays out his rules for any post-quantum Bitcoin upgrade:\n\n• Options, not requirements • No hard forks • No forcing anyone to move coins • Upgrades as insurance\n\n\"There is no reason to rush post-quantum cryptography into Bitcoin.\" https://t.co/EGx2xAud39",
-      "likes": 1120,
-      "reposts": 131,
-      "replies": 106,
-      "quotes": 11,
+      "likes": 1151,
+      "reposts": 139,
+      "replies": 107,
+      "quotes": 12,
       "topic_tags": [
         "signatures"
       ]
@@ -150,7 +150,7 @@
       "author_name": "Alex 👽",
       "created_at": "2026-12-20T17:25:23Z",
       "text": "How should Bitcoin prepare for quantum computing?\n \nMichael Saylor's take:\n\n- Optional post-quantum signatures\n- No forced coin transfers\n- No hard fork needed\n- Keep existing signatures valid\n\nTreat upgrades as insurance. Take the time to get them right.\n\n66-second recap👇 https://t.co/2bmGWJSIYZ https://t.co/haXEoiKbSl",
-      "likes": 348,
+      "likes": 349,
       "reposts": 52,
       "replies": 25,
       "quotes": 4,
@@ -404,7 +404,7 @@
       "author_name": "Evan Luthra",
       "created_at": "2026-12-13T11:46:38Z",
       "text": "Could quantum FUD be Bitcoin’s biggest catalyst yet? \n\nFor years, quantum computing has been discussed as one of the biggest long-term threats to Bitcoin. \n\nNow, that same fear is pushing developers to take action faster.\n\nOn December 3, nine prominent Bitcoin developers made post-quantum security a top priority, with initial proposals targeted for January 2027.\n\nAnd they’re not starting from zero.\n\nBIP-360, BIP-361 and SHRINCS are already part of the research. \n\nDevelopers are exploring new signature methods and ways to protect Bitcoin wallets from future quantum attacks.\n\nSo, how serious is the threat?\n\nA powerful enough quantum computer could potentially break Bitcoin’s current signature system and expose private keys. \n\nHowever, no quantum computer has \ndemonstrated this capability, and a realistic threat is still considered years away.\n\nBut here’s what makes this development important:\n\nThe recent panic has brought developers, researchers, wallet providers and the wider ecosystem together around a problem that previously received less urgency.\n\nThat means more time for testing, security reviews and improvements before the technology becomes a real threat.\n\nBitcoin doesn’t need to wait for quantum computers to become powerful enough to act.\n\nThe best time to prepare for a threat is before it arrives. \n\nAnd Bitcoin developers are finally treating it that way.",
-      "likes": 160,
+      "likes": 161,
       "reposts": 2,
       "replies": 59,
       "quotes": 1,
@@ -420,7 +420,7 @@
       "author_name": "IFreqs",
       "created_at": "2026-12-13T08:53:25Z",
       "text": "Quantum-exposed $BTC just fell by 914,000 coins in nine days. That's the fastest drop on record.\n\n\"Exposed\" means the public key is already visible onchain. A strong enough quantum computer could use it to find the private key. No known machine can today.\n\nPer @glassnode:\n\nDec 3: 7.27M BTC (36% of supply)\nDec 12: 6.36M BTC (32%)\n\nExchanges made up about 69% of the drop. On Dec 5, Binance said it's moving cold wallets to fresh addresses.\n\nBut old coins can't all follow. 1.95M BTC has been exposed since before 2015, including about 1.1M linked to Satoshi.\n\nCaveat: a fresh address isn't quantum-proof. Its key shows up once you spend from it.\n\nNext check: the 1.83M BTC still exposed on exchanges.\n\nShould coins that never move be frozen, or left alone?",
-      "likes": 235,
+      "likes": 236,
       "reposts": 1,
       "replies": 86,
       "quotes": 10,
@@ -1092,8 +1092,8 @@
       "author_name": "Wu Blockchain",
       "created_at": "2026-12-20T16:01:00Z",
       "text": "Michael Saylor: Bitcoin Needs No Rushed Post-Quantum Upgrade as \"Satoshi's Armor\" Holds\n\nMichael Saylor argued in a new article that Satoshi Nakamoto's ~1.1 million BTC, worth about $50 billion across 21,954 public keys, has remained unbroken for nearly 18 years, serving as Bitcoin's ultimate bounty and early warning beacon. Citing physical energy limits and economics, he said classical computers cannot break Bitcoin's cryptography, while quantum threats remain theoretical. Saylor warned against rushing post-quantum upgrades out of panic, favoring optional, non-hard-fork additions instead.",
-      "likes": 109,
-      "reposts": 12,
+      "likes": 110,
+      "reposts": 13,
       "replies": 22,
       "quotes": 3,
       "topic_tags": [
