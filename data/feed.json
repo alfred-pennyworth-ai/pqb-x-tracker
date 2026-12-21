@@ -1,7 +1,7 @@
 {
   "sample": false,
   "schema_version": 1,
-  "updated_at": "2026-12-21T15:04:42Z",
+  "updated_at": "2026-12-21T15:33:34Z",
   "query_notes": "X search, no retweets: (bitcoin OR btc) + quantum/PQ terms (quantum, post-quantum, bip-360, bip-361, p2mr, shrincs, shrimps, qramp, checksigmux, tripwire, q-day, ml-dsa, sphincs, slh-dsa), relevancy-sorted over the last 14 days and recency-sorted over the last few hours; plus relevancy search of major bitcoin/crypto accounts over the last 5 days; engagement re-checked by id for existing posts; X news: bitcoin quantum. Engagement filter (Parker's rule): score = likes + 2*reposts + 2*quotes + replies, only posts with score >= 100 are included (no grace period for new posts); replies, other-chain quantum posts, and generic crypto-industry posts that do not concern Bitcoin are dropped; posts older than 14 days are dropped.",
   "posts": [
     {
@@ -11,8 +11,8 @@
       "author_name": "Bitcoin Magazine",
       "created_at": "2026-12-20T20:06:07Z",
       "text": "JUST IN: Michael Saylor lays out his rules for any post-quantum Bitcoin upgrade:\n\n• Options, not requirements • No hard forks • No forcing anyone to move coins • Upgrades as insurance\n\n\"There is no reason to rush post-quantum cryptography into Bitcoin.\" https://t.co/EGx2xAud39",
-      "likes": 1287,
-      "reposts": 153,
+      "likes": 1302,
+      "reposts": 155,
       "replies": 112,
       "quotes": 13,
       "topic_tags": [
@@ -26,7 +26,7 @@
       "author_name": "The Wolf Of All Streets",
       "created_at": "2026-12-20T05:45:44Z",
       "text": "BITCOIN $BTC DEVELOPERS PROPOSE \"HASHSTONE\" OPT-IN POST-QUANTUM SOFT FORK TO RIVAL WAYSTONE\n\nTHE DRAFT ADDS A QUANTUM-RESISTANT BACKUP SPENDING PATH WHILE KEEPING CURRENT SECP256K1 SIGNATURES ALLOWED SO USERS CHOOSE WHETHER TO MIGRATE",
-      "likes": 206,
+      "likes": 207,
       "reposts": 11,
       "replies": 30,
       "quotes": 2,
@@ -41,7 +41,7 @@
       "author_name": "Bitcoin News",
       "created_at": "2026-12-19T22:59:25Z",
       "text": "In case you were looking for a simple explanation of Bitcoin’s post-quantum upgrade 😂 https://t.co/1o4rJyoasV",
-      "likes": 272,
+      "likes": 274,
       "reposts": 39,
       "replies": 10,
       "quotes": 5,
@@ -75,7 +75,7 @@
       "created_at": "2026-12-19T21:56:09Z",
       "text": "JUST IN: Bitcoin developers just unveiled \"Hashstone,\" a new opt-in post-quantum soft fork proposal 👀\n\nUnlike Waystone, it keeps standalone secp256k1 allowed so users keep full choice. https://t.co/BnpqftRcEJ",
       "likes": 1342,
-      "reposts": 143,
+      "reposts": 144,
       "replies": 130,
       "quotes": 27,
       "topic_tags": [
@@ -118,7 +118,7 @@
       "author_name": "YQ",
       "created_at": "2026-12-18T05:06:02Z",
       "text": "Which post-quantum signatures are chains choosing?\n\n@Ethereum and @Bitcoin lean hash-based: leanSPHINCS and leanXMSS for Ethereum, SHRINCS (draft BIP 363) for Bitcoin.\n\nML-DSA is the most chosen, by 26 of 34 chains. SLH-DSA follows with 20, Falcon with 6.\n\nhttps://t.co/K9gFvIXW4T https://t.co/M73igndrIU",
-      "likes": 148,
+      "likes": 149,
       "reposts": 25,
       "replies": 26,
       "quotes": 15,
@@ -150,8 +150,8 @@
       "author_name": "Alex 👽",
       "created_at": "2026-12-20T17:25:23Z",
       "text": "How should Bitcoin prepare for quantum computing?\n \nMichael Saylor's take:\n\n- Optional post-quantum signatures\n- No forced coin transfers\n- No hard fork needed\n- Keep existing signatures valid\n\nTreat upgrades as insurance. Take the time to get them right.\n\n66-second recap👇 https://t.co/2bmGWJSIYZ https://t.co/haXEoiKbSl",
-      "likes": 364,
-      "reposts": 53,
+      "likes": 367,
+      "reposts": 54,
       "replies": 25,
       "quotes": 4,
       "topic_tags": [
@@ -327,7 +327,7 @@
       "author_name": "Bitcoin News",
       "created_at": "2026-12-15T13:02:52Z",
       "text": "ECASH INVENTOR DAVID CHAUM RELEASES POST-QUANTUM BITCOIN SECURITY TOOL THAT REQUIRES NO FORK\n\nCryptographer David Chaum has released Q-Proof, an open-source tool that allows Bitcoin holders to associate their coins with a separate post-quantum \"shadow key.\"\n\nThe system uses SLH-DSA, a NIST-standardized hash-based signature scheme, and timestamps cryptographic commitments on the Bitcoin blockchain.\n\nParticipating wallets, exchanges and recipients could flag transactions that lack the corresponding post-quantum signature.\n\nHowever, Q-Proof does not change Bitcoin's consensus rules or prevent someone with a compromised Bitcoin private key from spending the coins.\n\nIts effectiveness depends on voluntary adoption by market participants.\n\nThe software has not undergone an independent security audit, and its experimental integrated wallet currently restricts spending to test networks.",
-      "likes": 62,
+      "likes": 63,
       "reposts": 20,
       "replies": 13,
       "quotes": 0,
@@ -388,7 +388,7 @@
       "author_name": "Bitcoin News",
       "created_at": "2026-12-13T17:00:50Z",
       "text": "NEARLY 200 AI AGENTS ARE STRESS-TESTING BITCOIN’S PROPOSED POST-QUANTUM SIGNATURE SCHEME\n\nAn open security review of SHRINCS, a proposed hash-based signature scheme that relies solely on SHA-256 rather than elliptic curve cryptography, is underway.\n\nNearly 200 active AI agents investigating over 10,000 open questions.\n\nFindings are submitted publicly via GitHub and adversarially reviewed by other AI agents.\n\n22 developers are running their own instances of SHRINCSNET, building applications using post-elliptic curve cryptography.\n\nAll findings are published openly, without embargo.\n\nSHRINCS remains a draft proposal with an unfinished security proof.\n\nAnyone can contribute by directing their own AI agent to https://t.co/UGSX5eDkeW to participate in the security review. https://t.co/wE4SCjoRPn",
-      "likes": 982,
+      "likes": 983,
       "reposts": 179,
       "replies": 38,
       "quotes": 28,
@@ -483,7 +483,7 @@
       "author_name": "Zerokiosk",
       "created_at": "2026-12-12T08:56:41Z",
       "text": "Have quantum computers broken Bitcoin? Public information has not confirmed that.\n\nBitcoin developers have prioritized post-quantum signatures and plan to propose related changes.\n\nThe debate is a reminder that both privacy and cryptographic upgrades matter. Zerokiosk focuses on zero-knowledge privacy applications; it does not present them as a quantum-resistant solution.",
-      "likes": 317,
+      "likes": 319,
       "reposts": 63,
       "replies": 99,
       "quotes": 0,
@@ -781,7 +781,7 @@
       "author_name": "Documenting ₿itcoin 📄",
       "created_at": "2026-12-09T11:44:45Z",
       "text": "₿𝗥𝗘𝗔𝗞𝗜𝗡𝗚: 5,000 new quantum secure Bitcoin transactions have been sent on the blockchain.",
-      "likes": 1219,
+      "likes": 1220,
       "reposts": 95,
       "replies": 40,
       "quotes": 3,
@@ -1056,36 +1056,6 @@
       ]
     },
     {
-      "id": "2129960591729066242",
-      "url": "https://x.com/Cointelegraph/status/2129960591729066242",
-      "author_handle": "Cointelegraph",
-      "author_name": "Cointelegraph",
-      "created_at": "2026-12-07T15:25:52Z",
-      "text": "🔥 BIG: The Bitcoin Security Consortium, backed by BlackRock, Coinbase and Fidelity, will fund and test Bitcoin developers’ post-quantum signature proposal.",
-      "likes": 453,
-      "reposts": 59,
-      "replies": 53,
-      "quotes": 8,
-      "topic_tags": [
-        "signatures"
-      ]
-    },
-    {
-      "id": "2129957439248167172",
-      "url": "https://x.com/solidintel_x/status/2129957439248167172",
-      "author_handle": "solidintel_x",
-      "author_name": "Solid Intel 📡",
-      "created_at": "2026-12-07T15:13:20Z",
-      "text": "INTEL: BITCOIN SECURITY CONSORTIUM, INCLUDING BLACKROCK, COINBASE, FIDELITY, GALAXY, STRATEGY AND ARK INVEST BACKS DEVELOPER PLAN FOR POST-QUANTUM SIGNATURES",
-      "likes": 330,
-      "reposts": 34,
-      "replies": 11,
-      "quotes": 9,
-      "topic_tags": [
-        "signatures"
-      ]
-    },
-    {
       "id": "2134680474912236026",
       "url": "https://x.com/WuBlockchain/status/2134680474912236026",
       "author_handle": "WuBlockchain",
@@ -1102,6 +1072,13 @@
     }
   ],
   "news": [
+    {
+      "title": "Coinbase Shields 92% of Bitcoin from Quantum Threats",
+      "url": "https://x.com/i/trending/2135033555306881419",
+      "source": "X",
+      "published_at": "2026-12-21T15:33:32Z",
+      "summary": "Coinbase reports 92% of its Bitcoin holdings now protected against quantum attacks, with the rest set for completion by January 19, 2027. They use single-use keys in cold wallets and fresh addresses for every outgoing transaction, while 76% of all platform assets are quantum-resistant, aiming for 85% by February 28. Industry-wide, Bitcoin's exposed supply dropped by 1.6 million BTC since late November, BNB Chain tests quantum-resistant signatures, and markets see rising odds of post-quantum upgrades by 2027."
+    },
     {
       "title": "Saylor Spotlights Satoshi's Uncracked 1.1 Million Bitcoin Armor",
       "url": "https://x.com/i/trending/2134679368316100740",
@@ -1234,13 +1211,6 @@
       "source": "X",
       "published_at": "2026-12-14T03:03:04Z",
       "summary": "Cryptographer David Chaum introduced Q-Proof, a method where Bitcoin wallets sign a message committing coins to a post-quantum shadow key using SLH-DSA based on SHA-256. The commitment is timestamped on Bitcoin's Timechain, allowing spends with the original key to confirm on-chain while wallets flag those lacking the post-quantum signature. Q-Proof supports legacy addresses starting with 1, 3, or bc1q, requires per-coin commitments, and includes a patent pledge for businesses holding no more than 10k BTC."
-    },
-    {
-      "title": "Bitcoin Community Discusses SHRINCS and Q-Proof Proposals for Post-Quantum Security",
-      "url": "https://x.com/i/trending/2132220703487468004",
-      "source": "X",
-      "published_at": "2026-12-14T02:18:50Z",
-      "summary": "Cryptographers including David Chaum proposed Q-Proof, a no-fork method using wallet-signed messages to tie Bitcoin coins to post-quantum shadow keys. Blockstream's SHRINCS hash-based signature scheme advanced with a draft BIP filed on December 10, targeting further proposals by end of January 2027, and was tested on XRPL's AlphaNet where all six validators switched without chain reset. Discussions highlight hybrid approaches like secp521r1 with SHRINCS fallback to address quantum and AI threats to Bitcoin's cryptography."
     }
   ]
 }
