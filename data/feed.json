@@ -1,7 +1,7 @@
 {
   "sample": false,
   "schema_version": 1,
-  "updated_at": "2026-12-21T16:09:13Z",
+  "updated_at": "2026-12-21T16:35:58Z",
   "query_notes": "X search, no retweets: (bitcoin OR btc) + quantum/PQ terms (quantum, post-quantum, bip-360, bip-361, p2mr, shrincs, shrimps, qramp, checksigmux, tripwire, q-day, ml-dsa, sphincs, slh-dsa), relevancy-sorted over the last 14 days and recency-sorted over the last few hours; plus relevancy search of major bitcoin/crypto accounts over the last 5 days; engagement re-checked by id for existing posts; X news: bitcoin quantum. Engagement filter (Parker's rule): score = likes + 2*reposts + 2*quotes + replies, only posts with score >= 100 are included (no grace period for new posts); replies, other-chain quantum posts, and generic crypto-industry posts that do not concern Bitcoin are dropped; posts older than 14 days are dropped.",
   "posts": [
     {
@@ -11,8 +11,8 @@
       "author_name": "Bitcoin Magazine",
       "created_at": "2026-12-20T20:06:07Z",
       "text": "JUST IN: Michael Saylor lays out his rules for any post-quantum Bitcoin upgrade:\n\n• Options, not requirements • No hard forks • No forcing anyone to move coins • Upgrades as insurance\n\n\"There is no reason to rush post-quantum cryptography into Bitcoin.\" https://t.co/EGx2xAud39",
-      "likes": 1315,
-      "reposts": 159,
+      "likes": 1330,
+      "reposts": 162,
       "replies": 112,
       "quotes": 13,
       "topic_tags": [
@@ -41,7 +41,7 @@
       "author_name": "Bitcoin News",
       "created_at": "2026-12-19T22:59:25Z",
       "text": "In case you were looking for a simple explanation of Bitcoin’s post-quantum upgrade 😂 https://t.co/1o4rJyoasV",
-      "likes": 274,
+      "likes": 275,
       "reposts": 39,
       "replies": 10,
       "quotes": 5,
@@ -75,9 +75,9 @@
       "created_at": "2026-12-19T21:56:09Z",
       "text": "JUST IN: Bitcoin developers just unveiled \"Hashstone,\" a new opt-in post-quantum soft fork proposal 👀\n\nUnlike Waystone, it keeps standalone secp256k1 allowed so users keep full choice. https://t.co/BnpqftRcEJ",
       "likes": 1342,
-      "reposts": 144,
+      "reposts": 145,
       "replies": 131,
-      "quotes": 27,
+      "quotes": 28,
       "topic_tags": [
         "signatures",
         "p2mr"
@@ -90,7 +90,7 @@
       "author_name": "Bitcoin Magazine",
       "created_at": "2026-12-18T19:24:18Z",
       "text": "JUST IN: The odds of Bitcoin implementing a quantum-resistant upgrade by the end of 2027 hits an all-time high of 51% on Polymarket 🚀\n\nNever bet against Bitcoin devs. 👏 https://t.co/HLLBqtrPWY",
-      "likes": 2058,
+      "likes": 2059,
       "reposts": 218,
       "replies": 99,
       "quotes": 14,
@@ -150,7 +150,7 @@
       "author_name": "Alex 👽",
       "created_at": "2026-12-20T17:25:23Z",
       "text": "How should Bitcoin prepare for quantum computing?\n \nMichael Saylor's take:\n\n- Optional post-quantum signatures\n- No forced coin transfers\n- No hard fork needed\n- Keep existing signatures valid\n\nTreat upgrades as insurance. Take the time to get them right.\n\n66-second recap👇 https://t.co/2bmGWJSIYZ https://t.co/haXEoiKbSl",
-      "likes": 367,
+      "likes": 368,
       "reposts": 54,
       "replies": 25,
       "quotes": 4,
@@ -249,7 +249,7 @@
       "author_name": "Cointelegraph",
       "created_at": "2026-12-16T03:30:50Z",
       "text": "🚨 UPDATE: Post-quantum Bitcoin signature framework SHRINCS has officially been assigned BIP 363. https://t.co/2fEGmViJJp",
-      "likes": 1214,
+      "likes": 1215,
       "reposts": 137,
       "replies": 54,
       "quotes": 16,
@@ -452,7 +452,7 @@
       "author_name": "Watcher Guru",
       "created_at": "2026-12-12T14:43:25Z",
       "text": "JUST IN: Tether CEO Paolo Ardoino says Bitcoin will soon support post-quantum cryptography.",
-      "likes": 5511,
+      "likes": 5512,
       "reposts": 392,
       "replies": 233,
       "quotes": 57,
@@ -719,7 +719,7 @@
       "author_name": "Bitcoin Magazine",
       "created_at": "2026-12-09T13:06:06Z",
       "text": "JUST IN: Google Quantum AI researchers estimate it would take 13 quantum computers (which do not currently exist) to crack a single Bitcoin key in about 21 seconds. 👀 https://t.co/sXXVTLYYK6",
-      "likes": 1431,
+      "likes": 1432,
       "reposts": 181,
       "replies": 186,
       "quotes": 62,
@@ -907,7 +907,7 @@
       "author_name": "CoinDesk",
       "created_at": "2026-12-08T17:37:00Z",
       "text": "INSIGHT: Blockstream CEO @Adam3us identifies 2028 as a potential target for Bitcoin’s post-quantum upgrade, proposing SHRINCS-based signatures as an opt-in alternative to elliptic curve cryptography.\n\nResearch began in summer 2025. Nine core developers are targeting January 2027 for draft proposals.\n\n📸 @consensus2027",
-      "likes": 143,
+      "likes": 144,
       "reposts": 21,
       "replies": 32,
       "quotes": 4,
