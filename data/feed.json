@@ -1,7 +1,7 @@
 {
   "sample": false,
   "schema_version": 1,
-  "updated_at": "2026-12-22T14:02:31Z",
+  "updated_at": "2026-12-22T14:35:36Z",
   "query_notes": "X search, no retweets: (bitcoin OR btc) + quantum/PQ terms (quantum, post-quantum, bip-360, bip-361, p2mr, shrincs, shrimps, qramp, checksigmux, tripwire, q-day, ml-dsa, sphincs, slh-dsa), relevancy-sorted over the last 14 days and recency-sorted over the last few hours; plus relevancy search of major bitcoin/crypto accounts over the last 5 days; engagement re-checked by id for existing posts; X news: bitcoin quantum. Engagement filter (Parker's rule): score = likes + 2*reposts + 2*quotes + replies, only posts with score >= 100 are included (no grace period for new posts); replies, other-chain quantum posts, and generic crypto-industry posts that do not concern Bitcoin are dropped; posts older than 14 days are dropped.",
   "posts": [
     {
@@ -450,7 +450,7 @@
       "author_name": "IFreqs",
       "created_at": "2026-12-13T08:53:25Z",
       "text": "Quantum-exposed $BTC just fell by 914,000 coins in nine days. That's the fastest drop on record.\n\n\"Exposed\" means the public key is already visible onchain. A strong enough quantum computer could use it to find the private key. No known machine can today.\n\nPer @glassnode:\n\nDec 3: 7.27M BTC (36% of supply)\nDec 12: 6.36M BTC (32%)\n\nExchanges made up about 69% of the drop. On Dec 5, Binance said it's moving cold wallets to fresh addresses.\n\nBut old coins can't all follow. 1.95M BTC has been exposed since before 2015, including about 1.1M linked to Satoshi.\n\nCaveat: a fresh address isn't quantum-proof. Its key shows up once you spend from it.\n\nNext check: the 1.83M BTC still exposed on exchanges.\n\nShould coins that never move be frozen, or left alone?",
-      "likes": 234,
+      "likes": 235,
       "reposts": 1,
       "replies": 86,
       "quotes": 10,
@@ -827,7 +827,7 @@
       "author_name": "Solid Intel 📡",
       "created_at": "2026-12-09T11:22:27Z",
       "text": "INTEL: CRACKING A SINGLE BITCOIN KEY COULD REQUIRE 13 QUANTUM COMPUTERS WORKING IN PARALLEL USING TECHNOLOGY AND COMPUTING POWER THAT DOESN'T YET EXIST | PER GOOGLE QUANTUM AI https://t.co/DjdVPSXKN1",
-      "likes": 7980,
+      "likes": 7981,
       "reposts": 1437,
       "replies": 381,
       "quotes": 663,
@@ -937,7 +937,7 @@
       "author_name": "CoinDesk",
       "created_at": "2026-12-08T17:37:00Z",
       "text": "INSIGHT: Blockstream CEO @Adam3us identifies 2028 as a potential target for Bitcoin’s post-quantum upgrade, proposing SHRINCS-based signatures as an opt-in alternative to elliptic curve cryptography.\n\nResearch began in summer 2025. Nine core developers are targeting January 2027 for draft proposals.\n\n📸 @consensus2027",
-      "likes": 144,
+      "likes": 143,
       "reposts": 21,
       "replies": 32,
       "quotes": 4,
