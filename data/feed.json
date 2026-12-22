@@ -1,7 +1,7 @@
 {
   "sample": false,
   "schema_version": 1,
-  "updated_at": "2026-12-22T15:31:57Z",
+  "updated_at": "2026-12-22T16:00:55Z",
   "query_notes": "X search, no retweets: (bitcoin OR btc) + quantum/PQ terms (quantum, post-quantum, bip-360, bip-361, p2mr, shrincs, shrimps, qramp, checksigmux, tripwire, q-day, ml-dsa, sphincs, slh-dsa), relevancy-sorted over the last 14 days and recency-sorted over the last few hours; plus relevancy search of major bitcoin/crypto accounts over the last 5 days; engagement re-checked by id for existing posts; X news: bitcoin quantum. Engagement filter (Parker's rule): score = likes + 2*reposts + 2*quotes + replies, only posts with score >= 100 are included (no grace period for new posts); replies, other-chain quantum posts, and generic crypto-industry posts that do not concern Bitcoin are dropped; posts older than 14 days are dropped.",
   "posts": [
     {
@@ -216,7 +216,7 @@
       "author_name": "Cointelegraph",
       "created_at": "2026-12-16T16:01:34Z",
       "text": "🔥 UPDATE: Coinbase starts Bitcoin wallet migration as it advances plans for post-quantum security. https://t.co/jNqbNbHmn0",
-      "likes": 524,
+      "likes": 523,
       "reposts": 43,
       "replies": 24,
       "quotes": 4,
@@ -718,7 +718,7 @@
       "author_name": "Adam Back",
       "created_at": "2026-12-09T13:15:00Z",
       "text": "for investors interested in bitcoin security, follow the industry association providing guidance and information on bitcoin security, post-quantum, AI from an institutional outlook. follow @BTCconsortium launch members were @strategy @BlackRock @Blockstream @DigitalAssets @arkinvest @galaxyhq @coinbase @blocks @Anchorage",
-      "likes": 2256,
+      "likes": 2257,
       "reposts": 260,
       "replies": 116,
       "quotes": 20,
@@ -1097,11 +1097,11 @@
       "summary": "A developer demonstrated the first quantum-proof Bitcoin transaction using a low-cost $5 hardware wallet. The demonstration occurs amid discussions on quantum computing risks to Bitcoin's elliptic curve cryptography, including 6.04 million BTC in exposed public keys and mass migrations of 824,000 BTC from vulnerable addresses in 30 days."
     },
     {
-      "title": "David Chaum Releases Q-Proof Tool for Quantum-Resistant Bitcoin Protection and Bitcoin Holders Move $30 Billion from Vulnerable Addresses",
-      "url": "https://x.com/i/trending/2132591976310563264",
+      "title": "Bitcoin Community Races to Protect Network from Quantum Threats",
+      "url": "https://x.com/i/trending/2132099981762806106",
       "source": "X",
-      "published_at": "2026-12-14T21:48:48Z",
-      "summary": "David Chaum introduced Q-Proof, an open-source tool that links Bitcoin holdings to a post-quantum shadow key via timestamped commitments without requiring a protocol fork, allowing wallets to flag spends lacking the shadow key signature. Chainalysis reported over $30 billion in Bitcoin moved from quantum-vulnerable addresses with exposed public keys in about a week, reducing the exposed native supply share from 35.9% to 33%, with most funds remaining in self-custody."
+      "published_at": "2026-12-14T21:50:15Z",
+      "summary": "Major players including BlackRock, Fidelity, Coinbase, and Galaxy Digital formed the Bitcoin Security Consortium, committing $15 million over three years to fund and test post-quantum signature schemes. About 6.35 million BTC, worth nearly $298 billion, have exposed public keys vulnerable to quantum attacks, prompting holders to shift to safer addresses. Cryptographer David Chaum released the open-source Q-Proof tool, enabling users to link Bitcoin to quantum-resistant shadow keys, while Binance founder CZ urged calm, predicting Bitcoin will outpace banks in solving the issue. The efforts highlight coordination between institutions and the community to protect holdings like Satoshi's $50 billion fortune without protocol changes."
     }
   ]
 }
