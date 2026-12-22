@@ -1,7 +1,7 @@
 {
   "sample": false,
   "schema_version": 1,
-  "updated_at": "2026-12-22T22:34:38Z",
+  "updated_at": "2026-12-22T23:07:13Z",
   "query_notes": "X search, no retweets: (bitcoin OR btc) + quantum/PQ terms (quantum, post-quantum, bip-360, bip-361, p2mr, shrincs, shrimps, qramp, checksigmux, tripwire, q-day, ml-dsa, sphincs, slh-dsa), relevancy-sorted over the last 14 days and recency-sorted over the last few hours; plus relevancy search of major bitcoin/crypto accounts over the last 5 days; engagement re-checked by id for existing posts; X news: bitcoin quantum. Engagement filter (Parker's rule): score = likes + 2*reposts + 2*quotes + replies, only posts with score >= 100 are included (no grace period for new posts); replies, other-chain quantum posts, and generic crypto-industry posts that do not concern Bitcoin are dropped; posts older than 14 days are dropped.",
   "posts": [
     {
@@ -119,8 +119,8 @@
       "author_name": "Bitcoin Magazine",
       "created_at": "2026-12-19T21:56:09Z",
       "text": "JUST IN: Bitcoin developers just unveiled \"Hashstone,\" a new opt-in post-quantum soft fork proposal 👀\n\nUnlike Waystone, it keeps standalone secp256k1 allowed so users keep full choice. https://t.co/BnpqftRcEJ",
-      "likes": 1344,
-      "reposts": 144,
+      "likes": 1345,
+      "reposts": 145,
       "replies": 130,
       "quotes": 29,
       "topic_tags": [
@@ -179,10 +179,10 @@
       "author_name": "Bitcoin Magazine",
       "created_at": "2026-12-22T20:18:50Z",
       "text": "JUST IN: Bitcoin developer Alloc Init releases \"EPOQUE\", a witness encryption scheme with a path to post-quantum security. 👀\n\nIt \"paves the way for post-quantum Shielded Bitcoin private transfers and custody with no trusted third parties, bridge operators, L2s, or soft forks.\" https://t.co/y68ptBIH5j",
-      "likes": 302,
-      "reposts": 49,
+      "likes": 358,
+      "reposts": 55,
       "replies": 11,
-      "quotes": 1,
+      "quotes": 2,
       "topic_tags": [
         "signatures"
       ]
@@ -210,10 +210,10 @@
       "author_name": "Ash Crypto",
       "created_at": "2026-12-22T20:59:35Z",
       "text": "Bitcoin pumped $2,000 and broke $47,000 after Anthropic published research on making Bitcoin safe from quantum attacks. https://t.co/XG4P1HrMK1",
-      "likes": 1509,
-      "reposts": 145,
-      "replies": 76,
-      "quotes": 14,
+      "likes": 1741,
+      "reposts": 166,
+      "replies": 81,
+      "quotes": 15,
       "topic_tags": [
         "research"
       ]
@@ -978,6 +978,13 @@
   ],
   "news": [
     {
+      "title": "Anthropic Releases Claude's 220+ Crypto Research Notes on Quantum Threats",
+      "url": "https://x.com/i/trending/2135469903448785035",
+      "source": "X",
+      "published_at": "2026-12-22T23:04:04Z",
+      "summary": "Anthropic shared a GitHub repo with over 220 notes from Claude analyzing crypto upgrades like Zcash's Tachyon protocol and Bitcoin's hybrid post-quantum outputs using schemes such as SHRINCS. The notes explore lattice-based defenses while preserving privacy, sparking a 20% surge in Zcash's ZEC token to near $729 and positive moves for Bitcoin. Framed as rough ideas to spark discussion, the release highlights industry pushes to future-proof networks against quantum risks."
+    },
+    {
       "title": "EPOQUE Slashes Bitcoin Witness Encryption Sizes by 420 Times",
       "url": "https://x.com/i/trending/2135422740689752088",
       "source": "X",
@@ -1109,13 +1116,6 @@
       "source": "X",
       "published_at": "2026-12-16T21:36:57Z",
       "summary": "Kimchi, a pseudonymous Solana trader and Pump.fun partner, posted that he's now bullish on Bitcoin after long viewing quantum risks as its top long-term danger. With massive capital inflows, industry efforts to counter the threat, and much of the fear already priced into recent selloffs, he sees Bitcoin's scarcity, security, portability, and adoption as unmatched strengths. Community responses ranged from praise as a market bottom signal to skepticism labeling him among 'horsemen of cryptography FUD,' while a related $KIMCHI token swung wildly with an 85% drawdown. Upbit's assessment confirms current quantum tech poses no real threat to Bitcoin keys, highlighting ongoing post-quantum upgrades."
-    },
-    {
-      "title": "Bitcoin Crypto Holds Firm Amid New Algorithm Claims",
-      "url": "https://x.com/i/trending/2133010431967170983",
-      "source": "X",
-      "published_at": "2026-12-16T09:56:17Z",
-      "summary": "Kaiyi Zhang's preprint from Tsinghua University outlines a theoretical algorithm for elliptic curve discrete logarithms in subexponential time, aided by AI tools like OpenAI Codex, though it lacks human verification and practical edge over current attacks. Bitcoin developers dismissed it as far from usable on secp256k1, with Adam Back noting past upgrades and Layer 2 solutions already in place, while Coinbase shifts cold storage to safer addresses. Progress continues on post-quantum schemes like SHRINCS, now formally designated in BIP 363 after extensive AI stress-testing found no flaws, highlighting Bitcoin's steady adaptation to crypto challenges."
     }
   ]
 }
