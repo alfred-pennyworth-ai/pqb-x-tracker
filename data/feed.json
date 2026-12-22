@@ -1,7 +1,7 @@
 {
   "sample": false,
   "schema_version": 1,
-  "updated_at": "2026-12-22T20:02:31Z",
+  "updated_at": "2026-12-22T21:03:15Z",
   "query_notes": "X search, no retweets: (bitcoin OR btc) + quantum/PQ terms (quantum, post-quantum, bip-360, bip-361, p2mr, shrincs, shrimps, qramp, checksigmux, tripwire, q-day, ml-dsa, sphincs, slh-dsa), relevancy-sorted over the last 14 days and recency-sorted over the last few hours; plus relevancy search of major bitcoin/crypto accounts over the last 5 days; engagement re-checked by id for existing posts; X news: bitcoin quantum. Engagement filter (Parker's rule): score = likes + 2*reposts + 2*quotes + replies, only posts with score >= 100 are included (no grace period for new posts); replies, other-chain quantum posts, and generic crypto-industry posts that do not concern Bitcoin are dropped; posts older than 14 days are dropped.",
   "posts": [
     {
@@ -13,7 +13,7 @@
       "text": "JUST IN: Michael Saylor lays out his rules for any post-quantum Bitcoin upgrade:\n\n• Options, not requirements • No hard forks • No forcing anyone to move coins • Upgrades as insurance\n\n\"There is no reason to rush post-quantum cryptography into Bitcoin.\" https://t.co/EGx2xAud39",
       "likes": 1443,
       "reposts": 172,
-      "replies": 121,
+      "replies": 122,
       "quotes": 16,
       "topic_tags": [
         "signatures"
@@ -173,6 +173,21 @@
       ]
     },
     {
+      "id": "2135470137826586960",
+      "url": "https://x.com/BitcoinMagazine/status/2135470137826586960",
+      "author_handle": "BitcoinMagazine",
+      "author_name": "Bitcoin Magazine",
+      "created_at": "2026-12-22T20:18:50Z",
+      "text": "JUST IN: Bitcoin developer Alloc Init releases \"EPOQUE\", a witness encryption scheme with a path to post-quantum security. 👀\n\nIt \"paves the way for post-quantum Shielded Bitcoin private transfers and custody with no trusted third parties, bridge operators, L2s, or soft forks.\" https://t.co/y68ptBIH5j",
+      "likes": 117,
+      "reposts": 21,
+      "replies": 9,
+      "quotes": 0,
+      "topic_tags": [
+        "signatures"
+      ]
+    },
+    {
       "id": "2133769414281478645",
       "url": "https://x.com/BitcoinNewsCom/status/2133769414281478645",
       "author_handle": "BitcoinNewsCom",
@@ -185,6 +200,21 @@
       "quotes": 4,
       "topic_tags": [
         "signatures",
+        "research"
+      ]
+    },
+    {
+      "id": "2135480391670931486",
+      "url": "https://x.com/AshCrypto/status/2135480391670931486",
+      "author_handle": "AshCrypto",
+      "author_name": "Ash Crypto",
+      "created_at": "2026-12-22T20:59:35Z",
+      "text": "Bitcoin pumped $2,000 and broke $47,000 after Anthropic published research on making Bitcoin safe from quantum attacks. https://t.co/XG4P1HrMK1",
+      "likes": 98,
+      "reposts": 9,
+      "replies": 9,
+      "quotes": 1,
+      "topic_tags": [
         "research"
       ]
     },
@@ -750,7 +780,7 @@
       "text": "GOOGLE QUANTUM AI RESEARCHERS ESTIMATE 13 NETWORKED QUANTUM COMPUTERS COULD CRACK A BITCOIN $BTC PRIVATE KEY IN ABOUT 21 SECONDS\n\nNO MACHINE CAPABLE OF THE ATTACK EXISTS TODAY https://t.co/lpS4qfUxQK",
       "likes": 237,
       "reposts": 18,
-      "replies": 64,
+      "replies": 63,
       "quotes": 6,
       "topic_tags": [
         "q-day",
@@ -948,6 +978,13 @@
   ],
   "news": [
     {
+      "title": "EPOQUE Slashes Bitcoin Witness Encryption Sizes by 420 Times",
+      "url": "https://x.com/i/trending/2135422740689752088",
+      "source": "X",
+      "published_at": "2026-12-22T20:47:14Z",
+      "summary": "Alloc Init released EPOQUE on December 22, 2026, a new witness encryption scheme that cuts estimated ciphertext sizes by roughly 420 times compared to earlier work, from 338 terabytes to 0.80 TB on a key benchmark. It builds on their Bitcoin PIPEs v2 framework, enabling features like L1 vaults, conditional spending, and shielded private transfers without soft forks, trusted parties, or layer-2 solutions. The scheme includes security countermeasures and a path to post-quantum safety, though sizes remain large and more work is needed for production use. Community voices praised the rapid progress toward practical, cryptography-driven Bitcoin enhancements."
+    },
+    {
       "title": "Crypto Industry Races to Quantum-Proof Digital Assets",
       "url": "https://x.com/i/trending/2135443796095627314",
       "source": "X",
@@ -1079,13 +1116,6 @@
       "source": "X",
       "published_at": "2026-12-16T09:56:17Z",
       "summary": "Kaiyi Zhang's preprint from Tsinghua University outlines a theoretical algorithm for elliptic curve discrete logarithms in subexponential time, aided by AI tools like OpenAI Codex, though it lacks human verification and practical edge over current attacks. Bitcoin developers dismissed it as far from usable on secp256k1, with Adam Back noting past upgrades and Layer 2 solutions already in place, while Coinbase shifts cold storage to safer addresses. Progress continues on post-quantum schemes like SHRINCS, now formally designated in BIP 363 after extensive AI stress-testing found no flaws, highlighting Bitcoin's steady adaptation to crypto challenges."
-    },
-    {
-      "title": "Eigen Labs Founder Sreeram Kannan Discusses Quantum and AI Threats to Bitcoin and Ethereum on The Rollup PQ AI Megastream",
-      "url": "https://x.com/i/trending/2132971295487009060",
-      "source": "X",
-      "published_at": "2026-12-16T00:17:26Z",
-      "summary": "Sreeram Kannan, founder of Eigen Labs, appeared on The Rollup's PQ AI megastream for Zama Privacy Day. He discussed quantum computing threats to cryptocurrencies like Bitcoin and Ethereum, stating that AI accelerates quantum timelines from 10 years to 2-3 years by enabling combination of smaller qubit computers. Kannan highlighted Yukon Research's optimization of Bitcoin's quantum-safe signature from 5.8 KB to 2.7 KB and Ethereum's research focus for post-quantum and post-AI challenges."
     }
   ]
 }
