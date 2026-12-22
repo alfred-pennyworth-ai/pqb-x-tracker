@@ -1,7 +1,7 @@
 {
   "sample": false,
   "schema_version": 1,
-  "updated_at": "2026-12-22T18:05:07Z",
+  "updated_at": "2026-12-22T18:33:56Z",
   "query_notes": "X search, no retweets: (bitcoin OR btc) + quantum/PQ terms (quantum, post-quantum, bip-360, bip-361, p2mr, shrincs, shrimps, qramp, checksigmux, tripwire, q-day, ml-dsa, sphincs, slh-dsa), relevancy-sorted over the last 14 days and recency-sorted over the last few hours; plus relevancy search of major bitcoin/crypto accounts over the last 5 days; engagement re-checked by id for existing posts; X news: bitcoin quantum. Engagement filter (Parker's rule): score = likes + 2*reposts + 2*quotes + replies, only posts with score >= 100 are included (no grace period for new posts); replies, other-chain quantum posts, and generic crypto-industry posts that do not concern Bitcoin are dropped; posts older than 14 days are dropped.",
   "posts": [
     {
@@ -15,6 +15,21 @@
       "reposts": 172,
       "replies": 121,
       "quotes": 16,
+      "topic_tags": [
+        "signatures"
+      ]
+    },
+    {
+      "id": "2133978255023591637",
+      "url": "https://x.com/Cointelegraph/status/2133978255023591637",
+      "author_handle": "Cointelegraph",
+      "author_name": "Cointelegraph",
+      "created_at": "2026-12-18T17:30:38Z",
+      "text": "🔥 UPDATE: Trezor is ready to support post-quantum Bitcoin signing once the network adopts it, says Trezor's Tomas Susanka. https://t.co/glFIwwYzqp",
+      "likes": 1184,
+      "reposts": 82,
+      "replies": 45,
+      "quotes": 7,
       "topic_tags": [
         "signatures"
       ]
@@ -120,7 +135,7 @@
       "author_name": "Bitcoin Magazine",
       "created_at": "2026-12-18T19:24:18Z",
       "text": "JUST IN: The odds of Bitcoin implementing a quantum-resistant upgrade by the end of 2027 hits an all-time high of 51% on Polymarket 🚀\n\nNever bet against Bitcoin devs. 👏 https://t.co/HLLBqtrPWY",
-      "likes": 2060,
+      "likes": 2061,
       "reposts": 216,
       "replies": 99,
       "quotes": 14,
@@ -279,7 +294,7 @@
       "author_name": "Cointelegraph",
       "created_at": "2026-12-16T03:30:50Z",
       "text": "🚨 UPDATE: Post-quantum Bitcoin signature framework SHRINCS has officially been assigned BIP 363. https://t.co/2fEGmViJJp",
-      "likes": 1214,
+      "likes": 1213,
       "reposts": 137,
       "replies": 54,
       "quotes": 16,
@@ -843,7 +858,7 @@
       "author_name": "Bitcoin Security Consortium",
       "created_at": "2026-12-09T11:09:07Z",
       "text": "On December 8, researchers at Google Quantum AI published a paper estimating how a network of quantum computers could shorten an attack on elliptic curve cryptography, including the secp256k1 curve Bitcoin uses.\n\nThe paper is a theoretical resource estimate that includes no new machine or experiment, and nothing changes for Bitcoin today.\n\nThe paper shows a way to split the computation across multiple quantum machines. The authors estimate that 13 fault-tolerant quantum computers linked by a quantum network, or 37 linked classically, could recover a private key in about 21 seconds instead of several minutes. In their model, that raises the success rate of intercepting a pending Bitcoin transaction from about 61% to about 96%.\n\nThose numbers describe an attacker who already has that fleet of quantum machines built and primed. Not even one such machine is known to exist today, and most expert estimates do not expect one before the 2030s.\n\nThe technique requires more hardware than earlier estimates, and the 13-machine version depends on quantum networking, which the authors describe as an unresolved technological challenge.\n\nThe durable answer for Bitcoin is hash-based post-quantum signatures. Bitcoin developers have made this their top priority and work is already under way, with an initial design published and draft proposals targeted for the end of January.\n\nHash-based signatures rely only on hash functions, so they are not affected by this result or by recent AI-assisted findings.",
-      "likes": 948,
+      "likes": 949,
       "reposts": 157,
       "replies": 59,
       "quotes": 36,
