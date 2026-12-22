@@ -1,7 +1,7 @@
 {
   "sample": false,
   "schema_version": 1,
-  "updated_at": "2026-12-22T15:03:52Z",
+  "updated_at": "2026-12-22T15:31:57Z",
   "query_notes": "X search, no retweets: (bitcoin OR btc) + quantum/PQ terms (quantum, post-quantum, bip-360, bip-361, p2mr, shrincs, shrimps, qramp, checksigmux, tripwire, q-day, ml-dsa, sphincs, slh-dsa), relevancy-sorted over the last 14 days and recency-sorted over the last few hours; plus relevancy search of major bitcoin/crypto accounts over the last 5 days; engagement re-checked by id for existing posts; X news: bitcoin quantum. Engagement filter (Parker's rule): score = likes + 2*reposts + 2*quotes + replies, only posts with score >= 100 are included (no grace period for new posts); replies, other-chain quantum posts, and generic crypto-industry posts that do not concern Bitcoin are dropped; posts older than 14 days are dropped.",
   "posts": [
     {
@@ -964,6 +964,13 @@
   ],
   "news": [
     {
+      "title": "Bitcoin Custodians Accelerate Quantum-Resistant Upgrades Amid Market Dip",
+      "url": "https://x.com/i/trending/2135392634965274864",
+      "source": "X",
+      "published_at": "2026-12-22T15:19:26Z",
+      "summary": "Coinbase revealed that 92% of its Bitcoin custody now uses quantum-resistant single-use keys, with cold wallets rotating addresses on every transaction and full migration planned by January 19, 2027. BitGo has shifted over 115,000 BTC, hitting 87% readiness and targeting 100% by Q1 2027, as developers aim for quantum-resistant signatures by late January. No quantum computer threatens Bitcoin today, and officials stress proactive steps like these address future risks without needing customer action. Observers see the sell-off as overblown, with Bitcoin's upgrades bolstering its long-term security."
+    },
+    {
       "title": "Crypto Exchanges Accelerate Quantum-Resistant Security Upgrades",
       "url": "https://x.com/i/trending/2135323449732088204",
       "source": "X",
@@ -1095,13 +1102,6 @@
       "source": "X",
       "published_at": "2026-12-14T21:48:48Z",
       "summary": "David Chaum introduced Q-Proof, an open-source tool that links Bitcoin holdings to a post-quantum shadow key via timestamped commitments without requiring a protocol fork, allowing wallets to flag spends lacking the shadow key signature. Chainalysis reported over $30 billion in Bitcoin moved from quantum-vulnerable addresses with exposed public keys in about a week, reducing the exposed native supply share from 35.9% to 33%, with most funds remaining in self-custody."
-    },
-    {
-      "title": "Bitcoin Giants Fund $15 Million Push Against Quantum Threats",
-      "url": "https://x.com/i/trending/2132099981762806106",
-      "source": "X",
-      "published_at": "2026-12-14T14:59:37Z",
-      "summary": "BlackRock, Fidelity, and others formed the Bitcoin Security Consortium to fund research and review upgrades; developers prioritize post-quantum signatures with drafts due by January 2027, while debating how to handle 6-7 million BTC in vulnerable old addresses."
     }
   ]
 }
