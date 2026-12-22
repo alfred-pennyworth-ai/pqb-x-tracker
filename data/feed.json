@@ -1,7 +1,7 @@
 {
   "sample": false,
   "schema_version": 1,
-  "updated_at": "2026-12-22T13:04:56Z",
+  "updated_at": "2026-12-22T13:39:49Z",
   "query_notes": "X search, no retweets: (bitcoin OR btc) + quantum/PQ terms (quantum, post-quantum, bip-360, bip-361, p2mr, shrincs, shrimps, qramp, checksigmux, tripwire, q-day, ml-dsa, sphincs, slh-dsa), relevancy-sorted over the last 14 days and recency-sorted over the last few hours; plus relevancy search of major bitcoin/crypto accounts over the last 5 days; engagement re-checked by id for existing posts; X news: bitcoin quantum. Engagement filter (Parker's rule): score = likes + 2*reposts + 2*quotes + replies, only posts with score >= 100 are included (no grace period for new posts); replies, other-chain quantum posts, and generic crypto-industry posts that do not concern Bitcoin are dropped; posts older than 14 days are dropped.",
   "posts": [
     {
@@ -372,7 +372,7 @@
       "author_name": "Bitcoin Magazine",
       "created_at": "2026-12-14T13:42:26Z",
       "text": "JUST IN: Bitcoin's proposed post-quantum signature scheme SHRINCS is now being stress-tested by over 500 contributors using AI agents 👀\n\n1,192 findings accepted so far 🫡 https://t.co/ONHeP0OLty",
-      "likes": 2875,
+      "likes": 2874,
       "reposts": 397,
       "replies": 115,
       "quotes": 39,
@@ -780,7 +780,7 @@
       "author_name": "Documenting ₿itcoin 📄",
       "created_at": "2026-12-09T12:50:22Z",
       "text": "₿𝗥𝗘𝗔𝗞𝗜𝗡𝗚: Google researches discover it would take 13 quantum computers, that do not exist yet, connected together to break a single Bitcoin key. https://t.co/aC4EJIrvTA",
-      "likes": 3809,
+      "likes": 3808,
       "reposts": 657,
       "replies": 114,
       "quotes": 85,
@@ -980,6 +980,13 @@
   ],
   "news": [
     {
+      "title": "Crypto Exchanges Accelerate Quantum-Resistant Security Upgrades",
+      "url": "https://x.com/i/trending/2135323449732088204",
+      "source": "X",
+      "published_at": "2026-12-22T13:16:23Z",
+      "summary": "Coinbase reports 92% of its Bitcoin now resistant to quantum attacks, with all cold wallets using single-use keys and full coverage planned by end of 2027. MEXC launched a Post-Quantum Security Initiative with a dedicated task force aiming for cold wallet upgrades by Q1 2027, while CEO Vugar Usi urges preparation focused on digital signatures. Quip Network open-sourced hybrid signature tools to foster shared standards, as on-chain data shows Bitcoin's quantum-exposed supply dropping sharply to 27.9% amid holder migrations from exchanges like Binance."
+    },
+    {
       "title": "Crypto Networks Roll Out Quantum-Resistant Signatures Ahead of Threats",
       "url": "https://x.com/i/trending/2134912154109431921",
       "source": "X",
@@ -1111,13 +1118,6 @@
       "source": "X",
       "published_at": "2026-12-14T14:59:37Z",
       "summary": "BlackRock, Fidelity, and others formed the Bitcoin Security Consortium to fund research and review upgrades; developers prioritize post-quantum signatures with drafts due by January 2027, while debating how to handle 6-7 million BTC in vulnerable old addresses."
-    },
-    {
-      "title": "Bitcoin holders move $30 billion from quantum-vulnerable addresses following NSA warning",
-      "url": "https://x.com/i/trending/2132441182701789462",
-      "source": "X",
-      "published_at": "2026-12-14T12:01:06Z",
-      "summary": "Over one week, Bitcoin holders transferred more than $30 billion worth of BTC out of addresses with exposed public keys, reducing the exposed supply share from 35.9% to 33% across over 610,000 transactions. This included nearly $1 billion from dormant 2009-2010 wallets relocated to quantum-safer addresses rather than exchanges. The movement followed a December 2 NSA warning on quantum computing threats."
     }
   ]
 }
