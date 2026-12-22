@@ -1,7 +1,7 @@
 {
   "sample": false,
   "schema_version": 1,
-  "updated_at": "2026-12-22T16:00:55Z",
+  "updated_at": "2026-12-22T16:39:50Z",
   "query_notes": "X search, no retweets: (bitcoin OR btc) + quantum/PQ terms (quantum, post-quantum, bip-360, bip-361, p2mr, shrincs, shrimps, qramp, checksigmux, tripwire, q-day, ml-dsa, sphincs, slh-dsa), relevancy-sorted over the last 14 days and recency-sorted over the last few hours; plus relevancy search of major bitcoin/crypto accounts over the last 5 days; engagement re-checked by id for existing posts; X news: bitcoin quantum. Engagement filter (Parker's rule): score = likes + 2*reposts + 2*quotes + replies, only posts with score >= 100 are included (no grace period for new posts); replies, other-chain quantum posts, and generic crypto-industry posts that do not concern Bitcoin are dropped; posts older than 14 days are dropped.",
   "posts": [
     {
@@ -42,7 +42,7 @@
       "created_at": "2026-12-20T16:01:00Z",
       "text": "Michael Saylor: Bitcoin Needs No Rushed Post-Quantum Upgrade as \"Satoshi's Armor\" Holds\n\nMichael Saylor argued in a new article that Satoshi Nakamoto's ~1.1 million BTC, worth about $50 billion across 21,954 public keys, has remained unbroken for nearly 18 years, serving as Bitcoin's ultimate bounty and early warning beacon. Citing physical energy limits and economics, he said classical computers cannot break Bitcoin's cryptography, while quantum threats remain theoretical. Saylor warned against rushing post-quantum upgrades out of panic, favoring optional, non-hard-fork additions instead.",
       "likes": 114,
-      "reposts": 14,
+      "reposts": 13,
       "replies": 22,
       "quotes": 3,
       "topic_tags": [
@@ -513,7 +513,7 @@
       "author_name": "Zerokiosk",
       "created_at": "2026-12-12T08:56:41Z",
       "text": "Have quantum computers broken Bitcoin? Public information has not confirmed that.\n\nBitcoin developers have prioritized post-quantum signatures and plan to propose related changes.\n\nThe debate is a reminder that both privacy and cryptographic upgrades matter. Zerokiosk focuses on zero-knowledge privacy applications; it does not present them as a quantum-resistant solution.",
-      "likes": 300,
+      "likes": 301,
       "reposts": 63,
       "replies": 99,
       "quotes": 0,
@@ -780,7 +780,7 @@
       "author_name": "Documenting ₿itcoin 📄",
       "created_at": "2026-12-09T12:50:22Z",
       "text": "₿𝗥𝗘𝗔𝗞𝗜𝗡𝗚: Google researches discover it would take 13 quantum computers, that do not exist yet, connected together to break a single Bitcoin key. https://t.co/aC4EJIrvTA",
-      "likes": 3808,
+      "likes": 3809,
       "reposts": 657,
       "replies": 114,
       "quotes": 85,
@@ -843,7 +843,7 @@
       "author_name": "Bitcoin Security Consortium",
       "created_at": "2026-12-09T11:09:07Z",
       "text": "On December 8, researchers at Google Quantum AI published a paper estimating how a network of quantum computers could shorten an attack on elliptic curve cryptography, including the secp256k1 curve Bitcoin uses.\n\nThe paper is a theoretical resource estimate that includes no new machine or experiment, and nothing changes for Bitcoin today.\n\nThe paper shows a way to split the computation across multiple quantum machines. The authors estimate that 13 fault-tolerant quantum computers linked by a quantum network, or 37 linked classically, could recover a private key in about 21 seconds instead of several minutes. In their model, that raises the success rate of intercepting a pending Bitcoin transaction from about 61% to about 96%.\n\nThose numbers describe an attacker who already has that fleet of quantum machines built and primed. Not even one such machine is known to exist today, and most expert estimates do not expect one before the 2030s.\n\nThe technique requires more hardware than earlier estimates, and the 13-machine version depends on quantum networking, which the authors describe as an unresolved technological challenge.\n\nThe durable answer for Bitcoin is hash-based post-quantum signatures. Bitcoin developers have made this their top priority and work is already under way, with an initial design published and draft proposals targeted for the end of January.\n\nHash-based signatures rely only on hash functions, so they are not affected by this result or by recent AI-assisted findings.",
-      "likes": 947,
+      "likes": 948,
       "reposts": 157,
       "replies": 59,
       "quotes": 36,
@@ -945,24 +945,16 @@
         "shrincs",
         "signatures"
       ]
-    },
-    {
-      "id": "2130337581795561697",
-      "url": "https://x.com/DocumentingBTC/status/2130337581795561697",
-      "author_handle": "DocumentingBTC",
-      "author_name": "Documenting ₿itcoin 📄",
-      "created_at": "2026-12-08T16:23:53Z",
-      "text": "Bitcoin has updated its cryptography three times.\n\nIn 2012, to P2SH.\n\nIn 2017, to P2WPKH and P2WSH.\n\nIn 2022, to P2TR.\n\nNext, it can update to post-quantum. https://t.co/619CkHbARy",
-      "likes": 1673,
-      "reposts": 399,
-      "replies": 48,
-      "quotes": 27,
-      "topic_tags": [
-        "signatures"
-      ]
     }
   ],
   "news": [
+    {
+      "title": "Adam Back Predicts Satoshi Nakamoto Will Move Dormant Bitcoin Coins",
+      "url": "https://x.com/i/trending/2135406728883659096",
+      "source": "X",
+      "published_at": "2026-12-22T16:19:26Z",
+      "summary": "Blockstream CEO Adam Back dismissed speculation that Satoshi is dead or lost keys to about 1.1 million BTC from the Patoshi mining pattern, worth around $50 billion. His comments arrived amid debates on quantum computing risks to old addresses with exposed public keys from 2009-2010, where movement could cut vulnerability and quiet lost-coin talk. While some welcome reduced exposure, others fear market shakes or property disputes over the 5% of supply; Back urged calm, calling it a positive step as post-quantum upgrades loom by early 2027."
+    },
     {
       "title": "Bitcoin Custodians Accelerate Quantum-Resistant Upgrades Amid Market Dip",
       "url": "https://x.com/i/trending/2135392634965274864",
@@ -1095,13 +1087,6 @@
       "source": "X",
       "published_at": "2026-12-15T05:57:50Z",
       "summary": "A developer demonstrated the first quantum-proof Bitcoin transaction using a low-cost $5 hardware wallet. The demonstration occurs amid discussions on quantum computing risks to Bitcoin's elliptic curve cryptography, including 6.04 million BTC in exposed public keys and mass migrations of 824,000 BTC from vulnerable addresses in 30 days."
-    },
-    {
-      "title": "Bitcoin Community Races to Protect Network from Quantum Threats",
-      "url": "https://x.com/i/trending/2132099981762806106",
-      "source": "X",
-      "published_at": "2026-12-14T21:50:15Z",
-      "summary": "Major players including BlackRock, Fidelity, Coinbase, and Galaxy Digital formed the Bitcoin Security Consortium, committing $15 million over three years to fund and test post-quantum signature schemes. About 6.35 million BTC, worth nearly $298 billion, have exposed public keys vulnerable to quantum attacks, prompting holders to shift to safer addresses. Cryptographer David Chaum released the open-source Q-Proof tool, enabling users to link Bitcoin to quantum-resistant shadow keys, while Binance founder CZ urged calm, predicting Bitcoin will outpace banks in solving the issue. The efforts highlight coordination between institutions and the community to protect holdings like Satoshi's $50 billion fortune without protocol changes."
     }
   ]
 }
