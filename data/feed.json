@@ -1,7 +1,7 @@
 {
   "sample": false,
   "schema_version": 1,
-  "updated_at": "2026-12-22T16:39:50Z",
+  "updated_at": "2026-12-22T17:07:28Z",
   "query_notes": "X search, no retweets: (bitcoin OR btc) + quantum/PQ terms (quantum, post-quantum, bip-360, bip-361, p2mr, shrincs, shrimps, qramp, checksigmux, tripwire, q-day, ml-dsa, sphincs, slh-dsa), relevancy-sorted over the last 14 days and recency-sorted over the last few hours; plus relevancy search of major bitcoin/crypto accounts over the last 5 days; engagement re-checked by id for existing posts; X news: bitcoin quantum. Engagement filter (Parker's rule): score = likes + 2*reposts + 2*quotes + replies, only posts with score >= 100 are included (no grace period for new posts); replies, other-chain quantum posts, and generic crypto-industry posts that do not concern Bitcoin are dropped; posts older than 14 days are dropped.",
   "posts": [
     {
@@ -295,7 +295,7 @@
       "author_name": "Bitcoin Magazine",
       "created_at": "2026-12-15T23:51:43Z",
       "text": "JUST IN: 625 contributors have now pointed their AI agents at SHRINCS to hunt for flaws in Bitcoin's post-quantum upgrade 👀\n\nAfter 120,671 agent tasks, no critical flaws have been found in the spec ✊ https://t.co/19vV0SXZqh",
-      "likes": 1891,
+      "likes": 1890,
       "reposts": 260,
       "replies": 94,
       "quotes": 31,
@@ -513,7 +513,7 @@
       "author_name": "Zerokiosk",
       "created_at": "2026-12-12T08:56:41Z",
       "text": "Have quantum computers broken Bitcoin? Public information has not confirmed that.\n\nBitcoin developers have prioritized post-quantum signatures and plan to propose related changes.\n\nThe debate is a reminder that both privacy and cryptographic upgrades matter. Zerokiosk focuses on zero-knowledge privacy applications; it does not present them as a quantum-resistant solution.",
-      "likes": 301,
+      "likes": 303,
       "reposts": 63,
       "replies": 99,
       "quotes": 0,
@@ -625,7 +625,7 @@
       "author_name": "Bitcoin Magazine",
       "created_at": "2026-12-09T15:35:14Z",
       "text": "JUST IN: A Bitcoin miner from 2009 has moved 19,300 BTC since December 3rd, but none went to exchanges, according to Cairos Research.\n\n\"Transfers appear consistent with moving coins into newer wallets amid quantum security concerns rather than an immediate exchange sell-off.\" 👏 https://t.co/fdUvPx5Cpy",
-      "likes": 516,
+      "likes": 517,
       "reposts": 68,
       "replies": 65,
       "quotes": 10,
@@ -689,7 +689,7 @@
       "text": "🔥 LATEST: Adam Back says Bitcoin is ahead in quantum security, with quantum-resistant signatures already live on a Bitcoin layer 2 for nine months. https://t.co/hbZKow8gJb",
       "likes": 982,
       "reposts": 90,
-      "replies": 65,
+      "replies": 64,
       "quotes": 6,
       "topic_tags": [
         "signatures"
@@ -751,7 +751,7 @@
       "text": "JUST IN: Google Quantum AI researchers estimate it would take 13 quantum computers (which do not currently exist) to crack a single Bitcoin key in about 21 seconds. 👀 https://t.co/sXXVTLYYK6",
       "likes": 1432,
       "reposts": 181,
-      "replies": 185,
+      "replies": 184,
       "quotes": 62,
       "topic_tags": [
         "q-day",
@@ -949,6 +949,13 @@
   ],
   "news": [
     {
+      "title": "Crypto Industry Races to Shield Against Quantum Threats",
+      "url": "https://x.com/i/trending/2135417056266953166",
+      "source": "X",
+      "published_at": "2026-12-22T16:59:41Z",
+      "summary": "Quip Network open-sourced its post-quantum stack, including hybrid signatures, consensus tools, and smart accounts, to help builders avoid custom bugs and ensure smooth interoperability. Exchanges like MEXC launched initiatives to migrate cold wallets by Q1 2027, while Bitcoin, Ethereum, Solana, and others target 2027 upgrades for quantum-resistant signatures and consensus. Projects like Quantum Resistant Ledger already use hash-based signatures, and the push for shared standards aims to speed ecosystem-wide transitions without hard forks."
+    },
+    {
       "title": "Adam Back Predicts Satoshi Nakamoto Will Move Dormant Bitcoin Coins",
       "url": "https://x.com/i/trending/2135406728883659096",
       "source": "X",
@@ -1080,13 +1087,6 @@
       "source": "X",
       "published_at": "2026-12-15T14:36:17Z",
       "summary": "Discussions in the Bitcoin community highlight concerns over quantum computers potentially breaking Bitcoin's elliptic curve cryptography, prompting migrations of 900,000 BTC from vulnerable addresses and development of quantum-resistant solutions such as hardware wallets and code upgrades. A key debate focuses on whether to freeze Satoshi Nakamoto's approximately 1.1 million BTC in older addresses to prevent potential dumps if compromised, versus preserving Bitcoin's censorship resistance."
-    },
-    {
-      "title": "Developer Sends First Quantum-Proof Bitcoin Transaction Using $5 Hardware Wallet",
-      "url": "https://x.com/i/trending/2132715272842727514",
-      "source": "X",
-      "published_at": "2026-12-15T05:57:50Z",
-      "summary": "A developer demonstrated the first quantum-proof Bitcoin transaction using a low-cost $5 hardware wallet. The demonstration occurs amid discussions on quantum computing risks to Bitcoin's elliptic curve cryptography, including 6.04 million BTC in exposed public keys and mass migrations of 824,000 BTC from vulnerable addresses in 30 days."
     }
   ]
 }
