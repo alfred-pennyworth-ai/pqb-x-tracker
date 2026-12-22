@@ -1,7 +1,7 @@
 {
   "sample": false,
   "schema_version": 1,
-  "updated_at": "2026-12-22T18:33:56Z",
+  "updated_at": "2026-12-22T19:10:07Z",
   "query_notes": "X search, no retweets: (bitcoin OR btc) + quantum/PQ terms (quantum, post-quantum, bip-360, bip-361, p2mr, shrincs, shrimps, qramp, checksigmux, tripwire, q-day, ml-dsa, sphincs, slh-dsa), relevancy-sorted over the last 14 days and recency-sorted over the last few hours; plus relevancy search of major bitcoin/crypto accounts over the last 5 days; engagement re-checked by id for existing posts; X news: bitcoin quantum. Engagement filter (Parker's rule): score = likes + 2*reposts + 2*quotes + replies, only posts with score >= 100 are included (no grace period for new posts); replies, other-chain quantum posts, and generic crypto-industry posts that do not concern Bitcoin are dropped; posts older than 14 days are dropped.",
   "posts": [
     {
@@ -231,7 +231,7 @@
       "author_name": "Cointelegraph",
       "created_at": "2026-12-16T16:01:34Z",
       "text": "🔥 UPDATE: Coinbase starts Bitcoin wallet migration as it advances plans for post-quantum security. https://t.co/jNqbNbHmn0",
-      "likes": 523,
+      "likes": 524,
       "reposts": 43,
       "replies": 24,
       "quotes": 4,
@@ -528,7 +528,7 @@
       "author_name": "Zerokiosk",
       "created_at": "2026-12-12T08:56:41Z",
       "text": "Have quantum computers broken Bitcoin? Public information has not confirmed that.\n\nBitcoin developers have prioritized post-quantum signatures and plan to propose related changes.\n\nThe debate is a reminder that both privacy and cryptographic upgrades matter. Zerokiosk focuses on zero-knowledge privacy applications; it does not present them as a quantum-resistant solution.",
-      "likes": 303,
+      "likes": 307,
       "reposts": 63,
       "replies": 99,
       "quotes": 0,
@@ -948,6 +948,13 @@
   ],
   "news": [
     {
+      "title": "Crypto Industry Races to Quantum-Proof Digital Assets",
+      "url": "https://x.com/i/trending/2135443796095627314",
+      "source": "X",
+      "published_at": "2026-12-22T18:43:55Z",
+      "summary": "The crypto world is stepping up defenses against quantum computers that could crack current encryption, with Coinbase leading by securing most of its Bitcoin holdings and Quip Network open-sourcing tools like hybrid signatures and audited smart accounts. Major chains including Bitcoin, Solana, and Ethereum aim for post-quantum upgrades by 2027, while the Quantum Alliance coordinates standards for wallets and cross-chain compatibility. Exchanges and networks are pushing practical steps, like Quip's dual-signature accounts on chains such as Ethereum and Base, to ensure assets stay protected without halting progress."
+    },
+    {
       "title": "Crypto Industry Races to Shield Against Quantum Threats",
       "url": "https://x.com/i/trending/2135417056266953166",
       "source": "X",
@@ -1079,13 +1086,6 @@
       "source": "X",
       "published_at": "2026-12-15T18:46:27Z",
       "summary": "The SHRINCS post-quantum Bitcoin framework, a hash-based signature scheme using SHA-256, has been officially assigned Bitcoin Improvement Proposal number 363 via GitHub PR #2407. It supports compact stateful signatures of 548 bytes and larger stateless ones of about 5,777 bytes for recovery."
-    },
-    {
-      "title": "Bitcoin Community Debates Quantum Computing Threats to Cryptography and Potential Freezing of Satoshi Nakamoto's Dormant Coins",
-      "url": "https://x.com/i/trending/2132845429704503591",
-      "source": "X",
-      "published_at": "2026-12-15T14:36:17Z",
-      "summary": "Discussions in the Bitcoin community highlight concerns over quantum computers potentially breaking Bitcoin's elliptic curve cryptography, prompting migrations of 900,000 BTC from vulnerable addresses and development of quantum-resistant solutions such as hardware wallets and code upgrades. A key debate focuses on whether to freeze Satoshi Nakamoto's approximately 1.1 million BTC in older addresses to prevent potential dumps if compromised, versus preserving Bitcoin's censorship resistance."
     }
   ]
 }
