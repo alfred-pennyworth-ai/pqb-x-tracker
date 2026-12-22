@@ -1,7 +1,7 @@
 {
   "sample": false,
   "schema_version": 1,
-  "updated_at": "2026-12-22T11:38:48Z",
+  "updated_at": "2026-12-22T12:07:15Z",
   "query_notes": "X search, no retweets: (bitcoin OR btc) + quantum/PQ terms (quantum, post-quantum, bip-360, bip-361, p2mr, shrincs, shrimps, qramp, checksigmux, tripwire, q-day, ml-dsa, sphincs, slh-dsa), relevancy-sorted over the last 14 days and recency-sorted over the last few hours; plus relevancy search of major bitcoin/crypto accounts over the last 5 days; engagement re-checked by id for existing posts; X news: bitcoin quantum. Engagement filter (Parker's rule): score = likes + 2*reposts + 2*quotes + replies, only posts with score >= 100 are included (no grace period for new posts); replies, other-chain quantum posts, and generic crypto-industry posts that do not concern Bitcoin are dropped; posts older than 14 days are dropped.",
   "posts": [
     {
@@ -11,7 +11,7 @@
       "author_name": "Bitcoin Magazine",
       "created_at": "2026-12-20T20:06:07Z",
       "text": "JUST IN: Michael Saylor lays out his rules for any post-quantum Bitcoin upgrade:\n\n• Options, not requirements • No hard forks • No forcing anyone to move coins • Upgrades as insurance\n\n\"There is no reason to rush post-quantum cryptography into Bitcoin.\" https://t.co/EGx2xAud39",
-      "likes": 1441,
+      "likes": 1442,
       "reposts": 173,
       "replies": 121,
       "quotes": 16,
@@ -26,7 +26,7 @@
       "author_name": "Alex 👽",
       "created_at": "2026-12-20T17:25:23Z",
       "text": "How should Bitcoin prepare for quantum computing?\n \nMichael Saylor's take:\n\n- Optional post-quantum signatures\n- No forced coin transfers\n- No hard fork needed\n- Keep existing signatures valid\n\nTreat upgrades as insurance. Take the time to get them right.\n\n66-second recap👇 https://t.co/2bmGWJSIYZ https://t.co/haXEoiKbSl",
-      "likes": 378,
+      "likes": 379,
       "reposts": 54,
       "replies": 25,
       "quotes": 4,
@@ -71,7 +71,7 @@
       "author_name": "Bitcoin News",
       "created_at": "2026-12-19T22:59:25Z",
       "text": "In case you were looking for a simple explanation of Bitcoin’s post-quantum upgrade 😂 https://t.co/1o4rJyoasV",
-      "likes": 284,
+      "likes": 285,
       "reposts": 39,
       "replies": 10,
       "quotes": 5,
@@ -342,7 +342,7 @@
       "author_name": "Binance",
       "created_at": "2026-12-15T14:04:17Z",
       "text": "Is Bitcoin ready for the quantum era?\n\nJoin Bitcoin developers, cryptography researchers and industry experts to explore Bitcoin's roadmap to quantum resistance and what it means for BTC holders.\n\n🎙️ Live on Binance Square &amp; X https://t.co/TY82U1WhiG",
-      "likes": 495,
+      "likes": 496,
       "reposts": 84,
       "replies": 107,
       "quotes": 24,
@@ -372,7 +372,7 @@
       "author_name": "Bitcoin Magazine",
       "created_at": "2026-12-14T13:42:26Z",
       "text": "JUST IN: Bitcoin's proposed post-quantum signature scheme SHRINCS is now being stress-tested by over 500 contributors using AI agents 👀\n\n1,192 findings accepted so far 🫡 https://t.co/ONHeP0OLty",
-      "likes": 2874,
+      "likes": 2875,
       "reposts": 397,
       "replies": 115,
       "quotes": 39,
@@ -625,7 +625,7 @@
       "author_name": "Bitcoin Magazine",
       "created_at": "2026-12-09T15:35:14Z",
       "text": "JUST IN: A Bitcoin miner from 2009 has moved 19,300 BTC since December 3rd, but none went to exchanges, according to Cairos Research.\n\n\"Transfers appear consistent with moving coins into newer wallets amid quantum security concerns rather than an immediate exchange sell-off.\" 👏 https://t.co/fdUvPx5Cpy",
-      "likes": 515,
+      "likes": 516,
       "reposts": 68,
       "replies": 65,
       "quotes": 10,
