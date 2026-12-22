@@ -1,7 +1,7 @@
 {
   "sample": false,
   "schema_version": 1,
-  "updated_at": "2026-12-22T08:00:53Z",
+  "updated_at": "2026-12-22T08:36:23Z",
   "query_notes": "X search, no retweets: (bitcoin OR btc) + quantum/PQ terms (quantum, post-quantum, bip-360, bip-361, p2mr, shrincs, shrimps, qramp, checksigmux, tripwire, q-day, ml-dsa, sphincs, slh-dsa), relevancy-sorted over the last 14 days and recency-sorted over the last few hours; plus relevancy search of major bitcoin/crypto accounts over the last 5 days; engagement re-checked by id for existing posts; X news: bitcoin quantum. Engagement filter (Parker's rule): score = likes + 2*reposts + 2*quotes + replies, only posts with score >= 100 are included (no grace period for new posts); replies, other-chain quantum posts, and generic crypto-industry posts that do not concern Bitcoin are dropped; posts older than 14 days are dropped.",
   "posts": [
     {
@@ -11,9 +11,9 @@
       "author_name": "Bitcoin Magazine",
       "created_at": "2026-12-20T20:06:07Z",
       "text": "JUST IN: Michael Saylor lays out his rules for any post-quantum Bitcoin upgrade:\n\n• Options, not requirements • No hard forks • No forcing anyone to move coins • Upgrades as insurance\n\n\"There is no reason to rush post-quantum cryptography into Bitcoin.\" https://t.co/EGx2xAud39",
-      "likes": 1438,
+      "likes": 1439,
       "reposts": 173,
-      "replies": 119,
+      "replies": 120,
       "quotes": 16,
       "topic_tags": [
         "signatures"
@@ -28,7 +28,7 @@
       "text": "How should Bitcoin prepare for quantum computing?\n \nMichael Saylor's take:\n\n- Optional post-quantum signatures\n- No forced coin transfers\n- No hard fork needed\n- Keep existing signatures valid\n\nTreat upgrades as insurance. Take the time to get them right.\n\n66-second recap👇 https://t.co/2bmGWJSIYZ https://t.co/haXEoiKbSl",
       "likes": 378,
       "reposts": 54,
-      "replies": 24,
+      "replies": 25,
       "quotes": 4,
       "topic_tags": [
         "signatures"
@@ -133,7 +133,7 @@
       "author_name": "Bitcoin Magazine",
       "created_at": "2026-12-18T14:37:37Z",
       "text": "Bitcoin Developers Release “Waystone” Post-Quantum Proposal | BMTV Dec. 18, 2026 https://t.co/Tmw8iwRUXo",
-      "likes": 157,
+      "likes": 156,
       "reposts": 25,
       "replies": 29,
       "quotes": 6,
@@ -718,7 +718,7 @@
       "author_name": "Adam Back",
       "created_at": "2026-12-09T13:15:00Z",
       "text": "for investors interested in bitcoin security, follow the industry association providing guidance and information on bitcoin security, post-quantum, AI from an institutional outlook. follow @BTCconsortium launch members were @strategy @BlackRock @Blockstream @DigitalAssets @arkinvest @galaxyhq @coinbase @blocks @Anchorage",
-      "likes": 2257,
+      "likes": 2256,
       "reposts": 260,
       "replies": 116,
       "quotes": 20,
