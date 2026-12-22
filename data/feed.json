@@ -1,7 +1,7 @@
 {
   "sample": false,
   "schema_version": 1,
-  "updated_at": "2026-12-22T14:35:36Z",
+  "updated_at": "2026-12-22T15:03:52Z",
   "query_notes": "X search, no retweets: (bitcoin OR btc) + quantum/PQ terms (quantum, post-quantum, bip-360, bip-361, p2mr, shrincs, shrimps, qramp, checksigmux, tripwire, q-day, ml-dsa, sphincs, slh-dsa), relevancy-sorted over the last 14 days and recency-sorted over the last few hours; plus relevancy search of major bitcoin/crypto accounts over the last 5 days; engagement re-checked by id for existing posts; X news: bitcoin quantum. Engagement filter (Parker's rule): score = likes + 2*reposts + 2*quotes + replies, only posts with score >= 100 are included (no grace period for new posts); replies, other-chain quantum posts, and generic crypto-industry posts that do not concern Bitcoin are dropped; posts older than 14 days are dropped.",
   "posts": [
     {
@@ -121,7 +121,7 @@
       "created_at": "2026-12-18T19:24:18Z",
       "text": "JUST IN: The odds of Bitcoin implementing a quantum-resistant upgrade by the end of 2027 hits an all-time high of 51% on Polymarket 🚀\n\nNever bet against Bitcoin devs. 👏 https://t.co/HLLBqtrPWY",
       "likes": 2060,
-      "reposts": 217,
+      "reposts": 216,
       "replies": 99,
       "quotes": 14,
       "topic_tags": []
@@ -513,7 +513,7 @@
       "author_name": "Zerokiosk",
       "created_at": "2026-12-12T08:56:41Z",
       "text": "Have quantum computers broken Bitcoin? Public information has not confirmed that.\n\nBitcoin developers have prioritized post-quantum signatures and plan to propose related changes.\n\nThe debate is a reminder that both privacy and cryptographic upgrades matter. Zerokiosk focuses on zero-knowledge privacy applications; it does not present them as a quantum-resistant solution.",
-      "likes": 301,
+      "likes": 300,
       "reposts": 63,
       "replies": 99,
       "quotes": 0,
@@ -958,22 +958,6 @@
       "replies": 48,
       "quotes": 27,
       "topic_tags": [
-        "signatures"
-      ]
-    },
-    {
-      "id": "2130316470441632210",
-      "url": "https://x.com/BitcoinNewsCom/status/2130316470441632210",
-      "author_handle": "BitcoinNewsCom",
-      "author_name": "Bitcoin News",
-      "created_at": "2026-12-08T15:00:00Z",
-      "text": "BITCOIN HAS A LONG HISTORY OF CRYPTOGRAPHIC UPGRADES\n\nBlockstream CEO Adam Back says a post-quantum upgrade would be the fourth major change to how Bitcoin is locked and spent, not the first.\n\n- 2012: P2SH made multisig and more complex scripts practical.\n\n- 2017: SegWit added P2WSH, with a stronger script hash for multi-party setups.\n\n- 2021: Taproot brought Schnorr signatures and better security proofs.\n\nNext, he says, is SHRINCS in a new version of Taproot around 2028. It is a hash-based signature scheme, rooted in Lamport signatures from 1979, that he says holds up against both quantum computers and AI-driven math attacks. Old elliptic-curve signatures would be phased out on an opt-in basis.\n\nHis post came the same day BlackRock, Fidelity, Coinbase and Strategy backed post-quantum work. Back says research on SHRINCS started in summer 2025.",
-      "likes": 215,
-      "reposts": 34,
-      "replies": 12,
-      "quotes": 3,
-      "topic_tags": [
-        "shrincs",
         "signatures"
       ]
     }
