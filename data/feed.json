@@ -1,7 +1,7 @@
 {
   "sample": false,
   "schema_version": 1,
-  "updated_at": "2026-12-23T04:39:11Z",
+  "updated_at": "2026-12-23T05:01:35Z",
   "query_notes": "X search, no retweets: (bitcoin OR btc) + quantum/PQ terms (quantum, post-quantum, bip-360, bip-361, p2mr, shrincs, shrimps, qramp, checksigmux, tripwire, q-day, ml-dsa, sphincs, slh-dsa), relevancy-sorted over the last 14 days and recency-sorted over the last few hours; plus relevancy search of major bitcoin/crypto accounts over the last 5 days; engagement re-checked by id for existing posts; X news: bitcoin quantum. Engagement filter (Parker's rule): score = likes + 2*reposts + 2*quotes + replies, only posts with score >= 100 are included (no grace period for new posts); replies, other-chain quantum posts, and generic crypto-industry posts that do not concern Bitcoin are dropped; posts older than 14 days are dropped.",
   "posts": [
     {
@@ -71,9 +71,9 @@
       "author_name": "The Wolf Of All Streets",
       "created_at": "2026-12-22T22:18:00Z",
       "text": "ANTHROPIC PUBLISHES CLAUDE'S NOTES REVIEWING A PROPOSED BITCOIN $BTC POST-QUANTUM CRYPTOGRAPHY UPGRADE",
-      "likes": 263,
-      "reposts": 11,
-      "replies": 15,
+      "likes": 267,
+      "reposts": 12,
+      "replies": 16,
       "quotes": 1,
       "topic_tags": [
         "signatures"
@@ -209,7 +209,7 @@
       "author_name": "Bitcoin Magazine",
       "created_at": "2026-12-22T20:18:50Z",
       "text": "JUST IN: Bitcoin developer Alloc Init releases \"EPOQUE\", a witness encryption scheme with a path to post-quantum security. 👀\n\nIt \"paves the way for post-quantum Shielded Bitcoin private transfers and custody with no trusted third parties, bridge operators, L2s, or soft forks.\" https://t.co/y68ptBIH5j",
-      "likes": 522,
+      "likes": 525,
       "reposts": 76,
       "replies": 16,
       "quotes": 7,
@@ -240,10 +240,10 @@
       "author_name": "Ash Crypto",
       "created_at": "2026-12-22T20:59:35Z",
       "text": "Bitcoin pumped $2,000 and broke $47,000 after Anthropic published research on making Bitcoin safe from quantum attacks. https://t.co/XG4P1HrMK1",
-      "likes": 2321,
-      "reposts": 244,
-      "replies": 132,
-      "quotes": 18,
+      "likes": 2348,
+      "reposts": 245,
+      "replies": 134,
+      "quotes": 19,
       "topic_tags": [
         "research"
       ]
@@ -588,7 +588,7 @@
       "author_name": "Zerokiosk",
       "created_at": "2026-12-12T08:56:41Z",
       "text": "Have quantum computers broken Bitcoin? Public information has not confirmed that.\n\nBitcoin developers have prioritized post-quantum signatures and plan to propose related changes.\n\nThe debate is a reminder that both privacy and cryptographic upgrades matter. Zerokiosk focuses on zero-knowledge privacy applications; it does not present them as a quantum-resistant solution.",
-      "likes": 310,
+      "likes": 311,
       "reposts": 63,
       "replies": 99,
       "quotes": 0,
@@ -748,7 +748,7 @@
       "text": "NEW: Google Quantum AI researchers estimate a network of future quantum computers could crack a $BTC private key in 21 seconds, fast enough to steal funds before a transaction confirms.\n\nThe hardware doesn't exist yet. Researchers say vulnerable systems will likely transition to post-quantum cryptography before such an attack is possible.",
       "likes": 184,
       "reposts": 32,
-      "replies": 52,
+      "replies": 51,
       "quotes": 20,
       "topic_tags": [
         "q-day",
@@ -904,7 +904,7 @@
       "text": "INTEL: CRACKING A SINGLE BITCOIN KEY COULD REQUIRE 13 QUANTUM COMPUTERS WORKING IN PARALLEL USING TECHNOLOGY AND COMPUTING POWER THAT DOESN'T YET EXIST | PER GOOGLE QUANTUM AI https://t.co/DjdVPSXKN1",
       "likes": 7978,
       "reposts": 1437,
-      "replies": 381,
+      "replies": 380,
       "quotes": 663,
       "topic_tags": [
         "q-day",
