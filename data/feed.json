@@ -1,7 +1,7 @@
 {
   "sample": false,
   "schema_version": 1,
-  "updated_at": "2026-12-23T17:08:42Z",
+  "updated_at": "2026-12-23T17:32:14Z",
   "query_notes": "X search, no retweets: (bitcoin OR btc) + quantum/PQ terms (quantum, post-quantum, bip-360, bip-361, p2mr, shrincs, shrimps, qramp, checksigmux, tripwire, q-day, ml-dsa, sphincs, slh-dsa), relevancy-sorted over the last 14 days and recency-sorted over the last few hours; plus relevancy search of major bitcoin/crypto accounts over the last 5 days; engagement re-checked by id for existing posts; X news: bitcoin quantum. Engagement filter (Parker's rule): score = likes + 2*reposts + 2*quotes + replies, only posts with score >= 100 are included (no grace period for new posts); replies, other-chain quantum posts, and generic crypto-industry posts that do not concern Bitcoin are dropped; posts older than 14 days are dropped.",
   "posts": [
     {
@@ -86,7 +86,7 @@
       "author_name": "Bitcoin Archive",
       "created_at": "2026-12-23T13:34:13Z",
       "text": "🇺🇸 U.S. HOUSE LEADERS URGE IMMEDIATE POST-QUANTUM UPGRADE \n\n• Bipartisan letter sent to bank, payment, and crypto groups.\n\n👉 Bitcoin will move first. https://t.co/PZ3xHWlL8G",
-      "likes": 184,
+      "likes": 187,
       "reposts": 37,
       "replies": 21,
       "quotes": 3,
@@ -225,7 +225,7 @@
       "created_at": "2026-12-22T20:18:50Z",
       "text": "JUST IN: Bitcoin developer Alloc Init releases \"EPOQUE\", a witness encryption scheme with a path to post-quantum security. 👀\n\nIt \"paves the way for post-quantum Shielded Bitcoin private transfers and custody with no trusted third parties, bridge operators, L2s, or soft forks.\" https://t.co/y68ptBIH5j",
       "likes": 643,
-      "reposts": 95,
+      "reposts": 97,
       "replies": 23,
       "quotes": 8,
       "topic_tags": [
@@ -239,7 +239,7 @@
       "author_name": "Doctor Profit 🇨🇭",
       "created_at": "2026-12-23T05:55:49Z",
       "text": "$BTC: The most bullish narrative we have for Bitcoin is the development into a Quantum Resistant network. And this is what I’m talking about since ages, The swap from Standard encryption into BlockChain in all aspects. Wether it’s Tokenized FIAT or Stocks, it’s coming",
-      "likes": 1964,
+      "likes": 1975,
       "reposts": 68,
       "replies": 73,
       "quotes": 2,
@@ -268,8 +268,8 @@
       "author_name": "Ash Crypto",
       "created_at": "2026-12-22T20:59:35Z",
       "text": "Bitcoin pumped $2,000 and broke $47,000 after Anthropic published research on making Bitcoin safe from quantum attacks. https://t.co/XG4P1HrMK1",
-      "likes": 2678,
-      "reposts": 304,
+      "likes": 2685,
+      "reposts": 305,
       "replies": 153,
       "quotes": 21,
       "topic_tags": [
@@ -553,7 +553,7 @@
       "author_name": "IFreqs",
       "created_at": "2026-12-13T08:53:25Z",
       "text": "Quantum-exposed $BTC just fell by 914,000 coins in nine days. That's the fastest drop on record.\n\n\"Exposed\" means the public key is already visible onchain. A strong enough quantum computer could use it to find the private key. No known machine can today.\n\nPer @glassnode:\n\nDec 3: 7.27M BTC (36% of supply)\nDec 12: 6.36M BTC (32%)\n\nExchanges made up about 69% of the drop. On Dec 5, Binance said it's moving cold wallets to fresh addresses.\n\nBut old coins can't all follow. 1.95M BTC has been exposed since before 2015, including about 1.1M linked to Satoshi.\n\nCaveat: a fresh address isn't quantum-proof. Its key shows up once you spend from it.\n\nNext check: the 1.83M BTC still exposed on exchanges.\n\nShould coins that never move be frozen, or left alone?",
-      "likes": 235,
+      "likes": 234,
       "reposts": 1,
       "replies": 86,
       "quotes": 10,
@@ -616,7 +616,7 @@
       "author_name": "Zerokiosk",
       "created_at": "2026-12-12T08:56:41Z",
       "text": "Have quantum computers broken Bitcoin? Public information has not confirmed that.\n\nBitcoin developers have prioritized post-quantum signatures and plan to propose related changes.\n\nThe debate is a reminder that both privacy and cryptographic upgrades matter. Zerokiosk focuses on zero-knowledge privacy applications; it does not present them as a quantum-resistant solution.",
-      "likes": 304,
+      "likes": 305,
       "reposts": 63,
       "replies": 99,
       "quotes": 0,
@@ -702,22 +702,6 @@
       "quotes": 0,
       "topic_tags": [
         "shrincs",
-        "signatures"
-      ]
-    },
-    {
-      "id": "2130712094349668723",
-      "url": "https://x.com/BitcoinNewsCom/status/2130712094349668723",
-      "author_handle": "BitcoinNewsCom",
-      "author_name": "Bitcoin News",
-      "created_at": "2026-12-09T17:12:04Z",
-      "text": "BITCOIN POST-QUANTUM PROPOSAL SEEKS TO PRESERVE USER CHOICE\n\nZEUS founder Evan Kaloudis has put forward a P2MR design that could bridge the divide between Bitcoin developers and community members by introducing post-quantum signatures while preserving the option to use secp256k1 as a standalone spending path.\n\nThe proposal would allow wallet developers and users to choose between seven signature configurations:\n\nSHRINCS (post-quantum)\nSHRINCS + secp256k1\nSHRINCS + P-521\nSHRINCS + secp256k1 + P-521\nsecp256k1 alone\nP-521 alone\nsecp256k1 + P-521\n\nAll signatures within a hybrid configuration would need to verify.\n\n“Bitcoin users have different risk profiles. Wallets should set constraints for their audiences,” Kaloudis explained.\n\nBull Bitcoin founder Francis Pouliot expressed preliminary support for the design, arguing that users and wallet developers should determine their own security trade-offs.\n\n“Protocol devs provide the optionality, wallet devs create the product.”\n\nPouliot also suggested reconsidering the proposed tripwire mechanism, warning that its complexity could become a focal point of opposition and jeopardize the broader upgrade.\n\nMeanwhile, developers behind the original cryptographic upgrade proposal have objected to including a bare secp256k1 path, arguing that its protection would rely on several assumptions:\n\n- Public keys are not treated as public.\n\n- Users never reuse addresses.\n\n- Spending transactions always confirm.\n\n- Breaking secp256k1 remains computationally impractical.\n\nTheir proposal was designed to provide security without relying on these assumptions.\n\nKaloudis’ alternative could offer a compromise: introducing post-quantum security without excluding Satoshi’s original elliptic curve from the new output type, while leaving security trade-offs to users and wallet developers.\n\nThe implementation complexity and security implications of the alternative design remain open questions.",
-      "likes": 69,
-      "reposts": 8,
-      "replies": 16,
-      "quotes": 4,
-      "topic_tags": [
-        "p2mr",
         "signatures"
       ]
     }
