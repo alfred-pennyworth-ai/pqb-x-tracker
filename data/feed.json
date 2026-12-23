@@ -1,7 +1,7 @@
 {
   "sample": false,
   "schema_version": 1,
-  "updated_at": "2026-12-23T02:34:51Z",
+  "updated_at": "2026-12-23T03:02:37Z",
   "query_notes": "X search, no retweets: (bitcoin OR btc) + quantum/PQ terms (quantum, post-quantum, bip-360, bip-361, p2mr, shrincs, shrimps, qramp, checksigmux, tripwire, q-day, ml-dsa, sphincs, slh-dsa), relevancy-sorted over the last 14 days and recency-sorted over the last few hours; plus relevancy search of major bitcoin/crypto accounts over the last 5 days; engagement re-checked by id for existing posts; X news: bitcoin quantum. Engagement filter (Parker's rule): score = likes + 2*reposts + 2*quotes + replies, only posts with score >= 100 are included (no grace period for new posts); replies, other-chain quantum posts, and generic crypto-industry posts that do not concern Bitcoin are dropped; posts older than 14 days are dropped.",
   "posts": [
     {
@@ -11,7 +11,7 @@
       "author_name": "Bitcoin Magazine",
       "created_at": "2026-12-20T20:06:07Z",
       "text": "JUST IN: Michael Saylor lays out his rules for any post-quantum Bitcoin upgrade:\n\n• Options, not requirements • No hard forks • No forcing anyone to move coins • Upgrades as insurance\n\n\"There is no reason to rush post-quantum cryptography into Bitcoin.\" https://t.co/EGx2xAud39",
-      "likes": 1444,
+      "likes": 1443,
       "reposts": 172,
       "replies": 122,
       "quotes": 16,
@@ -50,13 +50,28 @@
       ]
     },
     {
+      "id": "2135140834693525991",
+      "url": "https://x.com/Cointelegraph/status/2135140834693525991",
+      "author_handle": "Cointelegraph",
+      "author_name": "Cointelegraph",
+      "created_at": "2026-12-21T22:30:18Z",
+      "text": "🚨 LATEST: Bitcoin developers aim to publish draft proposals for post-quantum migration by the end of January 2027, according to Grayscale. https://t.co/0zCd0c3vr1",
+      "likes": 227,
+      "reposts": 35,
+      "replies": 35,
+      "quotes": 9,
+      "topic_tags": [
+        "signatures"
+      ]
+    },
+    {
       "id": "2135500125929889949",
       "url": "https://x.com/scottmelker/status/2135500125929889949",
       "author_handle": "scottmelker",
       "author_name": "The Wolf Of All Streets",
       "created_at": "2026-12-22T22:18:00Z",
       "text": "ANTHROPIC PUBLISHES CLAUDE'S NOTES REVIEWING A PROPOSED BITCOIN $BTC POST-QUANTUM CRYPTOGRAPHY UPGRADE",
-      "likes": 238,
+      "likes": 244,
       "reposts": 9,
       "replies": 13,
       "quotes": 1,
@@ -134,7 +149,7 @@
       "author_name": "Bitcoin Magazine",
       "created_at": "2026-12-19T21:56:09Z",
       "text": "JUST IN: Bitcoin developers just unveiled \"Hashstone,\" a new opt-in post-quantum soft fork proposal 👀\n\nUnlike Waystone, it keeps standalone secp256k1 allowed so users keep full choice. https://t.co/BnpqftRcEJ",
-      "likes": 1344,
+      "likes": 1345,
       "reposts": 145,
       "replies": 130,
       "quotes": 29,
@@ -150,7 +165,7 @@
       "author_name": "Bitcoin Magazine",
       "created_at": "2026-12-18T19:24:18Z",
       "text": "JUST IN: The odds of Bitcoin implementing a quantum-resistant upgrade by the end of 2027 hits an all-time high of 51% on Polymarket 🚀\n\nNever bet against Bitcoin devs. 👏 https://t.co/HLLBqtrPWY",
-      "likes": 2059,
+      "likes": 2058,
       "reposts": 216,
       "replies": 99,
       "quotes": 14,
@@ -163,8 +178,8 @@
       "author_name": "Bitcoin Magazine",
       "created_at": "2026-12-18T14:37:37Z",
       "text": "Bitcoin Developers Release “Waystone” Post-Quantum Proposal | BMTV Dec. 18, 2026 https://t.co/Tmw8iwRUXo",
-      "likes": 156,
-      "reposts": 25,
+      "likes": 155,
+      "reposts": 24,
       "replies": 29,
       "quotes": 6,
       "topic_tags": [
@@ -194,7 +209,7 @@
       "author_name": "Bitcoin Magazine",
       "created_at": "2026-12-22T20:18:50Z",
       "text": "JUST IN: Bitcoin developer Alloc Init releases \"EPOQUE\", a witness encryption scheme with a path to post-quantum security. 👀\n\nIt \"paves the way for post-quantum Shielded Bitcoin private transfers and custody with no trusted third parties, bridge operators, L2s, or soft forks.\" https://t.co/y68ptBIH5j",
-      "likes": 495,
+      "likes": 503,
       "reposts": 72,
       "replies": 16,
       "quotes": 5,
@@ -225,9 +240,9 @@
       "author_name": "Ash Crypto",
       "created_at": "2026-12-22T20:59:35Z",
       "text": "Bitcoin pumped $2,000 and broke $47,000 after Anthropic published research on making Bitcoin safe from quantum attacks. https://t.co/XG4P1HrMK1",
-      "likes": 2227,
-      "reposts": 231,
-      "replies": 127,
+      "likes": 2247,
+      "reposts": 235,
+      "replies": 128,
       "quotes": 17,
       "topic_tags": [
         "research"
