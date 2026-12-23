@@ -1,7 +1,7 @@
 {
   "sample": false,
   "schema_version": 1,
-  "updated_at": "2026-12-23T13:02:11Z",
+  "updated_at": "2026-12-23T13:36:57Z",
   "query_notes": "X search, no retweets: (bitcoin OR btc) + quantum/PQ terms (quantum, post-quantum, bip-360, bip-361, p2mr, shrincs, shrimps, qramp, checksigmux, tripwire, q-day, ml-dsa, sphincs, slh-dsa), relevancy-sorted over the last 14 days and recency-sorted over the last few hours; plus relevancy search of major bitcoin/crypto accounts over the last 5 days; engagement re-checked by id for existing posts; X news: bitcoin quantum. Engagement filter (Parker's rule): score = likes + 2*reposts + 2*quotes + replies, only posts with score >= 100 are included (no grace period for new posts); replies, other-chain quantum posts, and generic crypto-industry posts that do not concern Bitcoin are dropped; posts older than 14 days are dropped.",
   "posts": [
     {
@@ -14,7 +14,7 @@
       "likes": 1444,
       "reposts": 172,
       "replies": 122,
-      "quotes": 17,
+      "quotes": 18,
       "topic_tags": [
         "signatures"
       ]
@@ -71,7 +71,7 @@
       "author_name": "The Wolf Of All Streets",
       "created_at": "2026-12-22T22:18:00Z",
       "text": "ANTHROPIC PUBLISHES CLAUDE'S NOTES REVIEWING A PROPOSED BITCOIN $BTC POST-QUANTUM CRYPTOGRAPHY UPGRADE",
-      "likes": 284,
+      "likes": 286,
       "reposts": 12,
       "replies": 17,
       "quotes": 1,
@@ -209,10 +209,10 @@
       "author_name": "Bitcoin Magazine",
       "created_at": "2026-12-22T20:18:50Z",
       "text": "JUST IN: Bitcoin developer Alloc Init releases \"EPOQUE\", a witness encryption scheme with a path to post-quantum security. 👀\n\nIt \"paves the way for post-quantum Shielded Bitcoin private transfers and custody with no trusted third parties, bridge operators, L2s, or soft forks.\" https://t.co/y68ptBIH5j",
-      "likes": 611,
-      "reposts": 91,
+      "likes": 618,
+      "reposts": 92,
       "replies": 23,
-      "quotes": 7,
+      "quotes": 8,
       "topic_tags": [
         "signatures"
       ]
@@ -224,8 +224,8 @@
       "author_name": "Doctor Profit 🇨🇭",
       "created_at": "2026-12-23T05:55:49Z",
       "text": "$BTC: The most bullish narrative we have for Bitcoin is the development into a Quantum Resistant network. And this is what I’m talking about since ages, The swap from Standard encryption into BlockChain in all aspects. Wether it’s Tokenized FIAT or Stocks, it’s coming",
-      "likes": 1621,
-      "reposts": 54,
+      "likes": 1702,
+      "reposts": 60,
       "replies": 66,
       "quotes": 2,
       "topic_tags": []
@@ -253,9 +253,9 @@
       "author_name": "Ash Crypto",
       "created_at": "2026-12-22T20:59:35Z",
       "text": "Bitcoin pumped $2,000 and broke $47,000 after Anthropic published research on making Bitcoin safe from quantum attacks. https://t.co/XG4P1HrMK1",
-      "likes": 2616,
-      "reposts": 291,
-      "replies": 146,
+      "likes": 2627,
+      "reposts": 294,
+      "replies": 147,
       "quotes": 21,
       "topic_tags": [
         "research"
@@ -460,7 +460,7 @@
       "author_name": "Bitcoin Magazine",
       "created_at": "2026-12-14T13:42:26Z",
       "text": "JUST IN: Bitcoin's proposed post-quantum signature scheme SHRINCS is now being stress-tested by over 500 contributors using AI agents 👀\n\n1,192 findings accepted so far 🫡 https://t.co/ONHeP0OLty",
-      "likes": 2874,
+      "likes": 2875,
       "reposts": 397,
       "replies": 115,
       "quotes": 39,
@@ -538,7 +538,7 @@
       "author_name": "IFreqs",
       "created_at": "2026-12-13T08:53:25Z",
       "text": "Quantum-exposed $BTC just fell by 914,000 coins in nine days. That's the fastest drop on record.\n\n\"Exposed\" means the public key is already visible onchain. A strong enough quantum computer could use it to find the private key. No known machine can today.\n\nPer @glassnode:\n\nDec 3: 7.27M BTC (36% of supply)\nDec 12: 6.36M BTC (32%)\n\nExchanges made up about 69% of the drop. On Dec 5, Binance said it's moving cold wallets to fresh addresses.\n\nBut old coins can't all follow. 1.95M BTC has been exposed since before 2015, including about 1.1M linked to Satoshi.\n\nCaveat: a fresh address isn't quantum-proof. Its key shows up once you spend from it.\n\nNext check: the 1.83M BTC still exposed on exchanges.\n\nShould coins that never move be frozen, or left alone?",
-      "likes": 232,
+      "likes": 233,
       "reposts": 1,
       "replies": 86,
       "quotes": 10,
@@ -750,100 +750,6 @@
       "quotes": 4,
       "topic_tags": [
         "signatures"
-      ]
-    },
-    {
-      "id": "2130657210090811408",
-      "url": "https://x.com/CoinDesk/status/2130657210090811408",
-      "author_handle": "CoinDesk",
-      "author_name": "CoinDesk",
-      "created_at": "2026-12-09T13:33:59Z",
-      "text": "NEW: Google Quantum AI researchers estimate a network of future quantum computers could crack a $BTC private key in 21 seconds, fast enough to steal funds before a transaction confirms.\n\nThe hardware doesn't exist yet. Researchers say vulnerable systems will likely transition to post-quantum cryptography before such an attack is possible.",
-      "likes": 184,
-      "reposts": 32,
-      "replies": 51,
-      "quotes": 20,
-      "topic_tags": [
-        "q-day",
-        "research"
-      ]
-    },
-    {
-      "id": "2130657093413741010",
-      "url": "https://x.com/Cointelegraph/status/2130657093413741010",
-      "author_handle": "Cointelegraph",
-      "author_name": "Cointelegraph",
-      "created_at": "2026-12-09T13:33:31Z",
-      "text": "🔥 LATEST: Adam Back says Bitcoin is ahead in quantum security, with quantum-resistant signatures already live on a Bitcoin layer 2 for nine months. https://t.co/hbZKow8gJb",
-      "likes": 981,
-      "reposts": 90,
-      "replies": 64,
-      "quotes": 6,
-      "topic_tags": [
-        "signatures"
-      ]
-    },
-    {
-      "id": "2130653990568558789",
-      "url": "https://x.com/HowToPrompt__/status/2130653990568558789",
-      "author_handle": "HowToPrompt__",
-      "author_name": "How To Prompt",
-      "created_at": "2026-12-09T13:21:11Z",
-      "text": "Google proved they can crack Bitcoin's private keys in 21 seconds.\n\nBy parallelizing Shor’s algorithm, they dropped the online time to recover a private key from 292 seconds down to 21 seconds (and as low as 19 seconds with AI-assisted optimization).\n\nAnd you don’t even need a futuristic \"quantum internet\" to do it:\n\n- 13 quantum-linked machines, OR\n- 37 purely classically linked machines\n\nAnd the scariest part?\n\nYou only have to warm up the machine once.\n\nAn attacker pre-computes the quantum state and sits silently in the mempool. The exact second you hit \"send\" and expose your public key, they crack your private key in 21 seconds and front-run your transaction.\n\nThe warmed-up state isn't even consumed. They can just keep harvesting. Victim after victim. 21 seconds at a time.\n\nLook at what this does to the theoretical success rate of on-spend front-running attacks:\n\n- BTC / BCH: 61.4% → 96.6%\n- LTC: 14.2% → 87.0%\n- ZEC (transparent): 2.0% → 75.7%\n- DOGE: 0.8% → 70.6%\n- ETH: 0.0% → 9.8% (officially in range for the first time)\n\nThink Ethereum is safe because it produces a block every 12 seconds?\n\nThink again.\n\nThe paper spells out a brutal backdoor: MEV + quantum collusion.\n\nWhen enough money is on the line, a malicious validator or MEV builder doesn't need to beat the clock. They just deliberately hold your transaction for 2 blocks (24 seconds), giving their quantum rig all the time it needs to drain your wallet.\n\nTo be clear: fault-tolerant quantum computers at this scale don't exist yet.\n\nBut the math is now locked in.\n\nOne-time addresses won't save you. Private mempools won't save you. Faster block times won't save you.\n\nPost-quantum upgrades aren't a future roadmap item anymore. They’re a race against a 21-second clock.",
-      "likes": 211,
-      "reposts": 60,
-      "replies": 46,
-      "quotes": 16,
-      "topic_tags": [
-        "q-day",
-        "research"
-      ]
-    },
-    {
-      "id": "2130652434112381070",
-      "url": "https://x.com/adam3us/status/2130652434112381070",
-      "author_handle": "adam3us",
-      "author_name": "Adam Back",
-      "created_at": "2026-12-09T13:15:00Z",
-      "text": "for investors interested in bitcoin security, follow the industry association providing guidance and information on bitcoin security, post-quantum, AI from an institutional outlook. follow @BTCconsortium launch members were @strategy @BlackRock @Blockstream @DigitalAssets @arkinvest @galaxyhq @coinbase @blocks @Anchorage",
-      "likes": 2257,
-      "reposts": 260,
-      "replies": 116,
-      "quotes": 20,
-      "topic_tags": [
-        "research"
-      ]
-    },
-    {
-      "id": "2130651443480674614",
-      "url": "https://x.com/scottmelker/status/2130651443480674614",
-      "author_handle": "scottmelker",
-      "author_name": "The Wolf Of All Streets",
-      "created_at": "2026-12-09T13:11:04Z",
-      "text": "GOOGLE QUANTUM AI RESEARCHERS ESTIMATE 13 NETWORKED QUANTUM COMPUTERS COULD CRACK A BITCOIN $BTC PRIVATE KEY IN ABOUT 21 SECONDS\n\nNO MACHINE CAPABLE OF THE ATTACK EXISTS TODAY https://t.co/lpS4qfUxQK",
-      "likes": 237,
-      "reposts": 18,
-      "replies": 63,
-      "quotes": 6,
-      "topic_tags": [
-        "q-day",
-        "research"
-      ]
-    },
-    {
-      "id": "2130650193112477887",
-      "url": "https://x.com/BitcoinMagazine/status/2130650193112477887",
-      "author_handle": "BitcoinMagazine",
-      "author_name": "Bitcoin Magazine",
-      "created_at": "2026-12-09T13:06:06Z",
-      "text": "JUST IN: Google Quantum AI researchers estimate it would take 13 quantum computers (which do not currently exist) to crack a single Bitcoin key in about 21 seconds. 👀 https://t.co/sXXVTLYYK6",
-      "likes": 1432,
-      "reposts": 181,
-      "replies": 182,
-      "quotes": 62,
-      "topic_tags": [
-        "q-day",
-        "research"
       ]
     }
   ],
