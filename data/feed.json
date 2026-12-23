@@ -1,7 +1,7 @@
 {
   "sample": false,
   "schema_version": 1,
-  "updated_at": "2026-12-23T01:39:26Z",
+  "updated_at": "2026-12-23T02:09:02Z",
   "query_notes": "X search, no retweets: (bitcoin OR btc) + quantum/PQ terms (quantum, post-quantum, bip-360, bip-361, p2mr, shrincs, shrimps, qramp, checksigmux, tripwire, q-day, ml-dsa, sphincs, slh-dsa), relevancy-sorted over the last 14 days and recency-sorted over the last few hours; plus relevancy search of major bitcoin/crypto accounts over the last 5 days; engagement re-checked by id for existing posts; X news: bitcoin quantum. Engagement filter (Parker's rule): score = likes + 2*reposts + 2*quotes + replies, only posts with score >= 100 are included (no grace period for new posts); replies, other-chain quantum posts, and generic crypto-industry posts that do not concern Bitcoin are dropped; posts older than 14 days are dropped.",
   "posts": [
     {
@@ -56,7 +56,7 @@
       "author_name": "The Wolf Of All Streets",
       "created_at": "2026-12-22T22:18:00Z",
       "text": "ANTHROPIC PUBLISHES CLAUDE'S NOTES REVIEWING A PROPOSED BITCOIN $BTC POST-QUANTUM CRYPTOGRAPHY UPGRADE",
-      "likes": 223,
+      "likes": 231,
       "reposts": 8,
       "replies": 13,
       "quotes": 1,
@@ -134,7 +134,7 @@
       "author_name": "Bitcoin Magazine",
       "created_at": "2026-12-19T21:56:09Z",
       "text": "JUST IN: Bitcoin developers just unveiled \"Hashstone,\" a new opt-in post-quantum soft fork proposal 👀\n\nUnlike Waystone, it keeps standalone secp256k1 allowed so users keep full choice. https://t.co/BnpqftRcEJ",
-      "likes": 1345,
+      "likes": 1344,
       "reposts": 145,
       "replies": 130,
       "quotes": 29,
@@ -194,8 +194,8 @@
       "author_name": "Bitcoin Magazine",
       "created_at": "2026-12-22T20:18:50Z",
       "text": "JUST IN: Bitcoin developer Alloc Init releases \"EPOQUE\", a witness encryption scheme with a path to post-quantum security. 👀\n\nIt \"paves the way for post-quantum Shielded Bitcoin private transfers and custody with no trusted third parties, bridge operators, L2s, or soft forks.\" https://t.co/y68ptBIH5j",
-      "likes": 475,
-      "reposts": 69,
+      "likes": 487,
+      "reposts": 71,
       "replies": 16,
       "quotes": 5,
       "topic_tags": [
@@ -225,9 +225,9 @@
       "author_name": "Ash Crypto",
       "created_at": "2026-12-22T20:59:35Z",
       "text": "Bitcoin pumped $2,000 and broke $47,000 after Anthropic published research on making Bitcoin safe from quantum attacks. https://t.co/XG4P1HrMK1",
-      "likes": 2163,
-      "reposts": 223,
-      "replies": 123,
+      "likes": 2207,
+      "reposts": 228,
+      "replies": 125,
       "quotes": 17,
       "topic_tags": [
         "research"
