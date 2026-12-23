@@ -1,7 +1,7 @@
 {
   "sample": false,
   "schema_version": 1,
-  "updated_at": "2026-12-23T14:03:32Z",
+  "updated_at": "2026-12-23T14:32:09Z",
   "query_notes": "X search, no retweets: (bitcoin OR btc) + quantum/PQ terms (quantum, post-quantum, bip-360, bip-361, p2mr, shrincs, shrimps, qramp, checksigmux, tripwire, q-day, ml-dsa, sphincs, slh-dsa), relevancy-sorted over the last 14 days and recency-sorted over the last few hours; plus relevancy search of major bitcoin/crypto accounts over the last 5 days; engagement re-checked by id for existing posts; X news: bitcoin quantum. Engagement filter (Parker's rule): score = likes + 2*reposts + 2*quotes + replies, only posts with score >= 100 are included (no grace period for new posts); replies, other-chain quantum posts, and generic crypto-industry posts that do not concern Bitcoin are dropped; posts older than 14 days are dropped.",
   "posts": [
     {
@@ -11,7 +11,7 @@
       "author_name": "Bitcoin Magazine",
       "created_at": "2026-12-20T20:06:07Z",
       "text": "JUST IN: Michael Saylor lays out his rules for any post-quantum Bitcoin upgrade:\n\n• Options, not requirements • No hard forks • No forcing anyone to move coins • Upgrades as insurance\n\n\"There is no reason to rush post-quantum cryptography into Bitcoin.\" https://t.co/EGx2xAud39",
-      "likes": 1444,
+      "likes": 1445,
       "reposts": 172,
       "replies": 122,
       "quotes": 18,
@@ -71,7 +71,7 @@
       "author_name": "The Wolf Of All Streets",
       "created_at": "2026-12-22T22:18:00Z",
       "text": "ANTHROPIC PUBLISHES CLAUDE'S NOTES REVIEWING A PROPOSED BITCOIN $BTC POST-QUANTUM CRYPTOGRAPHY UPGRADE",
-      "likes": 289,
+      "likes": 290,
       "reposts": 12,
       "replies": 17,
       "quotes": 1,
@@ -209,7 +209,7 @@
       "author_name": "Bitcoin Magazine",
       "created_at": "2026-12-22T20:18:50Z",
       "text": "JUST IN: Bitcoin developer Alloc Init releases \"EPOQUE\", a witness encryption scheme with a path to post-quantum security. 👀\n\nIt \"paves the way for post-quantum Shielded Bitcoin private transfers and custody with no trusted third parties, bridge operators, L2s, or soft forks.\" https://t.co/y68ptBIH5j",
-      "likes": 622,
+      "likes": 623,
       "reposts": 92,
       "replies": 23,
       "quotes": 8,
@@ -224,9 +224,9 @@
       "author_name": "Doctor Profit 🇨🇭",
       "created_at": "2026-12-23T05:55:49Z",
       "text": "$BTC: The most bullish narrative we have for Bitcoin is the development into a Quantum Resistant network. And this is what I’m talking about since ages, The swap from Standard encryption into BlockChain in all aspects. Wether it’s Tokenized FIAT or Stocks, it’s coming",
-      "likes": 1749,
-      "reposts": 60,
-      "replies": 67,
+      "likes": 1808,
+      "reposts": 63,
+      "replies": 68,
       "quotes": 2,
       "topic_tags": []
     },
@@ -253,7 +253,7 @@
       "author_name": "Ash Crypto",
       "created_at": "2026-12-22T20:59:35Z",
       "text": "Bitcoin pumped $2,000 and broke $47,000 after Anthropic published research on making Bitcoin safe from quantum attacks. https://t.co/XG4P1HrMK1",
-      "likes": 2634,
+      "likes": 2642,
       "reposts": 295,
       "replies": 150,
       "quotes": 21,
@@ -460,7 +460,7 @@
       "author_name": "Bitcoin Magazine",
       "created_at": "2026-12-14T13:42:26Z",
       "text": "JUST IN: Bitcoin's proposed post-quantum signature scheme SHRINCS is now being stress-tested by over 500 contributors using AI agents 👀\n\n1,192 findings accepted so far 🫡 https://t.co/ONHeP0OLty",
-      "likes": 2875,
+      "likes": 2876,
       "reposts": 397,
       "replies": 115,
       "quotes": 39,
@@ -538,7 +538,7 @@
       "author_name": "IFreqs",
       "created_at": "2026-12-13T08:53:25Z",
       "text": "Quantum-exposed $BTC just fell by 914,000 coins in nine days. That's the fastest drop on record.\n\n\"Exposed\" means the public key is already visible onchain. A strong enough quantum computer could use it to find the private key. No known machine can today.\n\nPer @glassnode:\n\nDec 3: 7.27M BTC (36% of supply)\nDec 12: 6.36M BTC (32%)\n\nExchanges made up about 69% of the drop. On Dec 5, Binance said it's moving cold wallets to fresh addresses.\n\nBut old coins can't all follow. 1.95M BTC has been exposed since before 2015, including about 1.1M linked to Satoshi.\n\nCaveat: a fresh address isn't quantum-proof. Its key shows up once you spend from it.\n\nNext check: the 1.83M BTC still exposed on exchanges.\n\nShould coins that never move be frozen, or left alone?",
-      "likes": 234,
+      "likes": 235,
       "reposts": 1,
       "replies": 86,
       "quotes": 10,
@@ -554,7 +554,7 @@
       "author_name": "Bitcoin Magazine",
       "created_at": "2026-12-13T00:36:38Z",
       "text": "JUST IN: Bitcoin's proposed post-quantum signature scheme SHRINCS is now being stress-tested by AI agents from over 100 contributors 👀\n\n\"Current status: saving bitcoin\" - Nic Carter 🫡 https://t.co/HXU0P5KgF1",
-      "likes": 1638,
+      "likes": 1639,
       "reposts": 247,
       "replies": 136,
       "quotes": 35,
@@ -724,6 +724,13 @@
   ],
   "news": [
     {
+      "title": "Anthropic's AI Notes Spark Bitcoin and Zcash Price Surges",
+      "url": "https://x.com/i/trending/2135253331576799298",
+      "source": "X",
+      "published_at": "2026-12-23T11:44:01Z",
+      "summary": "On December 22, Anthropic released a public repository of cryptography notes written by Claude, including ideas for quantum-resistant upgrades to Bitcoin and Zcash. Bitcoin rose 10% in hours to around $49,580 before pulling back, while Zcash jumped 43% to $845 then eased to $714, still up 15.6% over 24 hours. Coinbase CEO Brian Armstrong noted no immediate threats but urged quick upgrades, as blockchains lead in securing against quantum risks. The swings show how AI lab research now sways crypto prices, even for rough ideas."
+    },
+    {
       "title": "Anthropic Releases Claude's 220+ Crypto Research Notes on Quantum Threats",
       "url": "https://x.com/i/trending/2135469903448785035",
       "source": "X",
@@ -855,13 +862,6 @@
       "source": "X",
       "published_at": "2026-12-17T08:42:44Z",
       "summary": "The exchange aims to make all its stored Bitcoin quantum-resistant by January 19, 2027, using single-use keys that hide public keys longer, with 85 percent protected by late February and full coverage by year's end. No immediate quantum threat exists, but warnings from the NSA and NIST have spurred the crypto sector to develop new tools like SHRINCS signatures and AI-reviewed schemes. Customers don't need to act, as Bitcoin and networks like Solana adapt through migrations and coordination ahead of any real risk."
-    },
-    {
-      "title": "Crypto Trader Kimchi Turns Bullish on Bitcoin Amid Peak Quantum Fears",
-      "url": "https://x.com/i/trending/2133313063931822191",
-      "source": "X",
-      "published_at": "2026-12-16T21:36:57Z",
-      "summary": "Kimchi, a pseudonymous Solana trader and Pump.fun partner, posted that he's now bullish on Bitcoin after long viewing quantum risks as its top long-term danger. With massive capital inflows, industry efforts to counter the threat, and much of the fear already priced into recent selloffs, he sees Bitcoin's scarcity, security, portability, and adoption as unmatched strengths. Community responses ranged from praise as a market bottom signal to skepticism labeling him among 'horsemen of cryptography FUD,' while a related $KIMCHI token swung wildly with an 85% drawdown. Upbit's assessment confirms current quantum tech poses no real threat to Bitcoin keys, highlighting ongoing post-quantum upgrades."
     }
   ]
 }
