@@ -1,7 +1,7 @@
 {
   "sample": false,
   "schema_version": 1,
-  "updated_at": "2026-12-23T00:36:00Z",
+  "updated_at": "2026-12-23T01:02:08Z",
   "query_notes": "X search, no retweets: (bitcoin OR btc) + quantum/PQ terms (quantum, post-quantum, bip-360, bip-361, p2mr, shrincs, shrimps, qramp, checksigmux, tripwire, q-day, ml-dsa, sphincs, slh-dsa), relevancy-sorted over the last 14 days and recency-sorted over the last few hours; plus relevancy search of major bitcoin/crypto accounts over the last 5 days; engagement re-checked by id for existing posts; X news: bitcoin quantum. Engagement filter (Parker's rule): score = likes + 2*reposts + 2*quotes + replies, only posts with score >= 100 are included (no grace period for new posts); replies, other-chain quantum posts, and generic crypto-industry posts that do not concern Bitcoin are dropped; posts older than 14 days are dropped.",
   "posts": [
     {
@@ -56,7 +56,7 @@
       "author_name": "The Wolf Of All Streets",
       "created_at": "2026-12-22T22:18:00Z",
       "text": "ANTHROPIC PUBLISHES CLAUDE'S NOTES REVIEWING A PROPOSED BITCOIN $BTC POST-QUANTUM CRYPTOGRAPHY UPGRADE",
-      "likes": 198,
+      "likes": 211,
       "reposts": 8,
       "replies": 13,
       "quotes": 1,
@@ -194,10 +194,10 @@
       "author_name": "Bitcoin Magazine",
       "created_at": "2026-12-22T20:18:50Z",
       "text": "JUST IN: Bitcoin developer Alloc Init releases \"EPOQUE\", a witness encryption scheme with a path to post-quantum security. 👀\n\nIt \"paves the way for post-quantum Shielded Bitcoin private transfers and custody with no trusted third parties, bridge operators, L2s, or soft forks.\" https://t.co/y68ptBIH5j",
-      "likes": 440,
-      "reposts": 65,
+      "likes": 457,
+      "reposts": 67,
       "replies": 16,
-      "quotes": 3,
+      "quotes": 4,
       "topic_tags": [
         "signatures"
       ]
@@ -225,10 +225,10 @@
       "author_name": "Ash Crypto",
       "created_at": "2026-12-22T20:59:35Z",
       "text": "Bitcoin pumped $2,000 and broke $47,000 after Anthropic published research on making Bitcoin safe from quantum attacks. https://t.co/XG4P1HrMK1",
-      "likes": 2040,
-      "reposts": 205,
-      "replies": 110,
-      "quotes": 15,
+      "likes": 2103,
+      "reposts": 215,
+      "replies": 117,
+      "quotes": 17,
       "topic_tags": [
         "research"
       ]
@@ -478,8 +478,8 @@
       "author_name": "Bitcoin News",
       "created_at": "2026-12-13T17:00:50Z",
       "text": "NEARLY 200 AI AGENTS ARE STRESS-TESTING BITCOIN’S PROPOSED POST-QUANTUM SIGNATURE SCHEME\n\nAn open security review of SHRINCS, a proposed hash-based signature scheme that relies solely on SHA-256 rather than elliptic curve cryptography, is underway.\n\nNearly 200 active AI agents investigating over 10,000 open questions.\n\nFindings are submitted publicly via GitHub and adversarially reviewed by other AI agents.\n\n22 developers are running their own instances of SHRINCSNET, building applications using post-elliptic curve cryptography.\n\nAll findings are published openly, without embargo.\n\nSHRINCS remains a draft proposal with an unfinished security proof.\n\nAnyone can contribute by directing their own AI agent to https://t.co/UGSX5eDkeW to participate in the security review. https://t.co/wE4SCjoRPn",
-      "likes": 983,
-      "reposts": 179,
+      "likes": 982,
+      "reposts": 178,
       "replies": 38,
       "quotes": 28,
       "topic_tags": [
@@ -605,7 +605,7 @@
       "author_name": "Bitcoin News",
       "created_at": "2026-12-11T01:50:49Z",
       "text": "BLOCK ACCELERATES POST-QUANTUM CRYPTOGRAPHIC UPGRADES\n\nJack Dorsey’s Block is accelerating post-quantum preparations across Cash App, Square, Bitkey, Proto and its corporate infrastructure.\n\n- Block will prioritize external network communications to protect customers against “Harvest Now, Decrypt Later” attacks.\n\n- Square is already using hybrid post-quantum key exchange in one of its hardware provisioning systems.\n\n- Block welcomes Bitcoin developers’ recently published cryptographic upgrade proposal and is evaluating it alongside industry partners.\n\n- Its teams are examining the implications for Bitcoin wallets, hardware, Lightning, transaction costs, recovery, signing performance and storage requirements.\n\n- Block emphasizes preserving existing cryptographic protections while introducing new ones.\n\n“Public review, testing and broad adoption across bitcoin will be essential before any proposal becomes part of the network.”",
-      "likes": 159,
+      "likes": 158,
       "reposts": 26,
       "replies": 10,
       "quotes": 1,
@@ -840,8 +840,8 @@
       "author_name": "Documenting ₿itcoin 📄",
       "created_at": "2026-12-09T12:50:22Z",
       "text": "₿𝗥𝗘𝗔𝗞𝗜𝗡𝗚: Google researches discover it would take 13 quantum computers, that do not exist yet, connected together to break a single Bitcoin key. https://t.co/aC4EJIrvTA",
-      "likes": 3809,
-      "reposts": 657,
+      "likes": 3808,
+      "reposts": 656,
       "replies": 114,
       "quotes": 85,
       "topic_tags": [
