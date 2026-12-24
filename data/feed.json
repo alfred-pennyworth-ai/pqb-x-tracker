@@ -1,7 +1,7 @@
 {
   "sample": false,
   "schema_version": 1,
-  "updated_at": "2026-12-24T09:06:55Z",
+  "updated_at": "2026-12-24T09:31:50Z",
   "query_notes": "X search, no retweets: (bitcoin OR btc) + quantum/PQ terms (quantum, post-quantum, bip-360, bip-361, p2mr, shrincs, shrimps, qramp, checksigmux, tripwire, q-day, ml-dsa, sphincs, slh-dsa), relevancy-sorted over the last 14 days and recency-sorted over the last few hours; plus relevancy search of major bitcoin/crypto accounts over the last 5 days; engagement re-checked by id for existing posts; X news: bitcoin quantum. Engagement filter (Parker's rule): score = likes + 2*reposts + 2*quotes + replies, only posts with score >= 100 are included (no grace period for new posts); replies, other-chain quantum posts, and generic crypto-industry posts that do not concern Bitcoin are dropped; posts older than 14 days are dropped.",
   "posts": [
     {
@@ -239,9 +239,9 @@
       "author_name": "Doctor Profit 🇨🇭",
       "created_at": "2026-12-23T05:55:49Z",
       "text": "$BTC: The most bullish narrative we have for Bitcoin is the development into a Quantum Resistant network. And this is what I’m talking about since ages, The swap from Standard encryption into BlockChain in all aspects. Wether it’s Tokenized FIAT or Stocks, it’s coming",
-      "likes": 2257,
+      "likes": 2260,
       "reposts": 79,
-      "replies": 84,
+      "replies": 85,
       "quotes": 2,
       "topic_tags": []
     },
@@ -268,7 +268,7 @@
       "author_name": "Ash Crypto",
       "created_at": "2026-12-22T20:59:35Z",
       "text": "Bitcoin pumped $2,000 and broke $47,000 after Anthropic published research on making Bitcoin safe from quantum attacks. https://t.co/XG4P1HrMK1",
-      "likes": 2809,
+      "likes": 2811,
       "reposts": 318,
       "replies": 163,
       "quotes": 22,
@@ -616,7 +616,7 @@
       "author_name": "Zerokiosk",
       "created_at": "2026-12-12T08:56:41Z",
       "text": "Have quantum computers broken Bitcoin? Public information has not confirmed that.\n\nBitcoin developers have prioritized post-quantum signatures and plan to propose related changes.\n\nThe debate is a reminder that both privacy and cryptographic upgrades matter. Zerokiosk focuses on zero-knowledge privacy applications; it does not present them as a quantum-resistant solution.",
-      "likes": 294,
+      "likes": 292,
       "reposts": 63,
       "replies": 99,
       "quotes": 0,
@@ -712,7 +712,7 @@
       "author_name": "Bitcoin Archive",
       "created_at": "2026-12-23T15:01:45Z",
       "text": "BITCOIN DEV MATT CORALLO DEFENDS POST-QUANTUM UPGRADE PLAN\n\n• Bigger P-521 keys get 4x witness discount\n\n• Fees rise only a double-digit %\n\n• SHRINCS protects unmigrated coins https://t.co/qZguzuWh8b",
-      "likes": 82,
+      "likes": 85,
       "reposts": 3,
       "replies": 16,
       "quotes": 0,
