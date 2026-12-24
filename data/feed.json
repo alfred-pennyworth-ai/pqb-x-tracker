@@ -1,7 +1,7 @@
 {
   "sample": false,
   "schema_version": 1,
-  "updated_at": "2026-12-24T06:35:58Z",
+  "updated_at": "2026-12-24T07:05:10Z",
   "query_notes": "X search, no retweets: (bitcoin OR btc) + quantum/PQ terms (quantum, post-quantum, bip-360, bip-361, p2mr, shrincs, shrimps, qramp, checksigmux, tripwire, q-day, ml-dsa, sphincs, slh-dsa), relevancy-sorted over the last 14 days and recency-sorted over the last few hours; plus relevancy search of major bitcoin/crypto accounts over the last 5 days; engagement re-checked by id for existing posts; X news: bitcoin quantum. Engagement filter (Parker's rule): score = likes + 2*reposts + 2*quotes + replies, only posts with score >= 100 are included (no grace period for new posts); replies, other-chain quantum posts, and generic crypto-industry posts that do not concern Bitcoin are dropped; posts older than 14 days are dropped.",
   "posts": [
     {
@@ -86,9 +86,9 @@
       "author_name": "Bitcoin Archive",
       "created_at": "2026-12-23T13:34:13Z",
       "text": "🇺🇸 U.S. HOUSE LEADERS URGE IMMEDIATE POST-QUANTUM UPGRADE \n\n• Bipartisan letter sent to bank, payment, and crypto groups.\n\n👉 Bitcoin will move first. https://t.co/PZ3xHWlL8G",
-      "likes": 243,
-      "reposts": 46,
-      "replies": 27,
+      "likes": 245,
+      "reposts": 47,
+      "replies": 28,
       "quotes": 3,
       "topic_tags": [
         "signatures"
@@ -224,7 +224,7 @@
       "author_name": "Bitcoin Magazine",
       "created_at": "2026-12-22T20:18:50Z",
       "text": "JUST IN: Bitcoin developer Alloc Init releases \"EPOQUE\", a witness encryption scheme with a path to post-quantum security. 👀\n\nIt \"paves the way for post-quantum Shielded Bitcoin private transfers and custody with no trusted third parties, bridge operators, L2s, or soft forks.\" https://t.co/y68ptBIH5j",
-      "likes": 668,
+      "likes": 669,
       "reposts": 98,
       "replies": 23,
       "quotes": 8,
@@ -239,7 +239,7 @@
       "author_name": "Doctor Profit 🇨🇭",
       "created_at": "2026-12-23T05:55:49Z",
       "text": "$BTC: The most bullish narrative we have for Bitcoin is the development into a Quantum Resistant network. And this is what I’m talking about since ages, The swap from Standard encryption into BlockChain in all aspects. Wether it’s Tokenized FIAT or Stocks, it’s coming",
-      "likes": 2233,
+      "likes": 2235,
       "reposts": 78,
       "replies": 82,
       "quotes": 2,
@@ -268,9 +268,9 @@
       "author_name": "Ash Crypto",
       "created_at": "2026-12-22T20:59:35Z",
       "text": "Bitcoin pumped $2,000 and broke $47,000 after Anthropic published research on making Bitcoin safe from quantum attacks. https://t.co/XG4P1HrMK1",
-      "likes": 2792,
+      "likes": 2797,
       "reposts": 315,
-      "replies": 160,
+      "replies": 161,
       "quotes": 22,
       "topic_tags": [
         "research"
@@ -585,7 +585,7 @@
       "author_name": "Watcher Guru",
       "created_at": "2026-12-12T14:43:25Z",
       "text": "JUST IN: Tether CEO Paolo Ardoino says Bitcoin will soon support post-quantum cryptography.",
-      "likes": 5510,
+      "likes": 5509,
       "reposts": 392,
       "replies": 232,
       "quotes": 57,
@@ -850,18 +850,18 @@
       "summary": "On December 17, contributors like Pieter Wuille and Matt Corallo posted the updated Waystone draft on the Delving Bitcoin forum. It introduces P2MR outputs with 'bc1z' addresses supporting stronger signatures via secp521r1 curves, hash-based SHRINCS for quantum protection, or hybrids—deliberately excluding standalone secp256k1 to signal tougher security. The team removed the 'tripwire' mechanism after feedback showed it could hinder adoption, making SHRINCS recommended instead. While some prefer flexibility like in the rival Hashcover idea, Waystone aims for practical steps toward future-proofing Bitcoin's cryptography through broad community review."
     },
     {
+      "title": "Jake Paul Sells All Bitcoin at $82,000 Over Quantum Hack Fears",
+      "url": "https://x.com/i/trending/2133975304461050009",
+      "source": "X",
+      "published_at": "2026-12-19T18:07:50Z",
+      "summary": "In a December video, the boxer explained he sold everything after fears of Bitcoin being hacked by quantum computing spread widely, predicting a price crash that soon followed. Bitcoin dropped below $42,000 amid U.S. agency warnings on encryption risks, though no keys have been broken and upgrades are in progress. Paul later clarified Bitcoin has fixes coming and the math doesn't fully match its cryptography, while observers saw his exit as a classic buy signal at the market bottom."
+    },
+    {
       "title": "Microsoft Speeds Up Post-Quantum Crypto Shift to 2027 Amid AI Risks",
       "url": "https://x.com/i/trending/2134077315877597627",
       "source": "X",
       "published_at": "2026-12-19T00:13:38Z",
       "summary": "Microsoft moved its post-quantum cryptography deadline for key products to the end of 2027, two years ahead of the original 2029 target, due to AI-driven threats like 'harvest now, decrypt later' attacks. The company will release tools in early 2027 to help organizations upgrade and joined the Linux Foundation's alliance for better standards. Meanwhile, Anchorage Digital demonstrated Bitcoin transactions using post-quantum signatures on the mainnet, proving resilience without network changes, as other firms like Amazon and Google also accelerate protections."
-    },
-    {
-      "title": "Anchorage Digital settles post-quantum Bitcoin transaction on mainnet without protocol upgrade",
-      "url": "https://x.com/i/trending/2133998537159614831",
-      "source": "X",
-      "published_at": "2026-12-18T19:01:22Z",
-      "summary": "Anchorage Digital successfully moved real Bitcoin through a quantum-resistant vault using hardware security modules, with cryptographic secrets never leaving the HSM. The tests included two methods: one taking 58 minutes with rented GPUs costing under $50, and another with Espresso Systems taking under 6 seconds without GPUs. The transactions were recorded in Bitcoin block 978,800 and emphasized as research proofs-of-concept, not production services."
     }
   ]
 }
