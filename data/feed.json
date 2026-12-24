@@ -1,7 +1,7 @@
 {
   "sample": false,
   "schema_version": 1,
-  "updated_at": "2026-12-24T13:33:55Z",
+  "updated_at": "2026-12-24T14:05:31Z",
   "query_notes": "X search, no retweets: (bitcoin OR btc) + quantum/PQ terms (quantum, post-quantum, bip-360, bip-361, p2mr, shrincs, shrimps, qramp, checksigmux, tripwire, q-day, ml-dsa, sphincs, slh-dsa), relevancy-sorted over the last 14 days and recency-sorted over the last few hours; plus relevancy search of major bitcoin/crypto accounts over the last 5 days; engagement re-checked by id for existing posts; X news: bitcoin quantum. Engagement filter (Parker's rule): score = likes + 2*reposts + 2*quotes + replies, only posts with score >= 100 are included (no grace period for new posts); replies, other-chain quantum posts, and generic crypto-industry posts that do not concern Bitcoin are dropped; posts older than 14 days are dropped.",
   "posts": [
     {
@@ -12,7 +12,7 @@
       "created_at": "2026-12-20T20:06:07Z",
       "text": "JUST IN: Michael Saylor lays out his rules for any post-quantum Bitcoin upgrade:\n\n• Options, not requirements • No hard forks • No forcing anyone to move coins • Upgrades as insurance\n\n\"There is no reason to rush post-quantum cryptography into Bitcoin.\" https://t.co/EGx2xAud39",
       "likes": 1444,
-      "reposts": 172,
+      "reposts": 173,
       "replies": 122,
       "quotes": 18,
       "topic_tags": [
@@ -165,7 +165,7 @@
       "created_at": "2026-12-19T21:56:09Z",
       "text": "JUST IN: Bitcoin developers just unveiled \"Hashstone,\" a new opt-in post-quantum soft fork proposal 👀\n\nUnlike Waystone, it keeps standalone secp256k1 allowed so users keep full choice. https://t.co/BnpqftRcEJ",
       "likes": 1345,
-      "reposts": 145,
+      "reposts": 146,
       "replies": 130,
       "quotes": 29,
       "topic_tags": [
@@ -181,7 +181,7 @@
       "created_at": "2026-12-18T19:24:18Z",
       "text": "JUST IN: The odds of Bitcoin implementing a quantum-resistant upgrade by the end of 2027 hits an all-time high of 51% on Polymarket 🚀\n\nNever bet against Bitcoin devs. 👏 https://t.co/HLLBqtrPWY",
       "likes": 2058,
-      "reposts": 216,
+      "reposts": 217,
       "replies": 99,
       "quotes": 15,
       "topic_tags": []
@@ -225,7 +225,7 @@
       "created_at": "2026-12-22T20:18:50Z",
       "text": "JUST IN: Bitcoin developer Alloc Init releases \"EPOQUE\", a witness encryption scheme with a path to post-quantum security. 👀\n\nIt \"paves the way for post-quantum Shielded Bitcoin private transfers and custody with no trusted third parties, bridge operators, L2s, or soft forks.\" https://t.co/y68ptBIH5j",
       "likes": 670,
-      "reposts": 98,
+      "reposts": 99,
       "replies": 23,
       "quotes": 8,
       "topic_tags": [
@@ -239,7 +239,7 @@
       "author_name": "Doctor Profit 🇨🇭",
       "created_at": "2026-12-23T05:55:49Z",
       "text": "$BTC: The most bullish narrative we have for Bitcoin is the development into a Quantum Resistant network. And this is what I’m talking about since ages, The swap from Standard encryption into BlockChain in all aspects. Wether it’s Tokenized FIAT or Stocks, it’s coming",
-      "likes": 2287,
+      "likes": 2289,
       "reposts": 82,
       "replies": 86,
       "quotes": 2,
@@ -399,7 +399,7 @@
       "created_at": "2026-12-15T23:51:43Z",
       "text": "JUST IN: 625 contributors have now pointed their AI agents at SHRINCS to hunt for flaws in Bitcoin's post-quantum upgrade 👀\n\nAfter 120,671 agent tasks, no critical flaws have been found in the spec ✊ https://t.co/19vV0SXZqh",
       "likes": 1890,
-      "reposts": 260,
+      "reposts": 261,
       "replies": 94,
       "quotes": 31,
       "topic_tags": [
@@ -415,7 +415,7 @@
       "created_at": "2026-12-15T17:20:48Z",
       "text": "JUST IN: Post-quantum Bitcoin framework SHRINCS has been officially assigned BIP 363 👀\n\nThings are progressing quickly! 🚀 https://t.co/uPipfLUHyP",
       "likes": 3598,
-      "reposts": 487,
+      "reposts": 488,
       "replies": 115,
       "quotes": 57,
       "topic_tags": [
@@ -476,7 +476,7 @@
       "created_at": "2026-12-14T13:42:26Z",
       "text": "JUST IN: Bitcoin's proposed post-quantum signature scheme SHRINCS is now being stress-tested by over 500 contributors using AI agents 👀\n\n1,192 findings accepted so far 🫡 https://t.co/ONHeP0OLty",
       "likes": 2876,
-      "reposts": 397,
+      "reposts": 398,
       "replies": 115,
       "quotes": 39,
       "topic_tags": [
@@ -570,7 +570,7 @@
       "created_at": "2026-12-13T00:36:38Z",
       "text": "JUST IN: Bitcoin's proposed post-quantum signature scheme SHRINCS is now being stress-tested by AI agents from over 100 contributors 👀\n\n\"Current status: saving bitcoin\" - Nic Carter 🫡 https://t.co/HXU0P5KgF1",
       "likes": 1639,
-      "reposts": 247,
+      "reposts": 248,
       "replies": 136,
       "quotes": 35,
       "topic_tags": [
@@ -616,7 +616,7 @@
       "author_name": "Zerokiosk",
       "created_at": "2026-12-12T08:56:41Z",
       "text": "Have quantum computers broken Bitcoin? Public information has not confirmed that.\n\nBitcoin developers have prioritized post-quantum signatures and plan to propose related changes.\n\nThe debate is a reminder that both privacy and cryptographic upgrades matter. Zerokiosk focuses on zero-knowledge privacy applications; it does not present them as a quantum-resistant solution.",
-      "likes": 293,
+      "likes": 294,
       "reposts": 63,
       "replies": 99,
       "quotes": 0,
@@ -633,7 +633,7 @@
       "created_at": "2026-12-11T18:11:52Z",
       "text": "JUST IN: Bitcoin Core contributor jarolrod says they completed what he believes is the first post-quantum SHRINCS multisig transaction 👀\n\nDevelopers are moving with insane speed 👏 https://t.co/0dqDCni2Lo",
       "likes": 972,
-      "reposts": 153,
+      "reposts": 154,
       "replies": 55,
       "quotes": 22,
       "topic_tags": [
@@ -723,6 +723,13 @@
     }
   ],
   "news": [
+    {
+      "title": "Bitcoin Hits $48,000 as Platforms Boost Quantum Security",
+      "url": "https://x.com/i/trending/2135033554702864633",
+      "source": "X",
+      "published_at": "2026-12-24T13:37:39Z",
+      "summary": "Exchanges like Gemini, Binance, and Coinbase have moved around 1.8 million BTC to quantum-resistant addresses in the past month, dropping exposed supply to a record low. Gemini now holds 99.87% of its Bitcoin securely, while Binance cut its exposed holdings from 81% to 21% and funded a $10 million post-quantum program. Ripple sped up its quantum-resistant plans for XRP to 2027. Coinbase CEO Brian Armstrong tied the upgrades to decentralization, saying crypto ensures 'money nobody can freeze' amid rising concerns over control and freedom."
+    },
     {
       "title": "Gemini and Binance Move Billions in Crypto to Quantum-Safe Addresses",
       "url": "https://x.com/i/trending/2136061922604712335",
@@ -855,13 +862,6 @@
       "source": "X",
       "published_at": "2026-12-19T20:20:56Z",
       "summary": "On December 17, contributors like Pieter Wuille and Matt Corallo posted the updated Waystone draft on the Delving Bitcoin forum. It introduces P2MR outputs with 'bc1z' addresses supporting stronger signatures via secp521r1 curves, hash-based SHRINCS for quantum protection, or hybrids—deliberately excluding standalone secp256k1 to signal tougher security. The team removed the 'tripwire' mechanism after feedback showed it could hinder adoption, making SHRINCS recommended instead. While some prefer flexibility like in the rival Hashcover idea, Waystone aims for practical steps toward future-proofing Bitcoin's cryptography through broad community review."
-    },
-    {
-      "title": "Jake Paul Sells All Bitcoin at $82,000 Over Quantum Hack Fears",
-      "url": "https://x.com/i/trending/2133975304461050009",
-      "source": "X",
-      "published_at": "2026-12-19T18:07:50Z",
-      "summary": "In a December video, the boxer explained he sold everything after fears of Bitcoin being hacked by quantum computing spread widely, predicting a price crash that soon followed. Bitcoin dropped below $42,000 amid U.S. agency warnings on encryption risks, though no keys have been broken and upgrades are in progress. Paul later clarified Bitcoin has fixes coming and the math doesn't fully match its cryptography, while observers saw his exit as a classic buy signal at the market bottom."
     }
   ]
 }
