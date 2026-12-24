@@ -1,7 +1,7 @@
 {
   "sample": false,
   "schema_version": 1,
-  "updated_at": "2026-12-24T11:09:02Z",
+  "updated_at": "2026-12-24T11:39:40Z",
   "query_notes": "X search, no retweets: (bitcoin OR btc) + quantum/PQ terms (quantum, post-quantum, bip-360, bip-361, p2mr, shrincs, shrimps, qramp, checksigmux, tripwire, q-day, ml-dsa, sphincs, slh-dsa), relevancy-sorted over the last 14 days and recency-sorted over the last few hours; plus relevancy search of major bitcoin/crypto accounts over the last 5 days; engagement re-checked by id for existing posts; X news: bitcoin quantum. Engagement filter (Parker's rule): score = likes + 2*reposts + 2*quotes + replies, only posts with score >= 100 are included (no grace period for new posts); replies, other-chain quantum posts, and generic crypto-industry posts that do not concern Bitcoin are dropped; posts older than 14 days are dropped.",
   "posts": [
     {
@@ -86,9 +86,9 @@
       "author_name": "Bitcoin Archive",
       "created_at": "2026-12-23T13:34:13Z",
       "text": "🇺🇸 U.S. HOUSE LEADERS URGE IMMEDIATE POST-QUANTUM UPGRADE \n\n• Bipartisan letter sent to bank, payment, and crypto groups.\n\n👉 Bitcoin will move first. https://t.co/PZ3xHWlL8G",
-      "likes": 252,
+      "likes": 254,
       "reposts": 49,
-      "replies": 28,
+      "replies": 29,
       "quotes": 3,
       "topic_tags": [
         "signatures"
@@ -239,7 +239,7 @@
       "author_name": "Doctor Profit 🇨🇭",
       "created_at": "2026-12-23T05:55:49Z",
       "text": "$BTC: The most bullish narrative we have for Bitcoin is the development into a Quantum Resistant network. And this is what I’m talking about since ages, The swap from Standard encryption into BlockChain in all aspects. Wether it’s Tokenized FIAT or Stocks, it’s coming",
-      "likes": 2273,
+      "likes": 2275,
       "reposts": 81,
       "replies": 86,
       "quotes": 2,
@@ -268,7 +268,7 @@
       "author_name": "Ash Crypto",
       "created_at": "2026-12-22T20:59:35Z",
       "text": "Bitcoin pumped $2,000 and broke $47,000 after Anthropic published research on making Bitcoin safe from quantum attacks. https://t.co/XG4P1HrMK1",
-      "likes": 2814,
+      "likes": 2815,
       "reposts": 319,
       "replies": 163,
       "quotes": 22,
@@ -712,7 +712,7 @@
       "author_name": "Bitcoin Archive",
       "created_at": "2026-12-23T15:01:45Z",
       "text": "BITCOIN DEV MATT CORALLO DEFENDS POST-QUANTUM UPGRADE PLAN\n\n• Bigger P-521 keys get 4x witness discount\n\n• Fees rise only a double-digit %\n\n• SHRINCS protects unmigrated coins https://t.co/qZguzuWh8b",
-      "likes": 87,
+      "likes": 88,
       "reposts": 3,
       "replies": 16,
       "quotes": 0,
@@ -723,6 +723,13 @@
     }
   ],
   "news": [
+    {
+      "title": "Gemini and Binance Move Billions in Crypto to Quantum-Safe Addresses",
+      "url": "https://x.com/i/trending/2136061922604712335",
+      "source": "X",
+      "published_at": "2026-12-24T11:35:06Z",
+      "summary": "Gemini completed a major migration, moving 99.87% of its Bitcoin, Zcash, Dogecoin, Litecoin, and Bitcoin Cash to fresh addresses with unexposed public keys. Binance is following suit by batching assets into new cold wallets and launching a $10 million program to fund post-quantum research for Bitcoin Core, Ethereum, and others. This industry-wide effort has reduced exposed Bitcoin supply to record lows, with no action needed from users and clear warnings against scams."
+    },
     {
       "title": "Crypto Projects Accelerate Quantum-Resistant Defenses with Major Moves",
       "url": "https://x.com/i/trending/2135971059610644489",
@@ -855,13 +862,6 @@
       "source": "X",
       "published_at": "2026-12-19T18:07:50Z",
       "summary": "In a December video, the boxer explained he sold everything after fears of Bitcoin being hacked by quantum computing spread widely, predicting a price crash that soon followed. Bitcoin dropped below $42,000 amid U.S. agency warnings on encryption risks, though no keys have been broken and upgrades are in progress. Paul later clarified Bitcoin has fixes coming and the math doesn't fully match its cryptography, while observers saw his exit as a classic buy signal at the market bottom."
-    },
-    {
-      "title": "Microsoft Speeds Up Post-Quantum Crypto Shift to 2027 Amid AI Risks",
-      "url": "https://x.com/i/trending/2134077315877597627",
-      "source": "X",
-      "published_at": "2026-12-19T00:13:38Z",
-      "summary": "Microsoft moved its post-quantum cryptography deadline for key products to the end of 2027, two years ahead of the original 2029 target, due to AI-driven threats like 'harvest now, decrypt later' attacks. The company will release tools in early 2027 to help organizations upgrade and joined the Linux Foundation's alliance for better standards. Meanwhile, Anchorage Digital demonstrated Bitcoin transactions using post-quantum signatures on the mainnet, proving resilience without network changes, as other firms like Amazon and Google also accelerate protections."
     }
   ]
 }
