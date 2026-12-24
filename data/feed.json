@@ -1,7 +1,7 @@
 {
   "sample": false,
   "schema_version": 1,
-  "updated_at": "2026-12-24T06:07:37Z",
+  "updated_at": "2026-12-24T06:35:58Z",
   "query_notes": "X search, no retweets: (bitcoin OR btc) + quantum/PQ terms (quantum, post-quantum, bip-360, bip-361, p2mr, shrincs, shrimps, qramp, checksigmux, tripwire, q-day, ml-dsa, sphincs, slh-dsa), relevancy-sorted over the last 14 days and recency-sorted over the last few hours; plus relevancy search of major bitcoin/crypto accounts over the last 5 days; engagement re-checked by id for existing posts; X news: bitcoin quantum. Engagement filter (Parker's rule): score = likes + 2*reposts + 2*quotes + replies, only posts with score >= 100 are included (no grace period for new posts); replies, other-chain quantum posts, and generic crypto-industry posts that do not concern Bitcoin are dropped; posts older than 14 days are dropped.",
   "posts": [
     {
@@ -26,7 +26,7 @@
       "author_name": "Cointelegraph",
       "created_at": "2026-12-18T17:30:38Z",
       "text": "🔥 UPDATE: Trezor is ready to support post-quantum Bitcoin signing once the network adopts it, says Trezor's Tomas Susanka. https://t.co/glFIwwYzqp",
-      "likes": 1186,
+      "likes": 1185,
       "reposts": 82,
       "replies": 46,
       "quotes": 7,
@@ -86,9 +86,9 @@
       "author_name": "Bitcoin Archive",
       "created_at": "2026-12-23T13:34:13Z",
       "text": "🇺🇸 U.S. HOUSE LEADERS URGE IMMEDIATE POST-QUANTUM UPGRADE \n\n• Bipartisan letter sent to bank, payment, and crypto groups.\n\n👉 Bitcoin will move first. https://t.co/PZ3xHWlL8G",
-      "likes": 240,
+      "likes": 243,
       "reposts": 46,
-      "replies": 26,
+      "replies": 27,
       "quotes": 3,
       "topic_tags": [
         "signatures"
@@ -239,8 +239,8 @@
       "author_name": "Doctor Profit 🇨🇭",
       "created_at": "2026-12-23T05:55:49Z",
       "text": "$BTC: The most bullish narrative we have for Bitcoin is the development into a Quantum Resistant network. And this is what I’m talking about since ages, The swap from Standard encryption into BlockChain in all aspects. Wether it’s Tokenized FIAT or Stocks, it’s coming",
-      "likes": 2228,
-      "reposts": 77,
+      "likes": 2233,
+      "reposts": 78,
       "replies": 82,
       "quotes": 2,
       "topic_tags": []
@@ -268,8 +268,8 @@
       "author_name": "Ash Crypto",
       "created_at": "2026-12-22T20:59:35Z",
       "text": "Bitcoin pumped $2,000 and broke $47,000 after Anthropic published research on making Bitcoin safe from quantum attacks. https://t.co/XG4P1HrMK1",
-      "likes": 2787,
-      "reposts": 314,
+      "likes": 2792,
+      "reposts": 315,
       "replies": 160,
       "quotes": 22,
       "topic_tags": [
@@ -523,7 +523,7 @@
       "text": "NEARLY 200 AI AGENTS ARE STRESS-TESTING BITCOIN’S PROPOSED POST-QUANTUM SIGNATURE SCHEME\n\nAn open security review of SHRINCS, a proposed hash-based signature scheme that relies solely on SHA-256 rather than elliptic curve cryptography, is underway.\n\nNearly 200 active AI agents investigating over 10,000 open questions.\n\nFindings are submitted publicly via GitHub and adversarially reviewed by other AI agents.\n\n22 developers are running their own instances of SHRINCSNET, building applications using post-elliptic curve cryptography.\n\nAll findings are published openly, without embargo.\n\nSHRINCS remains a draft proposal with an unfinished security proof.\n\nAnyone can contribute by directing their own AI agent to https://t.co/UGSX5eDkeW to participate in the security review. https://t.co/wE4SCjoRPn",
       "likes": 982,
       "reposts": 178,
-      "replies": 38,
+      "replies": 37,
       "quotes": 28,
       "topic_tags": [
         "shrincs",
@@ -585,7 +585,7 @@
       "author_name": "Watcher Guru",
       "created_at": "2026-12-12T14:43:25Z",
       "text": "JUST IN: Tether CEO Paolo Ardoino says Bitcoin will soon support post-quantum cryptography.",
-      "likes": 5511,
+      "likes": 5510,
       "reposts": 392,
       "replies": 232,
       "quotes": 57,
@@ -699,6 +699,22 @@
       "likes": 303,
       "reposts": 18,
       "replies": 25,
+      "quotes": 0,
+      "topic_tags": [
+        "shrincs",
+        "signatures"
+      ]
+    },
+    {
+      "id": "2135752726768210088",
+      "url": "https://x.com/BitcoinArchive/status/2135752726768210088",
+      "author_handle": "BitcoinArchive",
+      "author_name": "Bitcoin Archive",
+      "created_at": "2026-12-23T15:01:45Z",
+      "text": "BITCOIN DEV MATT CORALLO DEFENDS POST-QUANTUM UPGRADE PLAN\n\n• Bigger P-521 keys get 4x witness discount\n\n• Fees rise only a double-digit %\n\n• SHRINCS protects unmigrated coins https://t.co/qZguzuWh8b",
+      "likes": 78,
+      "reposts": 3,
+      "replies": 16,
       "quotes": 0,
       "topic_tags": [
         "shrincs",
@@ -827,6 +843,13 @@
       "summary": "Hashstone is an opt-in soft fork that introduces Pay-to-Merkle-Root outputs, SHRINCS hash-based signatures, and P-521 curve verification to guard against quantum threats and potential ECC weaknesses highlighted in December 2026 AI lab reports. Unlike the competing Waystone, it allows standalone use of Bitcoin's existing secp256k1 curve, hybrids, or the new options, prioritizing user choice. Developers like benthecarman switched support for its simplicity, though Matt Corallo worries it risks exposure by hiding keys instead of mandating stronger crypto upfront."
     },
     {
+      "title": "Bitcoin Developers Release Revised Waystone Proposal Without Tripwire",
+      "url": "https://x.com/i/trending/2133699317026242935",
+      "source": "X",
+      "published_at": "2026-12-19T20:20:56Z",
+      "summary": "On December 17, contributors like Pieter Wuille and Matt Corallo posted the updated Waystone draft on the Delving Bitcoin forum. It introduces P2MR outputs with 'bc1z' addresses supporting stronger signatures via secp521r1 curves, hash-based SHRINCS for quantum protection, or hybrids—deliberately excluding standalone secp256k1 to signal tougher security. The team removed the 'tripwire' mechanism after feedback showed it could hinder adoption, making SHRINCS recommended instead. While some prefer flexibility like in the rival Hashcover idea, Waystone aims for practical steps toward future-proofing Bitcoin's cryptography through broad community review."
+    },
+    {
       "title": "Microsoft Speeds Up Post-Quantum Crypto Shift to 2027 Amid AI Risks",
       "url": "https://x.com/i/trending/2134077315877597627",
       "source": "X",
@@ -839,13 +862,6 @@
       "source": "X",
       "published_at": "2026-12-18T19:01:22Z",
       "summary": "Anchorage Digital successfully moved real Bitcoin through a quantum-resistant vault using hardware security modules, with cryptographic secrets never leaving the HSM. The tests included two methods: one taking 58 minutes with rented GPUs costing under $50, and another with Espresso Systems taking under 6 seconds without GPUs. The transactions were recorded in Bitcoin block 978,800 and emphasized as research proofs-of-concept, not production services."
-    },
-    {
-      "title": "Jake Paul Sells All Bitcoin at $82,000 Over Quantum Hack Fears",
-      "url": "https://x.com/i/trending/2133975304461050009",
-      "source": "X",
-      "published_at": "2026-12-18T17:33:18Z",
-      "summary": "The boxer and YouTuber sold at around $82,000, explaining that perception often trumps facts amid rumors of future quantum computers breaking Bitcoin wallets. Bitcoin has since plunged over 60% to near $45,000 as of December 18, 2026, with experts noting no immediate quantum threat but developers prepping post-quantum upgrades by early 2027. Crypto circles buzzed with memes, some calling it a bottom signal while others mocked his timing and entertainment background."
     }
   ]
 }
