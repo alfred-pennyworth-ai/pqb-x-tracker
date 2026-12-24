@@ -1,7 +1,7 @@
 {
   "sample": false,
   "schema_version": 1,
-  "updated_at": "2026-12-24T05:32:08Z",
+  "updated_at": "2026-12-24T06:07:37Z",
   "query_notes": "X search, no retweets: (bitcoin OR btc) + quantum/PQ terms (quantum, post-quantum, bip-360, bip-361, p2mr, shrincs, shrimps, qramp, checksigmux, tripwire, q-day, ml-dsa, sphincs, slh-dsa), relevancy-sorted over the last 14 days and recency-sorted over the last few hours; plus relevancy search of major bitcoin/crypto accounts over the last 5 days; engagement re-checked by id for existing posts; X news: bitcoin quantum. Engagement filter (Parker's rule): score = likes + 2*reposts + 2*quotes + replies, only posts with score >= 100 are included (no grace period for new posts); replies, other-chain quantum posts, and generic crypto-industry posts that do not concern Bitcoin are dropped; posts older than 14 days are dropped.",
   "posts": [
     {
@@ -86,7 +86,7 @@
       "author_name": "Bitcoin Archive",
       "created_at": "2026-12-23T13:34:13Z",
       "text": "🇺🇸 U.S. HOUSE LEADERS URGE IMMEDIATE POST-QUANTUM UPGRADE \n\n• Bipartisan letter sent to bank, payment, and crypto groups.\n\n👉 Bitcoin will move first. https://t.co/PZ3xHWlL8G",
-      "likes": 237,
+      "likes": 240,
       "reposts": 46,
       "replies": 26,
       "quotes": 3,
@@ -101,7 +101,7 @@
       "author_name": "Wu Blockchain",
       "created_at": "2026-12-20T16:01:00Z",
       "text": "Michael Saylor: Bitcoin Needs No Rushed Post-Quantum Upgrade as \"Satoshi's Armor\" Holds\n\nMichael Saylor argued in a new article that Satoshi Nakamoto's ~1.1 million BTC, worth about $50 billion across 21,954 public keys, has remained unbroken for nearly 18 years, serving as Bitcoin's ultimate bounty and early warning beacon. Citing physical energy limits and economics, he said classical computers cannot break Bitcoin's cryptography, while quantum threats remain theoretical. Saylor warned against rushing post-quantum upgrades out of panic, favoring optional, non-hard-fork additions instead.",
-      "likes": 114,
+      "likes": 115,
       "reposts": 14,
       "replies": 22,
       "quotes": 3,
@@ -239,7 +239,7 @@
       "author_name": "Doctor Profit 🇨🇭",
       "created_at": "2026-12-23T05:55:49Z",
       "text": "$BTC: The most bullish narrative we have for Bitcoin is the development into a Quantum Resistant network. And this is what I’m talking about since ages, The swap from Standard encryption into BlockChain in all aspects. Wether it’s Tokenized FIAT or Stocks, it’s coming",
-      "likes": 2225,
+      "likes": 2228,
       "reposts": 77,
       "replies": 82,
       "quotes": 2,
@@ -268,7 +268,7 @@
       "author_name": "Ash Crypto",
       "created_at": "2026-12-22T20:59:35Z",
       "text": "Bitcoin pumped $2,000 and broke $47,000 after Anthropic published research on making Bitcoin safe from quantum attacks. https://t.co/XG4P1HrMK1",
-      "likes": 2784,
+      "likes": 2787,
       "reposts": 314,
       "replies": 160,
       "quotes": 22,
@@ -708,6 +708,13 @@
   ],
   "news": [
     {
+      "title": "Crypto Projects Accelerate Quantum-Resistant Defenses with Major Moves",
+      "url": "https://x.com/i/trending/2135971059610644489",
+      "source": "X",
+      "published_at": "2026-12-24T05:36:21Z",
+      "summary": "Binance reduced its exposed Bitcoin from 81% to 21% by moving funds to fresh cold wallets, launching a Quantum-Resistance Initiative with $10 million for research and open-source tools. Zcash activated its NU8 upgrade on December 17, enabling Bonsai signatures and completing the first quantum-resistant transaction hours later, protecting nearly 97% of its supply. Across the sector, 1.8 million BTC moved to safer addresses in a month, dropping exposed supply to a record low, as projects like ZKsync deploy post-quantum proofs ahead of schedule."
+    },
+    {
       "title": "Bitcoin Surges Past $49,000 on Quantum Security Optimism",
       "url": "https://x.com/i/trending/2135490018973974790",
       "source": "X",
@@ -839,13 +846,6 @@
       "source": "X",
       "published_at": "2026-12-18T17:33:18Z",
       "summary": "The boxer and YouTuber sold at around $82,000, explaining that perception often trumps facts amid rumors of future quantum computers breaking Bitcoin wallets. Bitcoin has since plunged over 60% to near $45,000 as of December 18, 2026, with experts noting no immediate quantum threat but developers prepping post-quantum upgrades by early 2027. Crypto circles buzzed with memes, some calling it a bottom signal while others mocked his timing and entertainment background."
-    },
-    {
-      "title": "Bitcoin Developers Update Waystone Proposal Without Tripwire Mechanism",
-      "url": "https://x.com/i/trending/2133699317026242935",
-      "source": "X",
-      "published_at": "2026-12-18T06:31:39Z",
-      "summary": "The updated Waystone introduces a new Pay-to-Merkle-Root output type with addresses starting 'bc1z,' supporting stronger secp521r1 Schnorr signatures, post-quantum SHRINCS, and hybrids—while keeping secp256k1 only in combinations. Bitcoin Core contributor Murch noted key changes: no forced disabling, SHRINCS now recommended, and one leaf version for all new signatures. Proponents celebrate the flexibility for easier adoption amid elliptic curve concerns, though some critics want more standalone options. Named for marking crypto progress, it aims for broad consensus toward a potential soft fork."
     }
   ]
 }
