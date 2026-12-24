@@ -1,7 +1,7 @@
 {
   "sample": false,
   "schema_version": 1,
-  "updated_at": "2026-12-24T20:37:29Z",
+  "updated_at": "2026-12-24T21:04:36Z",
   "query_notes": "X search, no retweets: (bitcoin OR btc) + quantum/PQ terms (quantum, post-quantum, bip-360, bip-361, p2mr, shrincs, shrimps, qramp, checksigmux, tripwire, q-day, ml-dsa, sphincs, slh-dsa), relevancy-sorted over the last 14 days and recency-sorted over the last few hours; plus relevancy search of major bitcoin/crypto accounts over the last 5 days; engagement re-checked by id for existing posts; X news: bitcoin quantum. Engagement filter (Parker's rule): score = likes + 2*reposts + 2*quotes + replies, only posts with score >= 100 are included (no grace period for new posts); replies, other-chain quantum posts, and generic crypto-industry posts that do not concern Bitcoin are dropped; posts older than 14 days are dropped.",
   "posts": [
     {
@@ -523,7 +523,7 @@
       "author_name": "The Wolf Of All Streets",
       "created_at": "2026-12-24T02:41:04Z",
       "text": "TETHER CEO PAOLO ARDOINO ON BITCOIN $BTC: \"I AM CONFIDENT WE WILL HAVE SOLID POST QUANTUM SOLUTIONS EARLY IN THE NEW YEAR\"\n\nHE QUOTED A BITFINEX CLIP SAYING PROPOSALS TO PROTECT BITCOIN SIGNATURES FROM QUANTUM COMPUTERS ARE WELL UNDERWAY FOR EARLY 2027",
-      "likes": 121,
+      "likes": 124,
       "reposts": 7,
       "replies": 4,
       "quotes": 0,
