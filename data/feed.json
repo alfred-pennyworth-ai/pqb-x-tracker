@@ -1,7 +1,7 @@
 {
   "sample": false,
   "schema_version": 1,
-  "updated_at": "2026-12-24T14:05:31Z",
+  "updated_at": "2026-12-24T14:39:29Z",
   "query_notes": "X search, no retweets: (bitcoin OR btc) + quantum/PQ terms (quantum, post-quantum, bip-360, bip-361, p2mr, shrincs, shrimps, qramp, checksigmux, tripwire, q-day, ml-dsa, sphincs, slh-dsa), relevancy-sorted over the last 14 days and recency-sorted over the last few hours; plus relevancy search of major bitcoin/crypto accounts over the last 5 days; engagement re-checked by id for existing posts; X news: bitcoin quantum. Engagement filter (Parker's rule): score = likes + 2*reposts + 2*quotes + replies, only posts with score >= 100 are included (no grace period for new posts); replies, other-chain quantum posts, and generic crypto-industry posts that do not concern Bitcoin are dropped; posts older than 14 days are dropped.",
   "posts": [
     {
@@ -26,12 +26,28 @@
       "author_name": "Cointelegraph",
       "created_at": "2026-12-18T17:30:38Z",
       "text": "🔥 UPDATE: Trezor is ready to support post-quantum Bitcoin signing once the network adopts it, says Trezor's Tomas Susanka. https://t.co/glFIwwYzqp",
-      "likes": 1185,
+      "likes": 1184,
       "reposts": 82,
       "replies": 46,
       "quotes": 7,
       "topic_tags": [
         "signatures"
+      ]
+    },
+    {
+      "id": "2134669190325740006",
+      "url": "https://x.com/BitcoinNewsCom/status/2134669190325740006",
+      "author_handle": "BitcoinNewsCom",
+      "author_name": "Bitcoin News",
+      "created_at": "2026-12-20T15:16:09Z",
+      "text": "MICHAEL SAYLOR WARNS AGAINST RUSHING BITCOIN’S CRYPTOGRAPHIC UPGRADE\n\nIn his latest article, Saylor argues that the greater risk lies in rushing an upgrade that introduces new vulnerabilities into Bitcoin.\n\nHe makes the case that:\n\n- Even harnessing humanity’s entire energy output, a classical attack using known methods and his hardware assumptions would take roughly 20 billion years to crack a single Bitcoin key.\n\n- The 21,954 exposed public keys attributed to Satoshi, securing roughly $50 billion in BTC, serve as an early warning system for cryptographic breakthroughs.\n\n- Post-quantum signatures should be introduced as optional security measures without requiring a hard fork.\n\n- Existing elliptic curve cryptography should not be disabled, nor should Bitcoin holders be forced to migrate their coins.\n\nSaylor views post-quantum upgrades as insurance against a future invention rather than a response to a present danger.",
+      "likes": 431,
+      "reposts": 64,
+      "replies": 16,
+      "quotes": 5,
+      "topic_tags": [
+        "signatures",
+        "q-day"
       ]
     },
     {
@@ -86,7 +102,7 @@
       "author_name": "Bitcoin Archive",
       "created_at": "2026-12-23T13:34:13Z",
       "text": "🇺🇸 U.S. HOUSE LEADERS URGE IMMEDIATE POST-QUANTUM UPGRADE \n\n• Bipartisan letter sent to bank, payment, and crypto groups.\n\n👉 Bitcoin will move first. https://t.co/PZ3xHWlL8G",
-      "likes": 262,
+      "likes": 263,
       "reposts": 50,
       "replies": 29,
       "quotes": 3,
@@ -224,7 +240,7 @@
       "author_name": "Bitcoin Magazine",
       "created_at": "2026-12-22T20:18:50Z",
       "text": "JUST IN: Bitcoin developer Alloc Init releases \"EPOQUE\", a witness encryption scheme with a path to post-quantum security. 👀\n\nIt \"paves the way for post-quantum Shielded Bitcoin private transfers and custody with no trusted third parties, bridge operators, L2s, or soft forks.\" https://t.co/y68ptBIH5j",
-      "likes": 670,
+      "likes": 671,
       "reposts": 99,
       "replies": 23,
       "quotes": 8,
@@ -239,7 +255,7 @@
       "author_name": "Doctor Profit 🇨🇭",
       "created_at": "2026-12-23T05:55:49Z",
       "text": "$BTC: The most bullish narrative we have for Bitcoin is the development into a Quantum Resistant network. And this is what I’m talking about since ages, The swap from Standard encryption into BlockChain in all aspects. Wether it’s Tokenized FIAT or Stocks, it’s coming",
-      "likes": 2289,
+      "likes": 2291,
       "reposts": 82,
       "replies": 86,
       "quotes": 2,
@@ -268,7 +284,7 @@
       "author_name": "Ash Crypto",
       "created_at": "2026-12-22T20:59:35Z",
       "text": "Bitcoin pumped $2,000 and broke $47,000 after Anthropic published research on making Bitcoin safe from quantum attacks. https://t.co/XG4P1HrMK1",
-      "likes": 2822,
+      "likes": 2823,
       "reposts": 319,
       "replies": 163,
       "quotes": 22,
@@ -616,7 +632,7 @@
       "author_name": "Zerokiosk",
       "created_at": "2026-12-12T08:56:41Z",
       "text": "Have quantum computers broken Bitcoin? Public information has not confirmed that.\n\nBitcoin developers have prioritized post-quantum signatures and plan to propose related changes.\n\nThe debate is a reminder that both privacy and cryptographic upgrades matter. Zerokiosk focuses on zero-knowledge privacy applications; it does not present them as a quantum-resistant solution.",
-      "likes": 294,
+      "likes": 295,
       "reposts": 63,
       "replies": 99,
       "quotes": 0,
@@ -712,7 +728,7 @@
       "author_name": "Bitcoin Archive",
       "created_at": "2026-12-23T15:01:45Z",
       "text": "BITCOIN DEV MATT CORALLO DEFENDS POST-QUANTUM UPGRADE PLAN\n\n• Bigger P-521 keys get 4x witness discount\n\n• Fees rise only a double-digit %\n\n• SHRINCS protects unmigrated coins https://t.co/qZguzuWh8b",
-      "likes": 94,
+      "likes": 95,
       "reposts": 3,
       "replies": 16,
       "quotes": 0,
@@ -723,6 +739,13 @@
     }
   ],
   "news": [
+    {
+      "title": "Bitcoin's Quantum-Exposed Supply Hits Record Low",
+      "url": "https://x.com/i/trending/2136105479671886331",
+      "source": "X",
+      "published_at": "2026-12-24T14:30:01Z",
+      "summary": "CryptoQuant data shows Bitcoin's supply with visible public keys dropped to an all-time low after major moves, including Binance relocating over 500,000 BTC to cut its exposed share from 81% to 21%. Gemini now holds 99.87% of its assets in protected addresses. These steps address future risks from powerful quantum computers that could one day crack current signatures, though no such threat exists today. Binance is funding a $10 million post-quantum research program, while others like BNB Chain test upgrades."
+    },
     {
       "title": "Bitcoin Hits $48,000 as Platforms Boost Quantum Security",
       "url": "https://x.com/i/trending/2135033554702864633",
@@ -855,13 +878,6 @@
       "source": "X",
       "published_at": "2026-12-20T09:06:51Z",
       "summary": "Hashstone is an opt-in soft fork that introduces Pay-to-Merkle-Root outputs, SHRINCS hash-based signatures, and P-521 curve verification to guard against quantum threats and potential ECC weaknesses highlighted in December 2026 AI lab reports. Unlike the competing Waystone, it allows standalone use of Bitcoin's existing secp256k1 curve, hybrids, or the new options, prioritizing user choice. Developers like benthecarman switched support for its simplicity, though Matt Corallo worries it risks exposure by hiding keys instead of mandating stronger crypto upfront."
-    },
-    {
-      "title": "Bitcoin Developers Release Revised Waystone Proposal Without Tripwire",
-      "url": "https://x.com/i/trending/2133699317026242935",
-      "source": "X",
-      "published_at": "2026-12-19T20:20:56Z",
-      "summary": "On December 17, contributors like Pieter Wuille and Matt Corallo posted the updated Waystone draft on the Delving Bitcoin forum. It introduces P2MR outputs with 'bc1z' addresses supporting stronger signatures via secp521r1 curves, hash-based SHRINCS for quantum protection, or hybrids—deliberately excluding standalone secp256k1 to signal tougher security. The team removed the 'tripwire' mechanism after feedback showed it could hinder adoption, making SHRINCS recommended instead. While some prefer flexibility like in the rival Hashcover idea, Waystone aims for practical steps toward future-proofing Bitcoin's cryptography through broad community review."
     }
   ]
 }
