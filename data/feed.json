@@ -1,7 +1,7 @@
 {
   "sample": false,
   "schema_version": 1,
-  "updated_at": "2026-12-24T08:04:09Z",
+  "updated_at": "2026-12-24T08:32:42Z",
   "query_notes": "X search, no retweets: (bitcoin OR btc) + quantum/PQ terms (quantum, post-quantum, bip-360, bip-361, p2mr, shrincs, shrimps, qramp, checksigmux, tripwire, q-day, ml-dsa, sphincs, slh-dsa), relevancy-sorted over the last 14 days and recency-sorted over the last few hours; plus relevancy search of major bitcoin/crypto accounts over the last 5 days; engagement re-checked by id for existing posts; X news: bitcoin quantum. Engagement filter (Parker's rule): score = likes + 2*reposts + 2*quotes + replies, only posts with score >= 100 are included (no grace period for new posts); replies, other-chain quantum posts, and generic crypto-industry posts that do not concern Bitcoin are dropped; posts older than 14 days are dropped.",
   "posts": [
     {
@@ -86,8 +86,8 @@
       "author_name": "Bitcoin Archive",
       "created_at": "2026-12-23T13:34:13Z",
       "text": "🇺🇸 U.S. HOUSE LEADERS URGE IMMEDIATE POST-QUANTUM UPGRADE \n\n• Bipartisan letter sent to bank, payment, and crypto groups.\n\n👉 Bitcoin will move first. https://t.co/PZ3xHWlL8G",
-      "likes": 247,
-      "reposts": 48,
+      "likes": 248,
+      "reposts": 49,
       "replies": 28,
       "quotes": 3,
       "topic_tags": [
@@ -239,9 +239,9 @@
       "author_name": "Doctor Profit 🇨🇭",
       "created_at": "2026-12-23T05:55:49Z",
       "text": "$BTC: The most bullish narrative we have for Bitcoin is the development into a Quantum Resistant network. And this is what I’m talking about since ages, The swap from Standard encryption into BlockChain in all aspects. Wether it’s Tokenized FIAT or Stocks, it’s coming",
-      "likes": 2248,
-      "reposts": 78,
-      "replies": 82,
+      "likes": 2255,
+      "reposts": 79,
+      "replies": 83,
       "quotes": 2,
       "topic_tags": []
     },
@@ -712,7 +712,7 @@
       "author_name": "Bitcoin Archive",
       "created_at": "2026-12-23T15:01:45Z",
       "text": "BITCOIN DEV MATT CORALLO DEFENDS POST-QUANTUM UPGRADE PLAN\n\n• Bigger P-521 keys get 4x witness discount\n\n• Fees rise only a double-digit %\n\n• SHRINCS protects unmigrated coins https://t.co/qZguzuWh8b",
-      "likes": 80,
+      "likes": 81,
       "reposts": 3,
       "replies": 16,
       "quotes": 0,
