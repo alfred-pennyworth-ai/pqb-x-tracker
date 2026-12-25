@@ -1,7 +1,7 @@
 {
   "sample": false,
   "schema_version": 1,
-  "updated_at": "2026-12-25T20:05:33Z",
+  "updated_at": "2026-12-25T20:34:38Z",
   "query_notes": "X search, no retweets: (bitcoin OR btc) + quantum/PQ terms (quantum, post-quantum, bip-360, bip-361, p2mr, shrincs, shrimps, qramp, checksigmux, tripwire, q-day, ml-dsa, sphincs, slh-dsa), relevancy-sorted over the last 14 days and recency-sorted over the last few hours, following result pages; plus relevancy search of major bitcoin/crypto accounts over the last 5 days, following result pages; engagement re-checked by id for existing posts; X news: bitcoin quantum. Engagement filter (Parker's rule): score = likes + 2*reposts + 2*quotes + replies, only posts with score >= 100 are included (no grace period for new posts); replies, other-chain quantum posts, and generic crypto-industry posts that do not concern Bitcoin are dropped; posts older than 14 days are dropped.",
   "posts": [
     {
@@ -16,6 +16,22 @@
       "replies": 570,
       "quotes": 219,
       "topic_tags": []
+    },
+    {
+      "id": "2135494078473138621",
+      "url": "https://x.com/BitcoinMagazine/status/2135494078473138621",
+      "author_handle": "BitcoinMagazine",
+      "author_name": "Bitcoin Magazine",
+      "created_at": "2026-12-22T21:53:58Z",
+      "text": "JUST IN: Bitcoin rips to $48,000 after Anthropic publishes Claude's research on Bitcoin's post-quantum upgrade proposal 🚀 https://t.co/yt0byGKctc",
+      "likes": 2026,
+      "reposts": 274,
+      "replies": 105,
+      "quotes": 37,
+      "topic_tags": [
+        "signatures",
+        "research"
+      ]
     },
     {
       "id": "2134742161702949027",
@@ -74,21 +90,6 @@
       "reposts": 56,
       "replies": 25,
       "quotes": 4,
-      "topic_tags": [
-        "signatures"
-      ]
-    },
-    {
-      "id": "2131480579392881106",
-      "url": "https://x.com/BitcoinArchive/status/2131480579392881106",
-      "author_handle": "BitcoinArchive",
-      "author_name": "Bitcoin Archive",
-      "created_at": "2026-12-11T20:05:45Z",
-      "text": "NEW 'HASHCOVER' PROPOSAL PREPARES BITCOIN FOR QUANTUM RISKS WITH MINIMAL CHANGES\n\n• Quantum-safe hash signatures for opt-in protection\n\n• Hides spending rules behind hashes\n\n • No forced upgrades\n\n🫡 @jamesob https://t.co/aZKF1HChwF",
-      "likes": 249,
-      "reposts": 43,
-      "replies": 14,
-      "quotes": 2,
       "topic_tags": [
         "signatures"
       ]
@@ -299,7 +300,7 @@
       "author_name": "Doctor Profit 🇨🇭",
       "created_at": "2026-12-23T05:55:49Z",
       "text": "$BTC: The most bullish narrative we have for Bitcoin is the development into a Quantum Resistant network. And this is what I’m talking about since ages, The swap from Standard encryption into BlockChain in all aspects. Wether it’s Tokenized FIAT or Stocks, it’s coming",
-      "likes": 2331,
+      "likes": 2332,
       "reposts": 86,
       "replies": 93,
       "quotes": 2,
