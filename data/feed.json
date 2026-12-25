@@ -1,7 +1,7 @@
 {
   "sample": false,
   "schema_version": 1,
-  "updated_at": "2026-12-25T12:07:25Z",
+  "updated_at": "2026-12-25T12:33:15Z",
   "query_notes": "X search, no retweets: (bitcoin OR btc) + quantum/PQ terms (quantum, post-quantum, bip-360, bip-361, p2mr, shrincs, shrimps, qramp, checksigmux, tripwire, q-day, ml-dsa, sphincs, slh-dsa), relevancy-sorted over the last 14 days and recency-sorted over the last few hours, following result pages; plus relevancy search of major bitcoin/crypto accounts over the last 5 days, following result pages; engagement re-checked by id for existing posts; X news: bitcoin quantum. Engagement filter (Parker's rule): score = likes + 2*reposts + 2*quotes + replies, only posts with score >= 100 are included (no grace period for new posts); replies, other-chain quantum posts, and generic crypto-industry posts that do not concern Bitcoin are dropped; posts older than 14 days are dropped.",
   "posts": [
     {
@@ -57,7 +57,7 @@
       "author_name": "Alex 👽",
       "created_at": "2026-12-20T17:25:23Z",
       "text": "How should Bitcoin prepare for quantum computing?\n \nMichael Saylor's take:\n\n- Optional post-quantum signatures\n- No forced coin transfers\n- No hard fork needed\n- Keep existing signatures valid\n\nTreat upgrades as insurance. Take the time to get them right.\n\n66-second recap👇 https://t.co/2bmGWJSIYZ https://t.co/haXEoiKbSl",
-      "likes": 386,
+      "likes": 387,
       "reposts": 56,
       "replies": 25,
       "quotes": 4,
@@ -141,6 +141,21 @@
       "topic_tags": [
         "signatures",
         "research"
+      ]
+    },
+    {
+      "id": "2131368130559754335",
+      "url": "https://x.com/MagicalTux/status/2131368130559754335",
+      "author_handle": "MagicalTux",
+      "author_name": "Mark Karpelès",
+      "created_at": "2026-12-11T12:38:55Z",
+      "text": "Not re-using Bitcoin addresses will:\n- Make you more anonymous\n- Protect your private keys from quantum computers\n- Is the way Satoshi meant Bitcoin to be used\n\nAnd now:\n- Protect your Taproot private keys on outdated Ledgers",
+      "likes": 180,
+      "reposts": 18,
+      "replies": 14,
+      "quotes": 0,
+      "topic_tags": [
+        "q-day"
       ]
     },
     {
@@ -288,7 +303,7 @@
       "author_name": "Doctor Profit 🇨🇭",
       "created_at": "2026-12-23T05:55:49Z",
       "text": "$BTC: The most bullish narrative we have for Bitcoin is the development into a Quantum Resistant network. And this is what I’m talking about since ages, The swap from Standard encryption into BlockChain in all aspects. Wether it’s Tokenized FIAT or Stocks, it’s coming",
-      "likes": 2326,
+      "likes": 2328,
       "reposts": 87,
       "replies": 92,
       "quotes": 2,
@@ -301,7 +316,7 @@
       "author_name": "The Wolf Of All Streets",
       "created_at": "2026-12-24T02:13:06Z",
       "text": "JUST IN: GEMINI COMPLETES POST-QUANTUM MIGRATION WITH 99.87% OF ITS BITCOIN $BTC AND UTXO ASSETS IN UNEXPOSED-KEY ADDRESSES\n\nTHE MIGRATION COVERS BTC, ZEC, DOGE, LTC AND BCH TO REDUCE RISK IF ELLIPTIC-CURVE CRYPTOGRAPHY WEAKENS",
-      "likes": 130,
+      "likes": 132,
       "reposts": 9,
       "replies": 9,
       "quotes": 0,
@@ -633,7 +648,7 @@
       "author_name": "Evan Luthra",
       "created_at": "2026-12-13T11:46:38Z",
       "text": "Could quantum FUD be Bitcoin’s biggest catalyst yet? \n\nFor years, quantum computing has been discussed as one of the biggest long-term threats to Bitcoin. \n\nNow, that same fear is pushing developers to take action faster.\n\nOn December 3, nine prominent Bitcoin developers made post-quantum security a top priority, with initial proposals targeted for January 2027.\n\nAnd they’re not starting from zero.\n\nBIP-360, BIP-361 and SHRINCS are already part of the research. \n\nDevelopers are exploring new signature methods and ways to protect Bitcoin wallets from future quantum attacks.\n\nSo, how serious is the threat?\n\nA powerful enough quantum computer could potentially break Bitcoin’s current signature system and expose private keys. \n\nHowever, no quantum computer has \ndemonstrated this capability, and a realistic threat is still considered years away.\n\nBut here’s what makes this development important:\n\nThe recent panic has brought developers, researchers, wallet providers and the wider ecosystem together around a problem that previously received less urgency.\n\nThat means more time for testing, security reviews and improvements before the technology becomes a real threat.\n\nBitcoin doesn’t need to wait for quantum computers to become powerful enough to act.\n\nThe best time to prepare for a threat is before it arrives. \n\nAnd Bitcoin developers are finally treating it that way.",
-      "likes": 158,
+      "likes": 156,
       "reposts": 2,
       "replies": 59,
       "quotes": 1,
@@ -744,7 +759,7 @@
       "author_name": "Bitcoin Archive",
       "created_at": "2026-12-23T15:01:45Z",
       "text": "BITCOIN DEV MATT CORALLO DEFENDS POST-QUANTUM UPGRADE PLAN\n\n• Bigger P-521 keys get 4x witness discount\n\n• Fees rise only a double-digit %\n\n• SHRINCS protects unmigrated coins https://t.co/qZguzuWh8b",
-      "likes": 97,
+      "likes": 98,
       "reposts": 3,
       "replies": 16,
       "quotes": 0,
