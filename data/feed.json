@@ -1,7 +1,7 @@
 {
   "sample": false,
   "schema_version": 1,
-  "updated_at": "2026-12-25T13:07:31Z",
+  "updated_at": "2026-12-25T14:09:30Z",
   "query_notes": "X search, no retweets: (bitcoin OR btc) + quantum/PQ terms (quantum, post-quantum, bip-360, bip-361, p2mr, shrincs, shrimps, qramp, checksigmux, tripwire, q-day, ml-dsa, sphincs, slh-dsa), relevancy-sorted over the last 14 days and recency-sorted over the last few hours, following result pages; plus relevancy search of major bitcoin/crypto accounts over the last 5 days, following result pages; engagement re-checked by id for existing posts; X news: bitcoin quantum. Engagement filter (Parker's rule): score = likes + 2*reposts + 2*quotes + replies, only posts with score >= 100 are included (no grace period for new posts); replies, other-chain quantum posts, and generic crypto-industry posts that do not concern Bitcoin are dropped; posts older than 14 days are dropped.",
   "posts": [
     {
@@ -278,18 +278,19 @@
       "topic_tags": []
     },
     {
-      "id": "2131388223905771529",
-      "url": "https://x.com/mattkratter/status/2131388223905771529",
-      "author_handle": "mattkratter",
-      "author_name": "Matthew R. Kratter",
-      "created_at": "2026-12-11T13:58:46Z",
-      "text": "BTC \"Post-Quantum\" Capture https://t.co/Zwlty6fbD8",
-      "likes": 101,
-      "reposts": 30,
-      "replies": 2,
-      "quotes": 1,
+      "id": "2131391047015997550",
+      "url": "https://x.com/Swan/status/2131391047015997550",
+      "author_handle": "Swan",
+      "author_name": "Swan",
+      "created_at": "2026-12-11T14:09:59Z",
+      "text": "CRACKING ONE BITCOIN KEY TODAY WOULD TAKE ROUGHLY TEN BILLION BILLION YEARS.\n\nCory Klippsten on Outside Money: that is the standard classical attack on a full-strength Bitcoin private key, working from its public key alone, at a trillion curve operations per second. No known method on today's hardware can recover one in any practical amount of time. A mathematical breakthrough or a powerful enough quantum computer could change that someday, but \"a practical attack is a long way off, and it may never happen at all.\"\n\nAnthropic and OpenAI said their AI models helped uncover weaknesses in some of the cryptography that protects the internet, and that the findings posed no immediate threat to the public. The labs did not name a curve. Separately, cryptographer Bruce Schneier wrote that a source told him of a weakness in a curve called P-256. Bitcoin uses a different curve, secp256k1. They share a number, but it is a different curve.\n\nIf your address still hides your public key and you've kept that key private, you can leave your coins exactly where they are for now. Not sure if your key is still hidden? Cory walks through three wallet questions in the full Outside Money episode on YouTube.\n\nNever type your recovery words into a website or chatbot that offers to check your wallet.",
+      "likes": 111,
+      "reposts": 22,
+      "replies": 6,
+      "quotes": 0,
       "topic_tags": [
-        "signatures"
+        "signatures",
+        "q-day"
       ]
     },
     {
@@ -299,7 +300,7 @@
       "author_name": "The Wolf Of All Streets",
       "created_at": "2026-12-24T02:13:06Z",
       "text": "JUST IN: GEMINI COMPLETES POST-QUANTUM MIGRATION WITH 99.87% OF ITS BITCOIN $BTC AND UTXO ASSETS IN UNEXPOSED-KEY ADDRESSES\n\nTHE MIGRATION COVERS BTC, ZEC, DOGE, LTC AND BCH TO REDUCE RISK IF ELLIPTIC-CURVE CRYPTOGRAPHY WEAKENS",
-      "likes": 132,
+      "likes": 133,
       "reposts": 9,
       "replies": 9,
       "quotes": 0,
@@ -330,7 +331,7 @@
       "author_name": "Ash Crypto",
       "created_at": "2026-12-22T20:59:35Z",
       "text": "Bitcoin pumped $2,000 and broke $47,000 after Anthropic published research on making Bitcoin safe from quantum attacks. https://t.co/XG4P1HrMK1",
-      "likes": 2826,
+      "likes": 2825,
       "reposts": 318,
       "replies": 164,
       "quotes": 22,
@@ -647,7 +648,7 @@
       "author_name": "IFreqs",
       "created_at": "2026-12-13T08:53:25Z",
       "text": "Quantum-exposed $BTC just fell by 914,000 coins in nine days. That's the fastest drop on record.\n\n\"Exposed\" means the public key is already visible onchain. A strong enough quantum computer could use it to find the private key. No known machine can today.\n\nPer @glassnode:\n\nDec 3: 7.27M BTC (36% of supply)\nDec 12: 6.36M BTC (32%)\n\nExchanges made up about 69% of the drop. On Dec 5, Binance said it's moving cold wallets to fresh addresses.\n\nBut old coins can't all follow. 1.95M BTC has been exposed since before 2015, including about 1.1M linked to Satoshi.\n\nCaveat: a fresh address isn't quantum-proof. Its key shows up once you spend from it.\n\nNext check: the 1.83M BTC still exposed on exchanges.\n\nShould coins that never move be frozen, or left alone?",
-      "likes": 229,
+      "likes": 230,
       "reposts": 1,
       "replies": 86,
       "quotes": 10,
@@ -679,7 +680,7 @@
       "author_name": "Watcher Guru",
       "created_at": "2026-12-12T14:43:25Z",
       "text": "JUST IN: Tether CEO Paolo Ardoino says Bitcoin will soon support post-quantum cryptography.",
-      "likes": 5509,
+      "likes": 5508,
       "reposts": 392,
       "replies": 231,
       "quotes": 57,
@@ -710,7 +711,7 @@
       "author_name": "Zerokiosk",
       "created_at": "2026-12-12T08:56:41Z",
       "text": "Have quantum computers broken Bitcoin? Public information has not confirmed that.\n\nBitcoin developers have prioritized post-quantum signatures and plan to propose related changes.\n\nThe debate is a reminder that both privacy and cryptographic upgrades matter. Zerokiosk focuses on zero-knowledge privacy applications; it does not present them as a quantum-resistant solution.",
-      "likes": 296,
+      "likes": 297,
       "reposts": 63,
       "replies": 99,
       "quotes": 0,
@@ -742,25 +743,9 @@
       "author_name": "Bitcoin Archive",
       "created_at": "2026-12-23T15:01:45Z",
       "text": "BITCOIN DEV MATT CORALLO DEFENDS POST-QUANTUM UPGRADE PLAN\n\n• Bigger P-521 keys get 4x witness discount\n\n• Fees rise only a double-digit %\n\n• SHRINCS protects unmigrated coins https://t.co/qZguzuWh8b",
-      "likes": 98,
+      "likes": 99,
       "reposts": 3,
       "replies": 16,
-      "quotes": 0,
-      "topic_tags": [
-        "shrincs",
-        "signatures"
-      ]
-    },
-    {
-      "id": "2131388085908738472",
-      "url": "https://x.com/haiderlevi/status/2131388085908738472",
-      "author_handle": "haiderlevi",
-      "author_name": "HLevi",
-      "created_at": "2026-12-11T13:58:13Z",
-      "text": "30.2% of all bitcoin (6.04m btc) already sits behind exposed public keys on chain.\n\nBitcoin devs just put forward a shrincs hash-based signature draft with bip proposals due in january, and no activation timeline yet.\n\nthat is the real gap right now. Bitcoin is still in the draft and consensus phase, while @quipnetwork already runs shrincs post-quantum signatures live in production across evm and bitcoin l2s.\n\nif you want to see how it feels today without moving real funds, open a quip account at https://t.co/LY9Ubs3qH0 and try a simulated paper swap on the order book. The functionality should be working fine now. \n\nwild seeing bitcoin race toward the exact same hash-based math quip already shipped.",
-      "likes": 90,
-      "reposts": 6,
-      "replies": 2,
       "quotes": 0,
       "topic_tags": [
         "shrincs",
