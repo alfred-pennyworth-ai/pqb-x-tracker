@@ -1,7 +1,7 @@
 {
   "sample": false,
   "schema_version": 1,
-  "updated_at": "2026-12-25T23:05:45Z",
+  "updated_at": "2026-12-25T23:31:25Z",
   "query_notes": "X search, no retweets: (bitcoin OR btc) + quantum/PQ terms (quantum, post-quantum, bip-360, bip-361, p2mr, shrincs, shrimps, qramp, checksigmux, tripwire, q-day, ml-dsa, sphincs, slh-dsa), relevancy-sorted over the last 14 days and recency-sorted over the last few hours, following result pages; plus relevancy search of major bitcoin/crypto accounts over the last 5 days, following result pages; engagement re-checked by id for existing posts; X news: bitcoin quantum. Engagement filter (Parker's rule): score = likes + 2*reposts + 2*quotes + replies, only posts with score >= 100 are included (no grace period for new posts); replies, other-chain quantum posts, and generic crypto-industry posts that do not concern Bitcoin are dropped; posts older than 14 days are dropped.",
   "posts": [
     {
@@ -59,21 +59,6 @@
       "reposts": 82,
       "replies": 46,
       "quotes": 7,
-      "topic_tags": [
-        "signatures"
-      ]
-    },
-    {
-      "id": "2131527940600906154",
-      "url": "https://x.com/solidintel_x/status/2131527940600906154",
-      "author_handle": "solidintel_x",
-      "author_name": "Solid Intel 📡",
-      "created_at": "2026-12-11T23:13:57Z",
-      "text": "INTEL: The first quantum-resistant multi-signature Bitcoin transaction has been sent https://t.co/D89i6QDUTN",
-      "likes": 442,
-      "reposts": 62,
-      "replies": 20,
-      "quotes": 9,
       "topic_tags": [
         "signatures"
       ]
@@ -315,7 +300,7 @@
       "author_name": "Doctor Profit 🇨🇭",
       "created_at": "2026-12-23T05:55:49Z",
       "text": "$BTC: The most bullish narrative we have for Bitcoin is the development into a Quantum Resistant network. And this is what I’m talking about since ages, The swap from Standard encryption into BlockChain in all aspects. Wether it’s Tokenized FIAT or Stocks, it’s coming",
-      "likes": 2334,
+      "likes": 2335,
       "reposts": 86,
       "replies": 93,
       "quotes": 2,
@@ -334,6 +319,22 @@
       "quotes": 0,
       "topic_tags": [
         "signatures"
+      ]
+    },
+    {
+      "id": "2131534699445064015",
+      "url": "https://x.com/david_eng_mba/status/2131534699445064015",
+      "author_handle": "david_eng_mba",
+      "author_name": "David",
+      "created_at": "2026-12-11T23:40:49Z",
+      "text": "In 2018 Bill Gates said he would short Bitcoin at $9,300. It's about $46,900 now, five times higher, and he's back on CNBC saying AI can break it. So look at who's talking and what they get out of it.\n\nIn 2022 Gates called crypto greater fool theory. Now, in a week when the Epstein questions came back up and his fight with Musk over USAID is all over the news, he goes on CNBC and says AI has made it possible to break into \"the crypto algorithms, you know, the one used in Bitcoin.\" He offered no evidence, and in 2022 he said \"I don't own any.\" His 2018 short would be down about 80% today.\n\nOn Dec 3, Cloudflare's CEO Matthew Prince said \"Yes, we were briefed on something. Yes, it's a big deal. No, we can't give you all the details yet.\" On Dec 8 he added, \"And it won't even require a quantum computer it turns out…\" He still hasn't said who briefed him or what they found. Cloudflare sells security, and the same day Bitcoin fell 10%, Cloudflare stock closed up 13.2% at $373.65, in a rally across cybersecurity stocks. On Dec 11 Jefferies raised its Cloudflare target from $315 to $500. Still no proof.\n\nIn April 2013 Chamath called Bitcoin \"gold 2.0\" with the price at $144. In 2017 he predicted $1 million. Later he swapped his Bitcoin for DCG equity and says he doesn't own crypto directly anymore. Now on All-In he says the price tells you the smart money is at \"when, not if.\" Price is what people will pay for Bitcoin. It says nothing about whether anyone can break its signatures. If a falling price proved the math was broken, a 50% rally would fix it, and both ideas are nonsense.\n\nSo far there are zero verified forgeries of a Bitcoin signature. The Dec 5 joint statement from OpenAI and Anthropic never mentions Bitcoin. The NSA said the discoveries \"do not present an immediate and widespread threat.\" Nine developers said on Dec 3 they intend to draft proposals by the end of January 2027, and on Dec 7 ten developers published a design for a cryptography upgrade.\n\nI own Bitcoin. Here's my evidence: zero forged signatures and zero coins stolen. Here's theirs: a briefing nobody can see, a stock that jumped 13%, and a short Gates never got to place. Fear moves price. Math moves coins, and the math hasn't changed.\n\n$BTC",
+      "likes": 119,
+      "reposts": 11,
+      "replies": 10,
+      "quotes": 1,
+      "topic_tags": [
+        "signatures",
+        "q-day"
       ]
     },
     {
@@ -817,6 +818,13 @@
       "summary": "Binance reduced its exposed Bitcoin from 81% to 21% by moving funds to fresh cold wallets, launching a Quantum-Resistance Initiative with $10 million for research and open-source tools. Zcash activated its NU8 upgrade on December 17, enabling Bonsai signatures and completing the first quantum-resistant transaction hours later, protecting nearly 97% of its supply. Across the sector, 1.8 million BTC moved to safer addresses in a month, dropping exposed supply to a record low, as projects like ZKsync deploy post-quantum proofs ahead of schedule."
     },
     {
+      "title": "Tether CEO Confident in Post-Quantum Crypto Fixes by Early 2027",
+      "url": "https://x.com/i/trending/2135957231233311171",
+      "source": "X",
+      "published_at": "2026-12-24T04:38:48Z",
+      "summary": "Ardoino, who also serves as Bitfinex CTO, shared optimism after Bitfinex noted proposals underway to protect Bitcoin signatures from quantum threats, with solid fixes expected early next year. These upgrades target elliptic curve cryptography that secures transactions today, involving Bitcoin Core developers and chains like Solana and Ripple aiming for 2027 readiness. Tether joins working groups on standards, framing the efforts as steady preparation rather than panic, a view echoed by other executives."
+    },
+    {
       "title": "Bitcoin Surges Past $49,000 on Quantum Security Optimism",
       "url": "https://x.com/i/trending/2135490018973974790",
       "source": "X",
@@ -913,13 +921,6 @@
       "source": "X",
       "published_at": "2026-12-20T21:35:26Z",
       "summary": "Michael Saylor called these dormant coins 'Satoshi’s Armor,' proof of Bitcoin's rock-solid security that lets everyone 'sleep peacefully at night.' He argued against hasty post-quantum upgrades, viewing them as optional rather than urgent, while Adam Back hinted Satoshi might one day move the holdings with a playful 'I think he’ll move them :)' Saylor also shared Strategy’s Bitcoin buying chart, marking their 853,500 BTC holdings at $39.68 billion. The exchange highlights Bitcoin's battle-tested cryptography amid calm preparations for future threats."
-    },
-    {
-      "title": "Binance Unveils Post-Quantum Security Roadmap for Crypto Assets",
-      "url": "https://x.com/i/trending/2134667200191754532",
-      "source": "X",
-      "published_at": "2026-12-20T15:16:03Z",
-      "summary": "Binance announced upgrades to key systems by January 31, 2027, single-use cold wallet addresses for major assets by March 2027, and at least $10 million for broader blockchain support, all using NIST-standardized hybrid algorithms like ML-KEM and ML-DSA. This proactive step aligns with industry moves, including Yale-NYU researchers demonstrating quantum-resistant Bitcoin transactions in under 20 seconds on regular hardware, Bitcoin developers targeting draft proposals by January's end, and on-chain shifts of nearly 1 million BTC from vulnerable addresses. Projects like BNB Chain and Ethereum are testing opt-in features, while firms from Coinbase to BlackRock protect billions in holdings, highlighting crypto's forward-thinking evolution against long-term risks."
     }
   ]
 }
