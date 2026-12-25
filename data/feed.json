@@ -1,7 +1,7 @@
 {
   "sample": false,
   "schema_version": 1,
-  "updated_at": "2026-12-25T12:33:15Z",
+  "updated_at": "2026-12-25T13:07:31Z",
   "query_notes": "X search, no retweets: (bitcoin OR btc) + quantum/PQ terms (quantum, post-quantum, bip-360, bip-361, p2mr, shrincs, shrimps, qramp, checksigmux, tripwire, q-day, ml-dsa, sphincs, slh-dsa), relevancy-sorted over the last 14 days and recency-sorted over the last few hours, following result pages; plus relevancy search of major bitcoin/crypto accounts over the last 5 days, following result pages; engagement re-checked by id for existing posts; X news: bitcoin quantum. Engagement filter (Parker's rule): score = likes + 2*reposts + 2*quotes + replies, only posts with score >= 100 are included (no grace period for new posts); replies, other-chain quantum posts, and generic crypto-industry posts that do not concern Bitcoin are dropped; posts older than 14 days are dropped.",
   "posts": [
     {
@@ -66,23 +66,6 @@
       ]
     },
     {
-      "id": "2131371365286478123",
-      "url": "https://x.com/aduwaye77/status/2131371365286478123",
-      "author_handle": "aduwaye77",
-      "author_name": "🌱Benson",
-      "created_at": "2026-12-11T12:51:47Z",
-      "text": "Everyone assumes quantum risk in Bitcoin only applies to Satoshi era coins.\n\nLooking closely at the data @quipnetwork shared changed how I view my own addresses:\n\nOut of 6.04M BTC (30.2% of supply) with public keys already exposed on-chain:\n• 1.92M BTC is exposed by design (Taproot bc1p, bare multisig, early P2PK)\n• 4.12M BTC, more than double is exposed because of address reuse after a past spend\n  \nThe detail most people miss: once an address signs a single outgoing transaction, its public key sits on-chain permanently. You can’t un publish it, you can only move remaining funds to a fresh, unspent address.\n  \nEven Bitcoin Core devs just made post quantum signatures a top priority, sharing a draft design this week built on SHRINCS (SHA-256 hash based signatures) alongside P-521 options.\n  \nWhile Bitcoin’s BIP drafts work toward January, I ran two quick checks on my own setup today:\n\n1️⃣ Pasted my public addresses into https://t.co/JY1nr6H5QC (read only chain check, no wallet connect needed) to see which addresses had already exposed keys\n\n2️⃣ Tested how Quip Accounts wrap assets behind a post quantum signature requirement today and ran a practice trade on Points → Paper Swaps (simulated P2P order book, 1 QP earned per practice swap up to 5/day)\n  \nCheck if your own addresses are exposed first at https://t.co/JY1nr6H5QC, then test a Quip Account here: https://t.co/yVGFkAYDw4\n\nWhen you check your main BTC or EVM address, did it come back shielded or exposed from a past spend?",
-      "likes": 212,
-      "reposts": 26,
-      "replies": 162,
-      "quotes": 0,
-      "topic_tags": [
-        "shrincs",
-        "signatures",
-        "research"
-      ]
-    },
-    {
       "id": "2135140834693525991",
       "url": "https://x.com/Cointelegraph/status/2135140834693525991",
       "author_handle": "Cointelegraph",
@@ -141,21 +124,6 @@
       "topic_tags": [
         "signatures",
         "research"
-      ]
-    },
-    {
-      "id": "2131368130559754335",
-      "url": "https://x.com/MagicalTux/status/2131368130559754335",
-      "author_handle": "MagicalTux",
-      "author_name": "Mark Karpelès",
-      "created_at": "2026-12-11T12:38:55Z",
-      "text": "Not re-using Bitcoin addresses will:\n- Make you more anonymous\n- Protect your private keys from quantum computers\n- Is the way Satoshi meant Bitcoin to be used\n\nAnd now:\n- Protect your Taproot private keys on outdated Ledgers",
-      "likes": 180,
-      "reposts": 18,
-      "replies": 14,
-      "quotes": 0,
-      "topic_tags": [
-        "q-day"
       ]
     },
     {
@@ -303,11 +271,26 @@
       "author_name": "Doctor Profit 🇨🇭",
       "created_at": "2026-12-23T05:55:49Z",
       "text": "$BTC: The most bullish narrative we have for Bitcoin is the development into a Quantum Resistant network. And this is what I’m talking about since ages, The swap from Standard encryption into BlockChain in all aspects. Wether it’s Tokenized FIAT or Stocks, it’s coming",
-      "likes": 2328,
+      "likes": 2329,
       "reposts": 87,
       "replies": 92,
       "quotes": 2,
       "topic_tags": []
+    },
+    {
+      "id": "2131388223905771529",
+      "url": "https://x.com/mattkratter/status/2131388223905771529",
+      "author_handle": "mattkratter",
+      "author_name": "Matthew R. Kratter",
+      "created_at": "2026-12-11T13:58:46Z",
+      "text": "BTC \"Post-Quantum\" Capture https://t.co/Zwlty6fbD8",
+      "likes": 101,
+      "reposts": 30,
+      "replies": 2,
+      "quotes": 1,
+      "topic_tags": [
+        "signatures"
+      ]
     },
     {
       "id": "2135921678400004185",
@@ -586,7 +569,7 @@
       "author_name": "The Wolf Of All Streets",
       "created_at": "2026-12-24T02:41:04Z",
       "text": "TETHER CEO PAOLO ARDOINO ON BITCOIN $BTC: \"I AM CONFIDENT WE WILL HAVE SOLID POST QUANTUM SOLUTIONS EARLY IN THE NEW YEAR\"\n\nHE QUOTED A BITFINEX CLIP SAYING PROPOSALS TO PROTECT BITCOIN SIGNATURES FROM QUANTUM COMPUTERS ARE WELL UNDERWAY FOR EARLY 2027",
-      "likes": 144,
+      "likes": 145,
       "reposts": 7,
       "replies": 4,
       "quotes": 1,
@@ -727,7 +710,7 @@
       "author_name": "Zerokiosk",
       "created_at": "2026-12-12T08:56:41Z",
       "text": "Have quantum computers broken Bitcoin? Public information has not confirmed that.\n\nBitcoin developers have prioritized post-quantum signatures and plan to propose related changes.\n\nThe debate is a reminder that both privacy and cryptographic upgrades matter. Zerokiosk focuses on zero-knowledge privacy applications; it does not present them as a quantum-resistant solution.",
-      "likes": 297,
+      "likes": 296,
       "reposts": 63,
       "replies": 99,
       "quotes": 0,
