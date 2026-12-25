@@ -1,7 +1,7 @@
 {
   "sample": false,
   "schema_version": 1,
-  "updated_at": "2026-12-25T16:06:31Z",
+  "updated_at": "2026-12-25T16:39:01Z",
   "query_notes": "X search, no retweets: (bitcoin OR btc) + quantum/PQ terms (quantum, post-quantum, bip-360, bip-361, p2mr, shrincs, shrimps, qramp, checksigmux, tripwire, q-day, ml-dsa, sphincs, slh-dsa), relevancy-sorted over the last 14 days and recency-sorted over the last few hours, following result pages; plus relevancy search of major bitcoin/crypto accounts over the last 5 days, following result pages; engagement re-checked by id for existing posts; X news: bitcoin quantum. Engagement filter (Parker's rule): score = likes + 2*reposts + 2*quotes + replies, only posts with score >= 100 are included (no grace period for new posts); replies, other-chain quantum posts, and generic crypto-industry posts that do not concern Bitcoin are dropped; posts older than 14 days are dropped.",
   "posts": [
     {
@@ -127,6 +127,23 @@
       ]
     },
     {
+      "id": "2131431407599960124",
+      "url": "https://x.com/Rizvi_On_X/status/2131431407599960124",
+      "author_handle": "Rizvi_On_X",
+      "author_name": "DeRizvi",
+      "created_at": "2026-12-11T16:50:22Z",
+      "text": "The number 6.04M BTC, which has been associated with me in relation to this post is not the key figure here. The term that matters is: SHRINCS.\n\nAccording to the post, Bitcoin contributors have shared a design for a new output type built on SHRINCS, a hash-based signature scheme that derives its security from SHA-256.\n\nI keep seeing this name in the documentation for @quipnetwork. A Quip account is a smart contract that releases assets only when presented with a quantum-resistant, hash-based signature, a mechanism referred to as SHRINCS.\n\nTwo points to keep in mind:\n\n• This is a proposal for Bitcoin. Quip accounts exist on EVM chains, not on Bitcoin itself.\n• No one is claiming that a quantum computer is capable of this today. The issue is that once a public key has been exposed, it cannot be \"un-exposed\"; therefore, the transition process must begin well in advance.\n\nWhat I can share from my end is shown in the screenshot. Under EVM Accounts, there are three Quip account addresses, while the footer displays the owner's address,my regular wallet. The chain icons next to the accounts indicate Base and Ethereum. In other words, the account holding the assets and the wallet that owns it are distinct addresses.\n\nThe post includes a link to a tool for checking exposed Bitcoin addresses. I would only ever enter a public address into such a tool, never any private keys or seed phrases.\n\nDo you know if any of your own addresses have ever revealed their public key?",
+      "likes": 110,
+      "reposts": 5,
+      "replies": 107,
+      "quotes": 0,
+      "topic_tags": [
+        "shrincs",
+        "signatures",
+        "q-day"
+      ]
+    },
+    {
       "id": "2134680474912236026",
       "url": "https://x.com/WuBlockchain/status/2134680474912236026",
       "author_handle": "WuBlockchain",
@@ -163,7 +180,7 @@
       "author_name": "Bitcoin News",
       "created_at": "2026-12-19T22:59:25Z",
       "text": "In case you were looking for a simple explanation of Bitcoin’s post-quantum upgrade 😂 https://t.co/1o4rJyoasV",
-      "likes": 283,
+      "likes": 282,
       "reposts": 39,
       "replies": 11,
       "quotes": 5,
@@ -321,21 +338,6 @@
       "quotes": 22,
       "topic_tags": [
         "research"
-      ]
-    },
-    {
-      "id": "2131425039648280902",
-      "url": "https://x.com/ourcryptotalk/status/2131425039648280902",
-      "author_handle": "ourcryptotalk",
-      "author_name": "Our Crypto Talk",
-      "created_at": "2026-12-11T16:25:04Z",
-      "text": "Storing Your Crypto When Quantum Arrives\n\n7.12M $BTC sits in addresses with exposed public keys.\n\nHere's where your crypto is safest for the quantum era, ranked.\n\n👉 S Tier: already preparing the signer layer\n\nTrezor Safe 7: post-quantum boot and attestation live\nPQ1: native SLH-DSA signing for Ethereum\nBitBox02 Nova: passed experimental post-quantum signature tests\nBlockstream Jade: fastest results in Blockstream PQ tests\nFoundation Passport: air-gapped with experimental PQ signing\n\n👉 A Tier: strong today, upgrades on track\n\nLedger: crypto-agile, but patch that Taproot bug\nColdcard: air-gapped Bitcoin fortress, runs PQ experiments\nKeystone 3 Pro: air-gapped, flexible for future PQ firmware\nCoinbase: migrating cold storage by mid-January 2027\nBinance: fresh addresses plus $10M PQ research\n\n👉 B Tier: solid security, waiting on others\n\nTrezor Safe 5: secure element, no PQ device features\nSparrow: total control over address reuse\nRabby: hardware pairing and safer transaction simulation\nFireblocks: enterprise custody with PQ risk tools\nCoinbase Wallet: rides on Coinbase's custody PQ work\n\n👉 C Tier: classical keys, roadmap mostly on paper\n\nMetaMask: classical ECDSA with huge phishing surface\nTrust Wallet: follows chain roadmaps, no own PQ\nKraken: signed the roadmap, little else public\nOKX: preparing, but classical key management today\nBybit: platform transition not before Q3 2027\n\n👉 D Tier: convenient now, stuck later\n\nTangem: immutable hardware limits future upgrades\nExodus: easy to use, zero quantum features\nPhantom: no public post-quantum plan yet\nZenGo: MPC still signs on classical curves\nAtomic Wallet: hot keys, no visible upgrade path\n\nThe real risk this week was Ledger's Taproot nonce bug, which is a classical flaw and has nothing to do with quantum. If you're affected, update to Bitcoin app 2.6.0 and move your funds.\n\nFor the long run, never reuse addresses and keep long-term $BTC in fresh bc1q addresses.\n\nWhere does your wallet land on this list?",
-      "likes": 70,
-      "reposts": 19,
-      "replies": 28,
-      "quotes": 3,
-      "topic_tags": [
-        "signatures"
       ]
     },
     {
@@ -710,7 +712,7 @@
       "author_name": "Zerokiosk",
       "created_at": "2026-12-12T08:56:41Z",
       "text": "Have quantum computers broken Bitcoin? Public information has not confirmed that.\n\nBitcoin developers have prioritized post-quantum signatures and plan to propose related changes.\n\nThe debate is a reminder that both privacy and cryptographic upgrades matter. Zerokiosk focuses on zero-knowledge privacy applications; it does not present them as a quantum-resistant solution.",
-      "likes": 299,
+      "likes": 300,
       "reposts": 63,
       "replies": 99,
       "quotes": 0,
