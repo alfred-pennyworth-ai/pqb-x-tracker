@@ -1,7 +1,7 @@
 {
   "sample": false,
   "schema_version": 1,
-  "updated_at": "2026-12-25T11:03:28Z",
+  "updated_at": "2026-12-25T11:31:40Z",
   "query_notes": "X search, no retweets: (bitcoin OR btc) + quantum/PQ terms (quantum, post-quantum, bip-360, bip-361, p2mr, shrincs, shrimps, qramp, checksigmux, tripwire, q-day, ml-dsa, sphincs, slh-dsa), relevancy-sorted over the last 14 days and recency-sorted over the last few hours, following result pages; plus relevancy search of major bitcoin/crypto accounts over the last 5 days, following result pages; engagement re-checked by id for existing posts; X news: bitcoin quantum. Engagement filter (Parker's rule): score = likes + 2*reposts + 2*quotes + replies, only posts with score >= 100 are included (no grace period for new posts); replies, other-chain quantum posts, and generic crypto-industry posts that do not concern Bitcoin are dropped; posts older than 14 days are dropped.",
   "posts": [
     {
@@ -141,23 +141,6 @@
       "topic_tags": [
         "signatures",
         "research"
-      ]
-    },
-    {
-      "id": "2131347671822577705",
-      "url": "https://x.com/dario_nakamoto/status/2131347671822577705",
-      "author_handle": "dario_nakamoto",
-      "author_name": "Dario Nakamoto⚡",
-      "created_at": "2026-12-11T11:17:38Z",
-      "text": "Update on where the Bitcoin cryptography upgrade debate stands. IMO everything on the table has now been said.\n\nThe technical discussion has narrowed down to one clear philosophical divide:\n\n- Broad consensus: P2MR (hiding pubkeys behind a script Merkle tree) and adding SHRINCS as a post-quantum fallback.\n\n- Heavy pushback: Excluding a standalone secp256k1 path (forcing it to be tied to P-521) and baking in a mandatory Tripwire/expectation of disabling ECC at the consensus layer (NOT for current addresses)\n\nIn the latest threads, the reasoning is finally out in the open. Pieter's case for the Tripwire is explicitly about directing wallet devs to implement SHRINCS and protecting against the global market-value risk of unmigrated coins.\n\nThe pushback is just as clear:\n\n1. \"Broken\" isn't binary, and we still have zero verified proof of a break.\n\n2. Making the Tripwire mandatory could actually slow down adoption of the new output type.\n\n3. Managing wallet behavior and market risk belongs in BIPs, libraries, and policy, not hardcoded into consensus rules.\n\nAt this point, the arguments aren't really moving anymore. The ball is in the authors' court: either revise the design to strip out the contentious pieces so we can ship what has consensus, or declare the proposal final as-is and let the ecosystem decide.",
-      "likes": 220,
-      "reposts": 23,
-      "replies": 18,
-      "quotes": 6,
-      "topic_tags": [
-        "p2mr",
-        "shrincs",
-        "signatures"
       ]
     },
     {
@@ -305,7 +288,7 @@
       "author_name": "Doctor Profit 🇨🇭",
       "created_at": "2026-12-23T05:55:49Z",
       "text": "$BTC: The most bullish narrative we have for Bitcoin is the development into a Quantum Resistant network. And this is what I’m talking about since ages, The swap from Standard encryption into BlockChain in all aspects. Wether it’s Tokenized FIAT or Stocks, it’s coming",
-      "likes": 2325,
+      "likes": 2326,
       "reposts": 87,
       "replies": 92,
       "quotes": 2,
@@ -598,6 +581,19 @@
       ]
     },
     {
+      "id": "2131351382363898115",
+      "url": "https://x.com/WrappedBTC/status/2131351382363898115",
+      "author_handle": "WrappedBTC",
+      "author_name": "WBTC",
+      "created_at": "2026-12-11T11:32:22Z",
+      "text": "@BiTGlobalTrust will undertake a planned BTC reserve address migration, with support from @BitGo, to reduce long-term exposure to potential quantum computing risks.\n\nWBTC remains fully backed 1:1 by BTC throughout the migration, with Proof-of-Reserves publicly verifiable on-chain. This is a planned, preventive security measure and is not in response to a security incident.\n\nUpdated custody addresses will be reflected on the WBTC Transparency page. https://t.co/83ZDcgPh10",
+      "likes": 45,
+      "reposts": 19,
+      "replies": 3,
+      "quotes": 15,
+      "topic_tags": []
+    },
+    {
       "id": "2132457160059801936",
       "url": "https://x.com/WuBlockchain/status/2132457160059801936",
       "author_handle": "WuBlockchain",
@@ -634,7 +630,7 @@
       "author_name": "Bitcoin News",
       "created_at": "2026-12-13T17:00:50Z",
       "text": "NEARLY 200 AI AGENTS ARE STRESS-TESTING BITCOIN’S PROPOSED POST-QUANTUM SIGNATURE SCHEME\n\nAn open security review of SHRINCS, a proposed hash-based signature scheme that relies solely on SHA-256 rather than elliptic curve cryptography, is underway.\n\nNearly 200 active AI agents investigating over 10,000 open questions.\n\nFindings are submitted publicly via GitHub and adversarially reviewed by other AI agents.\n\n22 developers are running their own instances of SHRINCSNET, building applications using post-elliptic curve cryptography.\n\nAll findings are published openly, without embargo.\n\nSHRINCS remains a draft proposal with an unfinished security proof.\n\nAnyone can contribute by directing their own AI agent to https://t.co/UGSX5eDkeW to participate in the security review. https://t.co/wE4SCjoRPn",
-      "likes": 981,
+      "likes": 982,
       "reposts": 178,
       "replies": 37,
       "quotes": 28,
@@ -764,6 +760,22 @@
       "likes": 97,
       "reposts": 3,
       "replies": 16,
+      "quotes": 0,
+      "topic_tags": [
+        "shrincs",
+        "signatures"
+      ]
+    },
+    {
+      "id": "2131388085908738472",
+      "url": "https://x.com/haiderlevi/status/2131388085908738472",
+      "author_handle": "haiderlevi",
+      "author_name": "HLevi",
+      "created_at": "2026-12-11T13:58:13Z",
+      "text": "30.2% of all bitcoin (6.04m btc) already sits behind exposed public keys on chain.\n\nBitcoin devs just put forward a shrincs hash-based signature draft with bip proposals due in january, and no activation timeline yet.\n\nthat is the real gap right now. Bitcoin is still in the draft and consensus phase, while @quipnetwork already runs shrincs post-quantum signatures live in production across evm and bitcoin l2s.\n\nif you want to see how it feels today without moving real funds, open a quip account at https://t.co/LY9Ubs3qH0 and try a simulated paper swap on the order book. The functionality should be working fine now. \n\nwild seeing bitcoin race toward the exact same hash-based math quip already shipped.",
+      "likes": 90,
+      "reposts": 6,
+      "replies": 2,
       "quotes": 0,
       "topic_tags": [
         "shrincs",
