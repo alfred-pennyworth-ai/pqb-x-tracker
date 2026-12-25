@@ -1,7 +1,7 @@
 {
   "sample": false,
   "schema_version": 1,
-  "updated_at": "2026-12-25T21:01:24Z",
+  "updated_at": "2026-12-25T21:34:13Z",
   "query_notes": "X search, no retweets: (bitcoin OR btc) + quantum/PQ terms (quantum, post-quantum, bip-360, bip-361, p2mr, shrincs, shrimps, qramp, checksigmux, tripwire, q-day, ml-dsa, sphincs, slh-dsa), relevancy-sorted over the last 14 days and recency-sorted over the last few hours, following result pages; plus relevancy search of major bitcoin/crypto accounts over the last 5 days, following result pages; engagement re-checked by id for existing posts; X news: bitcoin quantum. Engagement filter (Parker's rule): score = likes + 2*reposts + 2*quotes + replies, only posts with score >= 100 are included (no grace period for new posts); replies, other-chain quantum posts, and generic crypto-industry posts that do not concern Bitcoin are dropped; posts older than 14 days are dropped.",
   "posts": [
     {
@@ -25,7 +25,7 @@
       "created_at": "2026-12-22T21:53:58Z",
       "text": "JUST IN: Bitcoin rips to $48,000 after Anthropic publishes Claude's research on Bitcoin's post-quantum upgrade proposal 🚀 https://t.co/yt0byGKctc",
       "likes": 2026,
-      "reposts": 274,
+      "reposts": 275,
       "replies": 105,
       "quotes": 37,
       "topic_tags": [
@@ -77,19 +77,6 @@
       "topic_tags": [
         "signatures"
       ]
-    },
-    {
-      "id": "2131495367384727659",
-      "url": "https://x.com/TimKotzman/status/2131495367384727659",
-      "author_handle": "TimKotzman",
-      "author_name": "Tim Kotzman",
-      "created_at": "2026-12-11T21:04:31Z",
-      "text": "Bitcoin’s time is now. Bitcoin is about to emerge as the leading post quantum tech. https://t.co/VLvMcvZORM",
-      "likes": 552,
-      "reposts": 50,
-      "replies": 31,
-      "quotes": 2,
-      "topic_tags": []
     },
     {
       "id": "2134669190325740006",
@@ -574,6 +561,21 @@
       ]
     },
     {
+      "id": "2134780304980414718",
+      "url": "https://x.com/scottmelker/status/2134780304980414718",
+      "author_handle": "scottmelker",
+      "author_name": "The Wolf Of All Streets",
+      "created_at": "2026-12-20T22:37:41Z",
+      "text": "Scaramucci bets Bitcoin will fix its quantum risks before the rest of the world, which is why he hasn't sold a single Bitcoin\n\n\"I do the research on Bitcoin and I realize it's a computer program and it's tied to a halving cycle. That's going to cause some volatility until the full program has been unleashed over the 100 years.\"\n\n\"There's a 4 year cycle and every cycle comes with a crashing crescendo, 50%, 80%.\"\n\n\"You and I are on a rocket ride. I go 16, 69, back to 16, 126, back to 40.\"\n\n\"I think that all of the FUD, all of that stuff is indicative of Bitcoin because it's still a roundly underowned, misunderstood asset.\"\n\n\"Yes, it does have some quantum and it does have some, what I would call AI or super intelligent math potential problems, but so does the world.\"\n\n\"Will this get itself fixed before everything else? Would this actually end up becoming even more hardened than before? That's the bet. That's why I haven't sold any. I have to confess to you, I haven't bought any.\"",
+      "likes": 103,
+      "reposts": 6,
+      "replies": 7,
+      "quotes": 0,
+      "topic_tags": [
+        "research"
+      ]
+    },
+    {
       "id": "2132823706518864367",
       "url": "https://x.com/BitcoinNewsCom/status/2132823706518864367",
       "author_handle": "BitcoinNewsCom",
@@ -752,7 +754,7 @@
       "author_name": "Zerokiosk",
       "created_at": "2026-12-12T08:56:41Z",
       "text": "Have quantum computers broken Bitcoin? Public information has not confirmed that.\n\nBitcoin developers have prioritized post-quantum signatures and plan to propose related changes.\n\nThe debate is a reminder that both privacy and cryptographic upgrades matter. Zerokiosk focuses on zero-knowledge privacy applications; it does not present them as a quantum-resistant solution.",
-      "likes": 301,
+      "likes": 302,
       "reposts": 63,
       "replies": 99,
       "quotes": 0,
