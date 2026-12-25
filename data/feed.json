@@ -1,7 +1,7 @@
 {
   "sample": false,
   "schema_version": 1,
-  "updated_at": "2026-12-25T14:09:30Z",
+  "updated_at": "2026-12-25T14:36:06Z",
   "query_notes": "X search, no retweets: (bitcoin OR btc) + quantum/PQ terms (quantum, post-quantum, bip-360, bip-361, p2mr, shrincs, shrimps, qramp, checksigmux, tripwire, q-day, ml-dsa, sphincs, slh-dsa), relevancy-sorted over the last 14 days and recency-sorted over the last few hours, following result pages; plus relevancy search of major bitcoin/crypto accounts over the last 5 days, following result pages; engagement re-checked by id for existing posts; X news: bitcoin quantum. Engagement filter (Parker's rule): score = likes + 2*reposts + 2*quotes + replies, only posts with score >= 100 are included (no grace period for new posts); replies, other-chain quantum posts, and generic crypto-industry posts that do not concern Bitcoin are dropped; posts older than 14 days are dropped.",
   "posts": [
     {
@@ -271,27 +271,11 @@
       "author_name": "Doctor Profit 🇨🇭",
       "created_at": "2026-12-23T05:55:49Z",
       "text": "$BTC: The most bullish narrative we have for Bitcoin is the development into a Quantum Resistant network. And this is what I’m talking about since ages, The swap from Standard encryption into BlockChain in all aspects. Wether it’s Tokenized FIAT or Stocks, it’s coming",
-      "likes": 2329,
-      "reposts": 87,
+      "likes": 2330,
+      "reposts": 86,
       "replies": 92,
       "quotes": 2,
       "topic_tags": []
-    },
-    {
-      "id": "2131391047015997550",
-      "url": "https://x.com/Swan/status/2131391047015997550",
-      "author_handle": "Swan",
-      "author_name": "Swan",
-      "created_at": "2026-12-11T14:09:59Z",
-      "text": "CRACKING ONE BITCOIN KEY TODAY WOULD TAKE ROUGHLY TEN BILLION BILLION YEARS.\n\nCory Klippsten on Outside Money: that is the standard classical attack on a full-strength Bitcoin private key, working from its public key alone, at a trillion curve operations per second. No known method on today's hardware can recover one in any practical amount of time. A mathematical breakthrough or a powerful enough quantum computer could change that someday, but \"a practical attack is a long way off, and it may never happen at all.\"\n\nAnthropic and OpenAI said their AI models helped uncover weaknesses in some of the cryptography that protects the internet, and that the findings posed no immediate threat to the public. The labs did not name a curve. Separately, cryptographer Bruce Schneier wrote that a source told him of a weakness in a curve called P-256. Bitcoin uses a different curve, secp256k1. They share a number, but it is a different curve.\n\nIf your address still hides your public key and you've kept that key private, you can leave your coins exactly where they are for now. Not sure if your key is still hidden? Cory walks through three wallet questions in the full Outside Money episode on YouTube.\n\nNever type your recovery words into a website or chatbot that offers to check your wallet.",
-      "likes": 111,
-      "reposts": 22,
-      "replies": 6,
-      "quotes": 0,
-      "topic_tags": [
-        "signatures",
-        "q-day"
-      ]
     },
     {
       "id": "2135921678400004185",
@@ -711,7 +695,7 @@
       "author_name": "Zerokiosk",
       "created_at": "2026-12-12T08:56:41Z",
       "text": "Have quantum computers broken Bitcoin? Public information has not confirmed that.\n\nBitcoin developers have prioritized post-quantum signatures and plan to propose related changes.\n\nThe debate is a reminder that both privacy and cryptographic upgrades matter. Zerokiosk focuses on zero-knowledge privacy applications; it does not present them as a quantum-resistant solution.",
-      "likes": 297,
+      "likes": 298,
       "reposts": 63,
       "replies": 99,
       "quotes": 0,
