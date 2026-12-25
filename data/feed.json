@@ -1,7 +1,7 @@
 {
   "sample": false,
   "schema_version": 1,
-  "updated_at": "2026-12-25T10:01:55Z",
+  "updated_at": "2026-12-25T10:38:31Z",
   "query_notes": "X search, no retweets: (bitcoin OR btc) + quantum/PQ terms (quantum, post-quantum, bip-360, bip-361, p2mr, shrincs, shrimps, qramp, checksigmux, tripwire, q-day, ml-dsa, sphincs, slh-dsa), relevancy-sorted over the last 14 days and recency-sorted over the last few hours, following result pages; plus relevancy search of major bitcoin/crypto accounts over the last 5 days, following result pages; engagement re-checked by id for existing posts; X news: bitcoin quantum. Engagement filter (Parker's rule): score = likes + 2*reposts + 2*quotes + replies, only posts with score >= 100 are included (no grace period for new posts); replies, other-chain quantum posts, and generic crypto-industry posts that do not concern Bitcoin are dropped; posts older than 14 days are dropped.",
   "posts": [
     {
@@ -58,11 +58,28 @@
       "created_at": "2026-12-20T17:25:23Z",
       "text": "How should Bitcoin prepare for quantum computing?\n \nMichael Saylor's take:\n\n- Optional post-quantum signatures\n- No forced coin transfers\n- No hard fork needed\n- Keep existing signatures valid\n\nTreat upgrades as insurance. Take the time to get them right.\n\n66-second recap👇 https://t.co/2bmGWJSIYZ https://t.co/haXEoiKbSl",
       "likes": 386,
-      "reposts": 55,
+      "reposts": 56,
       "replies": 25,
       "quotes": 4,
       "topic_tags": [
         "signatures"
+      ]
+    },
+    {
+      "id": "2131371365286478123",
+      "url": "https://x.com/aduwaye77/status/2131371365286478123",
+      "author_handle": "aduwaye77",
+      "author_name": "🌱Benson",
+      "created_at": "2026-12-11T12:51:47Z",
+      "text": "Everyone assumes quantum risk in Bitcoin only applies to Satoshi era coins.\n\nLooking closely at the data @quipnetwork shared changed how I view my own addresses:\n\nOut of 6.04M BTC (30.2% of supply) with public keys already exposed on-chain:\n• 1.92M BTC is exposed by design (Taproot bc1p, bare multisig, early P2PK)\n• 4.12M BTC, more than double is exposed because of address reuse after a past spend\n  \nThe detail most people miss: once an address signs a single outgoing transaction, its public key sits on-chain permanently. You can’t un publish it, you can only move remaining funds to a fresh, unspent address.\n  \nEven Bitcoin Core devs just made post quantum signatures a top priority, sharing a draft design this week built on SHRINCS (SHA-256 hash based signatures) alongside P-521 options.\n  \nWhile Bitcoin’s BIP drafts work toward January, I ran two quick checks on my own setup today:\n\n1️⃣ Pasted my public addresses into https://t.co/JY1nr6H5QC (read only chain check, no wallet connect needed) to see which addresses had already exposed keys\n\n2️⃣ Tested how Quip Accounts wrap assets behind a post quantum signature requirement today and ran a practice trade on Points → Paper Swaps (simulated P2P order book, 1 QP earned per practice swap up to 5/day)\n  \nCheck if your own addresses are exposed first at https://t.co/JY1nr6H5QC, then test a Quip Account here: https://t.co/yVGFkAYDw4\n\nWhen you check your main BTC or EVM address, did it come back shielded or exposed from a past spend?",
+      "likes": 212,
+      "reposts": 26,
+      "replies": 162,
+      "quotes": 0,
+      "topic_tags": [
+        "shrincs",
+        "signatures",
+        "research"
       ]
     },
     {
@@ -123,6 +140,41 @@
       "quotes": 10,
       "topic_tags": [
         "signatures",
+        "research"
+      ]
+    },
+    {
+      "id": "2131347671822577705",
+      "url": "https://x.com/dario_nakamoto/status/2131347671822577705",
+      "author_handle": "dario_nakamoto",
+      "author_name": "Dario Nakamoto⚡",
+      "created_at": "2026-12-11T11:17:38Z",
+      "text": "Update on where the Bitcoin cryptography upgrade debate stands. IMO everything on the table has now been said.\n\nThe technical discussion has narrowed down to one clear philosophical divide:\n\n- Broad consensus: P2MR (hiding pubkeys behind a script Merkle tree) and adding SHRINCS as a post-quantum fallback.\n\n- Heavy pushback: Excluding a standalone secp256k1 path (forcing it to be tied to P-521) and baking in a mandatory Tripwire/expectation of disabling ECC at the consensus layer (NOT for current addresses)\n\nIn the latest threads, the reasoning is finally out in the open. Pieter's case for the Tripwire is explicitly about directing wallet devs to implement SHRINCS and protecting against the global market-value risk of unmigrated coins.\n\nThe pushback is just as clear:\n\n1. \"Broken\" isn't binary, and we still have zero verified proof of a break.\n\n2. Making the Tripwire mandatory could actually slow down adoption of the new output type.\n\n3. Managing wallet behavior and market risk belongs in BIPs, libraries, and policy, not hardcoded into consensus rules.\n\nAt this point, the arguments aren't really moving anymore. The ball is in the authors' court: either revise the design to strip out the contentious pieces so we can ship what has consensus, or declare the proposal final as-is and let the ecosystem decide.",
+      "likes": 220,
+      "reposts": 23,
+      "replies": 18,
+      "quotes": 6,
+      "topic_tags": [
+        "p2mr",
+        "shrincs",
+        "signatures"
+      ]
+    },
+    {
+      "id": "2131342085168980407",
+      "url": "https://x.com/cas_abbe/status/2131342085168980407",
+      "author_handle": "cas_abbe",
+      "author_name": "Cas Abbé",
+      "created_at": "2026-12-11T10:55:26Z",
+      "text": "Bitcoin dropped ~32% to $40.8K in five days (Dec 1-5), and my timeline turned into a panic room.\n\nAI + quantum headlines everywhere. “Bitcoin is broken.” “Q-Day is here.” I’ll be honest, my first reaction was to stop and check before reacting. Because fear travels faster than facts, and that’s exactly what happened here.\n\nThen I read @binance Research’s new report, “Crypto’s Quantum Risk: Myths and Truths.” And it changed how I see this whole week.\n\nHere’s what actually matters 👇\n\n1. No evidence that RSA-2048 or secp256k1 (the curve Bitcoin uses) has been broken. OpenAI and Anthropic themselves said their findings are not an immediate threat and don’t affect NIST’s post-quantum standards. As the facts got clearer, BTC, ETH and BNB recovered 12.9% to 17.3% from their lows.\n\n2. This is bigger than crypto. The same cryptography secures web browsing, banking, payments and software updates. NIST has already standardized replacement algorithms (FIPS 203-205), and on Dec 3 said a more aggressive deprecation timeline is coming. Cloudflare moved its full post-quantum target from 2029 to end-2027.\n\n3. Q-Day is getting closer, but it is not tomorrow. A Dec 8 Google Quantum AI-led paper says a fleet of future machines could one day attack a transaction before it confirms. No such machine exists today. Surveyed experts put a cryptographically relevant quantum computer within ten years at 28% to 49%. Real risk. Not imminent risk.\n\n4. Custody practices matter right now. About 35.4% of BTC supply sits in addresses with exposed public keys, mostly from address reuse, not protocol design. On Dec 5, Binance announced it’s moving its cold-wallet reserves in batches to fresh addresses whose public keys have never appeared on-chain, and will update Proof of Reserves once complete. That’s acting before it’s forced, and I respect that.\n\n5. Chains with published post-quantum plans and a target date cover ~91% of non-stablecoin market cap. To be clear, most of those dates are for proposals, testnets or first phases, not mainnet activation. Bitcoin developers have an initial design built on hash-based SHRINCS signatures and are aiming for draft proposals by end-January 2027. Targets, not activation dates.\n\nHow I separate fear from risk: I ask three questions.\n\n→ Is there evidence something was actually broken?\n\n→ Does the hardware exist today?\n\n→ Are the people responsible acting?\n\nThis time: no evidence, no such machine yet, and yes, standards, roadmaps and custodians are moving.\n\nThat’s why accelerated but orderly matters to me. Post-quantum signatures are much larger on-chain, so rushing is its own risk. Phased upgrades are how you do this without breaking things. For me, progress against these roadmaps through 2027 is a better gauge than any headline\n\nThe risk is real. The response is real too. The loudest voices weren’t the most informed ones this week.\n\nRead the full report: https://t.co/md6mqfys8U\n\n@BinanceResearch @Binance #Binance #Bitcoin #Quantum",
+      "likes": 90,
+      "reposts": 4,
+      "replies": 88,
+      "quotes": 0,
+      "topic_tags": [
+        "shrincs",
+        "signatures",
+        "q-day",
         "research"
       ]
     },
@@ -271,7 +323,7 @@
       "author_name": "Doctor Profit 🇨🇭",
       "created_at": "2026-12-23T05:55:49Z",
       "text": "$BTC: The most bullish narrative we have for Bitcoin is the development into a Quantum Resistant network. And this is what I’m talking about since ages, The swap from Standard encryption into BlockChain in all aspects. Wether it’s Tokenized FIAT or Stocks, it’s coming",
-      "likes": 2324,
+      "likes": 2325,
       "reposts": 87,
       "replies": 92,
       "quotes": 2,
@@ -695,7 +747,7 @@
       "author_name": "Zerokiosk",
       "created_at": "2026-12-12T08:56:41Z",
       "text": "Have quantum computers broken Bitcoin? Public information has not confirmed that.\n\nBitcoin developers have prioritized post-quantum signatures and plan to propose related changes.\n\nThe debate is a reminder that both privacy and cryptographic upgrades matter. Zerokiosk focuses on zero-knowledge privacy applications; it does not present them as a quantum-resistant solution.",
-      "likes": 296,
+      "likes": 295,
       "reposts": 63,
       "replies": 99,
       "quotes": 0,
