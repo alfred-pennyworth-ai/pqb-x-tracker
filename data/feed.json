@@ -1,7 +1,7 @@
 {
   "sample": false,
   "schema_version": 1,
-  "updated_at": "2026-12-25T17:32:23Z",
+  "updated_at": "2026-12-25T18:07:17Z",
   "query_notes": "X search, no retweets: (bitcoin OR btc) + quantum/PQ terms (quantum, post-quantum, bip-360, bip-361, p2mr, shrincs, shrimps, qramp, checksigmux, tripwire, q-day, ml-dsa, sphincs, slh-dsa), relevancy-sorted over the last 14 days and recency-sorted over the last few hours, following result pages; plus relevancy search of major bitcoin/crypto accounts over the last 5 days, following result pages; engagement re-checked by id for existing posts; X news: bitcoin quantum. Engagement filter (Parker's rule): score = likes + 2*reposts + 2*quotes + replies, only posts with score >= 100 are included (no grace period for new posts); replies, other-chain quantum posts, and generic crypto-industry posts that do not concern Bitcoin are dropped; posts older than 14 days are dropped.",
   "posts": [
     {
@@ -11,8 +11,8 @@
       "author_name": "Watcher Guru",
       "created_at": "2026-12-20T19:13:33Z",
       "text": "JUST IN: Early Bitcoin contributor Adam Back says he thinks Satoshi Nakamoto will move his $BTC following quantum threats.\n\n\"The idea that he's dead or burned his keys, because lots of old coins didn't move - pure speculation.\" https://t.co/aGerI7XV1N",
-      "likes": 5984,
-      "reposts": 475,
+      "likes": 5985,
+      "reposts": 476,
       "replies": 570,
       "quotes": 219,
       "topic_tags": []
@@ -25,7 +25,7 @@
       "created_at": "2026-12-20T20:06:07Z",
       "text": "JUST IN: Michael Saylor lays out his rules for any post-quantum Bitcoin upgrade:\n\n• Options, not requirements • No hard forks • No forcing anyone to move coins • Upgrades as insurance\n\n\"There is no reason to rush post-quantum cryptography into Bitcoin.\" https://t.co/EGx2xAud39",
       "likes": 1443,
-      "reposts": 173,
+      "reposts": 172,
       "replies": 122,
       "quotes": 18,
       "topic_tags": [
@@ -140,6 +140,22 @@
       ]
     },
     {
+      "id": "2131479576454865406",
+      "url": "https://x.com/IIICapital/status/2131479576454865406",
+      "author_handle": "IIICapital",
+      "author_name": "Joe Burnett",
+      "created_at": "2026-12-11T20:01:46Z",
+      "text": "Additive security (secp256k1 &amp;&amp; SHRINCS).\n\nStupid simple. Minimal risk.\n\nLet's make Bitcoin post-quantum before Cloudflare. https://t.co/1U4yq9Xfnu",
+      "likes": 254,
+      "reposts": 24,
+      "replies": 19,
+      "quotes": 1,
+      "topic_tags": [
+        "shrincs",
+        "signatures"
+      ]
+    },
+    {
       "id": "2134680474912236026",
       "url": "https://x.com/WuBlockchain/status/2134680474912236026",
       "author_handle": "WuBlockchain",
@@ -210,7 +226,7 @@
       "created_at": "2026-12-19T21:56:09Z",
       "text": "JUST IN: Bitcoin developers just unveiled \"Hashstone,\" a new opt-in post-quantum soft fork proposal 👀\n\nUnlike Waystone, it keeps standalone secp256k1 allowed so users keep full choice. https://t.co/BnpqftRcEJ",
       "likes": 1345,
-      "reposts": 146,
+      "reposts": 145,
       "replies": 130,
       "quotes": 29,
       "topic_tags": [
@@ -226,7 +242,7 @@
       "created_at": "2026-12-18T19:24:18Z",
       "text": "JUST IN: The odds of Bitcoin implementing a quantum-resistant upgrade by the end of 2027 hits an all-time high of 51% on Polymarket 🚀\n\nNever bet against Bitcoin devs. 👏 https://t.co/HLLBqtrPWY",
       "likes": 2057,
-      "reposts": 217,
+      "reposts": 216,
       "replies": 99,
       "quotes": 15,
       "topic_tags": []
@@ -270,7 +286,7 @@
       "created_at": "2026-12-22T20:18:50Z",
       "text": "JUST IN: Bitcoin developer Alloc Init releases \"EPOQUE\", a witness encryption scheme with a path to post-quantum security. 👀\n\nIt \"paves the way for post-quantum Shielded Bitcoin private transfers and custody with no trusted third parties, bridge operators, L2s, or soft forks.\" https://t.co/y68ptBIH5j",
       "likes": 673,
-      "reposts": 100,
+      "reposts": 99,
       "replies": 23,
       "quotes": 8,
       "topic_tags": [
@@ -475,7 +491,7 @@
       "created_at": "2026-12-15T23:51:43Z",
       "text": "JUST IN: 625 contributors have now pointed their AI agents at SHRINCS to hunt for flaws in Bitcoin's post-quantum upgrade 👀\n\nAfter 120,671 agent tasks, no critical flaws have been found in the spec ✊ https://t.co/19vV0SXZqh",
       "likes": 1890,
-      "reposts": 261,
+      "reposts": 260,
       "replies": 94,
       "quotes": 31,
       "topic_tags": [
@@ -491,7 +507,7 @@
       "created_at": "2026-12-15T17:20:48Z",
       "text": "JUST IN: Post-quantum Bitcoin framework SHRINCS has been officially assigned BIP 363 👀\n\nThings are progressing quickly! 🚀 https://t.co/uPipfLUHyP",
       "likes": 3597,
-      "reposts": 488,
+      "reposts": 487,
       "replies": 115,
       "quotes": 57,
       "topic_tags": [
@@ -552,7 +568,7 @@
       "created_at": "2026-12-14T13:42:26Z",
       "text": "JUST IN: Bitcoin's proposed post-quantum signature scheme SHRINCS is now being stress-tested by over 500 contributors using AI agents 👀\n\n1,192 findings accepted so far 🫡 https://t.co/ONHeP0OLty",
       "likes": 2876,
-      "reposts": 398,
+      "reposts": 397,
       "replies": 115,
       "quotes": 39,
       "topic_tags": [
@@ -662,7 +678,7 @@
       "created_at": "2026-12-13T00:36:38Z",
       "text": "JUST IN: Bitcoin's proposed post-quantum signature scheme SHRINCS is now being stress-tested by AI agents from over 100 contributors 👀\n\n\"Current status: saving bitcoin\" - Nic Carter 🫡 https://t.co/HXU0P5KgF1",
       "likes": 1637,
-      "reposts": 248,
+      "reposts": 247,
       "replies": 136,
       "quotes": 35,
       "topic_tags": [
@@ -708,7 +724,7 @@
       "author_name": "Zerokiosk",
       "created_at": "2026-12-12T08:56:41Z",
       "text": "Have quantum computers broken Bitcoin? Public information has not confirmed that.\n\nBitcoin developers have prioritized post-quantum signatures and plan to propose related changes.\n\nThe debate is a reminder that both privacy and cryptographic upgrades matter. Zerokiosk focuses on zero-knowledge privacy applications; it does not present them as a quantum-resistant solution.",
-      "likes": 300,
+      "likes": 301,
       "reposts": 63,
       "replies": 99,
       "quotes": 0,
@@ -725,7 +741,7 @@
       "created_at": "2026-12-11T18:11:52Z",
       "text": "JUST IN: Bitcoin Core contributor jarolrod says they completed what he believes is the first post-quantum SHRINCS multisig transaction 👀\n\nDevelopers are moving with insane speed 👏 https://t.co/0dqDCni2Lo",
       "likes": 972,
-      "reposts": 154,
+      "reposts": 153,
       "replies": 55,
       "quotes": 22,
       "topic_tags": [
