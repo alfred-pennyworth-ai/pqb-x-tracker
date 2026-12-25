@@ -1,7 +1,7 @@
 {
   "sample": false,
   "schema_version": 1,
-  "updated_at": "2026-12-25T22:35:22Z",
+  "updated_at": "2026-12-25T23:05:45Z",
   "query_notes": "X search, no retweets: (bitcoin OR btc) + quantum/PQ terms (quantum, post-quantum, bip-360, bip-361, p2mr, shrincs, shrimps, qramp, checksigmux, tripwire, q-day, ml-dsa, sphincs, slh-dsa), relevancy-sorted over the last 14 days and recency-sorted over the last few hours, following result pages; plus relevancy search of major bitcoin/crypto accounts over the last 5 days, following result pages; engagement re-checked by id for existing posts; X news: bitcoin quantum. Engagement filter (Parker's rule): score = likes + 2*reposts + 2*quotes + replies, only posts with score >= 100 are included (no grace period for new posts); replies, other-chain quantum posts, and generic crypto-industry posts that do not concern Bitcoin are dropped; posts older than 14 days are dropped.",
   "posts": [
     {
@@ -59,6 +59,21 @@
       "reposts": 82,
       "replies": 46,
       "quotes": 7,
+      "topic_tags": [
+        "signatures"
+      ]
+    },
+    {
+      "id": "2131527940600906154",
+      "url": "https://x.com/solidintel_x/status/2131527940600906154",
+      "author_handle": "solidintel_x",
+      "author_name": "Solid Intel 📡",
+      "created_at": "2026-12-11T23:13:57Z",
+      "text": "INTEL: The first quantum-resistant multi-signature Bitcoin transaction has been sent https://t.co/D89i6QDUTN",
+      "likes": 442,
+      "reposts": 62,
+      "replies": 20,
+      "quotes": 9,
       "topic_tags": [
         "signatures"
       ]
@@ -474,7 +489,7 @@
       "author_name": "Cointelegraph",
       "created_at": "2026-12-16T03:30:50Z",
       "text": "🚨 UPDATE: Post-quantum Bitcoin signature framework SHRINCS has officially been assigned BIP 363. https://t.co/2fEGmViJJp",
-      "likes": 1213,
+      "likes": 1212,
       "reposts": 137,
       "replies": 53,
       "quotes": 16,
