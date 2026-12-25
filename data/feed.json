@@ -1,7 +1,7 @@
 {
   "sample": false,
   "schema_version": 1,
-  "updated_at": "2026-12-25T06:30:05Z",
+  "updated_at": "2026-12-25T07:04:30Z",
   "query_notes": "X search, no retweets: (bitcoin OR btc) + quantum/PQ terms (quantum, post-quantum, bip-360, bip-361, p2mr, shrincs, shrimps, qramp, checksigmux, tripwire, q-day, ml-dsa, sphincs, slh-dsa), relevancy-sorted over the last 14 days and recency-sorted over the last few hours; plus relevancy search of major bitcoin/crypto accounts over the last 5 days; engagement re-checked by id for existing posts; X news: bitcoin quantum. Engagement filter (Parker's rule): score = likes + 2*reposts + 2*quotes + replies, only posts with score >= 100 are included (no grace period for new posts); replies, other-chain quantum posts, and generic crypto-industry posts that do not concern Bitcoin are dropped; posts older than 14 days are dropped.",
   "posts": [
     {
@@ -271,11 +271,26 @@
       "author_name": "Doctor Profit 🇨🇭",
       "created_at": "2026-12-23T05:55:49Z",
       "text": "$BTC: The most bullish narrative we have for Bitcoin is the development into a Quantum Resistant network. And this is what I’m talking about since ages, The swap from Standard encryption into BlockChain in all aspects. Wether it’s Tokenized FIAT or Stocks, it’s coming",
-      "likes": 2321,
+      "likes": 2322,
       "reposts": 87,
       "replies": 91,
       "quotes": 2,
       "topic_tags": []
+    },
+    {
+      "id": "2135921678400004185",
+      "url": "https://x.com/scottmelker/status/2135921678400004185",
+      "author_handle": "scottmelker",
+      "author_name": "The Wolf Of All Streets",
+      "created_at": "2026-12-24T02:13:06Z",
+      "text": "JUST IN: GEMINI COMPLETES POST-QUANTUM MIGRATION WITH 99.87% OF ITS BITCOIN $BTC AND UTXO ASSETS IN UNEXPOSED-KEY ADDRESSES\n\nTHE MIGRATION COVERS BTC, ZEC, DOGE, LTC AND BCH TO REDUCE RISK IF ELLIPTIC-CURVE CRYPTOGRAPHY WEAKENS",
+      "likes": 129,
+      "reposts": 9,
+      "replies": 9,
+      "quotes": 0,
+      "topic_tags": [
+        "signatures"
+      ]
     },
     {
       "id": "2133769414281478645",
@@ -477,7 +492,7 @@
       "author_name": "Binance",
       "created_at": "2026-12-15T14:04:17Z",
       "text": "Is Bitcoin ready for the quantum era?\n\nJoin Bitcoin developers, cryptography researchers and industry experts to explore Bitcoin's roadmap to quantum resistance and what it means for BTC holders.\n\n🎙️ Live on Binance Square &amp; X https://t.co/TY82U1WhiG",
-      "likes": 494,
+      "likes": 495,
       "reposts": 83,
       "replies": 107,
       "quotes": 24,
@@ -633,7 +648,7 @@
       "author_name": "Watcher Guru",
       "created_at": "2026-12-12T14:43:25Z",
       "text": "JUST IN: Tether CEO Paolo Ardoino says Bitcoin will soon support post-quantum cryptography.",
-      "likes": 5508,
+      "likes": 5507,
       "reposts": 392,
       "replies": 231,
       "quotes": 57,
