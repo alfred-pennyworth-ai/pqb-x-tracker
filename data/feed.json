@@ -1,7 +1,7 @@
 {
   "sample": false,
   "schema_version": 1,
-  "updated_at": "2026-12-26T14:09:18Z",
+  "updated_at": "2026-12-26T14:31:46Z",
   "query_notes": "X search, no retweets: (bitcoin OR btc) + quantum/PQ terms (quantum, post-quantum, bip-360, bip-361, p2mr, shrincs, shrimps, qramp, checksigmux, tripwire, q-day, ml-dsa, sphincs, slh-dsa), relevancy-sorted over the last 14 days and recency-sorted over the last few hours, following result pages; plus relevancy search of major bitcoin/crypto accounts over the last 5 days, following result pages; engagement re-checked by id for existing posts; X news: bitcoin quantum. Engagement filter (Parker's rule): score = likes + 2*reposts + 2*quotes + replies, only posts with score >= 100 are included (no grace period for new posts); replies, other-chain quantum posts, and generic crypto-industry posts that do not concern Bitcoin are dropped; posts older than 14 days are dropped.",
   "posts": [
     {
@@ -118,6 +118,21 @@
       "topic_tags": []
     },
     {
+      "id": "2131759387450671424",
+      "url": "https://x.com/paoloardoino/status/2131759387450671424",
+      "author_handle": "paoloardoino",
+      "author_name": "Paolo Ardoino 🤖",
+      "created_at": "2026-12-12T14:33:38Z",
+      "text": "Bitcoin's axiom: don't trust, verify.\nArgument below, as I read it: trust, don't verify.\n\nAnyway, Bitcoin will support post-quantum cryptography soon. No one is disputing that it shouldn't. https://t.co/nlj0Ol5MyL",
+      "likes": 803,
+      "reposts": 73,
+      "replies": 75,
+      "quotes": 16,
+      "topic_tags": [
+        "signatures"
+      ]
+    },
+    {
       "id": "2134669190325740006",
       "url": "https://x.com/BitcoinNewsCom/status/2134669190325740006",
       "author_handle": "BitcoinNewsCom",
@@ -163,19 +178,6 @@
       "topic_tags": [
         "signatures"
       ]
-    },
-    {
-      "id": "2131753437570449409",
-      "url": "https://x.com/BSCNews/status/2131753437570449409",
-      "author_handle": "BSCNews",
-      "author_name": "BSCN",
-      "created_at": "2026-12-12T14:10:00Z",
-      "text": "TODAY: CryptoQuant CEO says \"Quantum-resistant Bitcoin is coming\".",
-      "likes": 321,
-      "reposts": 20,
-      "replies": 18,
-      "quotes": 0,
-      "topic_tags": []
     },
     {
       "id": "2135140834693525991",
@@ -250,6 +252,24 @@
       "replies": 41,
       "quotes": 10,
       "topic_tags": []
+    },
+    {
+      "id": "2131809857670156298",
+      "url": "https://x.com/CazroWeb3/status/2131809857670156298",
+      "author_handle": "CazroWeb3",
+      "author_name": "C A Z R O",
+      "created_at": "2026-12-12T17:54:11Z",
+      "text": "Dec 1 to Dec 5. BTC slid ~32% to $40.8K.\n\nNothing had been hacked. Nothing had been broken. What moved the market was a stack of AI and quantum headlines, each one louder than the last.\n\nWhen fear outruns facts, I go back to the evidence.\n\nNo one has shown that RSA-2048 or secp256k1, the curve Bitcoin uses, has been broken. OpenAI and Anthropic both said their findings are not an immediate threat and don’t touch NIST’s post-quantum standards. As that became clear, BTC, ETH and BNB recovered 12.9% to 17.3% from their lows.\n\nThe bigger picture matters too. The cryptography in question also protects your browser, your bank and your software updates. NIST has already standardized replacements (FIPS 203–205) and said on Dec 3 that a more aggressive deprecation timeline is coming. Cloudflare pulled its full post-quantum target forward from 2029 to end-2027. This is a whole-internet upgrade, and crypto is part of it.\n\nSo is the risk real? Yes. \n\nA Dec 8 Google Quantum AI-led paper explores how future machines could threaten a transaction before it confirms, but no such machine exists today. Surveyed experts put the odds of a cryptographically relevant quantum computer within ten years at 28% to 49%. Closer, but not tomorrow.\n\nThe part I find most useful is what we can do now. About 35.4% of BTC supply sits in addresses with exposed public keys, mostly because of address reuse, not protocol design. That puts custody habits at the center of near-term risk. On Dec 5, Binance said it is moving cold-wallet reserves in batches to fresh addresses whose public keys have never appeared on-chain, and will update its Proof of Reserves when done.\n\nProtocols are moving as well. Chains with published post-quantum plans and target dates make up ~91% of non-stablecoin market cap, though most dates are for proposals, testnets or first phases, not mainnet activation. Bitcoin developers have an initial design using SHRINCS signatures and are targeting draft proposals by end-January 2027.\n\nPost-quantum signatures are much larger on-chain, so this will be phased in, accelerated but orderly.\n\nwatch roadmap progress through 2027, not headlines. Quantum risk is real. Panic isn’t a plan, and neither is ignoring it. Preparation is.\n\nFull report from @BinanceResearch: https://t.co/2rOArfSdmw\n\nNot financial advice. DYOR.\n\n@binance",
+      "likes": 179,
+      "reposts": 6,
+      "replies": 100,
+      "quotes": 0,
+      "topic_tags": [
+        "shrincs",
+        "signatures",
+        "q-day",
+        "research"
+      ]
     },
     {
       "id": "2134680474912236026",
