@@ -1,7 +1,7 @@
 {
   "sample": false,
   "schema_version": 1,
-  "updated_at": "2026-12-26T20:34:34Z",
+  "updated_at": "2026-12-26T21:03:35Z",
   "query_notes": "X search, no retweets: (bitcoin OR btc) + quantum/PQ terms (quantum, post-quantum, bip-360, bip-361, p2mr, shrincs, shrimps, qramp, checksigmux, tripwire, q-day, ml-dsa, sphincs, slh-dsa), relevancy-sorted over the last 14 days and recency-sorted over the last few hours, following result pages; plus relevancy search of major bitcoin/crypto accounts over the last 5 days, following result pages; engagement re-checked by id for existing posts; X news: bitcoin quantum. Engagement filter (Parker's rule): score = likes + 2*reposts + 2*quotes + replies, only posts with score >= 100 are included (no grace period for new posts); replies, other-chain quantum posts, and generic crypto-industry posts that do not concern Bitcoin are dropped; posts older than 14 days are dropped.",
   "posts": [
     {
@@ -180,6 +180,21 @@
       ]
     },
     {
+      "id": "2131888861584204134",
+      "url": "https://x.com/cryptoklotz/status/2131888861584204134",
+      "author_handle": "cryptoklotz",
+      "author_name": "doug funnie",
+      "created_at": "2026-12-12T23:08:07Z",
+      "text": "- btc got a ton of quantum/AI hack fud\n- btc devs + crypto world unite to finally make btc rock-solid post-quantum, all other L1s post-quantum\n- all tradfi gets giga-hacked a month or two later\n- cue panic, bank runs, chaos in broad normcore society\n- stocks giga-dump + already tight conditions now in a chokehold\n- fed forced to turn on money printer\n- btc / crypto narrative \"the only safe post-quantum/AI assets\", now only safe haven following quick action of thousands of apex nerds. coalesces with currency debasement narr into a perfect storm.\n- we all get super rich",
+      "likes": 286,
+      "reposts": 17,
+      "replies": 21,
+      "quotes": 5,
+      "topic_tags": [
+        "signatures"
+      ]
+    },
+    {
       "id": "2135140834693525991",
       "url": "https://x.com/Cointelegraph/status/2135140834693525991",
       "author_handle": "Cointelegraph",
@@ -252,6 +267,21 @@
       "replies": 41,
       "quotes": 10,
       "topic_tags": []
+    },
+    {
+      "id": "2131884293156733293",
+      "url": "https://x.com/WhaleNewsDaily/status/2131884293156733293",
+      "author_handle": "WhaleNewsDaily",
+      "author_name": "Whale News Daily",
+      "created_at": "2026-12-12T22:49:58Z",
+      "text": "🚨 WARNING: THIS CHANGES EVERYTHING\n\nThe biggest names in Bitcoin just answered the Quantum Panic.\n\nMichael Saylor: \"Bitcoin's elliptic curve cryptography is secure.\"\n\nTether CEO Paolo Ardoino: \"Bitcoin will support post-quantum cryptography soon.\"\n\nCoinbase CEO Brian Armstrong: most of the Bitcoin they custody is already resistant, and every BTC cold wallet on Coinbase will be upgraded by January 19.\n\nAnd most people still don't understand what this means for the market.\n\nYOU ARE UNDERPRICING WHAT HAPPENS NEXT.\n\nThe quantum fear is the reason $BTC collapsed this month.\n\n→ NSA warning on quantum risk.\n→ Reports that AI models found a weakness in the cryptography.\n→ $BTC from $58,868 to $40,864 in 3 days.\n→ Bitcoin's market cap under $1 trillion.\n\nThat's -30% on one fear.\n\nNow connect the dots:\n\n→ The fear gets an answer.\n→ The upgrade path gets real.\n→ The biggest holders say \"we're ready.\"\n→ Panic sellers are already out.\n\nBut there are only two paths from here:\n\n1⃣ The upgrade lands.\n\nBitcoin moves to post-quantum keys.\n\nThe biggest FUD of the cycle is gone.\n\nFear & Greed is at 7 today. That's where bottoms are made.\n\n2⃣ The fight drags on.\n\nNo date, no plan, more headlines.\n\nEvery new \"quantum\" story hits the price again.\n\n$BTC is at $47,700 tonight.\n\nSaylor already named it: the legacy of the Quantum Panic will be \"a stronger Bitcoin network.\"",
+      "likes": 141,
+      "reposts": 17,
+      "replies": 17,
+      "quotes": 0,
+      "topic_tags": [
+        "signatures"
+      ]
     },
     {
       "id": "2134680474912236026",
@@ -398,7 +428,7 @@
       "author_name": "Doctor Profit 🇨🇭",
       "created_at": "2026-12-23T05:55:49Z",
       "text": "$BTC: The most bullish narrative we have for Bitcoin is the development into a Quantum Resistant network. And this is what I’m talking about since ages, The swap from Standard encryption into BlockChain in all aspects. Wether it’s Tokenized FIAT or Stocks, it’s coming",
-      "likes": 2350,
+      "likes": 2351,
       "reposts": 87,
       "replies": 93,
       "quotes": 2,
@@ -418,6 +448,19 @@
       "topic_tags": [
         "signatures"
       ]
+    },
+    {
+      "id": "2136922705140044272",
+      "url": "https://x.com/Cointelegraph/status/2136922705140044272",
+      "author_handle": "Cointelegraph",
+      "author_name": "Cointelegraph",
+      "created_at": "2026-12-26T20:30:49Z",
+      "text": "🚨 BIG: 1.77M $BTC just moved out of quantum danger in 30 days.\n\nGlassnode says that's the biggest monthly drop on record.\n\nStill exposed: 5.46M $BTC, worth about $269B. Satoshi's coins included. https://t.co/m3xNFFXRqO",
+      "likes": 84,
+      "reposts": 14,
+      "replies": 40,
+      "quotes": 1,
+      "topic_tags": []
     },
     {
       "id": "2133769414281478645",
@@ -619,7 +662,7 @@
       "author_name": "Bitcoin Magazine",
       "created_at": "2026-12-15T17:20:48Z",
       "text": "JUST IN: Post-quantum Bitcoin framework SHRINCS has been officially assigned BIP 363 👀\n\nThings are progressing quickly! 🚀 https://t.co/uPipfLUHyP",
-      "likes": 3599,
+      "likes": 3598,
       "reposts": 487,
       "replies": 115,
       "quotes": 57,
