@@ -1,7 +1,7 @@
 {
   "sample": false,
   "schema_version": 1,
-  "updated_at": "2026-12-26T02:03:06Z",
+  "updated_at": "2026-12-26T03:08:20Z",
   "query_notes": "X search, no retweets: (bitcoin OR btc) + quantum/PQ terms (quantum, post-quantum, bip-360, bip-361, p2mr, shrincs, shrimps, qramp, checksigmux, tripwire, q-day, ml-dsa, sphincs, slh-dsa), relevancy-sorted over the last 14 days and recency-sorted over the last few hours, following result pages; plus relevancy search of major bitcoin/crypto accounts over the last 5 days, following result pages; engagement re-checked by id for existing posts; X news: bitcoin quantum. Engagement filter (Parker's rule): score = likes + 2*reposts + 2*quotes + replies, only posts with score >= 100 are included (no grace period for new posts); replies, other-chain quantum posts, and generic crypto-industry posts that do not concern Bitcoin are dropped; posts older than 14 days are dropped.",
   "posts": [
     {
@@ -558,21 +558,6 @@
       "quotes": 0,
       "topic_tags": [
         "research"
-      ]
-    },
-    {
-      "id": "2131584891158732902",
-      "url": "https://x.com/jitusorkar12/status/2131584891158732902",
-      "author_handle": "jitusorkar12",
-      "author_name": "SADIQ",
-      "created_at": "2026-12-12T03:00:15Z",
-      "text": "What happens to Bitcoin if elliptic curve cryptography becomes vulnerable?\n\nThis is one of the biggest long-term security questions in crypto.\n\nBitcoin relies on secp256k1 elliptic curve cryptography for transaction signatures.\n\nThe concern is that a sufficiently powerful quantum computer could eventually challenge the cryptographic assumptions protecting exposed public keys.\n\nBut here's the bigger lesson:\n\nCrypto security cannot depend on today's technology staying unbreakable forever.\n\nThe industry needs to think ahead.\n\nThat's why @quipnetwork post-quantum approach deserves attention.\n\nQuip Accounts introduce a dedicated address that requires post-quantum signatures to authorize assets held there.\n\nInstead of waiting for quantum threats to become practical, building security with the future in mind is a meaningful step.\n\nThe next generation of Web3 needs more than innovation.\n\nIt needs cryptography designed for tomorrow.\n\nExplore Quip Network:\nhttps://t.co/qGNgZzJPp4",
-      "likes": 66,
-      "reposts": 1,
-      "replies": 51,
-      "quotes": 0,
-      "topic_tags": [
-        "signatures"
       ]
     },
     {
