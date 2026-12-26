@@ -1,7 +1,7 @@
 {
   "sample": false,
   "schema_version": 1,
-  "updated_at": "2026-12-26T20:06:47Z",
+  "updated_at": "2026-12-26T20:34:34Z",
   "query_notes": "X search, no retweets: (bitcoin OR btc) + quantum/PQ terms (quantum, post-quantum, bip-360, bip-361, p2mr, shrincs, shrimps, qramp, checksigmux, tripwire, q-day, ml-dsa, sphincs, slh-dsa), relevancy-sorted over the last 14 days and recency-sorted over the last few hours, following result pages; plus relevancy search of major bitcoin/crypto accounts over the last 5 days, following result pages; engagement re-checked by id for existing posts; X news: bitcoin quantum. Engagement filter (Parker's rule): score = likes + 2*reposts + 2*quotes + replies, only posts with score >= 100 are included (no grace period for new posts); replies, other-chain quantum posts, and generic crypto-industry posts that do not concern Bitcoin are dropped; posts older than 14 days are dropped.",
   "posts": [
     {
@@ -478,22 +478,6 @@
       "quotes": 2,
       "topic_tags": [
         "p2mr",
-        "signatures"
-      ]
-    },
-    {
-      "id": "2131848831428120692",
-      "url": "https://x.com/jakob_btc/status/2131848831428120692",
-      "author_handle": "jakob_btc",
-      "author_name": "Jakob",
-      "created_at": "2026-12-12T20:29:03Z",
-      "text": "I'm highly confident Bitcoin will go quantum-safe in time.\n\nThe progress developers are making right now is remarkable. We have a concrete proposal that introduces SHRINCS for post-quantum security and P-521 for a substantially larger classical security margin.\n\nOf the roughly 7 million BTC with exposed public keys:\n\n• ~1.7M BTC are held in early P2PK outputs, including coins attributed to Satoshi\n• ~200k BTC are held in Taproot outputs\n• ~5.1M BTC are associated with public keys exposed through address reuse\n\nA substantial portion of these coins is controlled by exchanges and large custodians, which have strong economic incentives to migrate quickly once the new cryptography becomes available.\n\nUnder the most aggressive timeline, we could see activation as early as February 2027, with major wallets implementing the new address and signature types by May. Assuming exchanges and large custodians complete their migrations within 6-9 months of activation, we could have 5-6 million of the currently exposed 7 million BTC secured against quantum attacks by the end of 2027.\n\nThe hardest challenge will be the remaining 1-2 million BTC that could be slow to migrate or cannot be migrated at all because their owners have lost access to their keys or passed away. How Bitcoin deals with those coins remains a separate and considerably more controversial discussion.\n\nThere are still difficult decisions ahead, but it's evident that Bitcoin has a credible path to quantum resistance.",
-      "likes": 85,
-      "reposts": 14,
-      "replies": 12,
-      "quotes": 0,
-      "topic_tags": [
-        "shrincs",
         "signatures"
       ]
     },
