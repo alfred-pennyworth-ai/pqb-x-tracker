@@ -1,7 +1,7 @@
 {
   "sample": false,
   "schema_version": 1,
-  "updated_at": "2026-12-26T22:31:14Z",
+  "updated_at": "2026-12-26T23:05:18Z",
   "query_notes": "X search, no retweets: (bitcoin OR btc) + quantum/PQ terms (quantum, post-quantum, bip-360, bip-361, p2mr, shrincs, shrimps, qramp, checksigmux, tripwire, q-day, ml-dsa, sphincs, slh-dsa), relevancy-sorted over the last 14 days and recency-sorted over the last few hours, following result pages; plus relevancy search of major bitcoin/crypto accounts over the last 5 days, following result pages; engagement re-checked by id for existing posts; X news: bitcoin quantum. Engagement filter (Parker's rule): score = likes + 2*reposts + 2*quotes + replies, only posts with score >= 100 are included (no grace period for new posts); replies, other-chain quantum posts, and generic crypto-industry posts that do not concern Bitcoin are dropped; posts older than 14 days are dropped.",
   "posts": [
     {
@@ -269,21 +269,6 @@
       "topic_tags": []
     },
     {
-      "id": "2131884293156733293",
-      "url": "https://x.com/WhaleNewsDaily/status/2131884293156733293",
-      "author_handle": "WhaleNewsDaily",
-      "author_name": "Whale News Daily",
-      "created_at": "2026-12-12T22:49:58Z",
-      "text": "🚨 WARNING: THIS CHANGES EVERYTHING\n\nThe biggest names in Bitcoin just answered the Quantum Panic.\n\nMichael Saylor: \"Bitcoin's elliptic curve cryptography is secure.\"\n\nTether CEO Paolo Ardoino: \"Bitcoin will support post-quantum cryptography soon.\"\n\nCoinbase CEO Brian Armstrong: most of the Bitcoin they custody is already resistant, and every BTC cold wallet on Coinbase will be upgraded by January 19.\n\nAnd most people still don't understand what this means for the market.\n\nYOU ARE UNDERPRICING WHAT HAPPENS NEXT.\n\nThe quantum fear is the reason $BTC collapsed this month.\n\n→ NSA warning on quantum risk.\n→ Reports that AI models found a weakness in the cryptography.\n→ $BTC from $58,868 to $40,864 in 3 days.\n→ Bitcoin's market cap under $1 trillion.\n\nThat's -30% on one fear.\n\nNow connect the dots:\n\n→ The fear gets an answer.\n→ The upgrade path gets real.\n→ The biggest holders say \"we're ready.\"\n→ Panic sellers are already out.\n\nBut there are only two paths from here:\n\n1⃣ The upgrade lands.\n\nBitcoin moves to post-quantum keys.\n\nThe biggest FUD of the cycle is gone.\n\nFear & Greed is at 7 today. That's where bottoms are made.\n\n2⃣ The fight drags on.\n\nNo date, no plan, more headlines.\n\nEvery new \"quantum\" story hits the price again.\n\n$BTC is at $47,700 tonight.\n\nSaylor already named it: the legacy of the Quantum Panic will be \"a stronger Bitcoin network.\"",
-      "likes": 141,
-      "reposts": 17,
-      "replies": 17,
-      "quotes": 0,
-      "topic_tags": [
-        "signatures"
-      ]
-    },
-    {
       "id": "2134680474912236026",
       "url": "https://x.com/WuBlockchain/status/2134680474912236026",
       "author_handle": "WuBlockchain",
@@ -456,9 +441,9 @@
       "author_name": "Cointelegraph",
       "created_at": "2026-12-26T20:30:49Z",
       "text": "🚨 BIG: 1.77M $BTC just moved out of quantum danger in 30 days.\n\nGlassnode says that's the biggest monthly drop on record.\n\nStill exposed: 5.46M $BTC, worth about $269B. Satoshi's coins included. https://t.co/m3xNFFXRqO",
-      "likes": 187,
-      "reposts": 24,
-      "replies": 63,
+      "likes": 213,
+      "reposts": 23,
+      "replies": 65,
       "quotes": 7,
       "topic_tags": []
     },
@@ -646,7 +631,7 @@
       "author_name": "Bitcoin Magazine",
       "created_at": "2026-12-15T23:51:43Z",
       "text": "JUST IN: 625 contributors have now pointed their AI agents at SHRINCS to hunt for flaws in Bitcoin's post-quantum upgrade 👀\n\nAfter 120,671 agent tasks, no critical flaws have been found in the spec ✊ https://t.co/19vV0SXZqh",
-      "likes": 1890,
+      "likes": 1891,
       "reposts": 260,
       "replies": 94,
       "quotes": 31,
@@ -662,7 +647,7 @@
       "author_name": "Bitcoin Magazine",
       "created_at": "2026-12-15T17:20:48Z",
       "text": "JUST IN: Post-quantum Bitcoin framework SHRINCS has been officially assigned BIP 363 👀\n\nThings are progressing quickly! 🚀 https://t.co/uPipfLUHyP",
-      "likes": 3598,
+      "likes": 3597,
       "reposts": 487,
       "replies": 115,
       "quotes": 57,
@@ -880,9 +865,9 @@
       "author_name": "That Martini Guy ₿",
       "created_at": "2026-12-26T21:30:38Z",
       "text": "1.77 million Bitcoin has moved out of quantum-vulnerable exposure over the past 30 days\n\nThis represents the largest monthly reduction in quantum-exposed Bitcoin on record\n\nHowever, significant exposure remains:\n\n- 5.46 million BTC remain potentially vulnerable\n- These holdings are worth approximately $269 billion\n- Around 26% of Bitcoin's maximum supply remains exposed\n- Satoshi's holdings are among those exposed\n\nThe risk primarily concerns Bitcoin held in addresses where the public key has already been revealed",
-      "likes": 95,
+      "likes": 99,
       "reposts": 13,
-      "replies": 13,
+      "replies": 15,
       "quotes": 1,
       "topic_tags": []
     },
@@ -901,6 +886,13 @@
     }
   ],
   "news": [
+    {
+      "title": "Bitcoin Holders Move Record 1.77 Million BTC from Quantum Risk Addresses",
+      "url": "https://x.com/i/trending/2136956848381002066",
+      "source": "X",
+      "published_at": "2026-12-26T22:52:24Z",
+      "summary": "Glassnode data reveals this as the largest monthly drop ever, leaving 5.46 million BTC—worth about $269 billion—still exposed, including Satoshi Nakamoto's estimated 1.1 million coins in early addresses. Exchanges and big holders led the move by reusing addresses less, securing operational funds while structural risks like old Pay-to-Public-Key outputs stayed around 1.86 million BTC. Developers plan post-quantum upgrades soon, as no current quantum tech has cracked Bitcoin's security yet. Strategy, once MicroStrategy, boosted its holdings to 855,000 BTC this year amid the shifts."
+    },
     {
       "title": "Bitcoin Community Tackles Quantum Computing Threat with SHRINCS Proposal",
       "url": "https://x.com/i/trending/2136072568637645058",
@@ -1033,13 +1025,6 @@
       "source": "X",
       "published_at": "2026-12-21T15:50:31Z",
       "summary": "Jeff Lunglhofer, Coinbase's chief information security officer, announced that all cold wallets use single-use keys, with every outgoing transaction shifting funds to fresh addresses. The remaining Bitcoin upgrades will wrap up by January 19, 2027, while 76% of total assets hit quantum resistance, aiming for 85% by February 28. Industry-wide, exposed Bitcoin supply has fallen by 1.6 million BTC since late November, as exchanges and holders migrate voluntarily, with markets now pricing in post-quantum upgrades by 2027."
-    },
-    {
-      "title": "Coinbase Shields 92% of Bitcoin from Quantum Threats",
-      "url": "https://x.com/i/trending/2135033555306881419",
-      "source": "X",
-      "published_at": "2026-12-21T15:33:32Z",
-      "summary": "Coinbase reports 92% of its Bitcoin holdings now protected against quantum attacks, with the rest set for completion by January 19, 2027. They use single-use keys in cold wallets and fresh addresses for every outgoing transaction, while 76% of all platform assets are quantum-resistant, aiming for 85% by February 28. Industry-wide, Bitcoin's exposed supply dropped by 1.6 million BTC since late November, BNB Chain tests quantum-resistant signatures, and markets see rising odds of post-quantum upgrades by 2027."
     }
   ]
 }
