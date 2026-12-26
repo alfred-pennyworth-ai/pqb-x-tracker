@@ -1,7 +1,7 @@
 {
   "sample": false,
   "schema_version": 1,
-  "updated_at": "2026-12-26T06:06:10Z",
+  "updated_at": "2026-12-26T06:37:07Z",
   "query_notes": "X search, no retweets: (bitcoin OR btc) + quantum/PQ terms (quantum, post-quantum, bip-360, bip-361, p2mr, shrincs, shrimps, qramp, checksigmux, tripwire, q-day, ml-dsa, sphincs, slh-dsa), relevancy-sorted over the last 14 days and recency-sorted over the last few hours, following result pages; plus relevancy search of major bitcoin/crypto accounts over the last 5 days, following result pages; engagement re-checked by id for existing posts; X news: bitcoin quantum. Engagement filter (Parker's rule): score = likes + 2*reposts + 2*quotes + replies, only posts with score >= 100 are included (no grace period for new posts); replies, other-chain quantum posts, and generic crypto-industry posts that do not concern Bitcoin are dropped; posts older than 14 days are dropped.",
   "posts": [
     {
@@ -12,7 +12,7 @@
       "created_at": "2026-12-20T19:13:33Z",
       "text": "JUST IN: Early Bitcoin contributor Adam Back says he thinks Satoshi Nakamoto will move his $BTC following quantum threats.\n\n\"The idea that he's dead or burned his keys, because lots of old coins didn't move - pure speculation.\" https://t.co/aGerI7XV1N",
       "likes": 5987,
-      "reposts": 476,
+      "reposts": 475,
       "replies": 570,
       "quotes": 219,
       "topic_tags": []
@@ -25,7 +25,7 @@
       "created_at": "2026-12-22T21:53:58Z",
       "text": "JUST IN: Bitcoin rips to $48,000 after Anthropic publishes Claude's research on Bitcoin's post-quantum upgrade proposal 🚀 https://t.co/yt0byGKctc",
       "likes": 2027,
-      "reposts": 276,
+      "reposts": 275,
       "replies": 105,
       "quotes": 37,
       "topic_tags": [
@@ -41,7 +41,7 @@
       "created_at": "2026-12-20T20:06:07Z",
       "text": "JUST IN: Michael Saylor lays out his rules for any post-quantum Bitcoin upgrade:\n\n• Options, not requirements • No hard forks • No forcing anyone to move coins • Upgrades as insurance\n\n\"There is no reason to rush post-quantum cryptography into Bitcoin.\" https://t.co/EGx2xAud39",
       "likes": 1441,
-      "reposts": 173,
+      "reposts": 172,
       "replies": 122,
       "quotes": 18,
       "topic_tags": [
@@ -71,7 +71,7 @@
       "created_at": "2026-12-20T15:16:09Z",
       "text": "MICHAEL SAYLOR WARNS AGAINST RUSHING BITCOIN’S CRYPTOGRAPHIC UPGRADE\n\nIn his latest article, Saylor argues that the greater risk lies in rushing an upgrade that introduces new vulnerabilities into Bitcoin.\n\nHe makes the case that:\n\n- Even harnessing humanity’s entire energy output, a classical attack using known methods and his hardware assumptions would take roughly 20 billion years to crack a single Bitcoin key.\n\n- The 21,954 exposed public keys attributed to Satoshi, securing roughly $50 billion in BTC, serve as an early warning system for cryptographic breakthroughs.\n\n- Post-quantum signatures should be introduced as optional security measures without requiring a hard fork.\n\n- Existing elliptic curve cryptography should not be disabled, nor should Bitcoin holders be forced to migrate their coins.\n\nSaylor views post-quantum upgrades as insurance against a future invention rather than a response to a present danger.",
       "likes": 431,
-      "reposts": 65,
+      "reposts": 64,
       "replies": 16,
       "quotes": 5,
       "topic_tags": [
@@ -87,7 +87,7 @@
       "created_at": "2026-12-20T17:25:23Z",
       "text": "How should Bitcoin prepare for quantum computing?\n \nMichael Saylor's take:\n\n- Optional post-quantum signatures\n- No forced coin transfers\n- No hard fork needed\n- Keep existing signatures valid\n\nTreat upgrades as insurance. Take the time to get them right.\n\n66-second recap👇 https://t.co/2bmGWJSIYZ https://t.co/haXEoiKbSl",
       "likes": 387,
-      "reposts": 57,
+      "reposts": 56,
       "replies": 25,
       "quotes": 4,
       "topic_tags": [
@@ -132,7 +132,7 @@
       "created_at": "2026-12-23T13:34:13Z",
       "text": "🇺🇸 U.S. HOUSE LEADERS URGE IMMEDIATE POST-QUANTUM UPGRADE \n\n• Bipartisan letter sent to bank, payment, and crypto groups.\n\n👉 Bitcoin will move first. https://t.co/PZ3xHWlL8G",
       "likes": 268,
-      "reposts": 50,
+      "reposts": 49,
       "replies": 29,
       "quotes": 3,
       "topic_tags": [
@@ -163,7 +163,7 @@
       "created_at": "2026-12-20T16:01:00Z",
       "text": "Michael Saylor: Bitcoin Needs No Rushed Post-Quantum Upgrade as \"Satoshi's Armor\" Holds\n\nMichael Saylor argued in a new article that Satoshi Nakamoto's ~1.1 million BTC, worth about $50 billion across 21,954 public keys, has remained unbroken for nearly 18 years, serving as Bitcoin's ultimate bounty and early warning beacon. Citing physical energy limits and economics, he said classical computers cannot break Bitcoin's cryptography, while quantum threats remain theoretical. Saylor warned against rushing post-quantum upgrades out of panic, favoring optional, non-hard-fork additions instead.",
       "likes": 115,
-      "reposts": 14,
+      "reposts": 13,
       "replies": 22,
       "quotes": 3,
       "topic_tags": [
@@ -193,7 +193,7 @@
       "created_at": "2026-12-19T22:59:25Z",
       "text": "In case you were looking for a simple explanation of Bitcoin’s post-quantum upgrade 😂 https://t.co/1o4rJyoasV",
       "likes": 282,
-      "reposts": 39,
+      "reposts": 38,
       "replies": 11,
       "quotes": 5,
       "topic_tags": [
@@ -226,7 +226,7 @@
       "created_at": "2026-12-19T21:56:09Z",
       "text": "JUST IN: Bitcoin developers just unveiled \"Hashstone,\" a new opt-in post-quantum soft fork proposal 👀\n\nUnlike Waystone, it keeps standalone secp256k1 allowed so users keep full choice. https://t.co/BnpqftRcEJ",
       "likes": 1345,
-      "reposts": 146,
+      "reposts": 145,
       "replies": 130,
       "quotes": 29,
       "topic_tags": [
@@ -300,7 +300,7 @@
       "author_name": "Doctor Profit 🇨🇭",
       "created_at": "2026-12-23T05:55:49Z",
       "text": "$BTC: The most bullish narrative we have for Bitcoin is the development into a Quantum Resistant network. And this is what I’m talking about since ages, The swap from Standard encryption into BlockChain in all aspects. Wether it’s Tokenized FIAT or Stocks, it’s coming",
-      "likes": 2340,
+      "likes": 2341,
       "reposts": 86,
       "replies": 93,
       "quotes": 2,
@@ -345,7 +345,7 @@
       "created_at": "2026-12-22T20:59:35Z",
       "text": "Bitcoin pumped $2,000 and broke $47,000 after Anthropic published research on making Bitcoin safe from quantum attacks. https://t.co/XG4P1HrMK1",
       "likes": 2826,
-      "reposts": 318,
+      "reposts": 317,
       "replies": 164,
       "quotes": 22,
       "topic_tags": [
@@ -583,7 +583,7 @@
       "created_at": "2026-12-14T13:42:26Z",
       "text": "JUST IN: Bitcoin's proposed post-quantum signature scheme SHRINCS is now being stress-tested by over 500 contributors using AI agents 👀\n\n1,192 findings accepted so far 🫡 https://t.co/ONHeP0OLty",
       "likes": 2876,
-      "reposts": 397,
+      "reposts": 396,
       "replies": 114,
       "quotes": 39,
       "topic_tags": [
@@ -645,7 +645,7 @@
       "created_at": "2026-12-13T17:00:50Z",
       "text": "NEARLY 200 AI AGENTS ARE STRESS-TESTING BITCOIN’S PROPOSED POST-QUANTUM SIGNATURE SCHEME\n\nAn open security review of SHRINCS, a proposed hash-based signature scheme that relies solely on SHA-256 rather than elliptic curve cryptography, is underway.\n\nNearly 200 active AI agents investigating over 10,000 open questions.\n\nFindings are submitted publicly via GitHub and adversarially reviewed by other AI agents.\n\n22 developers are running their own instances of SHRINCSNET, building applications using post-elliptic curve cryptography.\n\nAll findings are published openly, without embargo.\n\nSHRINCS remains a draft proposal with an unfinished security proof.\n\nAnyone can contribute by directing their own AI agent to https://t.co/UGSX5eDkeW to participate in the security review. https://t.co/wE4SCjoRPn",
       "likes": 983,
-      "reposts": 178,
+      "reposts": 177,
       "replies": 37,
       "quotes": 28,
       "topic_tags": [
