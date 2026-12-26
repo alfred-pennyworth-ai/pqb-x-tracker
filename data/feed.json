@@ -1,7 +1,7 @@
 {
   "sample": false,
   "schema_version": 1,
-  "updated_at": "2026-12-26T09:00:03Z",
+  "updated_at": "2026-12-26T09:42:06Z",
   "query_notes": "X search, no retweets: (bitcoin OR btc) + quantum/PQ terms (quantum, post-quantum, bip-360, bip-361, p2mr, shrincs, shrimps, qramp, checksigmux, tripwire, q-day, ml-dsa, sphincs, slh-dsa), relevancy-sorted over the last 14 days and recency-sorted over the last few hours, following result pages; plus relevancy search of major bitcoin/crypto accounts over the last 5 days, following result pages; engagement re-checked by id for existing posts; X news: bitcoin quantum. Engagement filter (Parker's rule): score = likes + 2*reposts + 2*quotes + replies, only posts with score >= 100 are included (no grace period for new posts); replies, other-chain quantum posts, and generic crypto-industry posts that do not concern Bitcoin are dropped; posts older than 14 days are dropped.",
   "posts": [
     {
@@ -153,6 +153,21 @@
       "topic_tags": [
         "signatures",
         "research"
+      ]
+    },
+    {
+      "id": "2131686489431900579",
+      "url": "https://x.com/julianhosp/status/2131686489431900579",
+      "author_handle": "julianhosp",
+      "author_name": "Dr. Julian Hosp",
+      "created_at": "2026-12-12T09:43:58Z",
+      "text": "For my decision to buy #bitcoin or not, I would like to have a concrete answer from the Bitcoin experts on 2 questions, before I drop 50mil USD into BTC or something:\n1. By when do you think the bitcoin key generation can happen quantum secure?\n2. By when are the 6-7mil coins, that are currently non quantum secure able to be quantum secured?\n\nI have my own isnights and sources for when I believe non-quantum secure public keys will be cracked, so I would need the timelines for Question 1 and 2.\n\nInterested to hear the insights!",
+      "likes": 125,
+      "reposts": 6,
+      "replies": 93,
+      "quotes": 3,
+      "topic_tags": [
+        "q-day"
       ]
     },
     {
@@ -694,7 +709,7 @@
       "text": "JUST IN: Bitcoin's proposed post-quantum signature scheme SHRINCS is now being stress-tested by AI agents from over 100 contributors 👀\n\n\"Current status: saving bitcoin\" - Nic Carter 🫡 https://t.co/HXU0P5KgF1",
       "likes": 1637,
       "reposts": 247,
-      "replies": 136,
+      "replies": 135,
       "quotes": 35,
       "topic_tags": [
         "shrincs",
@@ -714,22 +729,6 @@
       "quotes": 57,
       "topic_tags": [
         "signatures"
-      ]
-    },
-    {
-      "id": "2131675685508755696",
-      "url": "https://x.com/Esekrypto/status/2131675685508755696",
-      "author_handle": "Esekrypto",
-      "author_name": "ESE_KRYPT",
-      "created_at": "2026-12-12T09:01:02Z",
-      "text": "83 crypto heavyweights just signed a joint pledge to prepare for quantum computing\n\nWe're talking about names like @coinbase, @PayPal, @blocks, @Ripple, @krakenfx, @okx, @cryptocom, @Anchorage, @BitGo, @MetaMask, @phantom, @aave, @Uniswap, @Grayscale, @paradigm, @PanteraCapital, @a16z, @chainalysis, @FireblocksHQ, @AvaLabs, @StellarOrg and @FilFoundation\n\nBefore people start panicking about \"quantum hacks\" or buying random low-cap quantum coins, let’s break down what’s actually going on\n\n~ Signing a letter isn't an upgrade The December 9 pledge commits these firms to three things: funding post-quantum research, adopting NIST standards, and publishing security roadmaps. There are no binding deadlines. Nobody became quantum-resistant overnight. The real engineering hasn't even started yet\n\n~ Why quantum matters (and what it actually breaks) Quantum computers aren't going to hijack Bitcoin mining—SHA-256 isn't the weak link here. The real threat is to digital signatures\n\nRight now, nobody can reverse-engineer your private key from your public key. A fault-tolerant quantum computer running Shor’s algorithm eventually could. No machine like that exists today, and Google’s recent \"21-second\" paper was based on theoretical future hardware. It’s not an emergency, it’s a countdown\n\n~ Roughly 33% of Bitcoin is exposed Standard Bitcoin addresses hide your public key until you spend from them. As long as you never reuse an address, you stay hidden.\nOnce you reuse an address—or hold funds in older P2PK or Taproot addresses—your public key sits visible on-chain. According to DefiLlama, ~6.8M BTC is sitting in exposed addresses right now. Bitcoin devs have drafted fixes (BIP-360 and BIP-361), but nothing has shipped yet\n\n~ Follow the code, not the press releases While most companies are still talking, a few are already moving:\n•@Algorand & @NEARProtocol already have opt-in post-quantum signatures live on mainnet (Falcon-1024 and ML-DSA-65).\n•@ethereum is targeting Q1 2027 (Hegotá upgrade) for opt-in quantum-resistant accounts.\n•@solana has a March 2027 target for post-quantum recovery keys.\n•@coinbase put $1M into Bitcoin security research and is actively rotating its custodial cold storage\n\n~ The two real bottlenecks First is signature bloat. Today’s ECDSA signatures are ~64 bytes. Post-quantum signatures (like ML-DSA) are around 2.4 KB—nearly 40x bigger. Cramming those into Bitcoin blocks without spiking fees is a massive engineering headache.\nSecond is coordination. Even if a chain upgrades tomorrow, your funds aren't safe until wallets, custodians, bridges, and exchanges all upgrade their systems at the same time\n\nMy take \nIgnore the noise and watch who actually ships mainnet upgrades and custodial migrations over the next 12 months\nThe biggest question Bitcoin will eventually have to face isn't even technical it's philosophical\n\nWhen Bitcoin migrates to quantum-resistant addresses, what happens to the millions of unmigrated Satoshi-era BTC? Do you freeze them to protect the market, or does immutability come first no matter what",
-      "likes": 65,
-      "reposts": 1,
-      "replies": 74,
-      "quotes": 0,
-      "topic_tags": [
-        "news",
-        "research"
       ]
     },
     {
