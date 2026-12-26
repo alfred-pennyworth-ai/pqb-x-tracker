@@ -1,7 +1,7 @@
 {
   "sample": false,
   "schema_version": 1,
-  "updated_at": "2026-12-26T10:05:14Z",
+  "updated_at": "2026-12-26T10:34:28Z",
   "query_notes": "X search, no retweets: (bitcoin OR btc) + quantum/PQ terms (quantum, post-quantum, bip-360, bip-361, p2mr, shrincs, shrimps, qramp, checksigmux, tripwire, q-day, ml-dsa, sphincs, slh-dsa), relevancy-sorted over the last 14 days and recency-sorted over the last few hours, following result pages; plus relevancy search of major bitcoin/crypto accounts over the last 5 days, following result pages; engagement re-checked by id for existing posts; X news: bitcoin quantum. Engagement filter (Parker's rule): score = likes + 2*reposts + 2*quotes + replies, only posts with score >= 100 are included (no grace period for new posts); replies, other-chain quantum posts, and generic crypto-industry posts that do not concern Bitcoin are dropped; posts older than 14 days are dropped.",
   "posts": [
     {
@@ -62,6 +62,19 @@
       ]
     },
     {
+      "id": "2135023738253144228",
+      "url": "https://x.com/BitcoinArchive/status/2135023738253144228",
+      "author_handle": "BitcoinArchive",
+      "author_name": "Bitcoin Archive",
+      "created_at": "2026-12-21T14:45:00Z",
+      "text": "92% OF BITCOIN ON COINBASE IS NOW QUANTUM-SAFE\n\n• Remaining 8% to finish by Jan. 19, 2027 https://t.co/p3b7sfAZ7f",
+      "likes": 1356,
+      "reposts": 155,
+      "replies": 57,
+      "quotes": 4,
+      "topic_tags": []
+    },
+    {
       "id": "2135008872477962305",
       "url": "https://x.com/BitcoinMagazine/status/2135008872477962305",
       "author_handle": "BitcoinMagazine",
@@ -90,6 +103,19 @@
       "topic_tags": [
         "signatures"
       ]
+    },
+    {
+      "id": "2134981645816185193",
+      "url": "https://x.com/BitcoinMagazine/status/2134981645816185193",
+      "author_handle": "BitcoinMagazine",
+      "author_name": "Bitcoin Magazine",
+      "created_at": "2026-12-21T11:57:45Z",
+      "text": "JUST IN: Bitcoin's quantum-exposed supply just dropped by a record 1.56 million BTC in a month 👀\n\n5.61 million BTC (27.9% of supply) remains exposed. https://t.co/CIqrTlIqxM",
+      "likes": 758,
+      "reposts": 109,
+      "replies": 120,
+      "quotes": 18,
+      "topic_tags": []
     },
     {
       "id": "2134669190325740006",
