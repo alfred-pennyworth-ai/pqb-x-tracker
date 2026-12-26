@@ -1,7 +1,7 @@
 {
   "sample": false,
   "schema_version": 1,
-  "updated_at": "2026-12-26T01:06:56Z",
+  "updated_at": "2026-12-26T02:03:06Z",
   "query_notes": "X search, no retweets: (bitcoin OR btc) + quantum/PQ terms (quantum, post-quantum, bip-360, bip-361, p2mr, shrincs, shrimps, qramp, checksigmux, tripwire, q-day, ml-dsa, sphincs, slh-dsa), relevancy-sorted over the last 14 days and recency-sorted over the last few hours, following result pages; plus relevancy search of major bitcoin/crypto accounts over the last 5 days, following result pages; engagement re-checked by id for existing posts; X news: bitcoin quantum. Engagement filter (Parker's rule): score = likes + 2*reposts + 2*quotes + replies, only posts with score >= 100 are included (no grace period for new posts); replies, other-chain quantum posts, and generic crypto-industry posts that do not concern Bitcoin are dropped; posts older than 14 days are dropped.",
   "posts": [
     {
@@ -25,7 +25,7 @@
       "created_at": "2026-12-22T21:53:58Z",
       "text": "JUST IN: Bitcoin rips to $48,000 after Anthropic publishes Claude's research on Bitcoin's post-quantum upgrade proposal 🚀 https://t.co/yt0byGKctc",
       "likes": 2026,
-      "reposts": 275,
+      "reposts": 276,
       "replies": 105,
       "quotes": 37,
       "topic_tags": [
@@ -41,7 +41,7 @@
       "created_at": "2026-12-20T20:06:07Z",
       "text": "JUST IN: Michael Saylor lays out his rules for any post-quantum Bitcoin upgrade:\n\n• Options, not requirements • No hard forks • No forcing anyone to move coins • Upgrades as insurance\n\n\"There is no reason to rush post-quantum cryptography into Bitcoin.\" https://t.co/EGx2xAud39",
       "likes": 1441,
-      "reposts": 172,
+      "reposts": 173,
       "replies": 122,
       "quotes": 18,
       "topic_tags": [
@@ -226,7 +226,7 @@
       "created_at": "2026-12-19T21:56:09Z",
       "text": "JUST IN: Bitcoin developers just unveiled \"Hashstone,\" a new opt-in post-quantum soft fork proposal 👀\n\nUnlike Waystone, it keeps standalone secp256k1 allowed so users keep full choice. https://t.co/BnpqftRcEJ",
       "likes": 1345,
-      "reposts": 145,
+      "reposts": 146,
       "replies": 130,
       "quotes": 29,
       "topic_tags": [
@@ -242,7 +242,7 @@
       "created_at": "2026-12-18T19:24:18Z",
       "text": "JUST IN: The odds of Bitcoin implementing a quantum-resistant upgrade by the end of 2027 hits an all-time high of 51% on Polymarket 🚀\n\nNever bet against Bitcoin devs. 👏 https://t.co/HLLBqtrPWY",
       "likes": 2056,
-      "reposts": 216,
+      "reposts": 217,
       "replies": 99,
       "quotes": 15,
       "topic_tags": []
@@ -255,7 +255,7 @@
       "created_at": "2026-12-18T14:37:37Z",
       "text": "Bitcoin Developers Release “Waystone” Post-Quantum Proposal | BMTV Dec. 18, 2026 https://t.co/Tmw8iwRUXo",
       "likes": 155,
-      "reposts": 24,
+      "reposts": 25,
       "replies": 29,
       "quotes": 6,
       "topic_tags": [
@@ -286,7 +286,7 @@
       "created_at": "2026-12-22T20:18:50Z",
       "text": "JUST IN: Bitcoin developer Alloc Init releases \"EPOQUE\", a witness encryption scheme with a path to post-quantum security. 👀\n\nIt \"paves the way for post-quantum Shielded Bitcoin private transfers and custody with no trusted third parties, bridge operators, L2s, or soft forks.\" https://t.co/y68ptBIH5j",
       "likes": 673,
-      "reposts": 99,
+      "reposts": 100,
       "replies": 23,
       "quotes": 8,
       "topic_tags": [
@@ -561,6 +561,21 @@
       ]
     },
     {
+      "id": "2131584891158732902",
+      "url": "https://x.com/jitusorkar12/status/2131584891158732902",
+      "author_handle": "jitusorkar12",
+      "author_name": "SADIQ",
+      "created_at": "2026-12-12T03:00:15Z",
+      "text": "What happens to Bitcoin if elliptic curve cryptography becomes vulnerable?\n\nThis is one of the biggest long-term security questions in crypto.\n\nBitcoin relies on secp256k1 elliptic curve cryptography for transaction signatures.\n\nThe concern is that a sufficiently powerful quantum computer could eventually challenge the cryptographic assumptions protecting exposed public keys.\n\nBut here's the bigger lesson:\n\nCrypto security cannot depend on today's technology staying unbreakable forever.\n\nThe industry needs to think ahead.\n\nThat's why @quipnetwork post-quantum approach deserves attention.\n\nQuip Accounts introduce a dedicated address that requires post-quantum signatures to authorize assets held there.\n\nInstead of waiting for quantum threats to become practical, building security with the future in mind is a meaningful step.\n\nThe next generation of Web3 needs more than innovation.\n\nIt needs cryptography designed for tomorrow.\n\nExplore Quip Network:\nhttps://t.co/qGNgZzJPp4",
+      "likes": 66,
+      "reposts": 1,
+      "replies": 51,
+      "quotes": 0,
+      "topic_tags": [
+        "signatures"
+      ]
+    },
+    {
       "id": "2132823706518864367",
       "url": "https://x.com/BitcoinNewsCom/status/2132823706518864367",
       "author_handle": "BitcoinNewsCom",
@@ -739,7 +754,7 @@
       "author_name": "Zerokiosk",
       "created_at": "2026-12-12T08:56:41Z",
       "text": "Have quantum computers broken Bitcoin? Public information has not confirmed that.\n\nBitcoin developers have prioritized post-quantum signatures and plan to propose related changes.\n\nThe debate is a reminder that both privacy and cryptographic upgrades matter. Zerokiosk focuses on zero-knowledge privacy applications; it does not present them as a quantum-resistant solution.",
-      "likes": 303,
+      "likes": 302,
       "reposts": 63,
       "replies": 99,
       "quotes": 0,
