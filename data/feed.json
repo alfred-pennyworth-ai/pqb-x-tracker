@@ -1,7 +1,7 @@
 {
   "sample": false,
   "schema_version": 1,
-  "updated_at": "2026-12-26T21:03:35Z",
+  "updated_at": "2026-12-26T21:38:32Z",
   "query_notes": "X search, no retweets: (bitcoin OR btc) + quantum/PQ terms (quantum, post-quantum, bip-360, bip-361, p2mr, shrincs, shrimps, qramp, checksigmux, tripwire, q-day, ml-dsa, sphincs, slh-dsa), relevancy-sorted over the last 14 days and recency-sorted over the last few hours, following result pages; plus relevancy search of major bitcoin/crypto accounts over the last 5 days, following result pages; engagement re-checked by id for existing posts; X news: bitcoin quantum. Engagement filter (Parker's rule): score = likes + 2*reposts + 2*quotes + replies, only posts with score >= 100 are included (no grace period for new posts); replies, other-chain quantum posts, and generic crypto-industry posts that do not concern Bitcoin are dropped; posts older than 14 days are dropped.",
   "posts": [
     {
@@ -139,7 +139,7 @@
       "author_name": "Bitcoin News",
       "created_at": "2026-12-20T15:16:09Z",
       "text": "MICHAEL SAYLOR WARNS AGAINST RUSHING BITCOIN’S CRYPTOGRAPHIC UPGRADE\n\nIn his latest article, Saylor argues that the greater risk lies in rushing an upgrade that introduces new vulnerabilities into Bitcoin.\n\nHe makes the case that:\n\n- Even harnessing humanity’s entire energy output, a classical attack using known methods and his hardware assumptions would take roughly 20 billion years to crack a single Bitcoin key.\n\n- The 21,954 exposed public keys attributed to Satoshi, securing roughly $50 billion in BTC, serve as an early warning system for cryptographic breakthroughs.\n\n- Post-quantum signatures should be introduced as optional security measures without requiring a hard fork.\n\n- Existing elliptic curve cryptography should not be disabled, nor should Bitcoin holders be forced to migrate their coins.\n\nSaylor views post-quantum upgrades as insurance against a future invention rather than a response to a present danger.",
-      "likes": 431,
+      "likes": 430,
       "reposts": 65,
       "replies": 16,
       "quotes": 5,
@@ -428,7 +428,7 @@
       "author_name": "Doctor Profit 🇨🇭",
       "created_at": "2026-12-23T05:55:49Z",
       "text": "$BTC: The most bullish narrative we have for Bitcoin is the development into a Quantum Resistant network. And this is what I’m talking about since ages, The swap from Standard encryption into BlockChain in all aspects. Wether it’s Tokenized FIAT or Stocks, it’s coming",
-      "likes": 2351,
+      "likes": 2353,
       "reposts": 87,
       "replies": 93,
       "quotes": 2,
@@ -456,10 +456,10 @@
       "author_name": "Cointelegraph",
       "created_at": "2026-12-26T20:30:49Z",
       "text": "🚨 BIG: 1.77M $BTC just moved out of quantum danger in 30 days.\n\nGlassnode says that's the biggest monthly drop on record.\n\nStill exposed: 5.46M $BTC, worth about $269B. Satoshi's coins included. https://t.co/m3xNFFXRqO",
-      "likes": 84,
-      "reposts": 14,
-      "replies": 40,
-      "quotes": 1,
+      "likes": 133,
+      "reposts": 19,
+      "replies": 52,
+      "quotes": 5,
       "topic_tags": []
     },
     {
