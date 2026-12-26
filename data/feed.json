@@ -1,7 +1,7 @@
 {
   "sample": false,
   "schema_version": 1,
-  "updated_at": "2026-12-26T09:42:06Z",
+  "updated_at": "2026-12-26T10:05:14Z",
   "query_notes": "X search, no retweets: (bitcoin OR btc) + quantum/PQ terms (quantum, post-quantum, bip-360, bip-361, p2mr, shrincs, shrimps, qramp, checksigmux, tripwire, q-day, ml-dsa, sphincs, slh-dsa), relevancy-sorted over the last 14 days and recency-sorted over the last few hours, following result pages; plus relevancy search of major bitcoin/crypto accounts over the last 5 days, following result pages; engagement re-checked by id for existing posts; X news: bitcoin quantum. Engagement filter (Parker's rule): score = likes + 2*reposts + 2*quotes + replies, only posts with score >= 100 are included (no grace period for new posts); replies, other-chain quantum posts, and generic crypto-industry posts that do not concern Bitcoin are dropped; posts older than 14 days are dropped.",
   "posts": [
     {
@@ -15,6 +15,19 @@
       "reposts": 476,
       "replies": 570,
       "quotes": 219,
+      "topic_tags": []
+    },
+    {
+      "id": "2135042852736365054",
+      "url": "https://x.com/BitcoinMagazine/status/2135042852736365054",
+      "author_handle": "BitcoinMagazine",
+      "author_name": "Bitcoin Magazine",
+      "created_at": "2026-12-21T16:00:57Z",
+      "text": "JUST IN: Coinbase says 92% of the Bitcoin on its platform is now quantum-resistant, targeting 100% by January 19, 2027 🚀\n\nCSO Jeff Lunglhofer says “100% of our BTC cold wallets now use single-use keys...” 👏 https://t.co/FZIvsrv8XZ",
+      "likes": 2259,
+      "reposts": 277,
+      "replies": 116,
+      "quotes": 33,
       "topic_tags": []
     },
     {
@@ -49,6 +62,21 @@
       ]
     },
     {
+      "id": "2135008872477962305",
+      "url": "https://x.com/BitcoinMagazine/status/2135008872477962305",
+      "author_handle": "BitcoinMagazine",
+      "author_name": "Bitcoin Magazine",
+      "created_at": "2026-12-21T13:45:56Z",
+      "text": "JUST IN: Bitwise says the quantum odds have flipped, with markets now pricing in a post-quantum Bitcoin upgrade by 2027 👀\n\n\"... this tangible progress should gradually remove the quantum risk premium that has weighed on Bitcoin since November.\" 🚀 https://t.co/Q0QEUukpgp",
+      "likes": 1118,
+      "reposts": 122,
+      "replies": 69,
+      "quotes": 6,
+      "topic_tags": [
+        "signatures"
+      ]
+    },
+    {
       "id": "2133978255023591637",
       "url": "https://x.com/Cointelegraph/status/2133978255023591637",
       "author_handle": "Cointelegraph",
@@ -77,6 +105,22 @@
       "topic_tags": [
         "signatures",
         "q-day"
+      ]
+    },
+    {
+      "id": "2135060193742626853",
+      "url": "https://x.com/BitcoinMagazine/status/2135060193742626853",
+      "author_handle": "BitcoinMagazine",
+      "author_name": "Bitcoin Magazine",
+      "created_at": "2026-12-21T17:09:52Z",
+      "text": "NEW: Anchorage Digital has successfully tested a post-quantum Bitcoin vault 👀\n\n\"It runs on Bitcoin's consensus rules today, and is a research proof of concept aimed to demonstrate what our HSM fleet can do\" https://t.co/NrFw75x8Cx",
+      "likes": 408,
+      "reposts": 57,
+      "replies": 54,
+      "quotes": 5,
+      "topic_tags": [
+        "signatures",
+        "research"
       ]
     },
     {
@@ -156,19 +200,17 @@
       ]
     },
     {
-      "id": "2131686489431900579",
-      "url": "https://x.com/julianhosp/status/2131686489431900579",
-      "author_handle": "julianhosp",
-      "author_name": "Dr. Julian Hosp",
-      "created_at": "2026-12-12T09:43:58Z",
-      "text": "For my decision to buy #bitcoin or not, I would like to have a concrete answer from the Bitcoin experts on 2 questions, before I drop 50mil USD into BTC or something:\n1. By when do you think the bitcoin key generation can happen quantum secure?\n2. By when are the 6-7mil coins, that are currently non quantum secure able to be quantum secured?\n\nI have my own isnights and sources for when I believe non-quantum secure public keys will be cracked, so I would need the timelines for Question 1 and 2.\n\nInterested to hear the insights!",
-      "likes": 125,
-      "reposts": 6,
-      "replies": 93,
-      "quotes": 3,
-      "topic_tags": [
-        "q-day"
-      ]
+      "id": "2135043016427479466",
+      "url": "https://x.com/Cointelegraph/status/2135043016427479466",
+      "author_handle": "Cointelegraph",
+      "author_name": "Cointelegraph",
+      "created_at": "2026-12-21T16:01:36Z",
+      "text": "⚡️ UPDATE: Coinbase’s Jeff Lunglhofer says 92% of Bitcoin and 76% of all assets stored on the platform are now resistant to quantum and other known cryptographic attacks. https://t.co/3Ov7CkoRWJ",
+      "likes": 195,
+      "reposts": 22,
+      "replies": 41,
+      "quotes": 10,
+      "topic_tags": []
     },
     {
       "id": "2134680474912236026",
@@ -365,6 +407,21 @@
       "quotes": 22,
       "topic_tags": [
         "research"
+      ]
+    },
+    {
+      "id": "2134982902278426831",
+      "url": "https://x.com/Cointelegraph/status/2134982902278426831",
+      "author_handle": "Cointelegraph",
+      "author_name": "Cointelegraph",
+      "created_at": "2026-12-21T12:02:44Z",
+      "text": "Could quantum computers put Satoshi’s Bitcoin up for grabs?\n\n@henriarslanian of @9BlocksCap tells @itsciaranlyons he doesn’t expect Bitcoin to fail, but warns that early BTC holdings could be at risk. #CHAINREACTION https://t.co/XI8t5z7KWF",
+      "likes": 74,
+      "reposts": 12,
+      "replies": 21,
+      "quotes": 5,
+      "topic_tags": [
+        "q-day"
       ]
     },
     {
