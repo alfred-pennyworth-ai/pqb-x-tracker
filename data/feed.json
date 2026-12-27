@@ -1,7 +1,7 @@
 {
   "sample": false,
   "schema_version": 1,
-  "updated_at": "2026-12-27T12:30:50Z",
+  "updated_at": "2026-12-27T13:02:29Z",
   "query_notes": "X search, no retweets: (bitcoin OR btc) + quantum/PQ terms (quantum, post-quantum, bip-360, bip-361, p2mr, shrincs, shrimps, qramp, checksigmux, tripwire, q-day, ml-dsa, sphincs, slh-dsa), relevancy-sorted over the last 14 days and recency-sorted over the last few hours, following result pages; plus relevancy search of major bitcoin/crypto accounts over the last 5 days, following result pages; engagement re-checked by id for existing posts; X news: bitcoin quantum. Engagement filter (Parker's rule): score = likes + 2*reposts + 2*quotes + replies, only posts with score >= 100 are included (no grace period for new posts); replies, other-chain quantum posts, and generic crypto-industry posts that do not concern Bitcoin are dropped; posts older than 14 days are dropped.",
   "posts": [
     {
@@ -11,7 +11,7 @@
       "author_name": "Watcher Guru",
       "created_at": "2026-12-20T19:13:33Z",
       "text": "JUST IN: Early Bitcoin contributor Adam Back says he thinks Satoshi Nakamoto will move his $BTC following quantum threats.\n\n\"The idea that he's dead or burned his keys, because lots of old coins didn't move - pure speculation.\" https://t.co/aGerI7XV1N",
-      "likes": 5986,
+      "likes": 5985,
       "reposts": 474,
       "replies": 570,
       "quotes": 219,
@@ -37,7 +37,7 @@
       "author_name": "Bitcoin Magazine",
       "created_at": "2026-12-22T21:53:58Z",
       "text": "JUST IN: Bitcoin rips to $48,000 after Anthropic publishes Claude's research on Bitcoin's post-quantum upgrade proposal 🚀 https://t.co/yt0byGKctc",
-      "likes": 2030,
+      "likes": 2029,
       "reposts": 277,
       "replies": 105,
       "quotes": 37,
@@ -124,7 +124,7 @@
       "author_name": "Bitcoin Magazine",
       "created_at": "2026-12-21T20:14:29Z",
       "text": "JUST IN: More than 87% of Bitcoin in BitGo custodial wallets sit in addresses whose public keys remain unexposed on-chain, aiming for 100% in Q1 2027. \n\nCEO Mike Belshe says “BitGo already has implementations of both lattice-based and hash-based post-quantum signature schemes\" 🚀 https://t.co/28GBO2JSzO",
-      "likes": 582,
+      "likes": 583,
       "reposts": 77,
       "replies": 57,
       "quotes": 6,
@@ -178,19 +178,6 @@
       "topic_tags": [
         "signatures"
       ]
-    },
-    {
-      "id": "2132091233598103945",
-      "url": "https://x.com/LarkDavis/status/2132091233598103945",
-      "author_handle": "LarkDavis",
-      "author_name": "Lark Davis",
-      "created_at": "2026-12-13T12:32:17Z",
-      "text": "VanEck's CEO just admitted he got Bitcoin wrong this year. But with Michael Saylor and BlackRock pushing for a quantum fix, he says \"that is the bullish case.\" https://t.co/DpgQf54jbu",
-      "likes": 334,
-      "reposts": 19,
-      "replies": 14,
-      "quotes": 0,
-      "topic_tags": []
     },
     {
       "id": "2135140834693525991",
@@ -273,8 +260,8 @@
       "author_name": "Einstein 👑",
       "created_at": "2026-12-27T10:52:30Z",
       "text": "$269 BILLION IN BITCOIN REMAINS QUANTUM EXPOSED.\n\nOver the past 30 days, 1.77M BTC moved out of quantum vulnerable exposure, marking the largest monthly decline on record.\n\nYet 5.46M BTC remain potentially vulnerable, including coins attributed to Satoshi Nakamoto.\n\nQuantum computing may not be an immediate threat, but preparing Bitcoin for a post quantum future is becoming increasingly important.",
-      "likes": 421,
-      "reposts": 28,
+      "likes": 454,
+      "reposts": 30,
       "replies": 43,
       "quotes": 0,
       "topic_tags": []
@@ -452,9 +439,9 @@
       "author_name": "Cointelegraph",
       "created_at": "2026-12-26T20:30:49Z",
       "text": "🚨 BIG: 1.77M $BTC just moved out of quantum danger in 30 days.\n\nGlassnode says that's the biggest monthly drop on record.\n\nStill exposed: 5.46M $BTC, worth about $269B. Satoshi's coins included. https://t.co/m3xNFFXRqO",
-      "likes": 504,
+      "likes": 509,
       "reposts": 61,
-      "replies": 98,
+      "replies": 100,
       "quotes": 16,
       "topic_tags": []
     },
@@ -655,7 +642,7 @@
       "author_name": "Bitcoin Magazine",
       "created_at": "2026-12-15T23:51:43Z",
       "text": "JUST IN: 625 contributors have now pointed their AI agents at SHRINCS to hunt for flaws in Bitcoin's post-quantum upgrade 👀\n\nAfter 120,671 agent tasks, no critical flaws have been found in the spec ✊ https://t.co/19vV0SXZqh",
-      "likes": 1891,
+      "likes": 1890,
       "reposts": 261,
       "replies": 94,
       "quotes": 31,
@@ -687,7 +674,7 @@
       "author_name": "Bitcoin News",
       "created_at": "2026-12-15T17:07:00Z",
       "text": "Post-quantum Bitcoin is moving forward faster than any bank. https://t.co/DkdFcRSHjC",
-      "likes": 494,
+      "likes": 493,
       "reposts": 30,
       "replies": 6,
       "quotes": 1,
