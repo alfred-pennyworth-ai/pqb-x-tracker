@@ -1,7 +1,7 @@
 {
   "sample": false,
   "schema_version": 1,
-  "updated_at": "2026-12-27T03:07:46Z",
+  "updated_at": "2026-12-27T03:32:23Z",
   "query_notes": "X search, no retweets: (bitcoin OR btc) + quantum/PQ terms (quantum, post-quantum, bip-360, bip-361, p2mr, shrincs, shrimps, qramp, checksigmux, tripwire, q-day, ml-dsa, sphincs, slh-dsa), relevancy-sorted over the last 14 days and recency-sorted over the last few hours, following result pages; plus relevancy search of major bitcoin/crypto accounts over the last 5 days, following result pages; engagement re-checked by id for existing posts; X news: bitcoin quantum. Engagement filter (Parker's rule): score = likes + 2*reposts + 2*quotes + replies, only posts with score >= 100 are included (no grace period for new posts); replies, other-chain quantum posts, and generic crypto-industry posts that do not concern Bitcoin are dropped; posts older than 14 days are dropped.",
   "posts": [
     {
@@ -37,7 +37,7 @@
       "author_name": "Bitcoin Magazine",
       "created_at": "2026-12-22T21:53:58Z",
       "text": "JUST IN: Bitcoin rips to $48,000 after Anthropic publishes Claude's research on Bitcoin's post-quantum upgrade proposal 🚀 https://t.co/yt0byGKctc",
-      "likes": 2029,
+      "likes": 2030,
       "reposts": 277,
       "replies": 105,
       "quotes": 37,
@@ -426,10 +426,10 @@
       "author_name": "Cointelegraph",
       "created_at": "2026-12-26T20:30:49Z",
       "text": "🚨 BIG: 1.77M $BTC just moved out of quantum danger in 30 days.\n\nGlassnode says that's the biggest monthly drop on record.\n\nStill exposed: 5.46M $BTC, worth about $269B. Satoshi's coins included. https://t.co/m3xNFFXRqO",
-      "likes": 297,
-      "reposts": 32,
-      "replies": 77,
-      "quotes": 10,
+      "likes": 311,
+      "reposts": 33,
+      "replies": 79,
+      "quotes": 11,
       "topic_tags": []
     },
     {
@@ -462,6 +462,19 @@
       "topic_tags": [
         "research"
       ]
+    },
+    {
+      "id": "2135345202143404444",
+      "url": "https://x.com/Cointelegraph/status/2135345202143404444",
+      "author_handle": "Cointelegraph",
+      "author_name": "Cointelegraph",
+      "created_at": "2026-12-22T12:02:23Z",
+      "text": "Is Bitcoin’s quantum threat closer than we think?\n\nThe risk is real. The timeline is debatable, @9BlocksCap’s @henriarslanian tells @itsciaranlyons.\n\n#CHAINREACTION https://t.co/saj13aIRfp",
+      "likes": 71,
+      "reposts": 11,
+      "replies": 30,
+      "quotes": 4,
+      "topic_tags": []
     },
     {
       "id": "2134982902278426831",
