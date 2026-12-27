@@ -1,7 +1,7 @@
 {
   "sample": false,
   "schema_version": 1,
-  "updated_at": "2026-12-27T21:39:03Z",
+  "updated_at": "2026-12-27T22:07:02Z",
   "query_notes": "X search, no retweets: (bitcoin OR btc) + quantum/PQ terms (quantum, post-quantum, bip-360, bip-361, p2mr, shrincs, shrimps, qramp, checksigmux, tripwire, q-day, ml-dsa, sphincs, slh-dsa), relevancy-sorted over the last 14 days and recency-sorted over the last few hours, following result pages; plus relevancy search of major bitcoin/crypto accounts over the last 5 days, following result pages; engagement re-checked by id for existing posts; X news: bitcoin quantum. Engagement filter (Parker's rule): score = likes + 2*reposts + 2*quotes + replies, only posts with score >= 100 are included (no grace period for new posts); replies, other-chain quantum posts, and generic crypto-industry posts that do not concern Bitcoin are dropped; posts older than 14 days are dropped.",
   "posts": [
     {
@@ -145,6 +145,22 @@
       "replies": 57,
       "quotes": 6,
       "topic_tags": [
+        "signatures"
+      ]
+    },
+    {
+      "id": "2132237195562127480",
+      "url": "https://x.com/mikebelshe/status/2132237195562127480",
+      "author_handle": "mikebelshe",
+      "author_name": "Mike Belshe",
+      "created_at": "2026-12-13T22:12:17Z",
+      "text": "In its quest to avoid increasing the blocksize, Bitcoin is about to shoot itself in the foot.\n\nWe're considering introducing stateful cryptography (SHRINCS), where a database rollback, HSM failover, or stale backup could compromise signature security... all to save a few kilobytes.\n\nIn the age of AI, we should be reducing our cryptographic attack surface, not expanding it.\n\nBandwidth gets cheaper. Storage gets cheaper. Operational complexity remains a security risk.\n\nChoose the best cryptography first. Engineer the blocksize around it, not the other way around.",
+      "likes": 533,
+      "reposts": 53,
+      "replies": 92,
+      "quotes": 29,
+      "topic_tags": [
+        "shrincs",
         "signatures"
       ]
     },
@@ -442,10 +458,23 @@
       "author_name": "Doctor Profit 🇨🇭",
       "created_at": "2026-12-23T05:55:49Z",
       "text": "$BTC: The most bullish narrative we have for Bitcoin is the development into a Quantum Resistant network. And this is what I’m talking about since ages, The swap from Standard encryption into BlockChain in all aspects. Wether it’s Tokenized FIAT or Stocks, it’s coming",
-      "likes": 2358,
+      "likes": 2359,
       "reposts": 93,
       "replies": 97,
       "quotes": 2,
+      "topic_tags": []
+    },
+    {
+      "id": "2132443958441546021",
+      "url": "https://x.com/Mayacrypt/status/2132443958441546021",
+      "author_handle": "Mayacrypt",
+      "author_name": "Maya 💙💛",
+      "created_at": "2026-12-14T11:53:53Z",
+      "text": "Is crypto ready for the quantum era?\n\nDeFiLlama estimates that 31.6% of Bitcoin’s supply, worth approximately $298 billion, has exposed public keys.\n\nThat doesn’t mean these funds can be stolen today. But it raises a bigger question about how prepared the industry is to protect digital assets when quantum computers eventually become powerful enough to challenge existing cryptography.\n\nQuantum computing isn’t a new concept. What’s changing is how seriously blockchain ecosystems are approaching the possibility that today’s cryptographic systems may eventually become vulnerable.\n\nAnd looking across the industry, the approaches are quite different.\n\n+ @Algorand: Launched native post-quantum account signatures using Falcon-1024 on mainnet in August 2026. Existing accounts can rekey to Falcon without moving their funds, although validator consensus still relies on classical cryptography.\n\n+ @SuiNetwork: Supports ML-DSA-65 signatures on mainnet. Its Address Alias feature allows existing accounts to adopt post-quantum keys without changing addresses or moving assets. However, all classical keys must be removed before an account can be considered post-quantum protected.\n\n+ @NEARProtocol: Introduced native ML-DSA-65 account access keys, allowing users to authorize transactions with post-quantum signatures. Validator and consensus signatures still need separate upgrades.\n\n+ @StellarOrg: Introduced ML-DSA signature verification for Soroban smart-contract accounts. Classic Stellar accounts still rely on Ed25519, so this is an important first step rather than a network-wide solution.\n\n+ @solana: Is pursuing a phased migration, targeting post-quantum asset security first and quantum-resistant validator consensus afterwards.\n\n+ @ethereum: Has multiple experimental post-quantum devnets running, exploring new transaction and validator signature systems. Its broader migration still has significant work ahead.\n\nBitcoin, meanwhile, has BIP-360 and BIP-361 under discussion, but neither has delivered a live post-quantum signature upgrade.\n\nMy concern is that quantum resistance could become another marketing competition before the actual security challenges are solved.\n\nIntroducing a new signature scheme is one thing. Migrating existing users, securing validators and maintaining network performance is another.\n\nI’d rather see fewer announcements and more working implementations.\n\nBecause when billions of dollars are involved, security should be measured by what a network can actually deliver, not what it promises.",
+      "likes": 95,
+      "reposts": 3,
+      "replies": 61,
+      "quotes": 0,
       "topic_tags": []
     },
     {
