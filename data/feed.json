@@ -1,7 +1,7 @@
 {
   "sample": false,
   "schema_version": 1,
-  "updated_at": "2026-12-27T04:34:52Z",
+  "updated_at": "2026-12-27T05:00:48Z",
   "query_notes": "X search, no retweets: (bitcoin OR btc) + quantum/PQ terms (quantum, post-quantum, bip-360, bip-361, p2mr, shrincs, shrimps, qramp, checksigmux, tripwire, q-day, ml-dsa, sphincs, slh-dsa), relevancy-sorted over the last 14 days and recency-sorted over the last few hours, following result pages; plus relevancy search of major bitcoin/crypto accounts over the last 5 days, following result pages; engagement re-checked by id for existing posts; X news: bitcoin quantum. Engagement filter (Parker's rule): score = likes + 2*reposts + 2*quotes + replies, only posts with score >= 100 are included (no grace period for new posts); replies, other-chain quantum posts, and generic crypto-industry posts that do not concern Bitcoin are dropped; posts older than 14 days are dropped.",
   "posts": [
     {
@@ -398,7 +398,7 @@
       "author_name": "Doctor Profit 🇨🇭",
       "created_at": "2026-12-23T05:55:49Z",
       "text": "$BTC: The most bullish narrative we have for Bitcoin is the development into a Quantum Resistant network. And this is what I’m talking about since ages, The swap from Standard encryption into BlockChain in all aspects. Wether it’s Tokenized FIAT or Stocks, it’s coming",
-      "likes": 2354,
+      "likes": 2355,
       "reposts": 90,
       "replies": 95,
       "quotes": 2,
@@ -426,9 +426,9 @@
       "author_name": "Cointelegraph",
       "created_at": "2026-12-26T20:30:49Z",
       "text": "🚨 BIG: 1.77M $BTC just moved out of quantum danger in 30 days.\n\nGlassnode says that's the biggest monthly drop on record.\n\nStill exposed: 5.46M $BTC, worth about $269B. Satoshi's coins included. https://t.co/m3xNFFXRqO",
-      "likes": 336,
-      "reposts": 35,
-      "replies": 81,
+      "likes": 349,
+      "reposts": 37,
+      "replies": 84,
       "quotes": 11,
       "topic_tags": []
     },
@@ -760,6 +760,22 @@
       "topic_tags": [
         "signatures",
         "q-day"
+      ]
+    },
+    {
+      "id": "2131982839461593401",
+      "url": "https://x.com/HBO_data/status/2131982839461593401",
+      "author_handle": "HBO_data",
+      "author_name": "H B O",
+      "created_at": "2026-12-13T05:21:33Z",
+      "text": "GM gQUIP\n\nHow much bitcoin is exposed if elliptic curves fall?\n\nPer Glassnode, 6.04M BTC, or 30.2% of supply, already sits behind addresses with exposed public keys. That includes Taproot outputs and coins where address reuse revealed the key.\n\nBitcoin developers are working on a new output type built on SHRINCS, but drafts are only due by the end of January.\n\n@quipnetwork says its PQAI protection works on Bitcoin today through Arch Network, adding a hash-based SHRINCS signature on top of your existing one.",
+      "likes": 59,
+      "reposts": 2,
+      "replies": 48,
+      "quotes": 0,
+      "topic_tags": [
+        "shrincs",
+        "signatures"
       ]
     },
     {
