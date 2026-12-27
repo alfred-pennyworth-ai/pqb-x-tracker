@@ -1,7 +1,7 @@
 {
   "sample": false,
   "schema_version": 1,
-  "updated_at": "2026-12-27T11:38:51Z",
+  "updated_at": "2026-12-27T12:01:44Z",
   "query_notes": "X search, no retweets: (bitcoin OR btc) + quantum/PQ terms (quantum, post-quantum, bip-360, bip-361, p2mr, shrincs, shrimps, qramp, checksigmux, tripwire, q-day, ml-dsa, sphincs, slh-dsa), relevancy-sorted over the last 14 days and recency-sorted over the last few hours, following result pages; plus relevancy search of major bitcoin/crypto accounts over the last 5 days, following result pages; engagement re-checked by id for existing posts; X news: bitcoin quantum. Engagement filter (Parker's rule): score = likes + 2*reposts + 2*quotes + replies, only posts with score >= 100 are included (no grace period for new posts); replies, other-chain quantum posts, and generic crypto-industry posts that do not concern Bitcoin are dropped; posts older than 14 days are dropped.",
   "posts": [
     {
@@ -260,9 +260,9 @@
       "author_name": "Einstein 👑",
       "created_at": "2026-12-27T10:52:30Z",
       "text": "$269 BILLION IN BITCOIN REMAINS QUANTUM EXPOSED.\n\nOver the past 30 days, 1.77M BTC moved out of quantum vulnerable exposure, marking the largest monthly decline on record.\n\nYet 5.46M BTC remain potentially vulnerable, including coins attributed to Satoshi Nakamoto.\n\nQuantum computing may not be an immediate threat, but preparing Bitcoin for a post quantum future is becoming increasingly important.",
-      "likes": 359,
-      "reposts": 25,
-      "replies": 39,
+      "likes": 391,
+      "reposts": 26,
+      "replies": 41,
       "quotes": 0,
       "topic_tags": []
     },
@@ -413,9 +413,25 @@
       "text": "$BTC: The most bullish narrative we have for Bitcoin is the development into a Quantum Resistant network. And this is what I’m talking about since ages, The swap from Standard encryption into BlockChain in all aspects. Wether it’s Tokenized FIAT or Stocks, it’s coming",
       "likes": 2356,
       "reposts": 93,
-      "replies": 95,
+      "replies": 96,
       "quotes": 2,
       "topic_tags": []
+    },
+    {
+      "id": "2132089232113942785",
+      "url": "https://x.com/Archie_XRPL/status/2132089232113942785",
+      "author_handle": "Archie_XRPL",
+      "author_name": "Archie 👑",
+      "created_at": "2026-12-13T12:24:19Z",
+      "text": "Adam Back just told you \"don't panic\" about quantum computing.\n\nNotice the one thing they never answer.\n\nEven if Bitcoin upgrades and users move their coins to new quantum safe addresses, Satoshi's coins can't move. Neither can millions of lost and dormant BTC.\n\nThat leaves Bitcoin with only two choices.\n\nLeave over a million Satoshi coins sitting there as the biggest bounty in human history for the first quantum hacker who cracks them.\n\nOr freeze them and break the one rule Bitcoin maxis swore could never be broken.\n\nWhich one is it? 👀",
+      "likes": 104,
+      "reposts": 11,
+      "replies": 38,
+      "quotes": 3,
+      "topic_tags": [
+        "freeze",
+        "q-day"
+      ]
     },
     {
       "id": "2135921678400004185",
@@ -439,8 +455,8 @@
       "author_name": "Cointelegraph",
       "created_at": "2026-12-26T20:30:49Z",
       "text": "🚨 BIG: 1.77M $BTC just moved out of quantum danger in 30 days.\n\nGlassnode says that's the biggest monthly drop on record.\n\nStill exposed: 5.46M $BTC, worth about $269B. Satoshi's coins included. https://t.co/m3xNFFXRqO",
-      "likes": 495,
-      "reposts": 60,
+      "likes": 502,
+      "reposts": 61,
       "replies": 98,
       "quotes": 15,
       "topic_tags": []
@@ -768,7 +784,7 @@
       "text": "1.77M $BTC has moved out of quantum-risk exposure in just 30 days.\n\nAccording to Glassnode, that's the largest monthly decline on record.\n\nBut 5.46M $BTC, worth roughly $269B, remains exposed, including coins attributed to Satoshi. https://t.co/qhc8w96yxH",
       "likes": 189,
       "reposts": 1,
-      "replies": 15,
+      "replies": 16,
       "quotes": 3,
       "topic_tags": []
     },
@@ -815,22 +831,6 @@
       "quotes": 28,
       "topic_tags": [
         "shrincs",
-        "signatures"
-      ]
-    },
-    {
-      "id": "2132079747765321840",
-      "url": "https://x.com/EvanLuthra/status/2132079747765321840",
-      "author_handle": "EvanLuthra",
-      "author_name": "Evan Luthra",
-      "created_at": "2026-12-13T11:46:38Z",
-      "text": "Could quantum FUD be Bitcoin’s biggest catalyst yet? \n\nFor years, quantum computing has been discussed as one of the biggest long-term threats to Bitcoin. \n\nNow, that same fear is pushing developers to take action faster.\n\nOn December 3, nine prominent Bitcoin developers made post-quantum security a top priority, with initial proposals targeted for January 2027.\n\nAnd they’re not starting from zero.\n\nBIP-360, BIP-361 and SHRINCS are already part of the research. \n\nDevelopers are exploring new signature methods and ways to protect Bitcoin wallets from future quantum attacks.\n\nSo, how serious is the threat?\n\nA powerful enough quantum computer could potentially break Bitcoin’s current signature system and expose private keys. \n\nHowever, no quantum computer has \ndemonstrated this capability, and a realistic threat is still considered years away.\n\nBut here’s what makes this development important:\n\nThe recent panic has brought developers, researchers, wallet providers and the wider ecosystem together around a problem that previously received less urgency.\n\nThat means more time for testing, security reviews and improvements before the technology becomes a real threat.\n\nBitcoin doesn’t need to wait for quantum computers to become powerful enough to act.\n\nThe best time to prepare for a threat is before it arrives. \n\nAnd Bitcoin developers are finally treating it that way.",
-      "likes": 157,
-      "reposts": 2,
-      "replies": 59,
-      "quotes": 1,
-      "topic_tags": [
-        "q-day",
         "signatures"
       ]
     },
