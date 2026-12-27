@@ -1,7 +1,7 @@
 {
   "sample": false,
   "schema_version": 1,
-  "updated_at": "2026-12-27T18:07:37Z",
+  "updated_at": "2026-12-27T18:37:34Z",
   "query_notes": "X search, no retweets: (bitcoin OR btc) + quantum/PQ terms (quantum, post-quantum, bip-360, bip-361, p2mr, shrincs, shrimps, qramp, checksigmux, tripwire, q-day, ml-dsa, sphincs, slh-dsa), relevancy-sorted over the last 14 days and recency-sorted over the last few hours, following result pages; plus relevancy search of major bitcoin/crypto accounts over the last 5 days, following result pages; engagement re-checked by id for existing posts; X news: bitcoin quantum. Engagement filter (Parker's rule): score = likes + 2*reposts + 2*quotes + replies, only posts with score >= 100 are included (no grace period for new posts); replies, other-chain quantum posts, and generic crypto-industry posts that do not concern Bitcoin are dropped; posts older than 14 days are dropped.",
   "posts": [
     {
@@ -277,7 +277,7 @@
       "created_at": "2026-12-27T10:52:30Z",
       "text": "$269 BILLION IN BITCOIN REMAINS QUANTUM EXPOSED.\n\nOver the past 30 days, 1.77M BTC moved out of quantum vulnerable exposure, marking the largest monthly decline on record.\n\nYet 5.46M BTC remain potentially vulnerable, including coins attributed to Satoshi Nakamoto.\n\nQuantum computing may not be an immediate threat, but preparing Bitcoin for a post quantum future is becoming increasingly important.",
       "likes": 556,
-      "reposts": 36,
+      "reposts": 37,
       "replies": 49,
       "quotes": 2,
       "topic_tags": []
@@ -470,9 +470,9 @@
       "author_name": "Cointelegraph",
       "created_at": "2026-12-26T20:30:49Z",
       "text": "🚨 BIG: 1.77M $BTC just moved out of quantum danger in 30 days.\n\nGlassnode says that's the biggest monthly drop on record.\n\nStill exposed: 5.46M $BTC, worth about $269B. Satoshi's coins included. https://t.co/m3xNFFXRqO",
-      "likes": 578,
+      "likes": 584,
       "reposts": 62,
-      "replies": 104,
+      "replies": 106,
       "quotes": 17,
       "topic_tags": []
     },
@@ -832,21 +832,6 @@
       ]
     },
     {
-      "id": "2132176886382178716",
-      "url": "https://x.com/BitcoinNewsCom/status/2132176886382178716",
-      "author_handle": "BitcoinNewsCom",
-      "author_name": "Bitcoin News",
-      "created_at": "2026-12-13T18:12:38Z",
-      "text": "NEW: Kevin Loaec launches an interactive survey to gauge community sentiment on Bitcoin’s proposed cryptographic upgrades and identify areas of consensus.\n\nAmong the first 48 respondents:\n\n73% support adding quantum-resistant signatures in the next soft fork.\n\n67% don’t believe secp256k1 is currently broken.\n\n54% don’t believe adding a larger elliptic curve is urgent.\n\n71% support retaining the option to use secp256k1 exclusively in the proposed new output type.\n\n38% believe SHRINCS is the best post-quantum candidate, while 52% remain unsure.\n\nParticipate at https://t.co/ynjr0Q2Lrr",
-      "likes": 76,
-      "reposts": 13,
-      "replies": 6,
-      "quotes": 2,
-      "topic_tags": [
-        "signatures"
-      ]
-    },
-    {
       "id": "2135752726768210088",
       "url": "https://x.com/BitcoinArchive/status/2135752726768210088",
       "author_handle": "BitcoinArchive",
@@ -869,7 +854,7 @@
       "author_name": "That Martini Guy ₿",
       "created_at": "2026-12-26T21:30:38Z",
       "text": "1.77 million Bitcoin has moved out of quantum-vulnerable exposure over the past 30 days\n\nThis represents the largest monthly reduction in quantum-exposed Bitcoin on record\n\nHowever, significant exposure remains:\n\n- 5.46 million BTC remain potentially vulnerable\n- These holdings are worth approximately $269 billion\n- Around 26% of Bitcoin's maximum supply remains exposed\n- Satoshi's holdings are among those exposed\n\nThe risk primarily concerns Bitcoin held in addresses where the public key has already been revealed",
-      "likes": 189,
+      "likes": 191,
       "reposts": 24,
       "replies": 29,
       "quotes": 5,
