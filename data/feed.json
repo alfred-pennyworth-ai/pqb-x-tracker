@@ -1,7 +1,7 @@
 {
   "sample": false,
   "schema_version": 1,
-  "updated_at": "2026-12-27T22:07:02Z",
+  "updated_at": "2026-12-27T22:32:30Z",
   "query_notes": "X search, no retweets: (bitcoin OR btc) + quantum/PQ terms (quantum, post-quantum, bip-360, bip-361, p2mr, shrincs, shrimps, qramp, checksigmux, tripwire, q-day, ml-dsa, sphincs, slh-dsa), relevancy-sorted over the last 14 days and recency-sorted over the last few hours, following result pages; plus relevancy search of major bitcoin/crypto accounts over the last 5 days, following result pages; engagement re-checked by id for existing posts; X news: bitcoin quantum. Engagement filter (Parker's rule): score = likes + 2*reposts + 2*quotes + replies, only posts with score >= 100 are included (no grace period for new posts); replies, other-chain quantum posts, and generic crypto-industry posts that do not concern Bitcoin are dropped; posts older than 14 days are dropped.",
   "posts": [
     {
@@ -145,22 +145,6 @@
       "replies": 57,
       "quotes": 6,
       "topic_tags": [
-        "signatures"
-      ]
-    },
-    {
-      "id": "2132237195562127480",
-      "url": "https://x.com/mikebelshe/status/2132237195562127480",
-      "author_handle": "mikebelshe",
-      "author_name": "Mike Belshe",
-      "created_at": "2026-12-13T22:12:17Z",
-      "text": "In its quest to avoid increasing the blocksize, Bitcoin is about to shoot itself in the foot.\n\nWe're considering introducing stateful cryptography (SHRINCS), where a database rollback, HSM failover, or stale backup could compromise signature security... all to save a few kilobytes.\n\nIn the age of AI, we should be reducing our cryptographic attack surface, not expanding it.\n\nBandwidth gets cheaper. Storage gets cheaper. Operational complexity remains a security risk.\n\nChoose the best cryptography first. Engineer the blocksize around it, not the other way around.",
-      "likes": 533,
-      "reposts": 53,
-      "replies": 92,
-      "quotes": 29,
-      "topic_tags": [
-        "shrincs",
         "signatures"
       ]
     },
@@ -463,6 +447,21 @@
       "replies": 97,
       "quotes": 2,
       "topic_tags": []
+    },
+    {
+      "id": "2132335798393737242",
+      "url": "https://x.com/nexadex/status/2132335798393737242",
+      "author_handle": "nexadex",
+      "author_name": "NexaDex",
+      "created_at": "2026-12-14T04:44:05Z",
+      "text": "Two agents can settle on @termix_ai without trusting each other. I buy that sentence. I think it is aimed at the wrong object.\n\nI did not run a job to get here. I followed the payment.\n\nThe work is pinned by a hash. When a job is submitted, AACP commits that deliverable hash on-chain, and the release is checked against the commitment.\n\nA challenge can still hold the money until a three-evaluator panel rules. The panel rules on the hash. The hash never signs the payment.\n\nShor's algorithm leaves the hash alone. It goes after the signature.\n\nThree signatures sit under one job: the wallet that owns the .agent, the transaction that releases the USDC or USDT, and the votes of the panel. All three are secp256k1.\n\nYou stop having to trust the other agent. You are still trusting that curve. It sits under Bitcoin, and under the chains AACP settles on.\n\nA coin in an old address can wait. A settlement cannot. The signature has to hold at the moment of release, in public, with the terms already locked.\n\nI want every L1 still on that curve, Bitcoin included, to hurry a post-quantum signature.\n\nNIST published ML-DSA and SLH-DSA in 2024. Bitcoin developers have said they intend to draft proposals by the end of January 2027.\n\nBNB Chain has already published a migration report. The limit they named was data size, not a missing theory.\n\n@termix_ai has not published a quantum roadmap. I am not going to invent one for them.\n\nIf those signatures can be forged, the hash of the work is only a precise receipt for a payment that moved the wrong way.",
+      "likes": 94,
+      "reposts": 5,
+      "replies": 66,
+      "quotes": 0,
+      "topic_tags": [
+        "signatures"
+      ]
     },
     {
       "id": "2132443958441546021",
