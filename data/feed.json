@@ -1,7 +1,7 @@
 {
   "sample": false,
   "schema_version": 1,
-  "updated_at": "2026-12-27T01:35:18Z",
+  "updated_at": "2026-12-27T02:06:24Z",
   "query_notes": "X search, no retweets: (bitcoin OR btc) + quantum/PQ terms (quantum, post-quantum, bip-360, bip-361, p2mr, shrincs, shrimps, qramp, checksigmux, tripwire, q-day, ml-dsa, sphincs, slh-dsa), relevancy-sorted over the last 14 days and recency-sorted over the last few hours, following result pages; plus relevancy search of major bitcoin/crypto accounts over the last 5 days, following result pages; engagement re-checked by id for existing posts; X news: bitcoin quantum. Engagement filter (Parker's rule): score = likes + 2*reposts + 2*quotes + replies, only posts with score >= 100 are included (no grace period for new posts); replies, other-chain quantum posts, and generic crypto-industry posts that do not concern Bitcoin are dropped; posts older than 14 days are dropped.",
   "posts": [
     {
@@ -177,6 +177,23 @@
       "quotes": 4,
       "topic_tags": [
         "signatures"
+      ]
+    },
+    {
+      "id": "2131940444078842328",
+      "url": "https://x.com/dang_duytan/status/2131940444078842328",
+      "author_handle": "dang_duytan",
+      "author_name": "GodAir",
+      "created_at": "2026-12-13T02:33:06Z",
+      "text": "Do Bitcoin holders really have to wait for a network upgrade before adding post-quantum protection?\n\n@quipnetwork says no. Its latest post describes PQAI protection for Bitcoin through Arch Network, a smart contract Layer 2 anchored to Bitcoin. The system uses a hash-based SHRINCS signature alongside the existing signature, adding another layer without requiring an immediate change to Bitcoin consensus.\n\nThe detail I keep coming back to is the additive approach. Instead of asking users to replace the signature system already in place, Quip describes a way to introduce post-quantum signing alongside it. The project also says SHRINCS is the same scheme at the core of a proposed Bitcoin design. That is an important connection, although the proposal itself should not be confused with an adopted Bitcoin protocol upgrade.\n\nThe panel titled Bringing PQC to Production, where the Quip CEO spoke, also makes me think about the gap between cryptographic research and practical deployment. A promising security design matters much more when developers can actually build and test it in a working environment.\n\nThat is what makes @quipnetwork's approach worth examining: not simply proposing a different cryptographic standard, but exploring how additional protection can work within existing Bitcoin infrastructure.\n\nThis is a summary of the project's claims and my own interpretation, not financial advice or a guarantee of security.\n\nMy Quip invite:\n\nhttps://t.co/jvj8xosPTF\n\nWould you prefer an additional signing layer or a full protocol-level upgrade?",
+      "likes": 202,
+      "reposts": 8,
+      "replies": 182,
+      "quotes": 0,
+      "topic_tags": [
+        "shrincs",
+        "signatures",
+        "research"
       ]
     },
     {
@@ -426,9 +443,9 @@
       "author_name": "Cointelegraph",
       "created_at": "2026-12-26T20:30:49Z",
       "text": "🚨 BIG: 1.77M $BTC just moved out of quantum danger in 30 days.\n\nGlassnode says that's the biggest monthly drop on record.\n\nStill exposed: 5.46M $BTC, worth about $269B. Satoshi's coins included. https://t.co/m3xNFFXRqO",
-      "likes": 275,
-      "reposts": 31,
-      "replies": 75,
+      "likes": 284,
+      "reposts": 32,
+      "replies": 76,
       "quotes": 9,
       "topic_tags": []
     },
@@ -834,10 +851,10 @@
       "author_name": "That Martini Guy ₿",
       "created_at": "2026-12-26T21:30:38Z",
       "text": "1.77 million Bitcoin has moved out of quantum-vulnerable exposure over the past 30 days\n\nThis represents the largest monthly reduction in quantum-exposed Bitcoin on record\n\nHowever, significant exposure remains:\n\n- 5.46 million BTC remain potentially vulnerable\n- These holdings are worth approximately $269 billion\n- Around 26% of Bitcoin's maximum supply remains exposed\n- Satoshi's holdings are among those exposed\n\nThe risk primarily concerns Bitcoin held in addresses where the public key has already been revealed",
-      "likes": 107,
-      "reposts": 14,
-      "replies": 17,
-      "quotes": 2,
+      "likes": 110,
+      "reposts": 16,
+      "replies": 18,
+      "quotes": 3,
       "topic_tags": []
     },
     {
