@@ -1,7 +1,7 @@
 {
   "sample": false,
   "schema_version": 1,
-  "updated_at": "2026-12-27T23:04:30Z",
+  "updated_at": "2026-12-27T23:36:34Z",
   "query_notes": "X search, no retweets: (bitcoin OR btc) + quantum/PQ terms (quantum, post-quantum, bip-360, bip-361, p2mr, shrincs, shrimps, qramp, checksigmux, tripwire, q-day, ml-dsa, sphincs, slh-dsa), relevancy-sorted over the last 14 days and recency-sorted over the last few hours, following result pages; plus relevancy search of major bitcoin/crypto accounts over the last 5 days, following result pages; engagement re-checked by id for existing posts; X news: bitcoin quantum. Engagement filter (Parker's rule): score = likes + 2*reposts + 2*quotes + replies, only posts with score >= 100 are included (no grace period for new posts); replies, other-chain quantum posts, and generic crypto-industry posts that do not concern Bitcoin are dropped; posts older than 14 days are dropped.",
   "posts": [
     {
@@ -248,9 +248,9 @@
       "created_at": "2026-12-22T20:56:26Z",
       "text": "Anthropic Publishes Cryptography Research Covering Bitcoin, Zcash and Post-Quantum Security\n\nAnthropic has published a cryptography research repository on GitHub containing more than 200 research notes and related materials. One note examines a proposed Bitcoin upgrade that combines conventional elliptic-curve signatures with a SHRINCS-based post-quantum backup spending path.\n\nAnother describes Zcash as using “perhaps the most sophisticated cryptography ever deployed.” Using Zcash’s proposed Tachyon protocol as a research setting, it explores hash- and lattice-based alternatives to elliptic-curve cryptography and develops 12 experimental ledgers, though full post-quantum security and privacy remain unresolved. The repository also covers post-quantum threshold signatures, signature aggregation and verifiable random functions (VRFs). Anthropic said it aims to advance discussion in cryptography by sharing preliminary research notes and working ideas.",
       "likes": 200,
-      "reposts": 39,
-      "replies": 27,
-      "quotes": 10,
+      "reposts": 40,
+      "replies": 28,
+      "quotes": 11,
       "topic_tags": [
         "signatures",
         "research"
