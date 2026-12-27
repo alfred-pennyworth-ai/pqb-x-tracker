@@ -1,7 +1,7 @@
 {
   "sample": false,
   "schema_version": 1,
-  "updated_at": "2026-12-27T00:33:10Z",
+  "updated_at": "2026-12-27T01:03:42Z",
   "query_notes": "X search, no retweets: (bitcoin OR btc) + quantum/PQ terms (quantum, post-quantum, bip-360, bip-361, p2mr, shrincs, shrimps, qramp, checksigmux, tripwire, q-day, ml-dsa, sphincs, slh-dsa), relevancy-sorted over the last 14 days and recency-sorted over the last few hours, following result pages; plus relevancy search of major bitcoin/crypto accounts over the last 5 days, following result pages; engagement re-checked by id for existing posts; X news: bitcoin quantum. Engagement filter (Parker's rule): score = likes + 2*reposts + 2*quotes + replies, only posts with score >= 100 are included (no grace period for new posts); replies, other-chain quantum posts, and generic crypto-industry posts that do not concern Bitcoin are dropped; posts older than 14 days are dropped.",
   "posts": [
     {
@@ -11,7 +11,7 @@
       "author_name": "Watcher Guru",
       "created_at": "2026-12-20T19:13:33Z",
       "text": "JUST IN: Early Bitcoin contributor Adam Back says he thinks Satoshi Nakamoto will move his $BTC following quantum threats.\n\n\"The idea that he's dead or burned his keys, because lots of old coins didn't move - pure speculation.\" https://t.co/aGerI7XV1N",
-      "likes": 5985,
+      "likes": 5986,
       "reposts": 474,
       "replies": 570,
       "quotes": 219,
@@ -398,7 +398,7 @@
       "author_name": "Doctor Profit 🇨🇭",
       "created_at": "2026-12-23T05:55:49Z",
       "text": "$BTC: The most bullish narrative we have for Bitcoin is the development into a Quantum Resistant network. And this is what I’m talking about since ages, The swap from Standard encryption into BlockChain in all aspects. Wether it’s Tokenized FIAT or Stocks, it’s coming",
-      "likes": 2353,
+      "likes": 2354,
       "reposts": 87,
       "replies": 94,
       "quotes": 2,
@@ -426,28 +426,11 @@
       "author_name": "Cointelegraph",
       "created_at": "2026-12-26T20:30:49Z",
       "text": "🚨 BIG: 1.77M $BTC just moved out of quantum danger in 30 days.\n\nGlassnode says that's the biggest monthly drop on record.\n\nStill exposed: 5.46M $BTC, worth about $269B. Satoshi's coins included. https://t.co/m3xNFFXRqO",
-      "likes": 251,
-      "reposts": 29,
+      "likes": 260,
+      "reposts": 31,
       "replies": 73,
       "quotes": 9,
       "topic_tags": []
-    },
-    {
-      "id": "2131910861702705564",
-      "url": "https://x.com/EV_Trapper/status/2131910861702705564",
-      "author_handle": "EV_Trapper",
-      "author_name": "EV_Trapper",
-      "created_at": "2026-12-13T00:35:33Z",
-      "text": "Bitcoin Community,\n\nI will NOT endorse, approve, or accept any version of SHRINCS, nor do I recommend my followers support it, unless ALL three of these conditions are met simultaneously:\n\n1. It is endorsed and approved by @n1ckler, @kudinov_mikhail, and @adam3us.\n\n2. It does NOT remove or attempt to sunset secp256k1 in any way including an alternate leaf arrangement where a trip wire exists or secp256k1 becomes \"opt in\" instead of standard. (This stance can only change if real, verifiable evidence is presented, checked, tested, and confirmed by MORFMOD INC.)\n\n3. MORFMOD INC is given adequate time to review the full and final implementation of SHRINCS + Bitcoin Core.",
-      "likes": 107,
-      "reposts": 13,
-      "replies": 21,
-      "quotes": 2,
-      "topic_tags": [
-        "freeze",
-        "shrincs",
-        "signatures"
-      ]
     },
     {
       "id": "2133769414281478645",
@@ -829,22 +812,6 @@
       ]
     },
     {
-      "id": "2131911137671434263",
-      "url": "https://x.com/BitcoinMagazine/status/2131911137671434263",
-      "author_handle": "BitcoinMagazine",
-      "author_name": "Bitcoin Magazine",
-      "created_at": "2026-12-13T00:36:38Z",
-      "text": "JUST IN: Bitcoin's proposed post-quantum signature scheme SHRINCS is now being stress-tested by AI agents from over 100 contributors 👀\n\n\"Current status: saving bitcoin\" - Nic Carter 🫡 https://t.co/HXU0P5KgF1",
-      "likes": 1636,
-      "reposts": 247,
-      "replies": 135,
-      "quotes": 35,
-      "topic_tags": [
-        "shrincs",
-        "signatures"
-      ]
-    },
-    {
       "id": "2135752726768210088",
       "url": "https://x.com/BitcoinArchive/status/2135752726768210088",
       "author_handle": "BitcoinArchive",
@@ -869,7 +836,7 @@
       "text": "1.77 million Bitcoin has moved out of quantum-vulnerable exposure over the past 30 days\n\nThis represents the largest monthly reduction in quantum-exposed Bitcoin on record\n\nHowever, significant exposure remains:\n\n- 5.46 million BTC remain potentially vulnerable\n- These holdings are worth approximately $269 billion\n- Around 26% of Bitcoin's maximum supply remains exposed\n- Satoshi's holdings are among those exposed\n\nThe risk primarily concerns Bitcoin held in addresses where the public key has already been revealed",
       "likes": 107,
       "reposts": 13,
-      "replies": 16,
+      "replies": 17,
       "quotes": 2,
       "topic_tags": []
     },
@@ -888,6 +855,13 @@
     }
   ],
   "news": [
+    {
+      "title": "Bitcoin Holders Move Record 1.77 Million BTC from Quantum-Exposed Addresses",
+      "url": "https://x.com/i/trending/2136986735494001117",
+      "source": "X",
+      "published_at": "2026-12-27T00:49:39Z",
+      "summary": "In the 30 days ending December 25, 2026, holders moved 1.77 million BTC out of addresses vulnerable to quantum attacks, leaving 5.46 million BTC—worth $269 billion—still exposed. The decline came mostly from operational exposure, like address reuse, dropping it sharply while structural exposure in early address types held steady at 1.86 million BTC. Analysts note progress, with 72.9% of Bitcoin's supply now showing no public-key risk, though dormant coins including Satoshi Nakamoto's remain untouched without private keys."
+    },
     {
       "title": "Bitcoin Holders Move Record 1.77 Million BTC from Quantum Risk Addresses",
       "url": "https://x.com/i/trending/2136956848381002066",
@@ -1020,13 +994,6 @@
       "source": "X",
       "published_at": "2026-12-21T18:29:40Z",
       "summary": "BNB Chain activated optional post-quantum signature support—using NIST standards ML-DSA-65 and SLH-DSA-SHA2-128s—on its testnet after the Hooke Hardfork, with mainnet planned for January 2027. Bitcoin holders moved a record 1.56 million BTC to fresh addresses last month, dropping exposed supply to 27.9% amid 'harvest now, decrypt later' worries. Aptos approved similar upgrades with full support, and projects like Quip Network offer live protections on Ethereum and others, as the industry prioritizes long-term security without current quantum threats."
-    },
-    {
-      "title": "Coinbase Shields 92% of Bitcoin from Quantum Risks",
-      "url": "https://x.com/i/trending/2135037837829714398",
-      "source": "X",
-      "published_at": "2026-12-21T15:50:31Z",
-      "summary": "Jeff Lunglhofer, Coinbase's chief information security officer, announced that all cold wallets use single-use keys, with every outgoing transaction shifting funds to fresh addresses. The remaining Bitcoin upgrades will wrap up by January 19, 2027, while 76% of total assets hit quantum resistance, aiming for 85% by February 28. Industry-wide, exposed Bitcoin supply has fallen by 1.6 million BTC since late November, as exchanges and holders migrate voluntarily, with markets now pricing in post-quantum upgrades by 2027."
     }
   ]
 }
