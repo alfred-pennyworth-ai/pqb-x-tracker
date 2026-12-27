@@ -1,7 +1,7 @@
 {
   "sample": false,
   "schema_version": 1,
-  "updated_at": "2026-12-27T13:02:29Z",
+  "updated_at": "2026-12-27T13:32:46Z",
   "query_notes": "X search, no retweets: (bitcoin OR btc) + quantum/PQ terms (quantum, post-quantum, bip-360, bip-361, p2mr, shrincs, shrimps, qramp, checksigmux, tripwire, q-day, ml-dsa, sphincs, slh-dsa), relevancy-sorted over the last 14 days and recency-sorted over the last few hours, following result pages; plus relevancy search of major bitcoin/crypto accounts over the last 5 days, following result pages; engagement re-checked by id for existing posts; X news: bitcoin quantum. Engagement filter (Parker's rule): score = likes + 2*reposts + 2*quotes + replies, only posts with score >= 100 are included (no grace period for new posts); replies, other-chain quantum posts, and generic crypto-industry posts that do not concern Bitcoin are dropped; posts older than 14 days are dropped.",
   "posts": [
     {
@@ -260,7 +260,7 @@
       "author_name": "Einstein 👑",
       "created_at": "2026-12-27T10:52:30Z",
       "text": "$269 BILLION IN BITCOIN REMAINS QUANTUM EXPOSED.\n\nOver the past 30 days, 1.77M BTC moved out of quantum vulnerable exposure, marking the largest monthly decline on record.\n\nYet 5.46M BTC remain potentially vulnerable, including coins attributed to Satoshi Nakamoto.\n\nQuantum computing may not be an immediate threat, but preparing Bitcoin for a post quantum future is becoming increasingly important.",
-      "likes": 454,
+      "likes": 491,
       "reposts": 30,
       "replies": 43,
       "quotes": 0,
@@ -411,7 +411,7 @@
       "author_name": "Doctor Profit 🇨🇭",
       "created_at": "2026-12-23T05:55:49Z",
       "text": "$BTC: The most bullish narrative we have for Bitcoin is the development into a Quantum Resistant network. And this is what I’m talking about since ages, The swap from Standard encryption into BlockChain in all aspects. Wether it’s Tokenized FIAT or Stocks, it’s coming",
-      "likes": 2356,
+      "likes": 2357,
       "reposts": 93,
       "replies": 96,
       "quotes": 2,
@@ -439,7 +439,7 @@
       "author_name": "Cointelegraph",
       "created_at": "2026-12-26T20:30:49Z",
       "text": "🚨 BIG: 1.77M $BTC just moved out of quantum danger in 30 days.\n\nGlassnode says that's the biggest monthly drop on record.\n\nStill exposed: 5.46M $BTC, worth about $269B. Satoshi's coins included. https://t.co/m3xNFFXRqO",
-      "likes": 509,
+      "likes": 512,
       "reposts": 61,
       "replies": 100,
       "quotes": 16,
@@ -513,7 +513,7 @@
       "text": "BITCOIN DEVELOPER MATT CORALLO CHALLENGES HASHSTONE'S SECURITY MODEL\n\nCorallo argues that retaining standalone secp256k1 in Bitcoin's proposed P2MR addresses offers inadequate protection against a potential cryptographic break because wallets, multisig setups and Layer 2 networks routinely share public keys.\n\nHashstone's proponents argue that retaining secp256k1 alongside optional P-521 and SHRINCS spending paths would preserve user choice, minimize migration friction and improve blockspace efficiency.\n\nNeither proposal has reached consensus.",
       "likes": 72,
       "reposts": 14,
-      "replies": 22,
+      "replies": 23,
       "quotes": 2,
       "topic_tags": [
         "p2mr",
@@ -628,7 +628,7 @@
       "text": "🚨 UPDATE: Post-quantum Bitcoin signature framework SHRINCS has officially been assigned BIP 363. https://t.co/2fEGmViJJp",
       "likes": 1211,
       "reposts": 137,
-      "replies": 53,
+      "replies": 54,
       "quotes": 16,
       "topic_tags": [
         "shrincs",
@@ -766,7 +766,7 @@
       "author_name": "Alan Rogers",
       "created_at": "2026-12-27T08:29:34Z",
       "text": "1.77M $BTC has moved out of quantum-risk exposure in just 30 days.\n\nAccording to Glassnode, that's the largest monthly decline on record.\n\nBut 5.46M $BTC, worth roughly $269B, remains exposed, including coins attributed to Satoshi. https://t.co/qhc8w96yxH",
-      "likes": 193,
+      "likes": 202,
       "reposts": 1,
       "replies": 16,
       "quotes": 3,
@@ -827,7 +827,7 @@
       "text": "BITCOIN DEV MATT CORALLO DEFENDS POST-QUANTUM UPGRADE PLAN\n\n• Bigger P-521 keys get 4x witness discount\n\n• Fees rise only a double-digit %\n\n• SHRINCS protects unmigrated coins https://t.co/qZguzuWh8b",
       "likes": 99,
       "reposts": 3,
-      "replies": 16,
+      "replies": 17,
       "quotes": 0,
       "topic_tags": [
         "shrincs",
@@ -841,10 +841,10 @@
       "author_name": "That Martini Guy ₿",
       "created_at": "2026-12-26T21:30:38Z",
       "text": "1.77 million Bitcoin has moved out of quantum-vulnerable exposure over the past 30 days\n\nThis represents the largest monthly reduction in quantum-exposed Bitcoin on record\n\nHowever, significant exposure remains:\n\n- 5.46 million BTC remain potentially vulnerable\n- These holdings are worth approximately $269 billion\n- Around 26% of Bitcoin's maximum supply remains exposed\n- Satoshi's holdings are among those exposed\n\nThe risk primarily concerns Bitcoin held in addresses where the public key has already been revealed",
-      "likes": 176,
+      "likes": 177,
       "reposts": 24,
-      "replies": 27,
-      "quotes": 3,
+      "replies": 28,
+      "quotes": 4,
       "topic_tags": []
     },
     {
