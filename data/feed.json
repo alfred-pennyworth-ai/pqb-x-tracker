@@ -1,7 +1,7 @@
 {
   "sample": false,
   "schema_version": 1,
-  "updated_at": "2026-12-27T08:32:32Z",
+  "updated_at": "2026-12-27T09:03:37Z",
   "query_notes": "X search, no retweets: (bitcoin OR btc) + quantum/PQ terms (quantum, post-quantum, bip-360, bip-361, p2mr, shrincs, shrimps, qramp, checksigmux, tripwire, q-day, ml-dsa, sphincs, slh-dsa), relevancy-sorted over the last 14 days and recency-sorted over the last few hours, following result pages; plus relevancy search of major bitcoin/crypto accounts over the last 5 days, following result pages; engagement re-checked by id for existing posts; X news: bitcoin quantum. Engagement filter (Parker's rule): score = likes + 2*reposts + 2*quotes + replies, only posts with score >= 100 are included (no grace period for new posts); replies, other-chain quantum posts, and generic crypto-industry posts that do not concern Bitcoin are dropped; posts older than 14 days are dropped.",
   "posts": [
     {
@@ -37,7 +37,7 @@
       "author_name": "Bitcoin Magazine",
       "created_at": "2026-12-22T21:53:58Z",
       "text": "JUST IN: Bitcoin rips to $48,000 after Anthropic publishes Claude's research on Bitcoin's post-quantum upgrade proposal 🚀 https://t.co/yt0byGKctc",
-      "likes": 2029,
+      "likes": 2030,
       "reposts": 277,
       "replies": 105,
       "quotes": 37,
@@ -254,6 +254,21 @@
       "topic_tags": []
     },
     {
+      "id": "2132039160533799423",
+      "url": "https://x.com/Pledditor/status/2132039160533799423",
+      "author_handle": "Pledditor",
+      "author_name": "Pledditor",
+      "created_at": "2026-12-13T09:05:21Z",
+      "text": "Nuance on the internet is hard, but I will attempt to explain my position.\n\nI am pro-fork. My rationale is that this is merely just the post-quantum fork that we were doing anyways, but instead of doing it in 2035, we are pulling it forward to today, while there is an appetite and social capital for it.\n\nBut to make it clear, I do NOT believe secp256k1 is broken. I do NOT believe there is any emergency. I do NOT believe the bitcoin protocol should EVER fork based on emotion, vibes, fear, fake news, rumors, or speculation. Funny enough, I also don't even believe in quantum FUD. \n\nWhat I do believe, is the eventual post quantum transition has ALWAYS been the unwritten mandate of bitcoin's social contract. If you bought bitcoin within the last 15 years, you did so with the expectation of 21m coins, an immutable ledger, and among those foundational pillars, was an expectation that eventually, a PQ-scheme was going to be delivered to the market. We got to a $2t marketcap by telling the world that this security feature was one day going to be shipped, and it needs to be delivered to the market, for that reason alone.",
+      "likes": 180,
+      "reposts": 9,
+      "replies": 22,
+      "quotes": 2,
+      "topic_tags": [
+        "signatures"
+      ]
+    },
+    {
       "id": "2134680474912236026",
       "url": "https://x.com/WuBlockchain/status/2134680474912236026",
       "author_handle": "WuBlockchain",
@@ -442,9 +457,9 @@
       "author_name": "Cointelegraph",
       "created_at": "2026-12-26T20:30:49Z",
       "text": "🚨 BIG: 1.77M $BTC just moved out of quantum danger in 30 days.\n\nGlassnode says that's the biggest monthly drop on record.\n\nStill exposed: 5.46M $BTC, worth about $269B. Satoshi's coins included. https://t.co/m3xNFFXRqO",
-      "likes": 455,
-      "reposts": 56,
-      "replies": 94,
+      "likes": 461,
+      "reposts": 57,
+      "replies": 95,
       "quotes": 14,
       "topic_tags": []
     },
@@ -763,6 +778,19 @@
       ]
     },
     {
+      "id": "2137103583237599743",
+      "url": "https://x.com/alanrog3/status/2137103583237599743",
+      "author_handle": "alanrog3",
+      "author_name": "Alan Rogers",
+      "created_at": "2026-12-27T08:29:34Z",
+      "text": "1.77M $BTC has moved out of quantum-risk exposure in just 30 days.\n\nAccording to Glassnode, that's the largest monthly decline on record.\n\nBut 5.46M $BTC, worth roughly $269B, remains exposed, including coins attributed to Satoshi. https://t.co/qhc8w96yxH",
+      "likes": 104,
+      "reposts": 0,
+      "replies": 10,
+      "quotes": 0,
+      "topic_tags": []
+    },
+    {
       "id": "2132457160059801936",
       "url": "https://x.com/WuBlockchain/status/2132457160059801936",
       "author_handle": "WuBlockchain",
@@ -825,22 +853,6 @@
       ]
     },
     {
-      "id": "2132036156904608173",
-      "url": "https://x.com/0xifreqs/status/2132036156904608173",
-      "author_handle": "0xifreqs",
-      "author_name": "IFreqs",
-      "created_at": "2026-12-13T08:53:25Z",
-      "text": "Quantum-exposed $BTC just fell by 914,000 coins in nine days. That's the fastest drop on record.\n\n\"Exposed\" means the public key is already visible onchain. A strong enough quantum computer could use it to find the private key. No known machine can today.\n\nPer @glassnode:\n\nDec 3: 7.27M BTC (36% of supply)\nDec 12: 6.36M BTC (32%)\n\nExchanges made up about 69% of the drop. On Dec 5, Binance said it's moving cold wallets to fresh addresses.\n\nBut old coins can't all follow. 1.95M BTC has been exposed since before 2015, including about 1.1M linked to Satoshi.\n\nCaveat: a fresh address isn't quantum-proof. Its key shows up once you spend from it.\n\nNext check: the 1.83M BTC still exposed on exchanges.\n\nShould coins that never move be frozen, or left alone?",
-      "likes": 234,
-      "reposts": 1,
-      "replies": 86,
-      "quotes": 10,
-      "topic_tags": [
-        "freeze",
-        "q-day"
-      ]
-    },
-    {
       "id": "2135752726768210088",
       "url": "https://x.com/BitcoinArchive/status/2135752726768210088",
       "author_handle": "BitcoinArchive",
@@ -863,7 +875,7 @@
       "author_name": "That Martini Guy ₿",
       "created_at": "2026-12-26T21:30:38Z",
       "text": "1.77 million Bitcoin has moved out of quantum-vulnerable exposure over the past 30 days\n\nThis represents the largest monthly reduction in quantum-exposed Bitcoin on record\n\nHowever, significant exposure remains:\n\n- 5.46 million BTC remain potentially vulnerable\n- These holdings are worth approximately $269 billion\n- Around 26% of Bitcoin's maximum supply remains exposed\n- Satoshi's holdings are among those exposed\n\nThe risk primarily concerns Bitcoin held in addresses where the public key has already been revealed",
-      "likes": 160,
+      "likes": 164,
       "reposts": 22,
       "replies": 23,
       "quotes": 3,
