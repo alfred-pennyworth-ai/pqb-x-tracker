@@ -1,7 +1,7 @@
 {
   "sample": false,
   "schema_version": 1,
-  "updated_at": "2026-12-27T06:04:09Z",
+  "updated_at": "2026-12-27T06:38:53Z",
   "query_notes": "X search, no retweets: (bitcoin OR btc) + quantum/PQ terms (quantum, post-quantum, bip-360, bip-361, p2mr, shrincs, shrimps, qramp, checksigmux, tripwire, q-day, ml-dsa, sphincs, slh-dsa), relevancy-sorted over the last 14 days and recency-sorted over the last few hours, following result pages; plus relevancy search of major bitcoin/crypto accounts over the last 5 days, following result pages; engagement re-checked by id for existing posts; X news: bitcoin quantum. Engagement filter (Parker's rule): score = likes + 2*reposts + 2*quotes + replies, only posts with score >= 100 are included (no grace period for new posts); replies, other-chain quantum posts, and generic crypto-industry posts that do not concern Bitcoin are dropped; posts older than 14 days are dropped.",
   "posts": [
     {
@@ -405,6 +405,22 @@
       "topic_tags": []
     },
     {
+      "id": "2132074104559988817",
+      "url": "https://x.com/CryptoPatel/status/2132074104559988817",
+      "author_handle": "CryptoPatel",
+      "author_name": "Crypto Patel",
+      "created_at": "2026-12-13T11:24:13Z",
+      "text": "CAN QUANTUM COMPUTERS DESTROY BITCOIN?\n\nReal threat or institutional fear narrative?\n\nI investigated Bitcoin's vulnerabilities, Ethereum, and the future of quantum-resistant crypto.\n\nThe findings might surprise you.\n\nFull research 👇 https://t.co/zLaon2crRi",
+      "likes": 141,
+      "reposts": 4,
+      "replies": 13,
+      "quotes": 1,
+      "topic_tags": [
+        "q-day",
+        "research"
+      ]
+    },
+    {
       "id": "2135921678400004185",
       "url": "https://x.com/scottmelker/status/2135921678400004185",
       "author_handle": "scottmelker",
@@ -426,9 +442,9 @@
       "author_name": "Cointelegraph",
       "created_at": "2026-12-26T20:30:49Z",
       "text": "🚨 BIG: 1.77M $BTC just moved out of quantum danger in 30 days.\n\nGlassnode says that's the biggest monthly drop on record.\n\nStill exposed: 5.46M $BTC, worth about $269B. Satoshi's coins included. https://t.co/m3xNFFXRqO",
-      "likes": 382,
-      "reposts": 43,
-      "replies": 85,
+      "likes": 400,
+      "reposts": 51,
+      "replies": 87,
       "quotes": 12,
       "topic_tags": []
     },
@@ -847,9 +863,9 @@
       "author_name": "That Martini Guy ₿",
       "created_at": "2026-12-26T21:30:38Z",
       "text": "1.77 million Bitcoin has moved out of quantum-vulnerable exposure over the past 30 days\n\nThis represents the largest monthly reduction in quantum-exposed Bitcoin on record\n\nHowever, significant exposure remains:\n\n- 5.46 million BTC remain potentially vulnerable\n- These holdings are worth approximately $269 billion\n- Around 26% of Bitcoin's maximum supply remains exposed\n- Satoshi's holdings are among those exposed\n\nThe risk primarily concerns Bitcoin held in addresses where the public key has already been revealed",
-      "likes": 125,
+      "likes": 126,
       "reposts": 19,
-      "replies": 20,
+      "replies": 19,
       "quotes": 3,
       "topic_tags": []
     },
