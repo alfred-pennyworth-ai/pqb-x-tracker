@@ -1,7 +1,7 @@
 {
   "sample": false,
   "schema_version": 1,
-  "updated_at": "2026-12-27T13:32:46Z",
+  "updated_at": "2026-12-27T14:06:52Z",
   "query_notes": "X search, no retweets: (bitcoin OR btc) + quantum/PQ terms (quantum, post-quantum, bip-360, bip-361, p2mr, shrincs, shrimps, qramp, checksigmux, tripwire, q-day, ml-dsa, sphincs, slh-dsa), relevancy-sorted over the last 14 days and recency-sorted over the last few hours, following result pages; plus relevancy search of major bitcoin/crypto accounts over the last 5 days, following result pages; engagement re-checked by id for existing posts; X news: bitcoin quantum. Engagement filter (Parker's rule): score = likes + 2*reposts + 2*quotes + replies, only posts with score >= 100 are included (no grace period for new posts); replies, other-chain quantum posts, and generic crypto-industry posts that do not concern Bitcoin are dropped; posts older than 14 days are dropped.",
   "posts": [
     {
@@ -260,10 +260,10 @@
       "author_name": "Einstein 👑",
       "created_at": "2026-12-27T10:52:30Z",
       "text": "$269 BILLION IN BITCOIN REMAINS QUANTUM EXPOSED.\n\nOver the past 30 days, 1.77M BTC moved out of quantum vulnerable exposure, marking the largest monthly decline on record.\n\nYet 5.46M BTC remain potentially vulnerable, including coins attributed to Satoshi Nakamoto.\n\nQuantum computing may not be an immediate threat, but preparing Bitcoin for a post quantum future is becoming increasingly important.",
-      "likes": 491,
-      "reposts": 30,
-      "replies": 43,
-      "quotes": 0,
+      "likes": 493,
+      "reposts": 29,
+      "replies": 44,
+      "quotes": 1,
       "topic_tags": []
     },
     {
@@ -439,9 +439,9 @@
       "author_name": "Cointelegraph",
       "created_at": "2026-12-26T20:30:49Z",
       "text": "🚨 BIG: 1.77M $BTC just moved out of quantum danger in 30 days.\n\nGlassnode says that's the biggest monthly drop on record.\n\nStill exposed: 5.46M $BTC, worth about $269B. Satoshi's coins included. https://t.co/m3xNFFXRqO",
-      "likes": 512,
+      "likes": 520,
       "reposts": 61,
-      "replies": 100,
+      "replies": 102,
       "quotes": 16,
       "topic_tags": []
     },
@@ -658,7 +658,7 @@
       "author_name": "Bitcoin Magazine",
       "created_at": "2026-12-15T17:20:48Z",
       "text": "JUST IN: Post-quantum Bitcoin framework SHRINCS has been officially assigned BIP 363 👀\n\nThings are progressing quickly! 🚀 https://t.co/uPipfLUHyP",
-      "likes": 3597,
+      "likes": 3596,
       "reposts": 487,
       "replies": 115,
       "quotes": 57,
@@ -689,7 +689,7 @@
       "author_name": "Binance",
       "created_at": "2026-12-15T14:04:17Z",
       "text": "Is Bitcoin ready for the quantum era?\n\nJoin Bitcoin developers, cryptography researchers and industry experts to explore Bitcoin's roadmap to quantum resistance and what it means for BTC holders.\n\n🎙️ Live on Binance Square &amp; X https://t.co/TY82U1WhiG",
-      "likes": 495,
+      "likes": 494,
       "reposts": 83,
       "replies": 107,
       "quotes": 24,
@@ -766,7 +766,7 @@
       "author_name": "Alan Rogers",
       "created_at": "2026-12-27T08:29:34Z",
       "text": "1.77M $BTC has moved out of quantum-risk exposure in just 30 days.\n\nAccording to Glassnode, that's the largest monthly decline on record.\n\nBut 5.46M $BTC, worth roughly $269B, remains exposed, including coins attributed to Satoshi. https://t.co/qhc8w96yxH",
-      "likes": 202,
+      "likes": 204,
       "reposts": 1,
       "replies": 16,
       "quotes": 3,
@@ -862,6 +862,13 @@
     }
   ],
   "news": [
+    {
+      "title": "Bitcoin Community Prepares for Quantum Computing Risks to Satoshi's Coins",
+      "url": "https://x.com/i/trending/2136890885627371555",
+      "source": "X",
+      "published_at": "2026-12-27T13:47:07Z",
+      "summary": "Analysis shows 27.1% of Bitcoin's supply, including Satoshi's estimated holdings, in addresses with visible public keys that quantum computers could target using Shor's algorithm. Coinbase's Conor Grogan uncovered hidden metadata in Satoshi's original whitepaper files from a generic 'd:/tmp' folder, praising the creator's security savvy. Exchanges like Binance are upgrading infrastructure with a post-quantum roadmap by early 2027, while solutions like Quip Network add hybrid protections for users without chain changes. Community efforts reflect a shift to proactive steps amid debates on dormant coins."
+    },
     {
       "title": "Bitcoin Holders Move Record 1.77 Million BTC from Quantum-Exposed Addresses",
       "url": "https://x.com/i/trending/2136986735494001117",
@@ -994,13 +1001,6 @@
       "source": "X",
       "published_at": "2026-12-22T08:08:41Z",
       "summary": "Coinbase's Chief Security Officer Jeff Lunglhofer explained that all cold wallets now use single-use keys, with every outgoing transaction hitting a fresh address. CEO Brian Armstrong confirmed the post-quantum migration is well underway, part of industry-wide efforts to protect against quantum computers that could one day crack Bitcoin's current cryptography. BitGo has 87% secured, Binance has a roadmap for upgrades by late January 2027, and Bitcoin developers plan draft proposals by then too—giving users stronger options without needing to act themselves."
-    },
-    {
-      "title": "Crypto Networks Roll Out Quantum-Resistant Signatures Ahead of Threats",
-      "url": "https://x.com/i/trending/2134912154109431921",
-      "source": "X",
-      "published_at": "2026-12-21T18:29:40Z",
-      "summary": "BNB Chain activated optional post-quantum signature support—using NIST standards ML-DSA-65 and SLH-DSA-SHA2-128s—on its testnet after the Hooke Hardfork, with mainnet planned for January 2027. Bitcoin holders moved a record 1.56 million BTC to fresh addresses last month, dropping exposed supply to 27.9% amid 'harvest now, decrypt later' worries. Aptos approved similar upgrades with full support, and projects like Quip Network offer live protections on Ethereum and others, as the industry prioritizes long-term security without current quantum threats."
     }
   ]
 }
