@@ -1,7 +1,7 @@
 {
   "sample": false,
   "schema_version": 1,
-  "updated_at": "2026-12-27T15:34:54Z",
+  "updated_at": "2026-12-27T16:04:50Z",
   "query_notes": "X search, no retweets: (bitcoin OR btc) + quantum/PQ terms (quantum, post-quantum, bip-360, bip-361, p2mr, shrincs, shrimps, qramp, checksigmux, tripwire, q-day, ml-dsa, sphincs, slh-dsa), relevancy-sorted over the last 14 days and recency-sorted over the last few hours, following result pages; plus relevancy search of major bitcoin/crypto accounts over the last 5 days, following result pages; engagement re-checked by id for existing posts; X news: bitcoin quantum. Engagement filter (Parker's rule): score = likes + 2*reposts + 2*quotes + replies, only posts with score >= 100 are included (no grace period for new posts); replies, other-chain quantum posts, and generic crypto-industry posts that do not concern Bitcoin are dropped; posts older than 14 days are dropped.",
   "posts": [
     {
@@ -61,6 +61,19 @@
         "signatures",
         "research"
       ]
+    },
+    {
+      "id": "2132144766477619267",
+      "url": "https://x.com/pete_rizzo_/status/2132144766477619267",
+      "author_handle": "pete_rizzo_",
+      "author_name": "The Bitcoin Historian",
+      "created_at": "2026-12-13T16:05:00Z",
+      "text": "ADAM BACK IS DOING ABSOLUTELY EVERYTHING HE POSSIBLY CAN TO PROTECT #BITCOIN FROM QUANTUM\n\n⚡ HE IS URGING DEVELOPERS TO WORK 24/7\n⚡ HE HAS PLEDGED PROPOSALS BY JANUARY\n⚡ HE IS REVIEWING CODE AND BIPS FOR THE UPGRADE AS WE SPEAK\n\nHE IS MAKING SURE BTC WILL NEVER GO TO $0\n\nWHAT https://t.co/DXjxPGIYQn",
+      "likes": 2216,
+      "reposts": 190,
+      "replies": 105,
+      "quotes": 21,
+      "topic_tags": []
     },
     {
       "id": "2134742161702949027",
@@ -276,7 +289,7 @@
       "author_name": "Einstein 👑",
       "created_at": "2026-12-27T10:52:30Z",
       "text": "$269 BILLION IN BITCOIN REMAINS QUANTUM EXPOSED.\n\nOver the past 30 days, 1.77M BTC moved out of quantum vulnerable exposure, marking the largest monthly decline on record.\n\nYet 5.46M BTC remain potentially vulnerable, including coins attributed to Satoshi Nakamoto.\n\nQuantum computing may not be an immediate threat, but preparing Bitcoin for a post quantum future is becoming increasingly important.",
-      "likes": 539,
+      "likes": 556,
       "reposts": 36,
       "replies": 46,
       "quotes": 2,
@@ -455,7 +468,7 @@
       "author_name": "Cointelegraph",
       "created_at": "2026-12-26T20:30:49Z",
       "text": "🚨 BIG: 1.77M $BTC just moved out of quantum danger in 30 days.\n\nGlassnode says that's the biggest monthly drop on record.\n\nStill exposed: 5.46M $BTC, worth about $269B. Satoshi's coins included. https://t.co/m3xNFFXRqO",
-      "likes": 541,
+      "likes": 544,
       "reposts": 62,
       "replies": 103,
       "quotes": 17,
@@ -870,7 +883,7 @@
       "author_name": "That Martini Guy ₿",
       "created_at": "2026-12-26T21:30:38Z",
       "text": "1.77 million Bitcoin has moved out of quantum-vulnerable exposure over the past 30 days\n\nThis represents the largest monthly reduction in quantum-exposed Bitcoin on record\n\nHowever, significant exposure remains:\n\n- 5.46 million BTC remain potentially vulnerable\n- These holdings are worth approximately $269 billion\n- Around 26% of Bitcoin's maximum supply remains exposed\n- Satoshi's holdings are among those exposed\n\nThe risk primarily concerns Bitcoin held in addresses where the public key has already been revealed",
-      "likes": 182,
+      "likes": 184,
       "reposts": 24,
       "replies": 29,
       "quotes": 4,
@@ -883,7 +896,7 @@
       "author_name": "Solid Intel 📡",
       "created_at": "2026-12-21T20:18:33Z",
       "text": "INTEL: BITGO SAYS OVER 87% OF THE BITCOIN IT HOLDS HAS NO EXPOSED KEYS FOR QUANTUM HACKERS TO TARGET, AIMS FOR 100% BY Q1 2027",
-      "likes": 88,
+      "likes": 89,
       "reposts": 6,
       "replies": 2,
       "quotes": 0,
