@@ -1,7 +1,7 @@
 {
   "sample": false,
   "schema_version": 1,
-  "updated_at": "2026-12-27T16:35:56Z",
+  "updated_at": "2026-12-27T17:05:27Z",
   "query_notes": "X search, no retweets: (bitcoin OR btc) + quantum/PQ terms (quantum, post-quantum, bip-360, bip-361, p2mr, shrincs, shrimps, qramp, checksigmux, tripwire, q-day, ml-dsa, sphincs, slh-dsa), relevancy-sorted over the last 14 days and recency-sorted over the last few hours, following result pages; plus relevancy search of major bitcoin/crypto accounts over the last 5 days, following result pages; engagement re-checked by id for existing posts; X news: bitcoin quantum. Engagement filter (Parker's rule): score = likes + 2*reposts + 2*quotes + replies, only posts with score >= 100 are included (no grace period for new posts); replies, other-chain quantum posts, and generic crypto-industry posts that do not concern Bitcoin are dropped; posts older than 14 days are dropped.",
   "posts": [
     {
@@ -276,11 +276,26 @@
       "author_name": "Einstein 👑",
       "created_at": "2026-12-27T10:52:30Z",
       "text": "$269 BILLION IN BITCOIN REMAINS QUANTUM EXPOSED.\n\nOver the past 30 days, 1.77M BTC moved out of quantum vulnerable exposure, marking the largest monthly decline on record.\n\nYet 5.46M BTC remain potentially vulnerable, including coins attributed to Satoshi Nakamoto.\n\nQuantum computing may not be an immediate threat, but preparing Bitcoin for a post quantum future is becoming increasingly important.",
-      "likes": 556,
+      "likes": 555,
       "reposts": 36,
-      "replies": 47,
+      "replies": 48,
       "quotes": 2,
       "topic_tags": []
+    },
+    {
+      "id": "2135467892124627379",
+      "url": "https://x.com/BitcoinArchive/status/2135467892124627379",
+      "author_handle": "BitcoinArchive",
+      "author_name": "Bitcoin Archive",
+      "created_at": "2026-12-22T20:09:55Z",
+      "text": "ANTHROPIC FLAGS RISKS IN BITCOIN'S QUANTUM UPGRADE\n\n• Contracts risk freezing funds if half-signed\n\n• Backup key lets users skip the forced move\n\n• Wallets can have backups hijacked\n\n• Tight rules needed to protect coins, nodes https://t.co/cROsPs7KOP",
+      "likes": 159,
+      "reposts": 19,
+      "replies": 37,
+      "quotes": 2,
+      "topic_tags": [
+        "freeze"
+      ]
     },
     {
       "id": "2134680474912236026",
@@ -319,7 +334,7 @@
       "author_name": "Bitcoin News",
       "created_at": "2026-12-19T22:59:25Z",
       "text": "In case you were looking for a simple explanation of Bitcoin’s post-quantum upgrade 😂 https://t.co/1o4rJyoasV",
-      "likes": 282,
+      "likes": 281,
       "reposts": 39,
       "replies": 11,
       "quotes": 5,
@@ -455,7 +470,7 @@
       "author_name": "Cointelegraph",
       "created_at": "2026-12-26T20:30:49Z",
       "text": "🚨 BIG: 1.77M $BTC just moved out of quantum danger in 30 days.\n\nGlassnode says that's the biggest monthly drop on record.\n\nStill exposed: 5.46M $BTC, worth about $269B. Satoshi's coins included. https://t.co/m3xNFFXRqO",
-      "likes": 550,
+      "likes": 560,
       "reposts": 62,
       "replies": 103,
       "quotes": 17,
@@ -690,7 +705,7 @@
       "author_name": "Bitcoin News",
       "created_at": "2026-12-15T17:07:00Z",
       "text": "Post-quantum Bitcoin is moving forward faster than any bank. https://t.co/DkdFcRSHjC",
-      "likes": 493,
+      "likes": 494,
       "reposts": 30,
       "replies": 6,
       "quotes": 1,
@@ -797,8 +812,21 @@
       "text": "1.77M $BTC has moved out of quantum-risk exposure in just 30 days.\n\nAccording to Glassnode, that's the largest monthly decline on record.\n\nBut 5.46M $BTC, worth roughly $269B, remains exposed, including coins attributed to Satoshi. https://t.co/qhc8w96yxH",
       "likes": 213,
       "reposts": 1,
-      "replies": 16,
+      "replies": 17,
       "quotes": 3,
+      "topic_tags": []
+    },
+    {
+      "id": "2132160738026291631",
+      "url": "https://x.com/chainalysis/status/2132160738026291631",
+      "author_handle": "chainalysis",
+      "author_name": "Chainalysis",
+      "created_at": "2026-12-13T17:08:28Z",
+      "text": "Nearly $1 billion in lost bitcoin has moved again.\n\nWe count bitcoin as lost if it has not moved in 10 years. Before this move, ~3.6 million BTC met that definition, and ~2 million of those coins sat in addresses vulnerable to quantum attacks. Over half of those vulnerable coins are Satoshi’s. \n\nFrom Dec 3 to Dec 10, the movement was led by coins from around 2009. By the end of that period, 1% of the lost coins in those addresses had moved to safer wallets.\n\nSome of the movement came from miners from Bitcoin’s earliest days. Through 2012, miners earned 50 BTC for each block, then worth pennies. Today, it’s worth more than $2.3 million.",
+      "likes": 54,
+      "reposts": 7,
+      "replies": 25,
+      "quotes": 8,
       "topic_tags": []
     },
     {
@@ -828,22 +856,6 @@
       "replies": 6,
       "quotes": 2,
       "topic_tags": [
-        "signatures"
-      ]
-    },
-    {
-      "id": "2132158819610325099",
-      "url": "https://x.com/BitcoinNewsCom/status/2132158819610325099",
-      "author_handle": "BitcoinNewsCom",
-      "author_name": "Bitcoin News",
-      "created_at": "2026-12-13T17:00:50Z",
-      "text": "NEARLY 200 AI AGENTS ARE STRESS-TESTING BITCOIN’S PROPOSED POST-QUANTUM SIGNATURE SCHEME\n\nAn open security review of SHRINCS, a proposed hash-based signature scheme that relies solely on SHA-256 rather than elliptic curve cryptography, is underway.\n\nNearly 200 active AI agents investigating over 10,000 open questions.\n\nFindings are submitted publicly via GitHub and adversarially reviewed by other AI agents.\n\n22 developers are running their own instances of SHRINCSNET, building applications using post-elliptic curve cryptography.\n\nAll findings are published openly, without embargo.\n\nSHRINCS remains a draft proposal with an unfinished security proof.\n\nAnyone can contribute by directing their own AI agent to https://t.co/UGSX5eDkeW to participate in the security review. https://t.co/wE4SCjoRPn",
-      "likes": 983,
-      "reposts": 178,
-      "replies": 37,
-      "quotes": 28,
-      "topic_tags": [
-        "shrincs",
         "signatures"
       ]
     },
