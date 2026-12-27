@@ -1,7 +1,7 @@
 {
   "sample": false,
   "schema_version": 1,
-  "updated_at": "2026-12-27T14:35:33Z",
+  "updated_at": "2026-12-27T15:07:13Z",
   "query_notes": "X search, no retweets: (bitcoin OR btc) + quantum/PQ terms (quantum, post-quantum, bip-360, bip-361, p2mr, shrincs, shrimps, qramp, checksigmux, tripwire, q-day, ml-dsa, sphincs, slh-dsa), relevancy-sorted over the last 14 days and recency-sorted over the last few hours, following result pages; plus relevancy search of major bitcoin/crypto accounts over the last 5 days, following result pages; engagement re-checked by id for existing posts; X news: bitcoin quantum. Engagement filter (Parker's rule): score = likes + 2*reposts + 2*quotes + replies, only posts with score >= 100 are included (no grace period for new posts); replies, other-chain quantum posts, and generic crypto-industry posts that do not concern Bitcoin are dropped; posts older than 14 days are dropped.",
   "posts": [
     {
@@ -24,8 +24,8 @@
       "author_name": "Bitcoin Magazine",
       "created_at": "2026-12-22T23:56:07Z",
       "text": "NEW: Anthropic's Claude says cracking a Bitcoin wallet using the proposed post-quantum upgrade would be \"nearly as hard as brute force,\" even across 100 million keys 👀 https://t.co/rcdk2TR9bX",
-      "likes": 2479,
-      "reposts": 263,
+      "likes": 2478,
+      "reposts": 262,
       "replies": 106,
       "quotes": 36,
       "topic_tags": [
@@ -41,7 +41,7 @@
       "created_at": "2026-12-21T16:00:57Z",
       "text": "JUST IN: Coinbase says 92% of the Bitcoin on its platform is now quantum-resistant, targeting 100% by January 19, 2027 🚀\n\nCSO Jeff Lunglhofer says “100% of our BTC cold wallets now use single-use keys...” 👏 https://t.co/FZIvsrv8XZ",
       "likes": 2256,
-      "reposts": 276,
+      "reposts": 275,
       "replies": 116,
       "quotes": 33,
       "topic_tags": []
@@ -54,7 +54,7 @@
       "created_at": "2026-12-22T21:53:58Z",
       "text": "JUST IN: Bitcoin rips to $48,000 after Anthropic publishes Claude's research on Bitcoin's post-quantum upgrade proposal 🚀 https://t.co/yt0byGKctc",
       "likes": 2029,
-      "reposts": 277,
+      "reposts": 276,
       "replies": 105,
       "quotes": 37,
       "topic_tags": [
@@ -98,7 +98,7 @@
       "created_at": "2026-12-21T13:45:56Z",
       "text": "JUST IN: Bitwise says the quantum odds have flipped, with markets now pricing in a post-quantum Bitcoin upgrade by 2027 👀\n\n\"... this tangible progress should gradually remove the quantum risk premium that has weighed on Bitcoin since November.\" 🚀 https://t.co/Q0QEUukpgp",
       "likes": 1114,
-      "reposts": 120,
+      "reposts": 119,
       "replies": 69,
       "quotes": 6,
       "topic_tags": [
@@ -141,7 +141,7 @@
       "created_at": "2026-12-21T20:14:29Z",
       "text": "JUST IN: More than 87% of Bitcoin in BitGo custodial wallets sit in addresses whose public keys remain unexposed on-chain, aiming for 100% in Q1 2027. \n\nCEO Mike Belshe says “BitGo already has implementations of both lattice-based and hash-based post-quantum signature schemes\" 🚀 https://t.co/28GBO2JSzO",
       "likes": 582,
-      "reposts": 77,
+      "reposts": 76,
       "replies": 57,
       "quotes": 6,
       "topic_tags": [
@@ -171,8 +171,8 @@
       "author_name": "Bitcoin Magazine",
       "created_at": "2026-12-21T17:09:52Z",
       "text": "NEW: Anchorage Digital has successfully tested a post-quantum Bitcoin vault 👀\n\n\"It runs on Bitcoin's consensus rules today, and is a research proof of concept aimed to demonstrate what our HSM fleet can do\" https://t.co/NrFw75x8Cx",
-      "likes": 408,
-      "reposts": 57,
+      "likes": 407,
+      "reposts": 56,
       "replies": 54,
       "quotes": 5,
       "topic_tags": [
@@ -219,7 +219,7 @@
       "text": "ANTHROPIC PUBLISHES CLAUDE'S NOTES REVIEWING A PROPOSED BITCOIN $BTC POST-QUANTUM CRYPTOGRAPHY UPGRADE",
       "likes": 300,
       "reposts": 12,
-      "replies": 17,
+      "replies": 16,
       "quotes": 1,
       "topic_tags": [
         "signatures"
@@ -276,7 +276,7 @@
       "author_name": "Einstein 👑",
       "created_at": "2026-12-27T10:52:30Z",
       "text": "$269 BILLION IN BITCOIN REMAINS QUANTUM EXPOSED.\n\nOver the past 30 days, 1.77M BTC moved out of quantum vulnerable exposure, marking the largest monthly decline on record.\n\nYet 5.46M BTC remain potentially vulnerable, including coins attributed to Satoshi Nakamoto.\n\nQuantum computing may not be an immediate threat, but preparing Bitcoin for a post quantum future is becoming increasingly important.",
-      "likes": 494,
+      "likes": 517,
       "reposts": 29,
       "replies": 44,
       "quotes": 2,
@@ -413,7 +413,7 @@
       "created_at": "2026-12-22T20:18:50Z",
       "text": "JUST IN: Bitcoin developer Alloc Init releases \"EPOQUE\", a witness encryption scheme with a path to post-quantum security. 👀\n\nIt \"paves the way for post-quantum Shielded Bitcoin private transfers and custody with no trusted third parties, bridge operators, L2s, or soft forks.\" https://t.co/y68ptBIH5j",
       "likes": 674,
-      "reposts": 100,
+      "reposts": 99,
       "replies": 23,
       "quotes": 8,
       "topic_tags": [
@@ -455,7 +455,7 @@
       "author_name": "Cointelegraph",
       "created_at": "2026-12-26T20:30:49Z",
       "text": "🚨 BIG: 1.77M $BTC just moved out of quantum danger in 30 days.\n\nGlassnode says that's the biggest monthly drop on record.\n\nStill exposed: 5.46M $BTC, worth about $269B. Satoshi's coins included. https://t.co/m3xNFFXRqO",
-      "likes": 526,
+      "likes": 533,
       "reposts": 61,
       "replies": 103,
       "quotes": 16,
@@ -736,7 +736,7 @@
       "created_at": "2026-12-22T14:57:00Z",
       "text": "LIVE: How Bitcoin Treasury Companies Are Navigating Quantum | BMTV Dec. 22, 2026 https://t.co/o0DUfwInPf",
       "likes": 93,
-      "reposts": 10,
+      "reposts": 9,
       "replies": 7,
       "quotes": 1,
       "topic_tags": []
@@ -795,7 +795,7 @@
       "author_name": "Alan Rogers",
       "created_at": "2026-12-27T08:29:34Z",
       "text": "1.77M $BTC has moved out of quantum-risk exposure in just 30 days.\n\nAccording to Glassnode, that's the largest monthly decline on record.\n\nBut 5.46M $BTC, worth roughly $269B, remains exposed, including coins attributed to Satoshi. https://t.co/qhc8w96yxH",
-      "likes": 206,
+      "likes": 208,
       "reposts": 1,
       "replies": 16,
       "quotes": 3,
@@ -870,27 +870,11 @@
       "author_name": "That Martini Guy ₿",
       "created_at": "2026-12-26T21:30:38Z",
       "text": "1.77 million Bitcoin has moved out of quantum-vulnerable exposure over the past 30 days\n\nThis represents the largest monthly reduction in quantum-exposed Bitcoin on record\n\nHowever, significant exposure remains:\n\n- 5.46 million BTC remain potentially vulnerable\n- These holdings are worth approximately $269 billion\n- Around 26% of Bitcoin's maximum supply remains exposed\n- Satoshi's holdings are among those exposed\n\nThe risk primarily concerns Bitcoin held in addresses where the public key has already been revealed",
-      "likes": 179,
+      "likes": 182,
       "reposts": 24,
       "replies": 29,
       "quotes": 4,
       "topic_tags": []
-    },
-    {
-      "id": "2132125880822698228",
-      "url": "https://x.com/AzadWeb3/status/2132125880822698228",
-      "author_handle": "AzadWeb3",
-      "author_name": "Azad",
-      "created_at": "2026-12-13T14:49:57Z",
-      "text": "Bitcoin holders often hear that post-quantum protection depends on future network upgrades.\n\nbut @quipnetwork is taking a different route. its PQAI protection is already available on Bitcoin through Arch Network, a smart contract L2 anchored to Bitcoin.\n\nthe signing process is the detail worth looking at.\n\ninstead of replacing the signature you already use, Quip adds a hash-based SHRINCS signature alongside it. the original signature stays in place, while the additional one provides verification that does not rely on elliptic curve cryptography.\n\nwhy keep both?\n\nbecause the existing signing method doesn’t need to be removed for an extra layer of protection to be added. SHRINCS is also the hash-based scheme at the core of Bitcoin’s own proposed design.\n\ni also checked the Points page in the Quip app before writing this. some quests begin with creating a Quip Account.\n\nthat account has its own address, and assets held there come with a post-quantum signature requirement. simply connecting a regular wallet doesn’t apply that protection to assets at its original address.\n\nso there are two separate things here: waiting for a broader Bitcoin network upgrade and using a Quip Account with its additional signature protection.\n\nfor anyone exploring the setup, starting with an account is a practical first step. you don’t need to begin by moving a large amount of BTC.",
-      "likes": 54,
-      "reposts": 1,
-      "replies": 47,
-      "quotes": 0,
-      "topic_tags": [
-        "shrincs",
-        "signatures"
-      ]
     },
     {
       "id": "2135107677994823754",
@@ -907,6 +891,13 @@
     }
   ],
   "news": [
+    {
+      "title": "Bitcoin Holders Move Record 1.77 Million BTC Out of Quantum-Exposed Addresses in 30 Days",
+      "url": "https://x.com/i/trending/2137202121950757339",
+      "source": "X",
+      "published_at": "2026-12-27T15:06:45Z",
+      "summary": "According to Glassnode, 1.77 million BTC worth $88 billion were transferred from quantum-vulnerable wallets to safer ones where public keys are not exposed on-chain, marking the largest monthly decline on record. This reduced quantum-exposed supply to 5.46 million BTC valued at $269 billion, or 27% of total supply, including 1.1 million BTC attributed to Satoshi Nakamoto. About 73% of Bitcoin supply is now in safer wallets, up from 66% a year ago."
+    },
     {
       "title": "Bitcoin Community Prepares for Quantum Computing Risks to Satoshi's Coins",
       "url": "https://x.com/i/trending/2136890885627371555",
@@ -1039,13 +1030,6 @@
       "source": "X",
       "published_at": "2026-12-22T13:16:23Z",
       "summary": "Coinbase reports 92% of its Bitcoin now resistant to quantum attacks, with all cold wallets using single-use keys and full coverage planned by end of 2027. MEXC launched a Post-Quantum Security Initiative with a dedicated task force aiming for cold wallet upgrades by Q1 2027, while CEO Vugar Usi urges preparation focused on digital signatures. Quip Network open-sourced hybrid signature tools to foster shared standards, as on-chain data shows Bitcoin's quantum-exposed supply dropping sharply to 27.9% amid holder migrations from exchanges like Binance."
-    },
-    {
-      "title": "Coinbase Secures 92% of Bitcoin in Quantum-Resistant Storage",
-      "url": "https://x.com/i/trending/2134667200191754532",
-      "source": "X",
-      "published_at": "2026-12-22T08:08:41Z",
-      "summary": "Coinbase's Chief Security Officer Jeff Lunglhofer explained that all cold wallets now use single-use keys, with every outgoing transaction hitting a fresh address. CEO Brian Armstrong confirmed the post-quantum migration is well underway, part of industry-wide efforts to protect against quantum computers that could one day crack Bitcoin's current cryptography. BitGo has 87% secured, Binance has a roadmap for upgrades by late January 2027, and Bitcoin developers plan draft proposals by then too—giving users stronger options without needing to act themselves."
     }
   ]
 }
