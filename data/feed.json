@@ -1,7 +1,7 @@
 {
   "sample": false,
   "schema_version": 1,
-  "updated_at": "2026-12-28T15:38:15Z",
+  "updated_at": "2026-12-28T16:10:05Z",
   "query_notes": "X search, no retweets: (bitcoin OR btc) + quantum/PQ terms (quantum, post-quantum, bip-360, bip-361, p2mr, shrincs, shrimps, qramp, checksigmux, tripwire, q-day, ml-dsa, sphincs, slh-dsa), relevancy-sorted over the last 14 days and recency-sorted over the last few hours, following result pages; plus relevancy search of major bitcoin/crypto accounts over the last 5 days, following result pages; engagement re-checked by id for existing posts; X news: bitcoin quantum. Engagement filter (Parker's rule): score = likes + 2*reposts + 2*quotes + replies, only posts with score >= 100 are included (no grace period for new posts); replies, other-chain quantum posts, and generic crypto-industry posts that do not concern Bitcoin are dropped; posts older than 14 days are dropped.",
   "posts": [
     {
@@ -289,9 +289,9 @@
       "author_name": "Einstein 👑",
       "created_at": "2026-12-27T10:52:30Z",
       "text": "$269 BILLION IN BITCOIN REMAINS QUANTUM EXPOSED.\n\nOver the past 30 days, 1.77M BTC moved out of quantum vulnerable exposure, marking the largest monthly decline on record.\n\nYet 5.46M BTC remain potentially vulnerable, including coins attributed to Satoshi Nakamoto.\n\nQuantum computing may not be an immediate threat, but preparing Bitcoin for a post quantum future is becoming increasingly important.",
-      "likes": 592,
+      "likes": 590,
       "reposts": 38,
-      "replies": 50,
+      "replies": 51,
       "quotes": 2,
       "topic_tags": []
     },
@@ -320,19 +320,6 @@
       "likes": 170,
       "reposts": 16,
       "replies": 20,
-      "quotes": 1,
-      "topic_tags": []
-    },
-    {
-      "id": "2132503584759574864",
-      "url": "https://x.com/NewsAsset/status/2132503584759574864",
-      "author_handle": "NewsAsset",
-      "author_name": "Digital Asset News",
-      "created_at": "2026-12-14T15:50:49Z",
-      "text": "Never let a good crisis go to waste.\n\nThe quantum scare knocked BTC from $59K to $41K in a day. But it also lit a fire. $30 BILLION moved out of exposed addresses in about a week, per Chainalysis. The exposed share fell from 35.9% to 33%.\n\nHolders and exchanges are moving now. Developers are under real pressure to ship a fix.\n\nThat's why I think Bitcoin gets quantum resistant sooner, and maybe ends up safer than the banks still dragging their feet.",
-      "likes": 167,
-      "reposts": 6,
-      "replies": 10,
       "quotes": 1,
       "topic_tags": []
     },
@@ -509,23 +496,10 @@
       "author_name": "Cointelegraph",
       "created_at": "2026-12-26T20:30:49Z",
       "text": "🚨 BIG: 1.77M $BTC just moved out of quantum danger in 30 days.\n\nGlassnode says that's the biggest monthly drop on record.\n\nStill exposed: 5.46M $BTC, worth about $269B. Satoshi's coins included. https://t.co/m3xNFFXRqO",
-      "likes": 621,
+      "likes": 622,
       "reposts": 63,
       "replies": 107,
       "quotes": 18,
-      "topic_tags": []
-    },
-    {
-      "id": "2132504390724706759",
-      "url": "https://x.com/conorfkenny/status/2132504390724706759",
-      "author_handle": "conorfkenny",
-      "author_name": "Conor Kenny",
-      "created_at": "2026-12-14T15:54:01Z",
-      "text": "🚨 BREAKING: A Bitcoin developer proposes a new upgrade to protect $BTC against future quantum attacks.\n\nThe proposal introduces a new address type that hides public keys until coins are spent.\n\nANOTHER BIG STEP TOWARD QUANTUM-RESISTANT BITCOIN! https://t.co/s0a6RAlI9I",
-      "likes": 133,
-      "reposts": 5,
-      "replies": 10,
-      "quotes": 0,
       "topic_tags": []
     },
     {
@@ -586,19 +560,6 @@
       "topic_tags": [
         "q-day"
       ]
-    },
-    {
-      "id": "2132500649367506982",
-      "url": "https://x.com/CryptoTweets/status/2132500649367506982",
-      "author_handle": "CryptoTweets",
-      "author_name": "CryptoTweets",
-      "created_at": "2026-12-14T15:39:09Z",
-      "text": "JUST IN: Bitcoin developer proposes new upgrade to help protect $BTC from future quantum attacks.\n\nIt would introduce a new address type that keeps public keys hidden until users spend their coins. https://t.co/iofRzRCPPo",
-      "likes": 106,
-      "reposts": 4,
-      "replies": 14,
-      "quotes": 0,
-      "topic_tags": []
     },
     {
       "id": "2134654042836009098",
@@ -893,6 +854,21 @@
       "replies": 30,
       "quotes": 5,
       "topic_tags": []
+    },
+    {
+      "id": "2132510073050001861",
+      "url": "https://x.com/crypto_banter/status/2132510073050001861",
+      "author_handle": "crypto_banter",
+      "author_name": "Crypto Banter",
+      "created_at": "2026-12-14T16:16:36Z",
+      "text": "🚨BITCOIN DEVELOPER MAXIM ORLOVSKY PROPOSES GOLDITREE TO PUSH ENCRYPTION TO 224 BITS!\n\nBitcoin developer @dr_orlovsky of LNP/BP Labs has proposed Golditree, a soft fork that would raise Bitcoin’s classical elliptic curve security from roughly 128 bits with secp256k1 to about 224 bits using Decaf448.\n\nThe plan introduces a new Pay-to-Script-Tree output that hides public keys until spend, keeps existing signatures compatible, avoids any forced migration, and leaves room for a later Hashgrind stage with tighter post-quantum options.",
+      "likes": 77,
+      "reposts": 11,
+      "replies": 9,
+      "quotes": 0,
+      "topic_tags": [
+        "signatures"
+      ]
     },
     {
       "id": "2135107677994823754",
