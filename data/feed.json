@@ -1,7 +1,7 @@
 {
   "sample": false,
   "schema_version": 1,
-  "updated_at": "2026-12-28T15:11:31Z",
+  "updated_at": "2026-12-28T15:38:15Z",
   "query_notes": "X search, no retweets: (bitcoin OR btc) + quantum/PQ terms (quantum, post-quantum, bip-360, bip-361, p2mr, shrincs, shrimps, qramp, checksigmux, tripwire, q-day, ml-dsa, sphincs, slh-dsa), relevancy-sorted over the last 14 days and recency-sorted over the last few hours, following result pages; plus relevancy search of major bitcoin/crypto accounts over the last 5 days, following result pages; engagement re-checked by id for existing posts; X news: bitcoin quantum. Engagement filter (Parker's rule): score = likes + 2*reposts + 2*quotes + replies, only posts with score >= 100 are included (no grace period for new posts); replies, other-chain quantum posts, and generic crypto-industry posts that do not concern Bitcoin are dropped; posts older than 14 days are dropped.",
   "posts": [
     {
@@ -270,21 +270,6 @@
       ]
     },
     {
-      "id": "2132495033433473388",
-      "url": "https://x.com/TheBitcoinConf/status/2132495033433473388",
-      "author_handle": "TheBitcoinConf",
-      "author_name": "The Bitcoin Conference",
-      "created_at": "2026-12-14T15:16:50Z",
-      "text": "🛡️ ECASH INVENTOR DAVID CHAUM RELEASES Q-PROOF, AN OPEN-SOURCE POST-QUANTUM \"SHADOW KEY\" FOR #BITCOIN 👀\n\nNO FORK NEEDED ⚡️ https://t.co/YiH1ubU34p",
-      "likes": 228,
-      "reposts": 29,
-      "replies": 12,
-      "quotes": 3,
-      "topic_tags": [
-        "signatures"
-      ]
-    },
-    {
       "id": "2135043016427479466",
       "url": "https://x.com/Cointelegraph/status/2135043016427479466",
       "author_handle": "Cointelegraph",
@@ -335,6 +320,19 @@
       "likes": 170,
       "reposts": 16,
       "replies": 20,
+      "quotes": 1,
+      "topic_tags": []
+    },
+    {
+      "id": "2132503584759574864",
+      "url": "https://x.com/NewsAsset/status/2132503584759574864",
+      "author_handle": "NewsAsset",
+      "author_name": "Digital Asset News",
+      "created_at": "2026-12-14T15:50:49Z",
+      "text": "Never let a good crisis go to waste.\n\nThe quantum scare knocked BTC from $59K to $41K in a day. But it also lit a fire. $30 BILLION moved out of exposed addresses in about a week, per Chainalysis. The exposed share fell from 35.9% to 33%.\n\nHolders and exchanges are moving now. Developers are under real pressure to ship a fix.\n\nThat's why I think Bitcoin gets quantum resistant sooner, and maybe ends up safer than the banks still dragging their feet.",
+      "likes": 167,
+      "reposts": 6,
+      "replies": 10,
       "quotes": 1,
       "topic_tags": []
     },
@@ -518,6 +516,19 @@
       "topic_tags": []
     },
     {
+      "id": "2132504390724706759",
+      "url": "https://x.com/conorfkenny/status/2132504390724706759",
+      "author_handle": "conorfkenny",
+      "author_name": "Conor Kenny",
+      "created_at": "2026-12-14T15:54:01Z",
+      "text": "🚨 BREAKING: A Bitcoin developer proposes a new upgrade to protect $BTC against future quantum attacks.\n\nThe proposal introduces a new address type that hides public keys until coins are spent.\n\nANOTHER BIG STEP TOWARD QUANTUM-RESISTANT BITCOIN! https://t.co/s0a6RAlI9I",
+      "likes": 133,
+      "reposts": 5,
+      "replies": 10,
+      "quotes": 0,
+      "topic_tags": []
+    },
+    {
       "id": "2133769414281478645",
       "url": "https://x.com/BitcoinNewsCom/status/2133769414281478645",
       "author_handle": "BitcoinNewsCom",
@@ -575,6 +586,19 @@
       "topic_tags": [
         "q-day"
       ]
+    },
+    {
+      "id": "2132500649367506982",
+      "url": "https://x.com/CryptoTweets/status/2132500649367506982",
+      "author_handle": "CryptoTweets",
+      "author_name": "CryptoTweets",
+      "created_at": "2026-12-14T15:39:09Z",
+      "text": "JUST IN: Bitcoin developer proposes new upgrade to help protect $BTC from future quantum attacks.\n\nIt would introduce a new address type that keeps public keys hidden until users spend their coins. https://t.co/iofRzRCPPo",
+      "likes": 106,
+      "reposts": 4,
+      "replies": 14,
+      "quotes": 0,
+      "topic_tags": []
     },
     {
       "id": "2134654042836009098",
@@ -761,7 +785,7 @@
       "author_name": "Binance",
       "created_at": "2026-12-15T14:04:17Z",
       "text": "Is Bitcoin ready for the quantum era?\n\nJoin Bitcoin developers, cryptography researchers and industry experts to explore Bitcoin's roadmap to quantum resistance and what it means for BTC holders.\n\n🎙️ Live on Binance Square &amp; X https://t.co/TY82U1WhiG",
-      "likes": 495,
+      "likes": 496,
       "reposts": 83,
       "replies": 107,
       "quotes": 24,
