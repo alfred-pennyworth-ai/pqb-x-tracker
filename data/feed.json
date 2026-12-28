@@ -1,7 +1,7 @@
 {
   "sample": false,
   "schema_version": 1,
-  "updated_at": "2026-12-28T19:02:13Z",
+  "updated_at": "2026-12-28T19:34:01Z",
   "query_notes": "X search, no retweets: (bitcoin OR btc) + quantum/PQ terms (quantum, post-quantum, bip-360, bip-361, p2mr, shrincs, shrimps, qramp, checksigmux, tripwire, q-day, ml-dsa, sphincs, slh-dsa), relevancy-sorted over the last 14 days and recency-sorted over the last few hours, following result pages; plus relevancy search of major bitcoin/crypto accounts over the last 5 days, following result pages; engagement re-checked by id for existing posts; X news: bitcoin quantum. Engagement filter (Parker's rule): score = likes + 2*reposts + 2*quotes + replies, only posts with score >= 100 are included (no grace period for new posts); replies, other-chain quantum posts, and generic crypto-industry posts that do not concern Bitcoin are dropped; posts older than 14 days are dropped.",
   "posts": [
     {
@@ -140,7 +140,7 @@
       "author_name": "Bitcoin Archive",
       "created_at": "2026-12-23T13:00:20Z",
       "text": "MORGAN STANLEY: QUANTUM RISK DOESN'T INVALIDATE BITCOIN\n\n• Decentralization slows down upgrades\n\n• Market is already pricing in the delay https://t.co/yIKmPCjEM9",
-      "likes": 687,
+      "likes": 686,
       "reposts": 68,
       "replies": 42,
       "quotes": 2,
@@ -435,7 +435,7 @@
       "author_name": "Bitcoin Magazine",
       "created_at": "2026-12-18T19:24:18Z",
       "text": "JUST IN: The odds of Bitcoin implementing a quantum-resistant upgrade by the end of 2027 hits an all-time high of 51% on Polymarket 🚀\n\nNever bet against Bitcoin devs. 👏 https://t.co/HLLBqtrPWY",
-      "likes": 2052,
+      "likes": 2051,
       "reposts": 216,
       "replies": 99,
       "quotes": 15,
@@ -494,7 +494,7 @@
       "author_name": "Doctor Profit 🇨🇭",
       "created_at": "2026-12-23T05:55:49Z",
       "text": "$BTC: The most bullish narrative we have for Bitcoin is the development into a Quantum Resistant network. And this is what I’m talking about since ages, The swap from Standard encryption into BlockChain in all aspects. Wether it’s Tokenized FIAT or Stocks, it’s coming",
-      "likes": 2374,
+      "likes": 2373,
       "reposts": 94,
       "replies": 98,
       "quotes": 2,
