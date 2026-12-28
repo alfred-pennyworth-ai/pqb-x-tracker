@@ -1,7 +1,7 @@
 {
   "sample": false,
   "schema_version": 1,
-  "updated_at": "2026-12-28T07:09:19Z",
+  "updated_at": "2026-12-28T07:34:30Z",
   "query_notes": "X search, no retweets: (bitcoin OR btc) + quantum/PQ terms (quantum, post-quantum, bip-360, bip-361, p2mr, shrincs, shrimps, qramp, checksigmux, tripwire, q-day, ml-dsa, sphincs, slh-dsa), relevancy-sorted over the last 14 days and recency-sorted over the last few hours, following result pages; plus relevancy search of major bitcoin/crypto accounts over the last 5 days, following result pages; engagement re-checked by id for existing posts; X news: bitcoin quantum. Engagement filter (Parker's rule): score = likes + 2*reposts + 2*quotes + replies, only posts with score >= 100 are included (no grace period for new posts); replies, other-chain quantum posts, and generic crypto-industry posts that do not concern Bitcoin are dropped; posts older than 14 days are dropped.",
   "posts": [
     {
@@ -54,7 +54,7 @@
       "created_at": "2026-12-22T21:53:58Z",
       "text": "JUST IN: Bitcoin rips to $48,000 after Anthropic publishes Claude's research on Bitcoin's post-quantum upgrade proposal 🚀 https://t.co/yt0byGKctc",
       "likes": 2030,
-      "reposts": 276,
+      "reposts": 275,
       "replies": 104,
       "quotes": 37,
       "topic_tags": [
@@ -442,7 +442,7 @@
       "author_name": "Doctor Profit 🇨🇭",
       "created_at": "2026-12-23T05:55:49Z",
       "text": "$BTC: The most bullish narrative we have for Bitcoin is the development into a Quantum Resistant network. And this is what I’m talking about since ages, The swap from Standard encryption into BlockChain in all aspects. Wether it’s Tokenized FIAT or Stocks, it’s coming",
-      "likes": 2364,
+      "likes": 2365,
       "reposts": 94,
       "replies": 98,
       "quotes": 2,
@@ -770,6 +770,19 @@
       "topic_tags": []
     },
     {
+      "id": "2132382858287501486",
+      "url": "https://x.com/crypto_varo/status/2132382858287501486",
+      "author_handle": "crypto_varo",
+      "author_name": "Crypto Varo",
+      "created_at": "2026-12-14T07:51:05Z",
+      "text": "JUST IN: Bitcoin holders moved $30 billion out of quantum-vulnerable addresses in one week.\n\nNearly $1 billion of the $BTC moved came from addresses that had been dormant for more than a decade.",
+      "likes": 88,
+      "reposts": 9,
+      "replies": 12,
+      "quotes": 1,
+      "topic_tags": []
+    },
+    {
       "id": "2132823706518864367",
       "url": "https://x.com/BitcoinNewsCom/status/2132823706518864367",
       "author_handle": "BitcoinNewsCom",
@@ -823,7 +836,7 @@
       "author_name": "Alan Rogers",
       "created_at": "2026-12-27T08:29:34Z",
       "text": "1.77M $BTC has moved out of quantum-risk exposure in just 30 days.\n\nAccording to Glassnode, that's the largest monthly decline on record.\n\nBut 5.46M $BTC, worth roughly $269B, remains exposed, including coins attributed to Satoshi. https://t.co/qhc8w96yxH",
-      "likes": 214,
+      "likes": 234,
       "reposts": 1,
       "replies": 17,
       "quotes": 3,
