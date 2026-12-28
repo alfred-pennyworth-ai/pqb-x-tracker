@@ -1,7 +1,7 @@
 {
   "sample": false,
   "schema_version": 1,
-  "updated_at": "2026-12-28T08:31:52Z",
+  "updated_at": "2026-12-28T09:05:11Z",
   "query_notes": "X search, no retweets: (bitcoin OR btc) + quantum/PQ terms (quantum, post-quantum, bip-360, bip-361, p2mr, shrincs, shrimps, qramp, checksigmux, tripwire, q-day, ml-dsa, sphincs, slh-dsa), relevancy-sorted over the last 14 days and recency-sorted over the last few hours, following result pages; plus relevancy search of major bitcoin/crypto accounts over the last 5 days, following result pages; engagement re-checked by id for existing posts; X news: bitcoin quantum. Engagement filter (Parker's rule): score = likes + 2*reposts + 2*quotes + replies, only posts with score >= 100 are included (no grace period for new posts); replies, other-chain quantum posts, and generic crypto-industry posts that do not concern Bitcoin are dropped; posts older than 14 days are dropped.",
   "posts": [
     {
@@ -276,7 +276,7 @@
       "author_name": "Einstein 👑",
       "created_at": "2026-12-27T10:52:30Z",
       "text": "$269 BILLION IN BITCOIN REMAINS QUANTUM EXPOSED.\n\nOver the past 30 days, 1.77M BTC moved out of quantum vulnerable exposure, marking the largest monthly decline on record.\n\nYet 5.46M BTC remain potentially vulnerable, including coins attributed to Satoshi Nakamoto.\n\nQuantum computing may not be an immediate threat, but preparing Bitcoin for a post quantum future is becoming increasingly important.",
-      "likes": 575,
+      "likes": 578,
       "reposts": 38,
       "replies": 50,
       "quotes": 2,
@@ -442,7 +442,7 @@
       "author_name": "Doctor Profit 🇨🇭",
       "created_at": "2026-12-23T05:55:49Z",
       "text": "$BTC: The most bullish narrative we have for Bitcoin is the development into a Quantum Resistant network. And this is what I’m talking about since ages, The swap from Standard encryption into BlockChain in all aspects. Wether it’s Tokenized FIAT or Stocks, it’s coming",
-      "likes": 2365,
+      "likes": 2366,
       "reposts": 94,
       "replies": 98,
       "quotes": 2,
