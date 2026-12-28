@@ -1,7 +1,7 @@
 {
   "sample": false,
   "schema_version": 1,
-  "updated_at": "2026-12-28T19:34:01Z",
+  "updated_at": "2026-12-28T20:31:00Z",
   "query_notes": "X search, no retweets: (bitcoin OR btc) + quantum/PQ terms (quantum, post-quantum, bip-360, bip-361, p2mr, shrincs, shrimps, qramp, checksigmux, tripwire, q-day, ml-dsa, sphincs, slh-dsa), relevancy-sorted over the last 14 days and recency-sorted over the last few hours, following result pages; plus relevancy search of major bitcoin/crypto accounts over the last 5 days, following result pages; engagement re-checked by id for existing posts; X news: bitcoin quantum. Engagement filter (Parker's rule): score = likes + 2*reposts + 2*quotes + replies, only posts with score >= 100 are included (no grace period for new posts); replies, other-chain quantum posts, and generic crypto-industry posts that do not concern Bitcoin are dropped; posts older than 14 days are dropped.",
   "posts": [
     {
@@ -24,7 +24,7 @@
       "author_name": "Bitcoin Magazine",
       "created_at": "2026-12-22T23:56:07Z",
       "text": "NEW: Anthropic's Claude says cracking a Bitcoin wallet using the proposed post-quantum upgrade would be \"nearly as hard as brute force,\" even across 100 million keys 👀 https://t.co/rcdk2TR9bX",
-      "likes": 2474,
+      "likes": 2473,
       "reposts": 261,
       "replies": 107,
       "quotes": 36,
@@ -54,7 +54,7 @@
       "created_at": "2026-12-22T21:53:58Z",
       "text": "JUST IN: Bitcoin rips to $48,000 after Anthropic publishes Claude's research on Bitcoin's post-quantum upgrade proposal 🚀 https://t.co/yt0byGKctc",
       "likes": 2029,
-      "reposts": 275,
+      "reposts": 276,
       "replies": 104,
       "quotes": 37,
       "topic_tags": [
@@ -70,7 +70,7 @@
       "created_at": "2026-12-20T20:06:07Z",
       "text": "JUST IN: Michael Saylor lays out his rules for any post-quantum Bitcoin upgrade:\n\n• Options, not requirements • No hard forks • No forcing anyone to move coins • Upgrades as insurance\n\n\"There is no reason to rush post-quantum cryptography into Bitcoin.\" https://t.co/EGx2xAud39",
       "likes": 1437,
-      "reposts": 174,
+      "reposts": 173,
       "replies": 122,
       "quotes": 18,
       "topic_tags": [
@@ -131,6 +131,19 @@
       "reposts": 110,
       "replies": 121,
       "quotes": 18,
+      "topic_tags": []
+    },
+    {
+      "id": "2135852212505248011",
+      "url": "https://x.com/BitcoinMagazine/status/2135852212505248011",
+      "author_handle": "BitcoinMagazine",
+      "author_name": "Bitcoin Magazine",
+      "created_at": "2026-12-23T21:37:04Z",
+      "text": "NEW: Quantum-exposed Bitcoin hit an all-time low, with 1.8M BTC moved to addresses with hidden public keys over the past month. 👀\n\n\"If this 23% monthly decline continues, only lost coins and Satoshi’s BTC could remain exposed in 3 months\", says CryptoQuant founder Ki Young Ju. https://t.co/HeqMSqiUwO",
+      "likes": 589,
+      "reposts": 91,
+      "replies": 100,
+      "quotes": 14,
       "topic_tags": []
     },
     {
@@ -228,7 +241,7 @@
       "author_name": "Cointelegraph",
       "created_at": "2026-12-21T22:30:18Z",
       "text": "🚨 LATEST: Bitcoin developers aim to publish draft proposals for post-quantum migration by the end of January 2027, according to Grayscale. https://t.co/0zCd0c3vr1",
-      "likes": 226,
+      "likes": 227,
       "reposts": 34,
       "replies": 35,
       "quotes": 10,
@@ -258,7 +271,7 @@
       "author_name": "Bitcoin Archive",
       "created_at": "2026-12-23T13:34:13Z",
       "text": "🇺🇸 U.S. HOUSE LEADERS URGE IMMEDIATE POST-QUANTUM UPGRADE \n\n• Bipartisan letter sent to bank, payment, and crypto groups.\n\n👉 Bitcoin will move first. https://t.co/PZ3xHWlL8G",
-      "likes": 268,
+      "likes": 267,
       "reposts": 49,
       "replies": 29,
       "quotes": 3,
@@ -315,7 +328,7 @@
       "author_name": "CoinDesk",
       "created_at": "2026-12-23T18:45:00Z",
       "text": "Anthropic's Claude finds two major flaws in Bitcoin's proposed quantum-resistant upgrade, the CFTC sues California over prediction markets, and sellers have dominated XRP trading on Binance for nearly a month.\n\n@uyendoe has what you need to know. https://t.co/22sG3fEQfb",
-      "likes": 167,
+      "likes": 166,
       "reposts": 30,
       "replies": 30,
       "quotes": 7,
@@ -346,6 +359,19 @@
       "likes": 170,
       "reposts": 16,
       "replies": 20,
+      "quotes": 1,
+      "topic_tags": []
+    },
+    {
+      "id": "2135843030108405869",
+      "url": "https://x.com/BitcoinArchive/status/2135843030108405869",
+      "author_handle": "BitcoinArchive",
+      "author_name": "Bitcoin Archive",
+      "created_at": "2026-12-23T21:00:35Z",
+      "text": "JEREMY RUBIN CALLS FOR A NEW BITCOIN QUANTUM PROPOSAL\n\n• Backs opt-in tools built with existing tech\n\n• Says rivals risk slow, bloated blocks https://t.co/ZdqfwnqLhM",
+      "likes": 176,
+      "reposts": 12,
+      "replies": 11,
       "quotes": 1,
       "topic_tags": []
     },
@@ -419,7 +445,7 @@
       "author_name": "Bitcoin Magazine",
       "created_at": "2026-12-19T21:56:09Z",
       "text": "JUST IN: Bitcoin developers just unveiled \"Hashstone,\" a new opt-in post-quantum soft fork proposal 👀\n\nUnlike Waystone, it keeps standalone secp256k1 allowed so users keep full choice. https://t.co/BnpqftRcEJ",
-      "likes": 1344,
+      "likes": 1342,
       "reposts": 146,
       "replies": 130,
       "quotes": 29,
@@ -436,7 +462,7 @@
       "created_at": "2026-12-18T19:24:18Z",
       "text": "JUST IN: The odds of Bitcoin implementing a quantum-resistant upgrade by the end of 2027 hits an all-time high of 51% on Polymarket 🚀\n\nNever bet against Bitcoin devs. 👏 https://t.co/HLLBqtrPWY",
       "likes": 2051,
-      "reposts": 216,
+      "reposts": 215,
       "replies": 99,
       "quotes": 15,
       "topic_tags": []
@@ -494,7 +520,7 @@
       "author_name": "Doctor Profit 🇨🇭",
       "created_at": "2026-12-23T05:55:49Z",
       "text": "$BTC: The most bullish narrative we have for Bitcoin is the development into a Quantum Resistant network. And this is what I’m talking about since ages, The swap from Standard encryption into BlockChain in all aspects. Wether it’s Tokenized FIAT or Stocks, it’s coming",
-      "likes": 2373,
+      "likes": 2375,
       "reposts": 94,
       "replies": 98,
       "quotes": 2,
@@ -567,7 +593,7 @@
       "created_at": "2026-12-22T20:59:35Z",
       "text": "Bitcoin pumped $2,000 and broke $47,000 after Anthropic published research on making Bitcoin safe from quantum attacks. https://t.co/XG4P1HrMK1",
       "likes": 2824,
-      "reposts": 318,
+      "reposts": 319,
       "replies": 165,
       "quotes": 22,
       "topic_tags": [
@@ -787,7 +813,7 @@
       "author_name": "Binance",
       "created_at": "2026-12-15T14:04:17Z",
       "text": "Is Bitcoin ready for the quantum era?\n\nJoin Bitcoin developers, cryptography researchers and industry experts to explore Bitcoin's roadmap to quantum resistance and what it means for BTC holders.\n\n🎙️ Live on Binance Square &amp; X https://t.co/TY82U1WhiG",
-      "likes": 495,
+      "likes": 494,
       "reposts": 83,
       "replies": 107,
       "quotes": 24,
