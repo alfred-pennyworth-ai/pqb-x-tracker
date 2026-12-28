@@ -1,7 +1,7 @@
 {
   "sample": false,
   "schema_version": 1,
-  "updated_at": "2026-12-27T23:36:34Z",
+  "updated_at": "2026-12-28T01:09:18Z",
   "query_notes": "X search, no retweets: (bitcoin OR btc) + quantum/PQ terms (quantum, post-quantum, bip-360, bip-361, p2mr, shrincs, shrimps, qramp, checksigmux, tripwire, q-day, ml-dsa, sphincs, slh-dsa), relevancy-sorted over the last 14 days and recency-sorted over the last few hours, following result pages; plus relevancy search of major bitcoin/crypto accounts over the last 5 days, following result pages; engagement re-checked by id for existing posts; X news: bitcoin quantum. Engagement filter (Parker's rule): score = likes + 2*reposts + 2*quotes + replies, only posts with score >= 100 are included (no grace period for new posts); replies, other-chain quantum posts, and generic crypto-industry posts that do not concern Bitcoin are dropped; posts older than 14 days are dropped.",
   "posts": [
     {
@@ -11,7 +11,7 @@
       "author_name": "Watcher Guru",
       "created_at": "2026-12-20T19:13:33Z",
       "text": "JUST IN: Early Bitcoin contributor Adam Back says he thinks Satoshi Nakamoto will move his $BTC following quantum threats.\n\n\"The idea that he's dead or burned his keys, because lots of old coins didn't move - pure speculation.\" https://t.co/aGerI7XV1N",
-      "likes": 5983,
+      "likes": 5981,
       "reposts": 474,
       "replies": 570,
       "quotes": 219,
@@ -40,8 +40,8 @@
       "author_name": "Bitcoin Magazine",
       "created_at": "2026-12-21T16:00:57Z",
       "text": "JUST IN: Coinbase says 92% of the Bitcoin on its platform is now quantum-resistant, targeting 100% by January 19, 2027 🚀\n\nCSO Jeff Lunglhofer says “100% of our BTC cold wallets now use single-use keys...” 👏 https://t.co/FZIvsrv8XZ",
-      "likes": 2256,
-      "reposts": 275,
+      "likes": 2254,
+      "reposts": 274,
       "replies": 116,
       "quotes": 33,
       "topic_tags": []
@@ -69,8 +69,8 @@
       "author_name": "Bitcoin Magazine",
       "created_at": "2026-12-20T20:06:07Z",
       "text": "JUST IN: Michael Saylor lays out his rules for any post-quantum Bitcoin upgrade:\n\n• Options, not requirements • No hard forks • No forcing anyone to move coins • Upgrades as insurance\n\n\"There is no reason to rush post-quantum cryptography into Bitcoin.\" https://t.co/EGx2xAud39",
-      "likes": 1439,
-      "reposts": 174,
+      "likes": 1438,
+      "reposts": 173,
       "replies": 122,
       "quotes": 18,
       "topic_tags": [
@@ -97,8 +97,8 @@
       "author_name": "Bitcoin Magazine",
       "created_at": "2026-12-21T13:45:56Z",
       "text": "JUST IN: Bitwise says the quantum odds have flipped, with markets now pricing in a post-quantum Bitcoin upgrade by 2027 👀\n\n\"... this tangible progress should gradually remove the quantum risk premium that has weighed on Bitcoin since November.\" 🚀 https://t.co/Q0QEUukpgp",
-      "likes": 1115,
-      "reposts": 119,
+      "likes": 1114,
+      "reposts": 118,
       "replies": 69,
       "quotes": 6,
       "topic_tags": [
@@ -140,8 +140,8 @@
       "author_name": "Bitcoin Magazine",
       "created_at": "2026-12-21T20:14:29Z",
       "text": "JUST IN: More than 87% of Bitcoin in BitGo custodial wallets sit in addresses whose public keys remain unexposed on-chain, aiming for 100% in Q1 2027. \n\nCEO Mike Belshe says “BitGo already has implementations of both lattice-based and hash-based post-quantum signature schemes\" 🚀 https://t.co/28GBO2JSzO",
-      "likes": 582,
-      "reposts": 76,
+      "likes": 581,
+      "reposts": 75,
       "replies": 57,
       "quotes": 6,
       "topic_tags": [
@@ -171,8 +171,8 @@
       "author_name": "Bitcoin Magazine",
       "created_at": "2026-12-21T17:09:52Z",
       "text": "NEW: Anchorage Digital has successfully tested a post-quantum Bitcoin vault 👀\n\n\"It runs on Bitcoin's consensus rules today, and is a research proof of concept aimed to demonstrate what our HSM fleet can do\" https://t.co/NrFw75x8Cx",
-      "likes": 407,
-      "reposts": 56,
+      "likes": 406,
+      "reposts": 55,
       "replies": 54,
       "quotes": 5,
       "topic_tags": [
@@ -188,7 +188,7 @@
       "created_at": "2026-12-20T17:25:23Z",
       "text": "How should Bitcoin prepare for quantum computing?\n \nMichael Saylor's take:\n\n- Optional post-quantum signatures\n- No forced coin transfers\n- No hard fork needed\n- Keep existing signatures valid\n\nTreat upgrades as insurance. Take the time to get them right.\n\n66-second recap👇 https://t.co/2bmGWJSIYZ https://t.co/haXEoiKbSl",
       "likes": 389,
-      "reposts": 57,
+      "reposts": 58,
       "replies": 25,
       "quotes": 4,
       "topic_tags": [
@@ -248,9 +248,9 @@
       "created_at": "2026-12-22T20:56:26Z",
       "text": "Anthropic Publishes Cryptography Research Covering Bitcoin, Zcash and Post-Quantum Security\n\nAnthropic has published a cryptography research repository on GitHub containing more than 200 research notes and related materials. One note examines a proposed Bitcoin upgrade that combines conventional elliptic-curve signatures with a SHRINCS-based post-quantum backup spending path.\n\nAnother describes Zcash as using “perhaps the most sophisticated cryptography ever deployed.” Using Zcash’s proposed Tachyon protocol as a research setting, it explores hash- and lattice-based alternatives to elliptic-curve cryptography and develops 12 experimental ledgers, though full post-quantum security and privacy remain unresolved. The repository also covers post-quantum threshold signatures, signature aggregation and verifiable random functions (VRFs). Anthropic said it aims to advance discussion in cryptography by sharing preliminary research notes and working ideas.",
       "likes": 200,
-      "reposts": 40,
-      "replies": 28,
-      "quotes": 11,
+      "reposts": 41,
+      "replies": 29,
+      "quotes": 12,
       "topic_tags": [
         "signatures",
         "research"
@@ -289,13 +289,39 @@
       "author_name": "Bitcoin Archive",
       "created_at": "2026-12-22T20:09:55Z",
       "text": "ANTHROPIC FLAGS RISKS IN BITCOIN'S QUANTUM UPGRADE\n\n• Contracts risk freezing funds if half-signed\n\n• Backup key lets users skip the forced move\n\n• Wallets can have backups hijacked\n\n• Tight rules needed to protect coins, nodes https://t.co/cROsPs7KOP",
-      "likes": 159,
-      "reposts": 19,
+      "likes": 158,
+      "reposts": 18,
       "replies": 37,
       "quotes": 2,
       "topic_tags": [
         "freeze"
       ]
+    },
+    {
+      "id": "2132282668394086767",
+      "url": "https://x.com/BrianRoemmele/status/2132282668394086767",
+      "author_handle": "BrianRoemmele",
+      "author_name": "Brian Roemmele",
+      "created_at": "2026-12-14T01:12:58Z",
+      "text": "From one of the best early minds in digital payments, before Bitcoin, has come a beautiful and elegant solution to “AI hacks” and “Quantum breaks” to Bitcoin.\n\nMeet Q-Proof, the post quantum showdown key.\n\nLet @chaumdotcom explain it… https://t.co/hxhcjKcdjj",
+      "likes": 166,
+      "reposts": 24,
+      "replies": 5,
+      "quotes": 5,
+      "topic_tags": []
+    },
+    {
+      "id": "2132297066277961913",
+      "url": "https://x.com/nopara73/status/2132297066277961913",
+      "author_handle": "nopara73",
+      "author_name": "nopara73",
+      "created_at": "2026-12-14T02:10:11Z",
+      "text": "So... post quantum bitcoin: how much more expensive does it get? https://t.co/UNgsU8kQ9h https://t.co/YqW6gh4V77",
+      "likes": 118,
+      "reposts": 15,
+      "replies": 24,
+      "quotes": 9,
+      "topic_tags": []
     },
     {
       "id": "2134680474912236026",
@@ -427,8 +453,8 @@
       "author_name": "Bitcoin Magazine",
       "created_at": "2026-12-22T20:18:50Z",
       "text": "JUST IN: Bitcoin developer Alloc Init releases \"EPOQUE\", a witness encryption scheme with a path to post-quantum security. 👀\n\nIt \"paves the way for post-quantum Shielded Bitcoin private transfers and custody with no trusted third parties, bridge operators, L2s, or soft forks.\" https://t.co/y68ptBIH5j",
-      "likes": 674,
-      "reposts": 99,
+      "likes": 673,
+      "reposts": 98,
       "replies": 23,
       "quotes": 8,
       "topic_tags": [
@@ -527,8 +553,8 @@
       "author_name": "Ash Crypto",
       "created_at": "2026-12-22T20:59:35Z",
       "text": "Bitcoin pumped $2,000 and broke $47,000 after Anthropic published research on making Bitcoin safe from quantum attacks. https://t.co/XG4P1HrMK1",
-      "likes": 2826,
-      "reposts": 320,
+      "likes": 2824,
+      "reposts": 319,
       "replies": 165,
       "quotes": 22,
       "topic_tags": [
@@ -882,7 +908,7 @@
       "author_name": "That Martini Guy ₿",
       "created_at": "2026-12-26T21:30:38Z",
       "text": "1.77 million Bitcoin has moved out of quantum-vulnerable exposure over the past 30 days\n\nThis represents the largest monthly reduction in quantum-exposed Bitcoin on record\n\nHowever, significant exposure remains:\n\n- 5.46 million BTC remain potentially vulnerable\n- These holdings are worth approximately $269 billion\n- Around 26% of Bitcoin's maximum supply remains exposed\n- Satoshi's holdings are among those exposed\n\nThe risk primarily concerns Bitcoin held in addresses where the public key has already been revealed",
-      "likes": 201,
+      "likes": 202,
       "reposts": 24,
       "replies": 30,
       "quotes": 4,
