@@ -1,7 +1,7 @@
 {
   "sample": false,
   "schema_version": 1,
-  "updated_at": "2026-12-28T01:09:18Z",
+  "updated_at": "2026-12-28T02:06:25Z",
   "query_notes": "X search, no retweets: (bitcoin OR btc) + quantum/PQ terms (quantum, post-quantum, bip-360, bip-361, p2mr, shrincs, shrimps, qramp, checksigmux, tripwire, q-day, ml-dsa, sphincs, slh-dsa), relevancy-sorted over the last 14 days and recency-sorted over the last few hours, following result pages; plus relevancy search of major bitcoin/crypto accounts over the last 5 days, following result pages; engagement re-checked by id for existing posts; X news: bitcoin quantum. Engagement filter (Parker's rule): score = likes + 2*reposts + 2*quotes + replies, only posts with score >= 100 are included (no grace period for new posts); replies, other-chain quantum posts, and generic crypto-industry posts that do not concern Bitcoin are dropped; posts older than 14 days are dropped.",
   "posts": [
     {
@@ -127,8 +127,8 @@
       "author_name": "Bitcoin Magazine",
       "created_at": "2026-12-21T11:57:45Z",
       "text": "JUST IN: Bitcoin's quantum-exposed supply just dropped by a record 1.56 million BTC in a month 👀\n\n5.61 million BTC (27.9% of supply) remains exposed. https://t.co/CIqrTlIqxM",
-      "likes": 759,
-      "reposts": 109,
+      "likes": 760,
+      "reposts": 110,
       "replies": 121,
       "quotes": 18,
       "topic_tags": []
@@ -248,9 +248,9 @@
       "created_at": "2026-12-22T20:56:26Z",
       "text": "Anthropic Publishes Cryptography Research Covering Bitcoin, Zcash and Post-Quantum Security\n\nAnthropic has published a cryptography research repository on GitHub containing more than 200 research notes and related materials. One note examines a proposed Bitcoin upgrade that combines conventional elliptic-curve signatures with a SHRINCS-based post-quantum backup spending path.\n\nAnother describes Zcash as using “perhaps the most sophisticated cryptography ever deployed.” Using Zcash’s proposed Tachyon protocol as a research setting, it explores hash- and lattice-based alternatives to elliptic-curve cryptography and develops 12 experimental ledgers, though full post-quantum security and privacy remain unresolved. The repository also covers post-quantum threshold signatures, signature aggregation and verifiable random functions (VRFs). Anthropic said it aims to advance discussion in cryptography by sharing preliminary research notes and working ideas.",
       "likes": 200,
-      "reposts": 41,
-      "replies": 29,
-      "quotes": 12,
+      "reposts": 42,
+      "replies": 30,
+      "quotes": 13,
       "topic_tags": [
         "signatures",
         "research"
@@ -296,19 +296,6 @@
       "topic_tags": [
         "freeze"
       ]
-    },
-    {
-      "id": "2132282668394086767",
-      "url": "https://x.com/BrianRoemmele/status/2132282668394086767",
-      "author_handle": "BrianRoemmele",
-      "author_name": "Brian Roemmele",
-      "created_at": "2026-12-14T01:12:58Z",
-      "text": "From one of the best early minds in digital payments, before Bitcoin, has come a beautiful and elegant solution to “AI hacks” and “Quantum breaks” to Bitcoin.\n\nMeet Q-Proof, the post quantum showdown key.\n\nLet @chaumdotcom explain it… https://t.co/hxhcjKcdjj",
-      "likes": 166,
-      "reposts": 24,
-      "replies": 5,
-      "quotes": 5,
-      "topic_tags": []
     },
     {
       "id": "2132297066277961913",
@@ -470,7 +457,7 @@
       "text": "$BTC: The most bullish narrative we have for Bitcoin is the development into a Quantum Resistant network. And this is what I’m talking about since ages, The swap from Standard encryption into BlockChain in all aspects. Wether it’s Tokenized FIAT or Stocks, it’s coming",
       "likes": 2359,
       "reposts": 93,
-      "replies": 97,
+      "replies": 98,
       "quotes": 2,
       "topic_tags": []
     },
@@ -524,7 +511,7 @@
       "author_name": "Cointelegraph",
       "created_at": "2026-12-26T20:30:49Z",
       "text": "🚨 BIG: 1.77M $BTC just moved out of quantum danger in 30 days.\n\nGlassnode says that's the biggest monthly drop on record.\n\nStill exposed: 5.46M $BTC, worth about $269B. Satoshi's coins included. https://t.co/m3xNFFXRqO",
-      "likes": 614,
+      "likes": 615,
       "reposts": 62,
       "replies": 106,
       "quotes": 17,
