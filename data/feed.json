@@ -1,7 +1,7 @@
 {
   "sample": false,
   "schema_version": 1,
-  "updated_at": "2026-12-28T11:32:49Z",
+  "updated_at": "2026-12-28T12:03:10Z",
   "query_notes": "X search, no retweets: (bitcoin OR btc) + quantum/PQ terms (quantum, post-quantum, bip-360, bip-361, p2mr, shrincs, shrimps, qramp, checksigmux, tripwire, q-day, ml-dsa, sphincs, slh-dsa), relevancy-sorted over the last 14 days and recency-sorted over the last few hours, following result pages; plus relevancy search of major bitcoin/crypto accounts over the last 5 days, following result pages; engagement re-checked by id for existing posts; X news: bitcoin quantum. Engagement filter (Parker's rule): score = likes + 2*reposts + 2*quotes + replies, only posts with score >= 100 are included (no grace period for new posts); replies, other-chain quantum posts, and generic crypto-industry posts that do not concern Bitcoin are dropped; posts older than 14 days are dropped.",
   "posts": [
     {
@@ -11,26 +11,11 @@
       "author_name": "Watcher Guru",
       "created_at": "2026-12-20T19:13:33Z",
       "text": "JUST IN: Early Bitcoin contributor Adam Back says he thinks Satoshi Nakamoto will move his $BTC following quantum threats.\n\n\"The idea that he's dead or burned his keys, because lots of old coins didn't move - pure speculation.\" https://t.co/aGerI7XV1N",
-      "likes": 5983,
-      "reposts": 473,
+      "likes": 5984,
+      "reposts": 474,
       "replies": 570,
       "quotes": 219,
       "topic_tags": []
-    },
-    {
-      "id": "2132443342571270239",
-      "url": "https://x.com/BitcoinMagazine/status/2132443342571270239",
-      "author_handle": "BitcoinMagazine",
-      "author_name": "Bitcoin Magazine",
-      "created_at": "2026-12-14T11:51:26Z",
-      "text": "JUST IN: Ecash inventor David Chaum releases Q-Proof, an open-source tool that lets holders tie their Bitcoin to a post-quantum \"shadow key\" with no fork 👀\n \"Bitcoiners, it's yours now.\" https://t.co/j8fxqvXJqy",
-      "likes": 4233,
-      "reposts": 471,
-      "replies": 162,
-      "quotes": 54,
-      "topic_tags": [
-        "signatures"
-      ]
     },
     {
       "id": "2135524816883011732",
@@ -464,19 +449,6 @@
       "topic_tags": []
     },
     {
-      "id": "2132443958441546021",
-      "url": "https://x.com/Mayacrypt/status/2132443958441546021",
-      "author_handle": "Mayacrypt",
-      "author_name": "Maya 💙💛",
-      "created_at": "2026-12-14T11:53:53Z",
-      "text": "Is crypto ready for the quantum era?\n\nDeFiLlama estimates that 31.6% of Bitcoin’s supply, worth approximately $298 billion, has exposed public keys.\n\nThat doesn’t mean these funds can be stolen today. But it raises a bigger question about how prepared the industry is to protect digital assets when quantum computers eventually become powerful enough to challenge existing cryptography.\n\nQuantum computing isn’t a new concept. What’s changing is how seriously blockchain ecosystems are approaching the possibility that today’s cryptographic systems may eventually become vulnerable.\n\nAnd looking across the industry, the approaches are quite different.\n\n+ @Algorand: Launched native post-quantum account signatures using Falcon-1024 on mainnet in August 2026. Existing accounts can rekey to Falcon without moving their funds, although validator consensus still relies on classical cryptography.\n\n+ @SuiNetwork: Supports ML-DSA-65 signatures on mainnet. Its Address Alias feature allows existing accounts to adopt post-quantum keys without changing addresses or moving assets. However, all classical keys must be removed before an account can be considered post-quantum protected.\n\n+ @NEARProtocol: Introduced native ML-DSA-65 account access keys, allowing users to authorize transactions with post-quantum signatures. Validator and consensus signatures still need separate upgrades.\n\n+ @StellarOrg: Introduced ML-DSA signature verification for Soroban smart-contract accounts. Classic Stellar accounts still rely on Ed25519, so this is an important first step rather than a network-wide solution.\n\n+ @solana: Is pursuing a phased migration, targeting post-quantum asset security first and quantum-resistant validator consensus afterwards.\n\n+ @ethereum: Has multiple experimental post-quantum devnets running, exploring new transaction and validator signature systems. Its broader migration still has significant work ahead.\n\nBitcoin, meanwhile, has BIP-360 and BIP-361 under discussion, but neither has delivered a live post-quantum signature upgrade.\n\nMy concern is that quantum resistance could become another marketing competition before the actual security challenges are solved.\n\nIntroducing a new signature scheme is one thing. Migrating existing users, securing validators and maintaining network performance is another.\n\nI’d rather see fewer announcements and more working implementations.\n\nBecause when billions of dollars are involved, security should be measured by what a network can actually deliver, not what it promises.",
-      "likes": 95,
-      "reposts": 3,
-      "replies": 61,
-      "quotes": 0,
-      "topic_tags": []
-    },
-    {
       "id": "2135921678400004185",
       "url": "https://x.com/scottmelker/status/2135921678400004185",
       "author_handle": "scottmelker",
@@ -533,21 +505,6 @@
       "quotes": 22,
       "topic_tags": [
         "research"
-      ]
-    },
-    {
-      "id": "2132440742849315179",
-      "url": "https://x.com/CsTominaga/status/2132440742849315179",
-      "author_handle": "CsTominaga",
-      "author_name": "S Tominaga (Aka Dr Craig Wright)",
-      "created_at": "2026-12-14T11:41:06Z",
-      "text": "Bitcoin already had the functionality necessary to accommodate alternative cryptographic security mechanisms. That's precisely why it had an expressive scripting language.\n\nIf somebody wanted to implement hash-based authentication or additional security mechanisms, they could do so without imposing those requirements upon every other user of the network.\n\nNone of this required another bloody protocol redesign.\n\nInstead, we're being presented with another technological boondoggle, conveniently justified through fear surrounding quantum computing.\n\nThe particularly interesting question is why protecting future transactions supposedly requires changing the conditions under which existing coins can be spent.\n\nAdding optional security mechanisms is one thing. Rendering existing coins unspendable because their owners have not complied with newly imposed rules is something entirely different.\n\nWho determines which coins can move? Who decides which existing locking conditions are no longer acceptable?\n\nPerhaps examine what is actually being proposed rather than celebrating Adam Back as some technological saviour.\n\nBitcoin already provided the freedom to implement additional security. What it didn't require was a self-appointed group of developers determining what everybody else must do with their property.\n\nAnd no amount of cryptographic engineering guarantees that BTC will never go to zero. That's economic ignorance masquerading as foo technical expertise.",
-      "likes": 92,
-      "reposts": 17,
-      "replies": 5,
-      "quotes": 1,
-      "topic_tags": [
-        "signatures"
       ]
     },
     {
@@ -668,7 +625,7 @@
       "author_name": "The Wolf Of All Streets",
       "created_at": "2026-12-16T05:21:04Z",
       "text": "BITCOIN $BTC POST-QUANTUM SIGNATURE SCHEME SHRINCS IS ASSIGNED BIP 363\n\nTHE HASH-BASED PROPOSAL REMAINS AN OPEN DRAFT IN THE BITCOIN BIPS REPOSITORY AND IS NOT YET PART OF THE PROTOCOL https://t.co/kcxZxcx5N8",
-      "likes": 191,
+      "likes": 190,
       "reposts": 16,
       "replies": 16,
       "quotes": 0,
@@ -700,7 +657,7 @@
       "author_name": "Cointelegraph",
       "created_at": "2026-12-16T03:30:50Z",
       "text": "🚨 UPDATE: Post-quantum Bitcoin signature framework SHRINCS has officially been assigned BIP 363. https://t.co/2fEGmViJJp",
-      "likes": 1211,
+      "likes": 1212,
       "reposts": 137,
       "replies": 54,
       "quotes": 16,
