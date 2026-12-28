@@ -1,7 +1,7 @@
 {
   "sample": false,
   "schema_version": 1,
-  "updated_at": "2026-12-28T11:00:30Z",
+  "updated_at": "2026-12-28T11:32:49Z",
   "query_notes": "X search, no retweets: (bitcoin OR btc) + quantum/PQ terms (quantum, post-quantum, bip-360, bip-361, p2mr, shrincs, shrimps, qramp, checksigmux, tripwire, q-day, ml-dsa, sphincs, slh-dsa), relevancy-sorted over the last 14 days and recency-sorted over the last few hours, following result pages; plus relevancy search of major bitcoin/crypto accounts over the last 5 days, following result pages; engagement re-checked by id for existing posts; X news: bitcoin quantum. Engagement filter (Parker's rule): score = likes + 2*reposts + 2*quotes + replies, only posts with score >= 100 are included (no grace period for new posts); replies, other-chain quantum posts, and generic crypto-industry posts that do not concern Bitcoin are dropped; posts older than 14 days are dropped.",
   "posts": [
     {
@@ -16,6 +16,21 @@
       "replies": 570,
       "quotes": 219,
       "topic_tags": []
+    },
+    {
+      "id": "2132443342571270239",
+      "url": "https://x.com/BitcoinMagazine/status/2132443342571270239",
+      "author_handle": "BitcoinMagazine",
+      "author_name": "Bitcoin Magazine",
+      "created_at": "2026-12-14T11:51:26Z",
+      "text": "JUST IN: Ecash inventor David Chaum releases Q-Proof, an open-source tool that lets holders tie their Bitcoin to a post-quantum \"shadow key\" with no fork 👀\n \"Bitcoiners, it's yours now.\" https://t.co/j8fxqvXJqy",
+      "likes": 4233,
+      "reposts": 471,
+      "replies": 162,
+      "quotes": 54,
+      "topic_tags": [
+        "signatures"
+      ]
     },
     {
       "id": "2135524816883011732",
@@ -40,7 +55,7 @@
       "author_name": "Bitcoin Magazine",
       "created_at": "2026-12-21T16:00:57Z",
       "text": "JUST IN: Coinbase says 92% of the Bitcoin on its platform is now quantum-resistant, targeting 100% by January 19, 2027 🚀\n\nCSO Jeff Lunglhofer says “100% of our BTC cold wallets now use single-use keys...” 👏 https://t.co/FZIvsrv8XZ",
-      "likes": 2255,
+      "likes": 2254,
       "reposts": 274,
       "replies": 116,
       "quotes": 33,
@@ -483,7 +498,7 @@
       "author_name": "Cointelegraph",
       "created_at": "2026-12-26T20:30:49Z",
       "text": "🚨 BIG: 1.77M $BTC just moved out of quantum danger in 30 days.\n\nGlassnode says that's the biggest monthly drop on record.\n\nStill exposed: 5.46M $BTC, worth about $269B. Satoshi's coins included. https://t.co/m3xNFFXRqO",
-      "likes": 620,
+      "likes": 621,
       "reposts": 63,
       "replies": 107,
       "quotes": 18,
@@ -512,12 +527,27 @@
       "author_name": "Ash Crypto",
       "created_at": "2026-12-22T20:59:35Z",
       "text": "Bitcoin pumped $2,000 and broke $47,000 after Anthropic published research on making Bitcoin safe from quantum attacks. https://t.co/XG4P1HrMK1",
-      "likes": 2825,
+      "likes": 2826,
       "reposts": 319,
       "replies": 165,
       "quotes": 22,
       "topic_tags": [
         "research"
+      ]
+    },
+    {
+      "id": "2132440742849315179",
+      "url": "https://x.com/CsTominaga/status/2132440742849315179",
+      "author_handle": "CsTominaga",
+      "author_name": "S Tominaga (Aka Dr Craig Wright)",
+      "created_at": "2026-12-14T11:41:06Z",
+      "text": "Bitcoin already had the functionality necessary to accommodate alternative cryptographic security mechanisms. That's precisely why it had an expressive scripting language.\n\nIf somebody wanted to implement hash-based authentication or additional security mechanisms, they could do so without imposing those requirements upon every other user of the network.\n\nNone of this required another bloody protocol redesign.\n\nInstead, we're being presented with another technological boondoggle, conveniently justified through fear surrounding quantum computing.\n\nThe particularly interesting question is why protecting future transactions supposedly requires changing the conditions under which existing coins can be spent.\n\nAdding optional security mechanisms is one thing. Rendering existing coins unspendable because their owners have not complied with newly imposed rules is something entirely different.\n\nWho determines which coins can move? Who decides which existing locking conditions are no longer acceptable?\n\nPerhaps examine what is actually being proposed rather than celebrating Adam Back as some technological saviour.\n\nBitcoin already provided the freedom to implement additional security. What it didn't require was a self-appointed group of developers determining what everybody else must do with their property.\n\nAnd no amount of cryptographic engineering guarantees that BTC will never go to zero. That's economic ignorance masquerading as foo technical expertise.",
+      "likes": 92,
+      "reposts": 17,
+      "replies": 5,
+      "quotes": 1,
+      "topic_tags": [
+        "signatures"
       ]
     },
     {
