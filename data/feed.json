@@ -1,7 +1,7 @@
 {
   "sample": false,
   "schema_version": 1,
-  "updated_at": "2026-12-28T13:38:52Z",
+  "updated_at": "2026-12-28T14:38:29Z",
   "query_notes": "X search, no retweets: (bitcoin OR btc) + quantum/PQ terms (quantum, post-quantum, bip-360, bip-361, p2mr, shrincs, shrimps, qramp, checksigmux, tripwire, q-day, ml-dsa, sphincs, slh-dsa), relevancy-sorted over the last 14 days and recency-sorted over the last few hours, following result pages; plus relevancy search of major bitcoin/crypto accounts over the last 5 days, following result pages; engagement re-checked by id for existing posts; X news: bitcoin quantum. Engagement filter (Parker's rule): score = likes + 2*reposts + 2*quotes + replies, only posts with score >= 100 are included (no grace period for new posts); replies, other-chain quantum posts, and generic crypto-industry posts that do not concern Bitcoin are dropped; posts older than 14 days are dropped.",
   "posts": [
     {
@@ -746,7 +746,7 @@
       "author_name": "Binance",
       "created_at": "2026-12-15T14:04:17Z",
       "text": "Is Bitcoin ready for the quantum era?\n\nJoin Bitcoin developers, cryptography researchers and industry experts to explore Bitcoin's roadmap to quantum resistance and what it means for BTC holders.\n\n🎙️ Live on Binance Square &amp; X https://t.co/TY82U1WhiG",
-      "likes": 494,
+      "likes": 495,
       "reposts": 83,
       "replies": 107,
       "quotes": 24,
@@ -768,6 +768,19 @@
       "topic_tags": [
         "research"
       ]
+    },
+    {
+      "id": "2132485541895471563",
+      "url": "https://x.com/cryptowalax/status/2132485541895471563",
+      "author_handle": "cryptowalax",
+      "author_name": "CryptoWala",
+      "created_at": "2026-12-14T14:39:07Z",
+      "text": "BITCOIN JUST GOT A QUANTUM BACKUP KEY, AND THE PROTOCOL DID NOT CHANGE BY ONE LINE.\n\nDavid Chaum, the man who invented digital cash before Bitcoin even existed, built it. It is called Q-Proof and it needs no soft fork.\n\n1. You sign one message and your BTC gets a quantum-proof shadow key.\n2. If someone ever steals those coins, wallets can flag them, so cashing out gets very hard.\n3. You hold proof on the blockchain that the coins are yours.\n\nHe is giving it away free, open source.\n\nPeople keep asking who will fix Bitcoin.\nPeople like him and for nothing in return",
+      "likes": 91,
+      "reposts": 12,
+      "replies": 6,
+      "quotes": 0,
+      "topic_tags": []
     },
     {
       "id": "2135389143500816798",
@@ -798,22 +811,6 @@
       ]
     },
     {
-      "id": "2132471276459417695",
-      "url": "https://x.com/BitcoinMagazine/status/2132471276459417695",
-      "author_handle": "BitcoinMagazine",
-      "author_name": "Bitcoin Magazine",
-      "created_at": "2026-12-14T13:42:26Z",
-      "text": "JUST IN: Bitcoin's proposed post-quantum signature scheme SHRINCS is now being stress-tested by over 500 contributors using AI agents 👀\n\n1,192 findings accepted so far 🫡 https://t.co/ONHeP0OLty",
-      "likes": 2875,
-      "reposts": 398,
-      "replies": 114,
-      "quotes": 39,
-      "topic_tags": [
-        "shrincs",
-        "signatures"
-      ]
-    },
-    {
       "id": "2135928716115182038",
       "url": "https://x.com/scottmelker/status/2135928716115182038",
       "author_handle": "scottmelker",
@@ -836,7 +833,7 @@
       "author_name": "Alan Rogers",
       "created_at": "2026-12-27T08:29:34Z",
       "text": "1.77M $BTC has moved out of quantum-risk exposure in just 30 days.\n\nAccording to Glassnode, that's the largest monthly decline on record.\n\nBut 5.46M $BTC, worth roughly $269B, remains exposed, including coins attributed to Satoshi. https://t.co/qhc8w96yxH",
-      "likes": 235,
+      "likes": 234,
       "reposts": 1,
       "replies": 17,
       "quotes": 3,
