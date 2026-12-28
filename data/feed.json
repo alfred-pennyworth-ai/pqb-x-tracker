@@ -1,7 +1,7 @@
 {
   "sample": false,
   "schema_version": 1,
-  "updated_at": "2026-12-28T07:34:30Z",
+  "updated_at": "2026-12-28T08:06:31Z",
   "query_notes": "X search, no retweets: (bitcoin OR btc) + quantum/PQ terms (quantum, post-quantum, bip-360, bip-361, p2mr, shrincs, shrimps, qramp, checksigmux, tripwire, q-day, ml-dsa, sphincs, slh-dsa), relevancy-sorted over the last 14 days and recency-sorted over the last few hours, following result pages; plus relevancy search of major bitcoin/crypto accounts over the last 5 days, following result pages; engagement re-checked by id for existing posts; X news: bitcoin quantum. Engagement filter (Parker's rule): score = likes + 2*reposts + 2*quotes + replies, only posts with score >= 100 are included (no grace period for new posts); replies, other-chain quantum posts, and generic crypto-industry posts that do not concern Bitcoin are dropped; posts older than 14 days are dropped.",
   "posts": [
     {
@@ -248,9 +248,9 @@
       "created_at": "2026-12-22T20:56:26Z",
       "text": "Anthropic Publishes Cryptography Research Covering Bitcoin, Zcash and Post-Quantum Security\n\nAnthropic has published a cryptography research repository on GitHub containing more than 200 research notes and related materials. One note examines a proposed Bitcoin upgrade that combines conventional elliptic-curve signatures with a SHRINCS-based post-quantum backup spending path.\n\nAnother describes Zcash as using “perhaps the most sophisticated cryptography ever deployed.” Using Zcash’s proposed Tachyon protocol as a research setting, it explores hash- and lattice-based alternatives to elliptic-curve cryptography and develops 12 experimental ledgers, though full post-quantum security and privacy remain unresolved. The repository also covers post-quantum threshold signatures, signature aggregation and verifiable random functions (VRFs). Anthropic said it aims to advance discussion in cryptography by sharing preliminary research notes and working ideas.",
       "likes": 200,
-      "reposts": 42,
-      "replies": 30,
-      "quotes": 13,
+      "reposts": 44,
+      "replies": 32,
+      "quotes": 15,
       "topic_tags": [
         "signatures",
         "research"
@@ -427,8 +427,8 @@
       "author_name": "Bitcoin Magazine",
       "created_at": "2026-12-22T20:18:50Z",
       "text": "JUST IN: Bitcoin developer Alloc Init releases \"EPOQUE\", a witness encryption scheme with a path to post-quantum security. 👀\n\nIt \"paves the way for post-quantum Shielded Bitcoin private transfers and custody with no trusted third parties, bridge operators, L2s, or soft forks.\" https://t.co/y68ptBIH5j",
-      "likes": 673,
-      "reposts": 98,
+      "likes": 672,
+      "reposts": 97,
       "replies": 23,
       "quotes": 8,
       "topic_tags": [
@@ -486,7 +486,7 @@
       "likes": 619,
       "reposts": 63,
       "replies": 107,
-      "quotes": 17,
+      "quotes": 18,
       "topic_tags": []
     },
     {
@@ -702,7 +702,7 @@
       "author_name": "Bitcoin Magazine",
       "created_at": "2026-12-15T17:20:48Z",
       "text": "JUST IN: Post-quantum Bitcoin framework SHRINCS has been officially assigned BIP 363 👀\n\nThings are progressing quickly! 🚀 https://t.co/uPipfLUHyP",
-      "likes": 3596,
+      "likes": 3595,
       "reposts": 487,
       "replies": 115,
       "quotes": 57,
@@ -770,19 +770,6 @@
       "topic_tags": []
     },
     {
-      "id": "2132382858287501486",
-      "url": "https://x.com/crypto_varo/status/2132382858287501486",
-      "author_handle": "crypto_varo",
-      "author_name": "Crypto Varo",
-      "created_at": "2026-12-14T07:51:05Z",
-      "text": "JUST IN: Bitcoin holders moved $30 billion out of quantum-vulnerable addresses in one week.\n\nNearly $1 billion of the $BTC moved came from addresses that had been dormant for more than a decade.",
-      "likes": 88,
-      "reposts": 9,
-      "replies": 12,
-      "quotes": 1,
-      "topic_tags": []
-    },
-    {
       "id": "2132823706518864367",
       "url": "https://x.com/BitcoinNewsCom/status/2132823706518864367",
       "author_handle": "BitcoinNewsCom",
@@ -836,7 +823,7 @@
       "author_name": "Alan Rogers",
       "created_at": "2026-12-27T08:29:34Z",
       "text": "1.77M $BTC has moved out of quantum-risk exposure in just 30 days.\n\nAccording to Glassnode, that's the largest monthly decline on record.\n\nBut 5.46M $BTC, worth roughly $269B, remains exposed, including coins attributed to Satoshi. https://t.co/qhc8w96yxH",
-      "likes": 234,
+      "likes": 235,
       "reposts": 1,
       "replies": 17,
       "quotes": 3,
