@@ -1,7 +1,7 @@
 {
   "sample": false,
   "schema_version": 1,
-  "updated_at": "2026-12-28T17:31:20Z",
+  "updated_at": "2026-12-28T18:09:56Z",
   "query_notes": "X search, no retweets: (bitcoin OR btc) + quantum/PQ terms (quantum, post-quantum, bip-360, bip-361, p2mr, shrincs, shrimps, qramp, checksigmux, tripwire, q-day, ml-dsa, sphincs, slh-dsa), relevancy-sorted over the last 14 days and recency-sorted over the last few hours, following result pages; plus relevancy search of major bitcoin/crypto accounts over the last 5 days, following result pages; engagement re-checked by id for existing posts; X news: bitcoin quantum. Engagement filter (Parker's rule): score = likes + 2*reposts + 2*quotes + replies, only posts with score >= 100 are included (no grace period for new posts); replies, other-chain quantum posts, and generic crypto-industry posts that do not concern Bitcoin are dropped; posts older than 14 days are dropped.",
   "posts": [
     {
@@ -141,7 +141,7 @@
       "created_at": "2026-12-23T13:00:20Z",
       "text": "MORGAN STANLEY: QUANTUM RISK DOESN'T INVALIDATE BITCOIN\n\n• Decentralization slows down upgrades\n\n• Market is already pricing in the delay https://t.co/yIKmPCjEM9",
       "likes": 687,
-      "reposts": 69,
+      "reposts": 68,
       "replies": 42,
       "quotes": 2,
       "topic_tags": []
@@ -160,6 +160,19 @@
       "topic_tags": [
         "signatures"
       ]
+    },
+    {
+      "id": "2135808282304680060",
+      "url": "https://x.com/BitcoinArchive/status/2135808282304680060",
+      "author_handle": "BitcoinArchive",
+      "author_name": "Bitcoin Archive",
+      "created_at": "2026-12-23T18:42:30Z",
+      "text": "T. ROWE PRICE SEES BITCOIN CLEARING QUANTUM RISK FAST\n\n• Unmatched upside setup post-upgrade https://t.co/RCBqFlgTG2",
+      "likes": 469,
+      "reposts": 46,
+      "replies": 28,
+      "quotes": 0,
+      "topic_tags": []
     },
     {
       "id": "2134669190325740006",
@@ -293,6 +306,19 @@
       "reposts": 38,
       "replies": 51,
       "quotes": 2,
+      "topic_tags": []
+    },
+    {
+      "id": "2135808910468477232",
+      "url": "https://x.com/CoinDesk/status/2135808910468477232",
+      "author_handle": "CoinDesk",
+      "author_name": "CoinDesk",
+      "created_at": "2026-12-23T18:45:00Z",
+      "text": "Anthropic's Claude finds two major flaws in Bitcoin's proposed quantum-resistant upgrade, the CFTC sues California over prediction markets, and sellers have dominated XRP trading on Binance for nearly a month.\n\n@uyendoe has what you need to know. https://t.co/22sG3fEQfb",
+      "likes": 167,
+      "reposts": 30,
+      "replies": 30,
+      "quotes": 7,
       "topic_tags": []
     },
     {
@@ -526,7 +552,7 @@
       "created_at": "2026-12-22T20:59:35Z",
       "text": "Bitcoin pumped $2,000 and broke $47,000 after Anthropic published research on making Bitcoin safe from quantum attacks. https://t.co/XG4P1HrMK1",
       "likes": 2826,
-      "reposts": 319,
+      "reposts": 318,
       "replies": 165,
       "quotes": 22,
       "topic_tags": [
