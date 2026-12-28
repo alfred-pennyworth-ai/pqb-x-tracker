@@ -1,7 +1,7 @@
 {
   "sample": false,
   "schema_version": 1,
-  "updated_at": "2026-12-28T16:10:05Z",
+  "updated_at": "2026-12-28T16:34:45Z",
   "query_notes": "X search, no retweets: (bitcoin OR btc) + quantum/PQ terms (quantum, post-quantum, bip-360, bip-361, p2mr, shrincs, shrimps, qramp, checksigmux, tripwire, q-day, ml-dsa, sphincs, slh-dsa), relevancy-sorted over the last 14 days and recency-sorted over the last few hours, following result pages; plus relevancy search of major bitcoin/crypto accounts over the last 5 days, following result pages; engagement re-checked by id for existing posts; X news: bitcoin quantum. Engagement filter (Parker's rule): score = likes + 2*reposts + 2*quotes + replies, only posts with score >= 100 are included (no grace period for new posts); replies, other-chain quantum posts, and generic crypto-industry posts that do not concern Bitcoin are dropped; posts older than 14 days are dropped.",
   "posts": [
     {
@@ -468,7 +468,7 @@
       "author_name": "Doctor Profit 🇨🇭",
       "created_at": "2026-12-23T05:55:49Z",
       "text": "$BTC: The most bullish narrative we have for Bitcoin is the development into a Quantum Resistant network. And this is what I’m talking about since ages, The swap from Standard encryption into BlockChain in all aspects. Wether it’s Tokenized FIAT or Stocks, it’s coming",
-      "likes": 2372,
+      "likes": 2373,
       "reposts": 94,
       "replies": 98,
       "quotes": 2,
@@ -854,21 +854,6 @@
       "replies": 30,
       "quotes": 5,
       "topic_tags": []
-    },
-    {
-      "id": "2132510073050001861",
-      "url": "https://x.com/crypto_banter/status/2132510073050001861",
-      "author_handle": "crypto_banter",
-      "author_name": "Crypto Banter",
-      "created_at": "2026-12-14T16:16:36Z",
-      "text": "🚨BITCOIN DEVELOPER MAXIM ORLOVSKY PROPOSES GOLDITREE TO PUSH ENCRYPTION TO 224 BITS!\n\nBitcoin developer @dr_orlovsky of LNP/BP Labs has proposed Golditree, a soft fork that would raise Bitcoin’s classical elliptic curve security from roughly 128 bits with secp256k1 to about 224 bits using Decaf448.\n\nThe plan introduces a new Pay-to-Script-Tree output that hides public keys until spend, keeps existing signatures compatible, avoids any forced migration, and leaves room for a later Hashgrind stage with tighter post-quantum options.",
-      "likes": 77,
-      "reposts": 11,
-      "replies": 9,
-      "quotes": 0,
-      "topic_tags": [
-        "signatures"
-      ]
     },
     {
       "id": "2135107677994823754",
