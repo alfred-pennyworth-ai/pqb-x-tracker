@@ -1,7 +1,7 @@
 {
   "sample": false,
   "schema_version": 1,
-  "updated_at": "2026-12-29T05:01:57Z",
+  "updated_at": "2026-12-29T05:39:35Z",
   "query_notes": "X search, no retweets: (bitcoin OR btc) + quantum/PQ terms (quantum, post-quantum, bip-360, bip-361, p2mr, shrincs, shrimps, qramp, checksigmux, tripwire, q-day, ml-dsa, sphincs, slh-dsa), relevancy-sorted over the last 14 days and recency-sorted over the last few hours, following result pages; plus relevancy search of major bitcoin/crypto accounts over the last 5 days, following result pages; engagement re-checked by id for existing posts; X news: bitcoin quantum. Engagement filter (Parker's rule): score = likes + 2*reposts + 2*quotes + replies, only posts with score >= 100 are included (no grace period for new posts); replies, other-chain quantum posts, and generic crypto-industry posts that do not concern Bitcoin are dropped; posts older than 14 days are dropped.",
   "posts": [
     {
@@ -141,7 +141,7 @@
       "created_at": "2026-12-23T21:37:04Z",
       "text": "NEW: Quantum-exposed Bitcoin hit an all-time low, with 1.8M BTC moved to addresses with hidden public keys over the past month. 👀\n\n\"If this 23% monthly decline continues, only lost coins and Satoshi’s BTC could remain exposed in 3 months\", says CryptoQuant founder Ki Young Ju. https://t.co/HeqMSqiUwO",
       "likes": 588,
-      "reposts": 89,
+      "reposts": 90,
       "replies": 100,
       "quotes": 14,
       "topic_tags": []
@@ -356,9 +356,9 @@
       "author_name": "STRIKE",
       "created_at": "2026-12-28T20:20:03Z",
       "text": "93.2% of the bitcoin Strike custodies is now quantum-resistant, including 100% of our cold and warm storage.\n\nQuantum-resistant means those coins sit on addresses with no public key exposed onchain. Exposed public keys are the primary concern in any theoretical quantum attack on bitcoin at rest.\n\nWe completed the cold and warm storage migration on December 23, three weeks after the NSA's advisory. We have also built processes to keep those coins quantum-resistant, so moving bitcoin doesn't leave any behind on an exposed key.\n\nThis adds to a custody architecture built to remove single points of failure:\n\n- Cold storage keys are held offline, out of reach of an online attacker.\n- Every cold storage transaction requires multiple signatures, so no one person can move bitcoin.\n- Keys are kept in separate geographic locations, so no one site can be compromised to move it.\n- Wallets can only send to addresses approved in advance.\n- Your bitcoin is held 1:1 and never lent out.\n\nNo quantum computer can break Bitcoin's cryptography today, and Bitcoin's developers are already drafting the upgrade.\n\nYou worked for your bitcoin. When you trust us to protect it, nothing we do matters more. \n\nWe will continue to strengthen our custody as Bitcoin adopts post-quantum signatures.",
-      "likes": 497,
+      "likes": 504,
       "reposts": 51,
-      "replies": 43,
+      "replies": 44,
       "quotes": 8,
       "topic_tags": []
     },
@@ -561,11 +561,27 @@
       "author_name": "Cointelegraph",
       "created_at": "2026-12-26T20:30:49Z",
       "text": "🚨 BIG: 1.77M $BTC just moved out of quantum danger in 30 days.\n\nGlassnode says that's the biggest monthly drop on record.\n\nStill exposed: 5.46M $BTC, worth about $269B. Satoshi's coins included. https://t.co/m3xNFFXRqO",
-      "likes": 623,
+      "likes": 624,
       "reposts": 62,
-      "replies": 107,
+      "replies": 108,
       "quotes": 18,
       "topic_tags": []
+    },
+    {
+      "id": "2132712554611052727",
+      "url": "https://x.com/Eljaboom/status/2132712554611052727",
+      "author_handle": "Eljaboom",
+      "author_name": "Elja",
+      "created_at": "2026-12-15T05:41:11Z",
+      "text": "Quantum computers haven't cracked Bitcoin, but $BTC developers aren't waiting around either.\n\n500+ contributors and AI agents are already trying to break its proposed post-quantum signature scheme.\n\n1,192 findings accepted so far.\n\nBetter safe than sorry. 👀 https://t.co/RnyNxwOPZS",
+      "likes": 101,
+      "reposts": 17,
+      "replies": 11,
+      "quotes": 2,
+      "topic_tags": [
+        "signatures",
+        "q-day"
+      ]
     },
     {
       "id": "2133769414281478645",
