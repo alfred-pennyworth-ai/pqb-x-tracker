@@ -1,7 +1,7 @@
 {
   "sample": false,
   "schema_version": 1,
-  "updated_at": "2026-12-29T18:38:46Z",
+  "updated_at": "2026-12-29T19:07:27Z",
   "query_notes": "X search, no retweets: (bitcoin OR btc) + quantum/PQ terms (quantum, post-quantum, bip-360, bip-361, p2mr, shrincs, shrimps, qramp, checksigmux, tripwire, q-day, ml-dsa, sphincs, slh-dsa), relevancy-sorted over the last 14 days and recency-sorted over the last few hours, following result pages; plus relevancy search of major bitcoin/crypto accounts over the last 5 days, following result pages; engagement re-checked by id for existing posts; X news: bitcoin quantum. Engagement filter (Parker's rule): score = likes + 2*reposts + 2*quotes + replies, only posts with score >= 100 are included (no grace period for new posts); replies, other-chain quantum posts, and generic crypto-industry posts that do not concern Bitcoin are dropped; posts older than 14 days are dropped.",
   "posts": [
     {
@@ -53,7 +53,7 @@
       "author_name": "Bitcoin Magazine",
       "created_at": "2026-12-22T21:53:58Z",
       "text": "JUST IN: Bitcoin rips to $48,000 after Anthropic publishes Claude's research on Bitcoin's post-quantum upgrade proposal 🚀 https://t.co/yt0byGKctc",
-      "likes": 2031,
+      "likes": 2030,
       "reposts": 276,
       "replies": 104,
       "quotes": 37,
@@ -132,19 +132,6 @@
       "topic_tags": [
         "signatures"
       ]
-    },
-    {
-      "id": "2132908244947312708",
-      "url": "https://x.com/BitcoinMagazine/status/2132908244947312708",
-      "author_handle": "BitcoinMagazine",
-      "author_name": "Bitcoin Magazine",
-      "created_at": "2026-12-15T18:38:47Z",
-      "text": "JUST IN: Yale professor and Espresso Systems CEO Ben Fisch says anyone can add a quantum-safe \"second lock\" to their Bitcoin today, with no change to Bitcoin's rules 👀\n\n\"It can run in a few seconds on a laptop and anyone can use it today\" https://t.co/E538nUnh1y",
-      "likes": 982,
-      "reposts": 131,
-      "replies": 53,
-      "quotes": 12,
-      "topic_tags": []
     },
     {
       "id": "2136142255865930165",
@@ -410,7 +397,7 @@
       "author_name": "STRIKE",
       "created_at": "2026-12-28T20:20:03Z",
       "text": "93.2% of the bitcoin Strike custodies is now quantum-resistant, including 100% of our cold and warm storage.\n\nQuantum-resistant means those coins sit on addresses with no public key exposed onchain. Exposed public keys are the primary concern in any theoretical quantum attack on bitcoin at rest.\n\nWe completed the cold and warm storage migration on December 23, three weeks after the NSA's advisory. We have also built processes to keep those coins quantum-resistant, so moving bitcoin doesn't leave any behind on an exposed key.\n\nThis adds to a custody architecture built to remove single points of failure:\n\n- Cold storage keys are held offline, out of reach of an online attacker.\n- Every cold storage transaction requires multiple signatures, so no one person can move bitcoin.\n- Keys are kept in separate geographic locations, so no one site can be compromised to move it.\n- Wallets can only send to addresses approved in advance.\n- Your bitcoin is held 1:1 and never lent out.\n\nNo quantum computer can break Bitcoin's cryptography today, and Bitcoin's developers are already drafting the upgrade.\n\nYou worked for your bitcoin. When you trust us to protect it, nothing we do matters more. \n\nWe will continue to strengthen our custody as Bitcoin adopts post-quantum signatures.",
-      "likes": 608,
+      "likes": 614,
       "reposts": 56,
       "replies": 49,
       "quotes": 8,
