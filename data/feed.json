@@ -1,7 +1,7 @@
 {
   "sample": false,
   "schema_version": 1,
-  "updated_at": "2026-12-29T16:33:38Z",
+  "updated_at": "2026-12-29T17:08:11Z",
   "query_notes": "X search, no retweets: (bitcoin OR btc) + quantum/PQ terms (quantum, post-quantum, bip-360, bip-361, p2mr, shrincs, shrimps, qramp, checksigmux, tripwire, q-day, ml-dsa, sphincs, slh-dsa), relevancy-sorted over the last 14 days and recency-sorted over the last few hours, following result pages; plus relevancy search of major bitcoin/crypto accounts over the last 5 days, following result pages; engagement re-checked by id for existing posts; X news: bitcoin quantum. Engagement filter (Parker's rule): score = likes + 2*reposts + 2*quotes + replies, only posts with score >= 100 are included (no grace period for new posts); replies, other-chain quantum posts, and generic crypto-industry posts that do not concern Bitcoin are dropped; posts older than 14 days are dropped.",
   "posts": [
     {
@@ -53,7 +53,7 @@
       "author_name": "Bitcoin Magazine",
       "created_at": "2026-12-22T21:53:58Z",
       "text": "JUST IN: Bitcoin rips to $48,000 after Anthropic publishes Claude's research on Bitcoin's post-quantum upgrade proposal 🚀 https://t.co/yt0byGKctc",
-      "likes": 2030,
+      "likes": 2031,
       "reposts": 276,
       "replies": 104,
       "quotes": 37,
@@ -166,7 +166,7 @@
       "author_name": "Bitcoin Magazine",
       "created_at": "2026-12-23T21:37:04Z",
       "text": "NEW: Quantum-exposed Bitcoin hit an all-time low, with 1.8M BTC moved to addresses with hidden public keys over the past month. 👀\n\n\"If this 23% monthly decline continues, only lost coins and Satoshi’s BTC could remain exposed in 3 months\", says CryptoQuant founder Ki Young Ju. https://t.co/HeqMSqiUwO",
-      "likes": 589,
+      "likes": 590,
       "reposts": 90,
       "replies": 100,
       "quotes": 14,
@@ -192,7 +192,7 @@
       "author_name": "Bitcoin Magazine",
       "created_at": "2026-12-21T20:14:29Z",
       "text": "JUST IN: More than 87% of Bitcoin in BitGo custodial wallets sit in addresses whose public keys remain unexposed on-chain, aiming for 100% in Q1 2027. \n\nCEO Mike Belshe says “BitGo already has implementations of both lattice-based and hash-based post-quantum signature schemes\" 🚀 https://t.co/28GBO2JSzO",
-      "likes": 581,
+      "likes": 582,
       "reposts": 75,
       "replies": 57,
       "quotes": 6,
@@ -397,7 +397,7 @@
       "author_name": "STRIKE",
       "created_at": "2026-12-28T20:20:03Z",
       "text": "93.2% of the bitcoin Strike custodies is now quantum-resistant, including 100% of our cold and warm storage.\n\nQuantum-resistant means those coins sit on addresses with no public key exposed onchain. Exposed public keys are the primary concern in any theoretical quantum attack on bitcoin at rest.\n\nWe completed the cold and warm storage migration on December 23, three weeks after the NSA's advisory. We have also built processes to keep those coins quantum-resistant, so moving bitcoin doesn't leave any behind on an exposed key.\n\nThis adds to a custody architecture built to remove single points of failure:\n\n- Cold storage keys are held offline, out of reach of an online attacker.\n- Every cold storage transaction requires multiple signatures, so no one person can move bitcoin.\n- Keys are kept in separate geographic locations, so no one site can be compromised to move it.\n- Wallets can only send to addresses approved in advance.\n- Your bitcoin is held 1:1 and never lent out.\n\nNo quantum computer can break Bitcoin's cryptography today, and Bitcoin's developers are already drafting the upgrade.\n\nYou worked for your bitcoin. When you trust us to protect it, nothing we do matters more. \n\nWe will continue to strengthen our custody as Bitcoin adopts post-quantum signatures.",
-      "likes": 593,
+      "likes": 598,
       "reposts": 56,
       "replies": 49,
       "quotes": 8,
@@ -585,7 +585,7 @@
       "author_name": "Bitcoin Magazine",
       "created_at": "2026-12-22T20:18:50Z",
       "text": "JUST IN: Bitcoin developer Alloc Init releases \"EPOQUE\", a witness encryption scheme with a path to post-quantum security. 👀\n\nIt \"paves the way for post-quantum Shielded Bitcoin private transfers and custody with no trusted third parties, bridge operators, L2s, or soft forks.\" https://t.co/y68ptBIH5j",
-      "likes": 674,
+      "likes": 675,
       "reposts": 99,
       "replies": 23,
       "quotes": 8,
@@ -872,21 +872,6 @@
       ]
     },
     {
-      "id": "2132885146407764295",
-      "url": "https://x.com/BitcoinNewsCom/status/2132885146407764295",
-      "author_handle": "BitcoinNewsCom",
-      "author_name": "Bitcoin News",
-      "created_at": "2026-12-15T17:07:00Z",
-      "text": "Post-quantum Bitcoin is moving forward faster than any bank. https://t.co/DkdFcRSHjC",
-      "likes": 494,
-      "reposts": 30,
-      "replies": 6,
-      "quotes": 1,
-      "topic_tags": [
-        "signatures"
-      ]
-    },
-    {
       "id": "2134780304980414718",
       "url": "https://x.com/scottmelker/status/2134780304980414718",
       "author_handle": "scottmelker",
@@ -908,7 +893,7 @@
       "author_name": "Bitcoin Magazine",
       "created_at": "2026-12-22T14:57:00Z",
       "text": "LIVE: How Bitcoin Treasury Companies Are Navigating Quantum | BMTV Dec. 22, 2026 https://t.co/o0DUfwInPf",
-      "likes": 93,
+      "likes": 94,
       "reposts": 9,
       "replies": 7,
       "quotes": 1,
