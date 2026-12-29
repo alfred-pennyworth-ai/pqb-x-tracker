@@ -1,7 +1,7 @@
 {
   "sample": false,
   "schema_version": 1,
-  "updated_at": "2026-12-29T06:33:52Z",
+  "updated_at": "2026-12-29T07:07:11Z",
   "query_notes": "X search, no retweets: (bitcoin OR btc) + quantum/PQ terms (quantum, post-quantum, bip-360, bip-361, p2mr, shrincs, shrimps, qramp, checksigmux, tripwire, q-day, ml-dsa, sphincs, slh-dsa), relevancy-sorted over the last 14 days and recency-sorted over the last few hours, following result pages; plus relevancy search of major bitcoin/crypto accounts over the last 5 days, following result pages; engagement re-checked by id for existing posts; X news: bitcoin quantum. Engagement filter (Parker's rule): score = likes + 2*reposts + 2*quotes + replies, only posts with score >= 100 are included (no grace period for new posts); replies, other-chain quantum posts, and generic crypto-industry posts that do not concern Bitcoin are dropped; posts older than 14 days are dropped.",
   "posts": [
     {
@@ -356,7 +356,7 @@
       "author_name": "STRIKE",
       "created_at": "2026-12-28T20:20:03Z",
       "text": "93.2% of the bitcoin Strike custodies is now quantum-resistant, including 100% of our cold and warm storage.\n\nQuantum-resistant means those coins sit on addresses with no public key exposed onchain. Exposed public keys are the primary concern in any theoretical quantum attack on bitcoin at rest.\n\nWe completed the cold and warm storage migration on December 23, three weeks after the NSA's advisory. We have also built processes to keep those coins quantum-resistant, so moving bitcoin doesn't leave any behind on an exposed key.\n\nThis adds to a custody architecture built to remove single points of failure:\n\n- Cold storage keys are held offline, out of reach of an online attacker.\n- Every cold storage transaction requires multiple signatures, so no one person can move bitcoin.\n- Keys are kept in separate geographic locations, so no one site can be compromised to move it.\n- Wallets can only send to addresses approved in advance.\n- Your bitcoin is held 1:1 and never lent out.\n\nNo quantum computer can break Bitcoin's cryptography today, and Bitcoin's developers are already drafting the upgrade.\n\nYou worked for your bitcoin. When you trust us to protect it, nothing we do matters more. \n\nWe will continue to strengthen our custody as Bitcoin adopts post-quantum signatures.",
-      "likes": 512,
+      "likes": 517,
       "reposts": 53,
       "replies": 44,
       "quotes": 7,
@@ -587,7 +587,7 @@
       "author_name": "CoinDesk",
       "created_at": "2026-12-28T19:33:00Z",
       "text": "Bitcoin has gone into year-end down for the month six times in the past 13 years. It finished positive all six times, @Anchorage’s @dlawant tells @HorusHughes.\n\nHis read on this rally: a relief bounce until volumes and order book depth say otherwise.\n\nPlus: why he thinks the quantum shift will leave “a lot of people surprised at how safe Bitcoin is.”\n\n00:00 - Anchorage Digital’s David Lawant Joins CoinDesk Markets Outlook\n01:30 - Quantum, Rate Hikes and AI: The Themes Driving 2027\n04:51 - Santa Claus Rally or Relief Rally?\n06:50 - Why Uptober Keeps Disappointing\n08:44 - Black Swans Over Chart Patterns\n10:08 - Bitcoin’s New 60-Vol Regime\n14:32 - What the CME Basis Says About Institutions\n18:45 - Can Zcash’s Run Last?\n22:12 - Anchorage Locks Bitcoin in a Post-Quantum Address\n24:29 - Is the Bottom In?",
-      "likes": 62,
+      "likes": 65,
       "reposts": 16,
       "replies": 46,
       "quotes": 5,
@@ -942,7 +942,7 @@
       "author_name": "That Martini Guy ₿",
       "created_at": "2026-12-26T21:30:38Z",
       "text": "1.77 million Bitcoin has moved out of quantum-vulnerable exposure over the past 30 days\n\nThis represents the largest monthly reduction in quantum-exposed Bitcoin on record\n\nHowever, significant exposure remains:\n\n- 5.46 million BTC remain potentially vulnerable\n- These holdings are worth approximately $269 billion\n- Around 26% of Bitcoin's maximum supply remains exposed\n- Satoshi's holdings are among those exposed\n\nThe risk primarily concerns Bitcoin held in addresses where the public key has already been revealed",
-      "likes": 191,
+      "likes": 190,
       "reposts": 24,
       "replies": 30,
       "quotes": 5,
