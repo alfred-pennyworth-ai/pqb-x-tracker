@@ -1,7 +1,7 @@
 {
   "sample": false,
   "schema_version": 1,
-  "updated_at": "2026-12-29T20:08:56Z",
+  "updated_at": "2026-12-29T20:37:31Z",
   "query_notes": "X search, no retweets: (bitcoin OR btc) + quantum/PQ terms (quantum, post-quantum, bip-360, bip-361, p2mr, shrincs, shrimps, qramp, checksigmux, tripwire, q-day, ml-dsa, sphincs, slh-dsa), relevancy-sorted over the last 14 days and recency-sorted over the last few hours, following result pages; plus relevancy search of major bitcoin/crypto accounts over the last 5 days, following result pages; engagement re-checked by id for existing posts; X news: bitcoin quantum. Engagement filter (Parker's rule): score = likes + 2*reposts + 2*quotes + replies, only posts with score >= 100 are included (no grace period for new posts); replies, other-chain quantum posts, and generic crypto-industry posts that do not concern Bitcoin are dropped; posts older than 14 days are dropped.",
   "posts": [
     {
@@ -456,6 +456,22 @@
       "topic_tags": []
     },
     {
+      "id": "2133079677350854978",
+      "url": "https://x.com/PerpVia/status/2133079677350854978",
+      "author_handle": "PerpVia",
+      "author_name": "PerpVia",
+      "created_at": "2026-12-16T06:00:00Z",
+      "text": "⚡️UPDATE: Post-quantum Bitcoin framework SHRINCS has been officially assigned BIP 363 \n\nWhat other post-quantum upgrades should the Bitcoin community prioritize next? https://t.co/XvwiXvCLI2",
+      "likes": 121,
+      "reposts": 1,
+      "replies": 59,
+      "quotes": 0,
+      "topic_tags": [
+        "shrincs",
+        "signatures"
+      ]
+    },
+    {
       "id": "2134680474912236026",
       "url": "https://x.com/WuBlockchain/status/2134680474912236026",
       "author_handle": "WuBlockchain",
@@ -507,7 +523,7 @@
       "author_name": "Bitcoin News",
       "created_at": "2026-12-19T21:58:29Z",
       "text": "NEW BITCOIN CRYPTOGRAPHY UPGRADE PROPOSAL: HASHSTONE OFFERS AN ALTERNATIVE TO WAYSTONE\n\nA group of Bitcoin developers, including James O'Beirne, Jon Atack, and others, has introduced Hashstone, a proposed soft fork designed to protect Bitcoin against a potential break in elliptic curve cryptography (ECC).\n\nHashstone proposes three changes:\n\nP2MR (BIP-360): Hides spending conditions behind a hash, reducing exposure of public keys.\n\nSHRINCS: Adds a quantum-resistant, hash-based signature option.\n\nP-521: Adds support for a larger elliptic curve as an alternative to Bitcoin's existing secp256k1.\n\nUnlike the competing Waystone proposal, Hashstone would allow users to continue using secp256k1 on its own, combine it with new cryptographic protections, or adopt alternative signature schemes.\n\nDevelopers argue this preserves backward compatibility, minimizes changes to Bitcoin, and gives users greater freedom to choose how they secure their coins.\n\nThe proposal has an implementation branch based on Bitcoin Core, with additional implementations planned and testing underway.",
-      "likes": 241,
+      "likes": 242,
       "reposts": 42,
       "replies": 8,
       "quotes": 3,
@@ -525,7 +541,7 @@
       "author_name": "Bitcoin Magazine",
       "created_at": "2026-12-19T21:56:09Z",
       "text": "JUST IN: Bitcoin developers just unveiled \"Hashstone,\" a new opt-in post-quantum soft fork proposal 👀\n\nUnlike Waystone, it keeps standalone secp256k1 allowed so users keep full choice. https://t.co/BnpqftRcEJ",
-      "likes": 1343,
+      "likes": 1344,
       "reposts": 145,
       "replies": 130,
       "quotes": 29,
