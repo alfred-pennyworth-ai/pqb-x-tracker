@@ -1,7 +1,7 @@
 {
   "sample": false,
   "schema_version": 1,
-  "updated_at": "2026-12-29T14:39:34Z",
+  "updated_at": "2026-12-29T15:05:06Z",
   "query_notes": "X search, no retweets: (bitcoin OR btc) + quantum/PQ terms (quantum, post-quantum, bip-360, bip-361, p2mr, shrincs, shrimps, qramp, checksigmux, tripwire, q-day, ml-dsa, sphincs, slh-dsa), relevancy-sorted over the last 14 days and recency-sorted over the last few hours, following result pages; plus relevancy search of major bitcoin/crypto accounts over the last 5 days, following result pages; engagement re-checked by id for existing posts; X news: bitcoin quantum. Engagement filter (Parker's rule): score = likes + 2*reposts + 2*quotes + replies, only posts with score >= 100 are included (no grace period for new posts); replies, other-chain quantum posts, and generic crypto-industry posts that do not concern Bitcoin are dropped; posts older than 14 days are dropped.",
   "posts": [
     {
@@ -88,6 +88,19 @@
       "reposts": 154,
       "replies": 57,
       "quotes": 4,
+      "topic_tags": []
+    },
+    {
+      "id": "2136190313106382933",
+      "url": "https://x.com/Cointelegraph/status/2136190313106382933",
+      "author_handle": "Cointelegraph",
+      "author_name": "Cointelegraph",
+      "created_at": "2026-12-24T20:00:33Z",
+      "text": "🔥 LATEST: Binance moves 506,000 $BTC to new addresses, cutting public key exposure from 81% to 21% amid quantum concerns, per CryptoQuant. https://t.co/FlvJhkUufW",
+      "likes": 1186,
+      "reposts": 85,
+      "replies": 100,
+      "quotes": 18,
       "topic_tags": []
     },
     {
@@ -309,24 +322,6 @@
       ]
     },
     {
-      "id": "2132849925952061664",
-      "url": "https://x.com/RyanTheGentry/status/2132849925952061664",
-      "author_handle": "RyanTheGentry",
-      "author_name": "Ryan Gentry",
-      "created_at": "2026-12-15T14:47:03Z",
-      "text": "My take on the last week in bitcoin.\n\nAs @nic_carter and @clavicular pointed out yesterday, bitcoiners, we are officially back in our underdog era. Our 2024-2025 years in the political and Wall Street establishment are over and we are right back to beaten down, mocked, and facing existential FUD. Silver lining: we are easy to root for again.\n\nBetter yet, that chip on our collective shoulder is spawning builder productivity and code writing at a staggering pace (greatly enhanced by the embrace of agentic coding). Just look at what shipped in the last few days:\n#️⃣ Hashcover hit 3 independent implementations (Core patch, rbitcoin, libbitcoin) plus arm64 support from @jamesob and @nitesh_btc in a matter of days.\n🐝 @Rob1Ham's https://t.co/9WpDZhX1iJ AI audit swarm hit a 2,500+ PR backlog, with its first SHRINCS BIP fix already merged and a $10k grant from @nic_carter.\n⚡️ @evankaloudis (py-pqln) shipped post-quantum Lightning splicing and confirmed 32 live splice-in and splice-out transactions on SHRINCSnet across every Dual-Leaf P2MR and Hashcover signature variation.\n👨‍💻 Blockstream (@n1ckler and Mikhail Kudinov) published a deep-dive on libshrincs, their proof-of-concept C implementation of WOTS+C (the one-time signature core of SHRINCS) backed by LLM-assisted, machine-checked proofs.\n🫶 Outside of post-quantum work, @willcl_ark and @sedited_ built an experimental Bitcoin Core branch that synced genesis to tip (979,605 blocks) in 16 minutes (corroborated by @fanquake), LND merged BOLT 12 receiving, and @ZapriteApp launched its P2P Bitcoin app out of beta. \n🎥 @adriangrenier is starring in and executive-producing Self Custody, an 8-part bitcoin thriller, and openly calling himself a Bitcoin maximalist!\n\nThat same energy is starting to narrow the soft-fork debate too. Attached are two updated visuals: a refreshed 2x2 Factions map (incorporating all the self-sorting feedback from last week's thread, thank you to everyone who weighed in!) and a side-by-side Design Goals comparison highlighting where convergence is happening right now.\n\nThe community has shifted a LOT in the last five days:\n- The right side of the 2x2 (led by @jamesob, @reardencode, @jonatack, @giacomozucco, and others) shipped Hashcover (https://t.co/8V79lOwBXN): a minimal P2MR + SHRINCS baseline that keeps standalone secp256k1 and strips out P-521 and mandatory Tripwire.\n- Legendary bitcoin developer Gregory Maxwell (gmaxwell) weighed in from the top-right compromise lane. He backed keeping standalone secp256k1, supporting SHRINCS, making tripwires strictly opt-in, and adding optional P-521 (warning that stateless SHRINCS signatures are ~20x to 29x larger, so omitting a larger curve could badly slow migration if secp256k1 weakens).\n- That argument has proven compelling. @dario_nakamoto called optional P-521 an acceptable concession for clean consensus (cACK). Early this morning, Hashcover co-author @reardencode (after Neon cut P-521 CPU verification from ~7x down to ~5.2x secp256k1 and seed concerns faded) wrote \"I'm fine with P521,\" adding that \"hashcover+P521 seems to be where this is all headed.\" AND @jamesob and @lukechilds are designing a stateless, opt-in, wallet-side tripwire reliant on just SHA-256.\n\nThe second graphic demonstrates how narrow the real gap has become. Goals 1 through 3 (SHA-256 permanent anchor via SHRINCS, SegWit-native P2MR bc1z, and never freezing legacy coins) are already shared across every camp. Goal 4 (keeping everyday UX usable with a larger ECC bridge) is actively converging around optional P-521. Only Goals 5 and 6 (excluding standalone secp256k1 in bc1z, and mandatory vs. opt-in Tripwire) remain open.\n\nNow we await the top-left working group's updated proposal (incl Pieter Wuille, @TheBlueMatt, @n1ckler, @darosior, and @real_or_random) after a week of intense, good-faith feedback. Here is hoping we see real convergence soon.\n\nFinally, zoom out for ten seconds and look at the underlying network.\n\nWhile critics keep writing Bitcoin's obituary over unproven cryptographic rumors, the Bitcoin network maintained 100% uptime, cruised towards block 1,000,000, and saw over 600,000 BTC (~3% of supply) rotate to unexposed pubkeys in under two weeks. \n\nMeanwhile, legacy financial and government rails are getting shredded in the real world right now. SOCRadar revealed that attackers used autonomous open-source AI pentesting agents to breach three payment processors and steal 737,793 payment card numbers (mostly Visa and Mastercard) for just $230.03 in API spend. That piles onto the U.S. State Department payment system getting hacked and shut down, Principal Financial's 401(k) outage affecting 11M workers and $625B in assets, and AI-driven attacks knocking 17+ state unemployment portals offline (forcing Maryland to declare a state of emergency and deploy the National Guard). \n\nAs @Leishman said, \"Many large companies have accrued decades of technical debt due to laziness and ignorance. They're now in default and the Repo Man is from North Korea.\" 😂\n\nBitcoin is not fragile. It is battle-tested, back in underdog mode, and building faster than ever. If we can keep assuming good faith and keep narrowing the last two design goals, I'm confident we'll ship the cleanest upgrade in Bitcoin's history.\n\nKeep building, keep stacking. Stay frosty, bitcoiners. 🫡",
-      "likes": 226,
-      "reposts": 41,
-      "replies": 11,
-      "quotes": 8,
-      "topic_tags": [
-        "p2mr",
-        "freeze",
-        "shrincs",
-        "signatures"
-      ]
-    },
-    {
       "id": "2135043016427479466",
       "url": "https://x.com/Cointelegraph/status/2135043016427479466",
       "author_handle": "Cointelegraph",
@@ -387,7 +382,7 @@
       "author_name": "STRIKE",
       "created_at": "2026-12-28T20:20:03Z",
       "text": "93.2% of the bitcoin Strike custodies is now quantum-resistant, including 100% of our cold and warm storage.\n\nQuantum-resistant means those coins sit on addresses with no public key exposed onchain. Exposed public keys are the primary concern in any theoretical quantum attack on bitcoin at rest.\n\nWe completed the cold and warm storage migration on December 23, three weeks after the NSA's advisory. We have also built processes to keep those coins quantum-resistant, so moving bitcoin doesn't leave any behind on an exposed key.\n\nThis adds to a custody architecture built to remove single points of failure:\n\n- Cold storage keys are held offline, out of reach of an online attacker.\n- Every cold storage transaction requires multiple signatures, so no one person can move bitcoin.\n- Keys are kept in separate geographic locations, so no one site can be compromised to move it.\n- Wallets can only send to addresses approved in advance.\n- Your bitcoin is held 1:1 and never lent out.\n\nNo quantum computer can break Bitcoin's cryptography today, and Bitcoin's developers are already drafting the upgrade.\n\nYou worked for your bitcoin. When you trust us to protect it, nothing we do matters more. \n\nWe will continue to strengthen our custody as Bitcoin adopts post-quantum signatures.",
-      "likes": 578,
+      "likes": 581,
       "reposts": 54,
       "replies": 49,
       "quotes": 8,
@@ -532,7 +527,7 @@
       "created_at": "2026-12-18T19:24:18Z",
       "text": "JUST IN: The odds of Bitcoin implementing a quantum-resistant upgrade by the end of 2027 hits an all-time high of 51% on Polymarket 🚀\n\nNever bet against Bitcoin devs. 👏 https://t.co/HLLBqtrPWY",
       "likes": 2050,
-      "reposts": 215,
+      "reposts": 214,
       "replies": 99,
       "quotes": 15,
       "topic_tags": []
@@ -631,8 +626,8 @@
       "author_name": "CoinDesk",
       "created_at": "2026-12-28T19:33:00Z",
       "text": "Bitcoin has gone into year-end down for the month six times in the past 13 years. It finished positive all six times, @Anchorage’s @dlawant tells @HorusHughes.\n\nHis read on this rally: a relief bounce until volumes and order book depth say otherwise.\n\nPlus: why he thinks the quantum shift will leave “a lot of people surprised at how safe Bitcoin is.”\n\n00:00 - Anchorage Digital’s David Lawant Joins CoinDesk Markets Outlook\n01:30 - Quantum, Rate Hikes and AI: The Themes Driving 2027\n04:51 - Santa Claus Rally or Relief Rally?\n06:50 - Why Uptober Keeps Disappointing\n08:44 - Black Swans Over Chart Patterns\n10:08 - Bitcoin’s New 60-Vol Regime\n14:32 - What the CME Basis Says About Institutions\n18:45 - Can Zcash’s Run Last?\n22:12 - Anchorage Locks Bitcoin in a Post-Quantum Address\n24:29 - Is the Bottom In?",
-      "likes": 85,
-      "reposts": 19,
+      "likes": 86,
+      "reposts": 20,
       "replies": 51,
       "quotes": 5,
       "topic_tags": [
@@ -662,7 +657,7 @@
       "author_name": "Ash Crypto",
       "created_at": "2026-12-22T20:59:35Z",
       "text": "Bitcoin pumped $2,000 and broke $47,000 after Anthropic published research on making Bitcoin safe from quantum attacks. https://t.co/XG4P1HrMK1",
-      "likes": 2820,
+      "likes": 2819,
       "reposts": 317,
       "replies": 166,
       "quotes": 22,
@@ -956,7 +951,7 @@
       "author_name": "That Martini Guy ₿",
       "created_at": "2026-12-26T21:30:38Z",
       "text": "1.77 million Bitcoin has moved out of quantum-vulnerable exposure over the past 30 days\n\nThis represents the largest monthly reduction in quantum-exposed Bitcoin on record\n\nHowever, significant exposure remains:\n\n- 5.46 million BTC remain potentially vulnerable\n- These holdings are worth approximately $269 billion\n- Around 26% of Bitcoin's maximum supply remains exposed\n- Satoshi's holdings are among those exposed\n\nThe risk primarily concerns Bitcoin held in addresses where the public key has already been revealed",
-      "likes": 197,
+      "likes": 196,
       "reposts": 24,
       "replies": 30,
       "quotes": 5,
