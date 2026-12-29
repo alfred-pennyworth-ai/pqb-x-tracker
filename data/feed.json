@@ -1,7 +1,7 @@
 {
   "sample": false,
   "schema_version": 1,
-  "updated_at": "2026-12-29T01:35:56Z",
+  "updated_at": "2026-12-29T02:00:57Z",
   "query_notes": "X search, no retweets: (bitcoin OR btc) + quantum/PQ terms (quantum, post-quantum, bip-360, bip-361, p2mr, shrincs, shrimps, qramp, checksigmux, tripwire, q-day, ml-dsa, sphincs, slh-dsa), relevancy-sorted over the last 14 days and recency-sorted over the last few hours, following result pages; plus relevancy search of major bitcoin/crypto accounts over the last 5 days, following result pages; engagement re-checked by id for existing posts; X news: bitcoin quantum. Engagement filter (Parker's rule): score = likes + 2*reposts + 2*quotes + replies, only posts with score >= 100 are included (no grace period for new posts); replies, other-chain quantum posts, and generic crypto-industry posts that do not concern Bitcoin are dropped; posts older than 14 days are dropped.",
   "posts": [
     {
@@ -40,7 +40,7 @@
       "author_name": "Bitcoin Magazine",
       "created_at": "2026-12-21T16:00:57Z",
       "text": "JUST IN: Coinbase says 92% of the Bitcoin on its platform is now quantum-resistant, targeting 100% by January 19, 2027 🚀\n\nCSO Jeff Lunglhofer says “100% of our BTC cold wallets now use single-use keys...” 👏 https://t.co/FZIvsrv8XZ",
-      "likes": 2252,
+      "likes": 2253,
       "reposts": 274,
       "replies": 116,
       "quotes": 33,
@@ -356,8 +356,8 @@
       "author_name": "STRIKE",
       "created_at": "2026-12-28T20:20:03Z",
       "text": "93.2% of the bitcoin Strike custodies is now quantum-resistant, including 100% of our cold and warm storage.\n\nQuantum-resistant means those coins sit on addresses with no public key exposed onchain. Exposed public keys are the primary concern in any theoretical quantum attack on bitcoin at rest.\n\nWe completed the cold and warm storage migration on December 23, three weeks after the NSA's advisory. We have also built processes to keep those coins quantum-resistant, so moving bitcoin doesn't leave any behind on an exposed key.\n\nThis adds to a custody architecture built to remove single points of failure:\n\n- Cold storage keys are held offline, out of reach of an online attacker.\n- Every cold storage transaction requires multiple signatures, so no one person can move bitcoin.\n- Keys are kept in separate geographic locations, so no one site can be compromised to move it.\n- Wallets can only send to addresses approved in advance.\n- Your bitcoin is held 1:1 and never lent out.\n\nNo quantum computer can break Bitcoin's cryptography today, and Bitcoin's developers are already drafting the upgrade.\n\nYou worked for your bitcoin. When you trust us to protect it, nothing we do matters more. \n\nWe will continue to strengthen our custody as Bitcoin adopts post-quantum signatures.",
-      "likes": 422,
-      "reposts": 44,
+      "likes": 436,
+      "reposts": 45,
       "replies": 37,
       "quotes": 7,
       "topic_tags": []
@@ -387,6 +387,24 @@
       "replies": 11,
       "quotes": 1,
       "topic_tags": []
+    },
+    {
+      "id": "2132691772992311765",
+      "url": "https://x.com/0xadnan7/status/2132691772992311765",
+      "author_handle": "0xadnan7",
+      "author_name": "Adnan",
+      "created_at": "2026-12-15T04:18:36Z",
+      "text": "Gm gm CT\n\nIf quantum computers really can break the signatures behind most wallets one day, what is Bitcoin's actual plan, and who is working on it right now?\n\nThat's the exact conversation happening live on @binance today.\n\nThe 2nd Quantum Readiness AMA: \"Bitcoin's Roadmap to Quantum Resistance\"\nDec 15 | 14:00 UTC (9:00 AM ET)\nBinance Square & X\n\nThe lineup is stacked with people actually building this:\n‣ @cadillion, CEO of @quipnetwork\n‣ @ki_young_ju, CEO of CryptoQuant\n‣ @cryptoquick, author of BIP-360\n‣ @conduition_io, co author of SHRINCS\n\nWhy I'm tuning in: post quantum isn't a far off topic anymore. US agencies have flagged the risk, AI labs have backed moving to post quantum cryptography \"as soon as possible,\" and deadlines are being pulled forward to 2027. A full Bitcoin upgrade takes years of coordination, though.\n\nThat gap is what Quip is already working on. A Quip Account pairs your usual key with a one time post quantum key, so an attacker has to break both, and you stay on the same chain at your own address. It has been live on major EVM chains for 18 months, with 30K+ wallets deployed and an Oak Security audit.\n\nSo hearing BIP authors and Quip's CEO on one stage, talking about the real roadmap, is exactly the kind of conversation worth an hour.\n\nWho else is tuning in? Drop your biggest quantum question below",
+      "likes": 124,
+      "reposts": 2,
+      "replies": 59,
+      "quotes": 0,
+      "topic_tags": [
+        "bip-360",
+        "shrincs",
+        "signatures",
+        "q-day"
+      ]
     },
     {
       "id": "2134680474912236026",
