@@ -1,7 +1,7 @@
 {
   "sample": false,
   "schema_version": 1,
-  "updated_at": "2026-12-29T18:08:40Z",
+  "updated_at": "2026-12-29T18:38:46Z",
   "query_notes": "X search, no retweets: (bitcoin OR btc) + quantum/PQ terms (quantum, post-quantum, bip-360, bip-361, p2mr, shrincs, shrimps, qramp, checksigmux, tripwire, q-day, ml-dsa, sphincs, slh-dsa), relevancy-sorted over the last 14 days and recency-sorted over the last few hours, following result pages; plus relevancy search of major bitcoin/crypto accounts over the last 5 days, following result pages; engagement re-checked by id for existing posts; X news: bitcoin quantum. Engagement filter (Parker's rule): score = likes + 2*reposts + 2*quotes + replies, only posts with score >= 100 are included (no grace period for new posts); replies, other-chain quantum posts, and generic crypto-industry posts that do not concern Bitcoin are dropped; posts older than 14 days are dropped.",
   "posts": [
     {
@@ -134,6 +134,19 @@
       ]
     },
     {
+      "id": "2132908244947312708",
+      "url": "https://x.com/BitcoinMagazine/status/2132908244947312708",
+      "author_handle": "BitcoinMagazine",
+      "author_name": "Bitcoin Magazine",
+      "created_at": "2026-12-15T18:38:47Z",
+      "text": "JUST IN: Yale professor and Espresso Systems CEO Ben Fisch says anyone can add a quantum-safe \"second lock\" to their Bitcoin today, with no change to Bitcoin's rules 👀\n\n\"It can run in a few seconds on a laptop and anyone can use it today\" https://t.co/E538nUnh1y",
+      "likes": 982,
+      "reposts": 131,
+      "replies": 53,
+      "quotes": 12,
+      "topic_tags": []
+    },
+    {
       "id": "2136142255865930165",
       "url": "https://x.com/BitcoinArchive/status/2136142255865930165",
       "author_handle": "BitcoinArchive",
@@ -261,22 +274,6 @@
       ]
     },
     {
-      "id": "2132904640664477844",
-      "url": "https://x.com/TheBitcoinConf/status/2132904640664477844",
-      "author_handle": "TheBitcoinConf",
-      "author_name": "The Bitcoin Conference",
-      "created_at": "2026-12-15T18:24:28Z",
-      "text": "👀 POST-QUANTUM #BITCOIN PROPOSAL SHRINCS IS OFFICIALLY BIP 363 🛡️\n\nTHE QUANTUM PREP IS MOVING FAST ⚡️ https://t.co/2qDbehNuOd",
-      "likes": 288,
-      "reposts": 39,
-      "replies": 9,
-      "quotes": 5,
-      "topic_tags": [
-        "shrincs",
-        "signatures"
-      ]
-    },
-    {
       "id": "2135140834693525991",
       "url": "https://x.com/Cointelegraph/status/2135140834693525991",
       "author_handle": "Cointelegraph",
@@ -364,22 +361,6 @@
       "topic_tags": []
     },
     {
-      "id": "2132905463591419992",
-      "url": "https://x.com/jakob_btc/status/2132905463591419992",
-      "author_handle": "jakob_btc",
-      "author_name": "Jakob",
-      "created_at": "2026-12-15T18:27:44Z",
-      "text": "SHRINCS has been assigned BIP 363.\n\nFive days after its submission, Bitcoin's proposed post-quantum signature scheme has been assigned a BIP number.\n\nWhat's next?\n\n- Finalise the specification and publish test vectors\n- Develop an optimised implementation\n- Complete the companion BIPs defining how Bitcoin verifies SHRINCS signatures and integrates them into a new output type\n- Continue independent security reviews and implementation testing\n\nBitcoin is making tangible progress towards quantum resistance.",
-      "likes": 230,
-      "reposts": 25,
-      "replies": 3,
-      "quotes": 6,
-      "topic_tags": [
-        "shrincs",
-        "signatures"
-      ]
-    },
-    {
       "id": "2135808910468477232",
       "url": "https://x.com/CoinDesk/status/2135808910468477232",
       "author_handle": "CoinDesk",
@@ -429,7 +410,7 @@
       "author_name": "STRIKE",
       "created_at": "2026-12-28T20:20:03Z",
       "text": "93.2% of the bitcoin Strike custodies is now quantum-resistant, including 100% of our cold and warm storage.\n\nQuantum-resistant means those coins sit on addresses with no public key exposed onchain. Exposed public keys are the primary concern in any theoretical quantum attack on bitcoin at rest.\n\nWe completed the cold and warm storage migration on December 23, three weeks after the NSA's advisory. We have also built processes to keep those coins quantum-resistant, so moving bitcoin doesn't leave any behind on an exposed key.\n\nThis adds to a custody architecture built to remove single points of failure:\n\n- Cold storage keys are held offline, out of reach of an online attacker.\n- Every cold storage transaction requires multiple signatures, so no one person can move bitcoin.\n- Keys are kept in separate geographic locations, so no one site can be compromised to move it.\n- Wallets can only send to addresses approved in advance.\n- Your bitcoin is held 1:1 and never lent out.\n\nNo quantum computer can break Bitcoin's cryptography today, and Bitcoin's developers are already drafting the upgrade.\n\nYou worked for your bitcoin. When you trust us to protect it, nothing we do matters more. \n\nWe will continue to strengthen our custody as Bitcoin adopts post-quantum signatures.",
-      "likes": 607,
+      "likes": 608,
       "reposts": 56,
       "replies": 49,
       "quotes": 8,
@@ -460,38 +441,6 @@
       "replies": 11,
       "quotes": 1,
       "topic_tags": []
-    },
-    {
-      "id": "2132908215905943652",
-      "url": "https://x.com/Trollstein/status/2132908215905943652",
-      "author_handle": "Trollstein",
-      "author_name": "Dan Oksnevad",
-      "created_at": "2026-12-15T18:38:40Z",
-      "text": "SHRINCS is BIP 363 🔥\n\nPost-quantum, hash-based signatures for Bitcoin, from conduition, Ethan Heilman, Mikhail Kudinov, Oleksandr Kurbatov, @n1ckler and remix7531.\n\nProud to be in the @Rob1Ham swarm reviewing it in the open.\n\nhttps://t.co/AncXl8Lbgs https://t.co/21ghNyLM4O https://t.co/F6q3Ss20Lj",
-      "likes": 153,
-      "reposts": 21,
-      "replies": 6,
-      "quotes": 1,
-      "topic_tags": [
-        "shrincs",
-        "signatures"
-      ]
-    },
-    {
-      "id": "2132901632232829342",
-      "url": "https://x.com/crypto_banter/status/2132901632232829342",
-      "author_handle": "crypto_banter",
-      "author_name": "Crypto Banter",
-      "created_at": "2026-12-15T18:12:31Z",
-      "text": "🚨POST-QUANTUM BITCOIN FRAMEWORK SHRINCS OFFICIALLY ASSIGNED BIP 363!\n\nThe post-quantum signature scheme SHRINCS has been assigned BIP 363 in the Bitcoin Improvement Proposals repository.\n\nSubmitted via GitHub PR #2407, the draft formalizes a hash-based scheme built only on SHA-256 that produces compact stateful signatures as small as 548 bytes, with a larger stateless fallback of about 5,777 bytes for recovery from seed.\n\nDevelopers including @n1ckler and the SHRINCS working group have been advancing it as a concrete option for future quantum-resistant signatures.\n\nIt remains a draft with no activation timeline, and further companion proposals plus broad consensus would still be required before any soft-fork path.",
-      "likes": 147,
-      "reposts": 18,
-      "replies": 12,
-      "quotes": 2,
-      "topic_tags": [
-        "shrincs",
-        "signatures"
-      ]
     },
     {
       "id": "2136043157707952533",
@@ -606,7 +555,7 @@
       "created_at": "2026-12-18T19:24:18Z",
       "text": "JUST IN: The odds of Bitcoin implementing a quantum-resistant upgrade by the end of 2027 hits an all-time high of 51% on Polymarket 🚀\n\nNever bet against Bitcoin devs. 👏 https://t.co/HLLBqtrPWY",
       "likes": 2049,
-      "reposts": 214,
+      "reposts": 215,
       "replies": 99,
       "quotes": 15,
       "topic_tags": []
@@ -669,6 +618,24 @@
       "replies": 98,
       "quotes": 2,
       "topic_tags": []
+    },
+    {
+      "id": "2132964993960116250",
+      "url": "https://x.com/BitcoinIntelX/status/2132964993960116250",
+      "author_handle": "BitcoinIntelX",
+      "author_name": "Bitcoin Intelligence",
+      "created_at": "2026-12-15T22:24:17Z",
+      "text": "Satoshi Nakamoto outlined a Bitcoin emergency response plan for a scenario like this 16 years ago.\n\nBack on June 14, 2010, a Bitcoin forum user questioned what would happen if SHA-256 was ever compromised.\n\nSatoshi explained two possible solutions.\n\nScenario 1: A sudden break\n\nThe network would coordinate around the last verified honest block, secure the chain and transition to a new hashing algorithm.\n\nScenario 2: A gradual weakness\n\nBitcoin would schedule a protocol upgrade at a predetermined block height, giving everyone time to migrate before the deadline.\n\nAnd now, that second approach appears to be moving forward.\n\nNine Bitcoin Core developers, including Pieter Wuille, have made post-quantum signatures a major priority.\n\nTheir target is to deliver draft proposals by the end of January 2027.\n\nBIP-360 introduces a new transaction output type, while BIP-361 proposes a gradual transition away from legacy signatures.\n\nHere’s the important distinction:\n\nQuantum computers only provide a square-root advantage against SHA-256.\n\nEven reducing the search space from 2^256 to 2^128 leaves an astronomically difficult challenge.\n\nAt one trillion guesses per second, cracking it would still take roughly 10 quintillion years.\n\nThe bigger concern is Bitcoin’s elliptic curve signatures, which developers are now working to replace.\n\nAnd on-chain activity is already attracting attention: four wallets dating back to 2009 have moved their BTC to newer addresses.\n\nThe market reacted with fear.\n\nBut Bitcoin’s creator had already outlined how the network could respond to this kind of technological threat 16 years ago.\n\nTHE MARKET IS PRICING IN THE FEAR. THE DEVELOPERS ARE WORKING ON THE SOLUTION.\n\nFull macro cycle analysis in the article below.",
+      "likes": 114,
+      "reposts": 18,
+      "replies": 12,
+      "quotes": 2,
+      "topic_tags": [
+        "bip-360",
+        "bip-361",
+        "signatures",
+        "q-day"
+      ]
     },
     {
       "id": "2135921678400004185",
