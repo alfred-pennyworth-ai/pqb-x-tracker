@@ -1,7 +1,7 @@
 {
   "sample": false,
   "schema_version": 1,
-  "updated_at": "2026-12-30T14:37:19Z",
+  "updated_at": "2026-12-30T15:10:44Z",
   "query_notes": "X search, no retweets: (bitcoin OR btc) + quantum/PQ terms (quantum, post-quantum, bip-360, bip-361, p2mr, shrincs, shrimps, qramp, checksigmux, tripwire, q-day, ml-dsa, sphincs, slh-dsa), relevancy-sorted over the last 14 days and recency-sorted over the last few hours, following result pages; plus relevancy search of major bitcoin/crypto accounts over the last 5 days, following result pages; engagement re-checked by id for existing posts; X news: bitcoin quantum. Engagement filter (Parker's rule): score = likes + 2*reposts + 2*quotes + replies, only posts with score >= 100 are included (no grace period for new posts); replies, other-chain quantum posts, and generic crypto-industry posts that do not concern Bitcoin are dropped; posts older than 14 days are dropped.",
   "posts": [
     {
@@ -256,21 +256,6 @@
       "reposts": 56,
       "replies": 25,
       "quotes": 4,
-      "topic_tags": [
-        "signatures"
-      ]
-    },
-    {
-      "id": "2133210142220952040",
-      "url": "https://x.com/muneeb/status/2133210142220952040",
-      "author_handle": "muneeb",
-      "author_name": "Muneeb",
-      "created_at": "2026-12-16T14:38:25Z",
-      "text": "A few updates:\n\n- We’ve accelerated our post-quantum work. We already did a sBTC mainnet PQ transfer in Oct, and plan to be PQ-ready on or before April 2027.\n\n- Clarity 7 went live as a network upgrade last week. The network is running smoothly, and Clarity's new security features are live.\n\n- Bond 4 with 1,050 BTC fully sold out.\n\nWe’re looking forward to a post-quantum Bitcoin economy!",
-      "likes": 330,
-      "reposts": 54,
-      "replies": 39,
-      "quotes": 2,
       "topic_tags": [
         "signatures"
       ]
@@ -702,10 +687,10 @@
       "author_name": "James Lavish",
       "created_at": "2026-12-29T21:47:31Z",
       "text": "Unfortunate fact: Bitcoiners can exclaim that banks, services, and other companies are currently being hacked while bitcoin remains untouched, all they want.  But the hard truth is that bitcoin price will not fully recover until there is a clear path to making the protocol ai and quantum proof. It likely will require a successful switchover, too.\n\nWhy? Relentless news stories daily, denouncing bitcoin and crypto as \"possibly\" being vulnerable to attacks right now. Truth or not, the damage has already been done and is being repeated over and over. And so, the vast majority of normal people outside the bitcoin bubble are too scared to own it right now. Period.",
-      "likes": 1066,
-      "reposts": 48,
-      "replies": 301,
-      "quotes": 29,
+      "likes": 1085,
+      "reposts": 50,
+      "replies": 305,
+      "quotes": 30,
       "topic_tags": []
     },
     {
