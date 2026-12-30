@@ -1,7 +1,7 @@
 {
   "sample": false,
   "schema_version": 1,
-  "updated_at": "2026-12-30T14:10:08Z",
+  "updated_at": "2026-12-30T14:37:19Z",
   "query_notes": "X search, no retweets: (bitcoin OR btc) + quantum/PQ terms (quantum, post-quantum, bip-360, bip-361, p2mr, shrincs, shrimps, qramp, checksigmux, tripwire, q-day, ml-dsa, sphincs, slh-dsa), relevancy-sorted over the last 14 days and recency-sorted over the last few hours, following result pages; plus relevancy search of major bitcoin/crypto accounts over the last 5 days, following result pages; engagement re-checked by id for existing posts; X news: bitcoin quantum. Engagement filter (Parker's rule): score = likes + 2*reposts + 2*quotes + replies, only posts with score >= 100 are included (no grace period for new posts); replies, other-chain quantum posts, and generic crypto-industry posts that do not concern Bitcoin are dropped; posts older than 14 days are dropped.",
   "posts": [
     {
@@ -53,7 +53,7 @@
       "author_name": "Bitcoin Magazine",
       "created_at": "2026-12-22T21:53:58Z",
       "text": "JUST IN: Bitcoin rips to $48,000 after Anthropic publishes Claude's research on Bitcoin's post-quantum upgrade proposal 🚀 https://t.co/yt0byGKctc",
-      "likes": 2031,
+      "likes": 2030,
       "reposts": 278,
       "replies": 104,
       "quotes": 37,
@@ -166,7 +166,7 @@
       "author_name": "Bitcoin Magazine",
       "created_at": "2026-12-23T21:37:04Z",
       "text": "NEW: Quantum-exposed Bitcoin hit an all-time low, with 1.8M BTC moved to addresses with hidden public keys over the past month. 👀\n\n\"If this 23% monthly decline continues, only lost coins and Satoshi’s BTC could remain exposed in 3 months\", says CryptoQuant founder Ki Young Ju. https://t.co/HeqMSqiUwO",
-      "likes": 590,
+      "likes": 589,
       "reposts": 91,
       "replies": 100,
       "quotes": 14,
@@ -261,6 +261,21 @@
       ]
     },
     {
+      "id": "2133210142220952040",
+      "url": "https://x.com/muneeb/status/2133210142220952040",
+      "author_handle": "muneeb",
+      "author_name": "Muneeb",
+      "created_at": "2026-12-16T14:38:25Z",
+      "text": "A few updates:\n\n- We’ve accelerated our post-quantum work. We already did a sBTC mainnet PQ transfer in Oct, and plan to be PQ-ready on or before April 2027.\n\n- Clarity 7 went live as a network upgrade last week. The network is running smoothly, and Clarity's new security features are live.\n\n- Bond 4 with 1,050 BTC fully sold out.\n\nWe’re looking forward to a post-quantum Bitcoin economy!",
+      "likes": 330,
+      "reposts": 54,
+      "replies": 39,
+      "quotes": 2,
+      "topic_tags": [
+        "signatures"
+      ]
+    },
+    {
       "id": "2135140834693525991",
       "url": "https://x.com/Cointelegraph/status/2135140834693525991",
       "author_handle": "Cointelegraph",
@@ -341,7 +356,7 @@
       "author_name": "Einstein 👑",
       "created_at": "2026-12-27T10:52:30Z",
       "text": "$269 BILLION IN BITCOIN REMAINS QUANTUM EXPOSED.\n\nOver the past 30 days, 1.77M BTC moved out of quantum vulnerable exposure, marking the largest monthly decline on record.\n\nYet 5.46M BTC remain potentially vulnerable, including coins attributed to Satoshi Nakamoto.\n\nQuantum computing may not be an immediate threat, but preparing Bitcoin for a post quantum future is becoming increasingly important.",
-      "likes": 581,
+      "likes": 575,
       "reposts": 35,
       "replies": 51,
       "quotes": 3,
@@ -687,9 +702,9 @@
       "author_name": "James Lavish",
       "created_at": "2026-12-29T21:47:31Z",
       "text": "Unfortunate fact: Bitcoiners can exclaim that banks, services, and other companies are currently being hacked while bitcoin remains untouched, all they want.  But the hard truth is that bitcoin price will not fully recover until there is a clear path to making the protocol ai and quantum proof. It likely will require a successful switchover, too.\n\nWhy? Relentless news stories daily, denouncing bitcoin and crypto as \"possibly\" being vulnerable to attacks right now. Truth or not, the damage has already been done and is being repeated over and over. And so, the vast majority of normal people outside the bitcoin bubble are too scared to own it right now. Period.",
-      "likes": 1051,
+      "likes": 1066,
       "reposts": 48,
-      "replies": 293,
+      "replies": 301,
       "quotes": 29,
       "topic_tags": []
     },
