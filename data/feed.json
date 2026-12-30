@@ -1,7 +1,7 @@
 {
   "sample": false,
   "schema_version": 1,
-  "updated_at": "2026-12-30T16:03:18Z",
+  "updated_at": "2026-12-30T16:31:32Z",
   "query_notes": "X search, no retweets: (bitcoin OR btc) + quantum/PQ terms (quantum, post-quantum, bip-360, bip-361, p2mr, shrincs, shrimps, qramp, checksigmux, tripwire, q-day, ml-dsa, sphincs, slh-dsa), relevancy-sorted over the last 14 days and recency-sorted over the last few hours, following result pages; plus relevancy search of major bitcoin/crypto accounts over the last 5 days, following result pages; engagement re-checked by id for existing posts; X news: bitcoin quantum. Engagement filter (Parker's rule): score = likes + 2*reposts + 2*quotes + replies, only posts with score >= 100 are included (no grace period for new posts); replies, other-chain quantum posts, and generic crypto-industry posts that do not concern Bitcoin are dropped; posts older than 14 days are dropped.",
   "posts": [
     {
@@ -53,7 +53,7 @@
       "author_name": "Bitcoin Magazine",
       "created_at": "2026-12-22T21:53:58Z",
       "text": "JUST IN: Bitcoin rips to $48,000 after Anthropic publishes Claude's research on Bitcoin's post-quantum upgrade proposal 🚀 https://t.co/yt0byGKctc",
-      "likes": 2030,
+      "likes": 2029,
       "reposts": 278,
       "replies": 104,
       "quotes": 37,
@@ -84,7 +84,7 @@
       "author_name": "Bitcoin Archive",
       "created_at": "2026-12-21T14:45:00Z",
       "text": "92% OF BITCOIN ON COINBASE IS NOW QUANTUM-SAFE\n\n• Remaining 8% to finish by Jan. 19, 2027 https://t.co/p3b7sfAZ7f",
-      "likes": 1354,
+      "likes": 1353,
       "reposts": 154,
       "replies": 57,
       "quotes": 4,
@@ -110,7 +110,7 @@
       "author_name": "Bitcoin Magazine",
       "created_at": "2026-12-21T13:45:56Z",
       "text": "JUST IN: Bitwise says the quantum odds have flipped, with markets now pricing in a post-quantum Bitcoin upgrade by 2027 👀\n\n\"... this tangible progress should gradually remove the quantum risk premium that has weighed on Bitcoin since November.\" 🚀 https://t.co/Q0QEUukpgp",
-      "likes": 1115,
+      "likes": 1114,
       "reposts": 119,
       "replies": 68,
       "quotes": 6,
@@ -140,7 +140,7 @@
       "author_name": "Bitcoin Archive",
       "created_at": "2026-12-24T16:49:36Z",
       "text": "1.15M BTC MOVED OUT OF QUANTUM-EXPOSED KEYS, SAYS STRIVE\n\n• Total exposed down to 5.50M BTC\n\n• No protocol upgrade needed to start\n\n👉 Bitcoin is hardening ahead of time. https://t.co/H2TVDgqATL",
-      "likes": 936,
+      "likes": 935,
       "reposts": 79,
       "replies": 33,
       "quotes": 4,
@@ -687,10 +687,10 @@
       "author_name": "James Lavish",
       "created_at": "2026-12-29T21:47:31Z",
       "text": "Unfortunate fact: Bitcoiners can exclaim that banks, services, and other companies are currently being hacked while bitcoin remains untouched, all they want.  But the hard truth is that bitcoin price will not fully recover until there is a clear path to making the protocol ai and quantum proof. It likely will require a successful switchover, too.\n\nWhy? Relentless news stories daily, denouncing bitcoin and crypto as \"possibly\" being vulnerable to attacks right now. Truth or not, the damage has already been done and is being repeated over and over. And so, the vast majority of normal people outside the bitcoin bubble are too scared to own it right now. Period.",
-      "likes": 1094,
+      "likes": 1100,
       "reposts": 51,
-      "replies": 313,
-      "quotes": 30,
+      "replies": 318,
+      "quotes": 31,
       "topic_tags": []
     },
     {
