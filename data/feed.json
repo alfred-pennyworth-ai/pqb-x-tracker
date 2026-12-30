@@ -1,7 +1,7 @@
 {
   "sample": false,
   "schema_version": 1,
-  "updated_at": "2026-12-30T03:36:22Z",
+  "updated_at": "2026-12-30T04:01:35Z",
   "query_notes": "X search, no retweets: (bitcoin OR btc) + quantum/PQ terms (quantum, post-quantum, bip-360, bip-361, p2mr, shrincs, shrimps, qramp, checksigmux, tripwire, q-day, ml-dsa, sphincs, slh-dsa), relevancy-sorted over the last 14 days and recency-sorted over the last few hours, following result pages; plus relevancy search of major bitcoin/crypto accounts over the last 5 days, following result pages; engagement re-checked by id for existing posts; X news: bitcoin quantum. Engagement filter (Parker's rule): score = likes + 2*reposts + 2*quotes + replies, only posts with score >= 100 are included (no grace period for new posts); replies, other-chain quantum posts, and generic crypto-industry posts that do not concern Bitcoin are dropped; posts older than 14 days are dropped.",
   "posts": [
     {
@@ -11,7 +11,7 @@
       "author_name": "Watcher Guru",
       "created_at": "2026-12-20T19:13:33Z",
       "text": "JUST IN: Early Bitcoin contributor Adam Back says he thinks Satoshi Nakamoto will move his $BTC following quantum threats.\n\n\"The idea that he's dead or burned his keys, because lots of old coins didn't move - pure speculation.\" https://t.co/aGerI7XV1N",
-      "likes": 5988,
+      "likes": 5985,
       "reposts": 474,
       "replies": 571,
       "quotes": 219,
@@ -358,7 +358,7 @@
       "author_name": "Einstein 👑",
       "created_at": "2026-12-27T10:52:30Z",
       "text": "$269 BILLION IN BITCOIN REMAINS QUANTUM EXPOSED.\n\nOver the past 30 days, 1.77M BTC moved out of quantum vulnerable exposure, marking the largest monthly decline on record.\n\nYet 5.46M BTC remain potentially vulnerable, including coins attributed to Satoshi Nakamoto.\n\nQuantum computing may not be an immediate threat, but preparing Bitcoin for a post quantum future is becoming increasingly important.",
-      "likes": 585,
+      "likes": 584,
       "reposts": 36,
       "replies": 51,
       "quotes": 3,
@@ -674,7 +674,7 @@
       "author_name": "CoinDesk",
       "created_at": "2026-12-28T19:33:00Z",
       "text": "Bitcoin has gone into year-end down for the month six times in the past 13 years. It finished positive all six times, @Anchorage’s @dlawant tells @HorusHughes.\n\nHis read on this rally: a relief bounce until volumes and order book depth say otherwise.\n\nPlus: why he thinks the quantum shift will leave “a lot of people surprised at how safe Bitcoin is.”\n\n00:00 - Anchorage Digital’s David Lawant Joins CoinDesk Markets Outlook\n01:30 - Quantum, Rate Hikes and AI: The Themes Driving 2027\n04:51 - Santa Claus Rally or Relief Rally?\n06:50 - Why Uptober Keeps Disappointing\n08:44 - Black Swans Over Chart Patterns\n10:08 - Bitcoin’s New 60-Vol Regime\n14:32 - What the CME Basis Says About Institutions\n18:45 - Can Zcash’s Run Last?\n22:12 - Anchorage Locks Bitcoin in a Post-Quantum Address\n24:29 - Is the Bottom In?",
-      "likes": 93,
+      "likes": 94,
       "reposts": 21,
       "replies": 52,
       "quotes": 5,
@@ -720,9 +720,9 @@
       "author_name": "James Lavish",
       "created_at": "2026-12-29T21:47:31Z",
       "text": "Unfortunate fact: Bitcoiners can exclaim that banks, services, and other companies are currently being hacked while bitcoin remains untouched, all they want.  But the hard truth is that bitcoin price will not fully recover until there is a clear path to making the protocol ai and quantum proof. It likely will require a successful switchover, too.\n\nWhy? Relentless news stories daily, denouncing bitcoin and crypto as \"possibly\" being vulnerable to attacks right now. Truth or not, the damage has already been done and is being repeated over and over. And so, the vast majority of normal people outside the bitcoin bubble are too scared to own it right now. Period.",
-      "likes": 761,
+      "likes": 782,
       "reposts": 31,
-      "replies": 208,
+      "replies": 210,
       "quotes": 19,
       "topic_tags": []
     },
