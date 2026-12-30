@@ -1,7 +1,7 @@
 {
   "sample": false,
   "schema_version": 1,
-  "updated_at": "2026-12-30T20:33:51Z",
+  "updated_at": "2026-12-30T21:01:18Z",
   "query_notes": "X search, no retweets: (bitcoin OR btc) + quantum/PQ terms (quantum, post-quantum, bip-360, bip-361, p2mr, shrincs, shrimps, qramp, checksigmux, tripwire, q-day, ml-dsa, sphincs, slh-dsa), relevancy-sorted over the last 14 days and recency-sorted over the last few hours, following result pages; plus relevancy search of major bitcoin/crypto accounts over the last 5 days, following result pages; engagement re-checked by id for existing posts; X news: bitcoin quantum. Engagement filter (Parker's rule): score = likes + 2*reposts + 2*quotes + replies, only posts with score >= 100 are included (no grace period for new posts); replies, other-chain quantum posts, and generic crypto-industry posts that do not concern Bitcoin are dropped; posts older than 14 days are dropped.",
   "posts": [
     {
@@ -84,7 +84,7 @@
       "author_name": "Bitcoin Archive",
       "created_at": "2026-12-21T14:45:00Z",
       "text": "92% OF BITCOIN ON COINBASE IS NOW QUANTUM-SAFE\n\n• Remaining 8% to finish by Jan. 19, 2027 https://t.co/p3b7sfAZ7f",
-      "likes": 1352,
+      "likes": 1353,
       "reposts": 154,
       "replies": 57,
       "quotes": 4,
@@ -97,8 +97,8 @@
       "author_name": "Cointelegraph",
       "created_at": "2026-12-24T20:00:33Z",
       "text": "🔥 LATEST: Binance moves 506,000 $BTC to new addresses, cutting public key exposure from 81% to 21% amid quantum concerns, per CryptoQuant. https://t.co/FlvJhkUufW",
-      "likes": 1185,
-      "reposts": 86,
+      "likes": 1186,
+      "reposts": 87,
       "replies": 100,
       "quotes": 18,
       "topic_tags": []
@@ -672,7 +672,7 @@
       "author_name": "Ash Crypto",
       "created_at": "2026-12-22T20:59:35Z",
       "text": "Bitcoin pumped $2,000 and broke $47,000 after Anthropic published research on making Bitcoin safe from quantum attacks. https://t.co/XG4P1HrMK1",
-      "likes": 2819,
+      "likes": 2818,
       "reposts": 315,
       "replies": 166,
       "quotes": 22,
@@ -687,28 +687,11 @@
       "author_name": "James Lavish",
       "created_at": "2026-12-29T21:47:31Z",
       "text": "Unfortunate fact: Bitcoiners can exclaim that banks, services, and other companies are currently being hacked while bitcoin remains untouched, all they want.  But the hard truth is that bitcoin price will not fully recover until there is a clear path to making the protocol ai and quantum proof. It likely will require a successful switchover, too.\n\nWhy? Relentless news stories daily, denouncing bitcoin and crypto as \"possibly\" being vulnerable to attacks right now. Truth or not, the damage has already been done and is being repeated over and over. And so, the vast majority of normal people outside the bitcoin bubble are too scared to own it right now. Period.",
-      "likes": 1155,
+      "likes": 1159,
       "reposts": 53,
-      "replies": 338,
+      "replies": 340,
       "quotes": 34,
       "topic_tags": []
-    },
-    {
-      "id": "2133306104457171020",
-      "url": "https://x.com/jamesob/status/2133306104457171020",
-      "author_handle": "jamesob",
-      "author_name": "James O'Beirne",
-      "created_at": "2026-12-16T20:59:44Z",
-      "text": "Why no 521r in https://t.co/PtWVgmFQ4I?\n\nThe point of the proposal is to provide a minimum-viable set of changes to allow bitcoin to mitigate some kind of existential break to ECC, which seems to be the prevailing fear right now.\n\n“ECC vs. non-ECC” is a difference of category, not degree, and so diversifying along those lines has higher value and urgency than just bumping up the ECC size.\n\nP2MR is an idea older than Taproot that has obvious demonstrable value outside of the current discussion – nobody’s debating that. So the question is: what is the most suitable, vetted, non-ECC cryptosystem that could be chosen for a “minimum-viable diversification” away from ECC? I haven’t heard any answers aside from “SHRINCS.”\n\nIf the market, and indeed the current ruling class of Bitcoin developers, insist on a rushed change to Bitcoin on the basis of a possible deficiency in ECC, this seems to be the appropriate course of action.\n\nIt does not rule out additions now or in the future.",
-      "likes": 88,
-      "reposts": 20,
-      "replies": 14,
-      "quotes": 0,
-      "topic_tags": [
-        "p2mr",
-        "shrincs",
-        "signatures"
-      ]
     },
     {
       "id": "2135345202143404444",
