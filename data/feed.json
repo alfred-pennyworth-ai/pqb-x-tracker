@@ -1,7 +1,7 @@
 {
   "sample": false,
   "schema_version": 1,
-  "updated_at": "2026-12-30T05:04:18Z",
+  "updated_at": "2026-12-30T05:31:45Z",
   "query_notes": "X search, no retweets: (bitcoin OR btc) + quantum/PQ terms (quantum, post-quantum, bip-360, bip-361, p2mr, shrincs, shrimps, qramp, checksigmux, tripwire, q-day, ml-dsa, sphincs, slh-dsa), relevancy-sorted over the last 14 days and recency-sorted over the last few hours, following result pages; plus relevancy search of major bitcoin/crypto accounts over the last 5 days, following result pages; engagement re-checked by id for existing posts; X news: bitcoin quantum. Engagement filter (Parker's rule): score = likes + 2*reposts + 2*quotes + replies, only posts with score >= 100 are included (no grace period for new posts); replies, other-chain quantum posts, and generic crypto-industry posts that do not concern Bitcoin are dropped; posts older than 14 days are dropped.",
   "posts": [
     {
@@ -40,7 +40,7 @@
       "author_name": "Bitcoin Magazine",
       "created_at": "2026-12-21T16:00:57Z",
       "text": "JUST IN: Coinbase says 92% of the Bitcoin on its platform is now quantum-resistant, targeting 100% by January 19, 2027 🚀\n\nCSO Jeff Lunglhofer says “100% of our BTC cold wallets now use single-use keys...” 👏 https://t.co/FZIvsrv8XZ",
-      "likes": 2254,
+      "likes": 2253,
       "reposts": 274,
       "replies": 116,
       "quotes": 33,
@@ -361,6 +361,22 @@
       "topic_tags": []
     },
     {
+      "id": "2133130578882937336",
+      "url": "https://x.com/bitfinex/status/2133130578882937336",
+      "author_handle": "bitfinex",
+      "author_name": "Bitfinex",
+      "created_at": "2026-12-16T09:22:16Z",
+      "text": "SHRINCS is now BIP 363. \n\nThe post-quantum signature scheme is built on SHA-256, the hash function Bitcoin already relies on.\n\nIt is still a draft, and deploying it would need further proposals. \n\nNo timeline has been set.\n\nhttps://t.co/zM6bN4rwgW",
+      "likes": 177,
+      "reposts": 27,
+      "replies": 8,
+      "quotes": 1,
+      "topic_tags": [
+        "shrincs",
+        "signatures"
+      ]
+    },
+    {
       "id": "2136612964983615549",
       "url": "https://x.com/WuBlockchain/status/2136612964983615549",
       "author_handle": "WuBlockchain",
@@ -616,7 +632,7 @@
       "author_name": "Doctor Profit 🇨🇭",
       "created_at": "2026-12-23T05:55:49Z",
       "text": "$BTC: The most bullish narrative we have for Bitcoin is the development into a Quantum Resistant network. And this is what I’m talking about since ages, The swap from Standard encryption into BlockChain in all aspects. Wether it’s Tokenized FIAT or Stocks, it’s coming",
-      "likes": 2376,
+      "likes": 2377,
       "reposts": 95,
       "replies": 97,
       "quotes": 2,
@@ -703,9 +719,9 @@
       "author_name": "James Lavish",
       "created_at": "2026-12-29T21:47:31Z",
       "text": "Unfortunate fact: Bitcoiners can exclaim that banks, services, and other companies are currently being hacked while bitcoin remains untouched, all they want.  But the hard truth is that bitcoin price will not fully recover until there is a clear path to making the protocol ai and quantum proof. It likely will require a successful switchover, too.\n\nWhy? Relentless news stories daily, denouncing bitcoin and crypto as \"possibly\" being vulnerable to attacks right now. Truth or not, the damage has already been done and is being repeated over and over. And so, the vast majority of normal people outside the bitcoin bubble are too scared to own it right now. Period.",
-      "likes": 814,
-      "reposts": 33,
-      "replies": 221,
+      "likes": 832,
+      "reposts": 34,
+      "replies": 222,
       "quotes": 20,
       "topic_tags": []
     },
@@ -815,22 +831,6 @@
       "reposts": 41,
       "replies": 15,
       "quotes": 3,
-      "topic_tags": [
-        "shrincs",
-        "signatures"
-      ]
-    },
-    {
-      "id": "2133069880840560990",
-      "url": "https://x.com/scottmelker/status/2133069880840560990",
-      "author_handle": "scottmelker",
-      "author_name": "The Wolf Of All Streets",
-      "created_at": "2026-12-16T05:21:04Z",
-      "text": "BITCOIN $BTC POST-QUANTUM SIGNATURE SCHEME SHRINCS IS ASSIGNED BIP 363\n\nTHE HASH-BASED PROPOSAL REMAINS AN OPEN DRAFT IN THE BITCOIN BIPS REPOSITORY AND IS NOT YET PART OF THE PROTOCOL https://t.co/kcxZxcx5N8",
-      "likes": 190,
-      "reposts": 16,
-      "replies": 16,
-      "quotes": 0,
       "topic_tags": [
         "shrincs",
         "signatures"
