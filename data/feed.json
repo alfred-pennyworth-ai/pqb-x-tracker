@@ -1,7 +1,7 @@
 {
   "sample": false,
   "schema_version": 1,
-  "updated_at": "2026-12-31T22:06:38Z",
+  "updated_at": "2026-12-31T22:35:40Z",
   "query_notes": "X search, no retweets: (bitcoin OR btc) + quantum/PQ terms (quantum, post-quantum, bip-360, bip-361, p2mr, shrincs, shrimps, qramp, checksigmux, tripwire, q-day, ml-dsa, sphincs, slh-dsa), relevancy-sorted over the last 14 days and recency-sorted over the last few hours, following result pages; plus relevancy search of major bitcoin/crypto accounts over the last 5 days, following result pages; engagement re-checked by id for existing posts; X news: bitcoin quantum. Engagement filter (Parker's rule): score = likes + 2*reposts + 2*quotes + replies, only posts with score >= 100 are included (no grace period for new posts); replies, other-chain quantum posts, and generic crypto-industry posts that do not concern Bitcoin are dropped; posts older than 14 days are dropped.",
   "posts": [
     {
@@ -15,6 +15,19 @@
       "reposts": 472,
       "replies": 571,
       "quotes": 219,
+      "topic_tags": []
+    },
+    {
+      "id": "2133692887246258279",
+      "url": "https://x.com/AshCrypto/status/2133692887246258279",
+      "author_handle": "AshCrypto",
+      "author_name": "Ash Crypto",
+      "created_at": "2026-12-17T22:36:41Z",
+      "text": "BREAKING: Bitcoin developers just released a new cryptography upgrade called Waystone, the next step in making Bitcoin quantum-safe. https://t.co/dIJo9hi0Dt",
+      "likes": 2644,
+      "reposts": 269,
+      "replies": 100,
+      "quotes": 13,
       "topic_tags": []
     },
     {
@@ -53,7 +66,7 @@
       "author_name": "Bitcoin Magazine",
       "created_at": "2026-12-22T21:53:58Z",
       "text": "JUST IN: Bitcoin rips to $48,000 after Anthropic publishes Claude's research on Bitcoin's post-quantum upgrade proposal 🚀 https://t.co/yt0byGKctc",
-      "likes": 2028,
+      "likes": 2027,
       "reposts": 275,
       "replies": 104,
       "quotes": 37,
@@ -246,6 +259,23 @@
       ]
     },
     {
+      "id": "2133705861448999235",
+      "url": "https://x.com/dario_nakamoto/status/2133705861448999235",
+      "author_handle": "dario_nakamoto",
+      "author_name": "Dario Nakamoto⚡",
+      "created_at": "2026-12-17T23:28:14Z",
+      "text": "News in the Bitcoin cryptography proposal: Waystone!\n\nExtremely grateful they listened and dropped the tripwire completely.\n\nNo forced disabling of ECC at consensus. No forced SHRINCS backup branch. Opt-in disabling is pushed out to separate future discussions. That's a massive win for keeping paternalism out of Bitcoin's consensus rules.\n\nWaystone and Hashcover are now converging. Both agree on:\n- P2MR (bc1z)\n- SHRINCS (BIP-363)\n- No tripwire\n- Optional P-521 Schnorr (which the Hashcover side is slowly opening up to, at least I am)\n\nOnly two real differences are left:\n\n1. Standalone secp256k1: Waystone still bans standalone secp256k1 inside P2MR (only allowing it in hybrids)\n\n2. Explicit hybrids vs. primitives: Waystone adds 6 multiplexed key types (via a prefix byte), Hashcover puts the opcodes in the bag and lets devs use them as they wish.\n\nWe went from a divisive philosophical fight over consensus kill-switches to debating a couple of trade-offs.\n\nThis is how Bitcoin peer review is supposed to work. Onwards!",
+      "likes": 435,
+      "reposts": 39,
+      "replies": 18,
+      "quotes": 7,
+      "topic_tags": [
+        "p2mr",
+        "shrincs",
+        "signatures"
+      ]
+    },
+    {
       "id": "2134701711105167779",
       "url": "https://x.com/AlexesNakamoto/status/2134701711105167779",
       "author_handle": "AlexesNakamoto",
@@ -431,7 +461,7 @@
       "text": "Bitcoin is pumping after devs confirm they can make BTC quantum resistant without freezing coins or blocking transactions. https://t.co/1gDpoZAcBp",
       "likes": 2619,
       "reposts": 270,
-      "replies": 138,
+      "replies": 139,
       "quotes": 14,
       "topic_tags": [
         "freeze"
@@ -444,7 +474,7 @@
       "author_name": "The Wolf Of All Streets",
       "created_at": "2026-12-23T12:56:09Z",
       "text": "AI was supposed to break Bitcoin.\n\nClaude just reviewed Bitcoin's proposed quantum upgrade, reporting a proof of a conjecture dating back to 2019.\n\nAI is helping defend Bitcoin.\n\nRead today's Wolf Den:\nhttps://t.co/D9UBHM0Njr https://t.co/KbIo58mN3Z",
-      "likes": 170,
+      "likes": 169,
       "reposts": 16,
       "replies": 20,
       "quotes": 1,
@@ -647,8 +677,8 @@
       "author_name": "Ash Crypto",
       "created_at": "2026-12-30T21:27:46Z",
       "text": "BREAKING: Bitcoin developers just found a way to make $BTC quantum-resistant without freezing coins.\n\nThis is super bullish for Crypto. https://t.co/R49K2eqHuu",
-      "likes": 7514,
-      "reposts": 748,
+      "likes": 7535,
+      "reposts": 750,
       "replies": 260,
       "quotes": 90,
       "topic_tags": [
@@ -662,7 +692,7 @@
       "author_name": "The Wolf Of All Streets",
       "created_at": "2026-12-24T02:13:06Z",
       "text": "JUST IN: GEMINI COMPLETES POST-QUANTUM MIGRATION WITH 99.87% OF ITS BITCOIN $BTC AND UTXO ASSETS IN UNEXPOSED-KEY ADDRESSES\n\nTHE MIGRATION COVERS BTC, ZEC, DOGE, LTC AND BCH TO REDUCE RISK IF ELLIPTIC-CURVE CRYPTOGRAPHY WEAKENS",
-      "likes": 133,
+      "likes": 132,
       "reposts": 9,
       "replies": 9,
       "quotes": 0,
@@ -705,7 +735,7 @@
       "author_name": "Adam Back",
       "created_at": "2026-12-30T21:17:22Z",
       "text": "predicated SHRINCS https://t.co/MC5Ws8W92j (name from predicated ARM32 CPU opcodes). another potential building block which may simplify, address some concerns, and has wider compatibility with more output types if desired.\nTL;DR like being able to convert 256k1 OR SHRINCS to 256k1 AND SHRINCS via a soft-fork organized after the bellstone rings on 192k1.",
-      "likes": 591,
+      "likes": 590,
       "reposts": 70,
       "replies": 46,
       "quotes": 4,
@@ -851,26 +881,6 @@
       ]
     },
     {
-      "id": "2133689015748682199",
-      "url": "https://x.com/fanquake/status/2133689015748682199",
-      "author_handle": "fanquake",
-      "author_name": "Michael Ford",
-      "created_at": "2026-12-17T22:21:18Z",
-      "text": "An update on our Bitcoin cryptography upgrade proposal: https://t.co/SBQAThHWYh.\n\nThanks to everyone who commented on our earlier proposal thread, and related discussions on the need for upgrading, leaf types, and expected disabling. Based on the feedback, we have made a number of changes to the proposal, which we now call Waystone.\n\nTripwire\n\nThe most important change is the removal of Tripwire and expected disabling. Our initial goal was to aggressively avoid a long-term dependency on secp521r1’s (aka P-521’s) security assumption by building in a disabling through a NUMS-spend tripwire. We received a lot of push-back on this approach, and a migration like this cannot go anywhere without consensus and adoption, so we are dropping that aspect.\n\nThat means backup SHRINCS branches will no longer be required, though they will still be recommended. This is a change in focus: it prioritizes the ease of adoption of secp521r1 (optionally combined with secp256k1), at the expense of complicating a potential future migration to even stronger cryptography. Very recent developments that bring into question the security of smaller elliptic curves justify that prioritization.\n\nAn opt-in Tripwire feature may still be useful, but unlike the earlier approach that would have covered all secp521r1 use (except when paired with SHRINCS), this doesn’t require being part of the same proposal and can be discussed separately, or could even be added later through a separate consensus change. For example, a new leaf type could be added with similar semantics to the leaf type discussed below, except opting in to the Tripwire, while the initial leaf type would remain unencumbered. It also opens the door to exploring alternative forms of opting in to disabling, for example through Miner Lockdown, or the SCRAM idea that allows explicitly identifying a lockdown trigger UTXO. Thus, in the interest of making progress on the core proposal itself, we drop Tripwire entirely from it.\n\nProposal\n\nConcretely, the resulting proposal is the addition of a P2MR output type (as in BIP-0360), with one leaf type for its script leaves. Its semantics match those of BIP-0342, with the exact same opcodes, including OP_CHECKSIG, OP_CHECKSIGVERIFY and OP_CHECKSIGADD. However, all public keys get a prefix byte (as in the CHECKSIGMUX proposal) that selects the public key type (secp256k1, secp521r1, or SHRINCS), or hybrid combinations thereof. The stack size limits are changed to deal with bigger SHRINCS signatures, but only for certain opcodes.\n\nThe supported public key type combinations are:\n\n    A secp521r1 (aka P-521) Schnorr-based signature scheme with 66 byte pubkeys and 131 byte signatures.\n    SHRINCS signatures with 48 byte pubkeys and stateless signatures of 5777 bytes, or stateful signatures ranging from 548 to 4615 bytes.\n    A hybrid, whose public keys and signatures are a concatenation of those of (1) and (2) above, where the SHRINCS signature also covers the secp521r1 signature (to achieve nonmalleability as long a SHRINCS is nonmalleable).\n    Variants of (1), (2), and (3) above with a secp256k1 BIP-0340 public key and signature added to obtain additive security with what exists today.\n\nThis does not include an option for standalone secp256k1. We strongly feel that a proposal whose explicit purpose is introducing stronger cryptography to Bitcoin would fail at its goal if broad adoption of it would still not reduce reliance on 256-bit ECC. Further, it is useful to be able to observe on chain what funds have actually moved to the stronger cryptographic assumptions. Specifically, it means that any address starting with “bc1z” will mean “safe against a weakened secp256k1”.\n\nRationale\n\nWhy secp521r1 (aka P-521)?\n\nSecp521r1 is the largest standardized prime-field elliptic curve. Using a standardized curve reduces migration friction, which is critical to its success. Recent discoveries revealed the origins of the curve’s parameters, making it exceedingly unlikely they were chosen with intentional weaknesses.\n\nWhy not secp384r1 (aka P-384) instead?\n\nOnce relied upon, it is very hard to remove security assumptions from Bitcoin. We would rather err on the side of safety to reduce the likelihood of another migration in the short term. Given recent concerns about the security of elliptic curve cryptography, we believe the additional security margin offered by secp521r1 is warranted.\n\nWhy have explicit hybridized key types?\n\nWhile it is possible to emulate hybridization inside the scripting language (e.g., though separate opcodes per signature scheme, or just having pubkey prefix bytes for individual schemes), this has a number of downsides. Explicit hybrids avoid signature-malleability concerns for the weaker signature types if they were to become broken. It also provides for fewer changes when porting existing logic to the new output types, making migration faster and more intuitive.\n\nWhy not ML-DSA or other standardized post-quantum cryptography?\n\nThe recent breakthrough in lattice-based cryptography, and other non-hash-based post-quantum cryptographic systems’ relative youth, drives some concern that particular parameters we pick today might not be considered secure in the future. While we believe it will likely make sense to add other post-quantum cryptographic systems to Bitcoin in the future, picking a system and parameters for it today that we expect to be secure long into the future feels impractical, especially on a compressed timeline.\n\nWhy SHRINCS?\n\nSHRINCS is hash-based: it is designed so that its security rests only on SHA256, which Bitcoin already depends on in fundamental ways. It produces up to 5,777-byte signatures, compared with 7,856 bytes for SLH-DSA-SHA2-128s. Signing and verification of this path matches FIPS 205 standardized algorithms. Signers that can reliably manage state, can use an optimized signing path that produces signatures as small as 548 bytes.\n\nWhy a P2MR construction instead of a Taproot construction?\n\nThe design of Segwit forbids non-segwit outputs from having witness data and witness programs are limited to 40 bytes. As we intend not to offer secp256k1 signatures in this output type, a Taproot construction is not feasible. Using longer witness programs would either require a hardfork or new segwit-like soft fork including a new wtxid format, new P2P messages, transaction serialization, and more.\n\nWhat about ECDSA?\n\nWe considered including an option for ECDSA as well for increased compatibility with existing hardware and libraries. The benefits of this seem limited however, as implementations will almost certainly want support for key derivation too (like BIP-0032), which will inevitably be custom. Further, preliminary benchmarking shows that ECDSA validation is significantly slower than Schnorr. Thus the benefits do not weigh up against the complexity of another signature type in consensus.\n\nImplementations can still benefit greatly from existing libraries (often ones they already use for secp256k1) supporting secp521r1 already, even if that requires adding Schnorr and key derivation on top.\n\nWhy the name “Waystone”?\n\nA waystone is a stone by a road that marks the route and how far you have come. We are taking one step on Bitcoin’s path to stronger cryptography, but it is likely not the last.",
-      "likes": 341,
-      "reposts": 71,
-      "replies": 26,
-      "quotes": 13,
-      "topic_tags": [
-        "p2mr",
-        "bip-360",
-        "shrincs",
-        "tripwire",
-        "checksigmux",
-        "signatures"
-      ]
-    },
-    {
       "id": "2134780304980414718",
       "url": "https://x.com/scottmelker/status/2134780304980414718",
       "author_handle": "scottmelker",
@@ -980,7 +990,7 @@
       "author_name": "The Wolf Of All Streets",
       "created_at": "2026-12-30T23:19:16Z",
       "text": "BITCOIN $BTC DEVELOPERS PUBLISH DRAFT BIPS FOR THE WAYSTONE POST-QUANTUM UPGRADE AFTER A COMPROMISE WITH A RIVAL PLAN, RULING OUT ANY COIN FREEZES",
-      "likes": 285,
+      "likes": 286,
       "reposts": 17,
       "replies": 26,
       "quotes": 1,
