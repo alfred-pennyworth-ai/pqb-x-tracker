@@ -1,7 +1,7 @@
 {
   "sample": false,
   "schema_version": 1,
-  "updated_at": "2026-12-31T16:34:31Z",
+  "updated_at": "2026-12-31T17:35:55Z",
   "query_notes": "X search, no retweets: (bitcoin OR btc) + quantum/PQ terms (quantum, post-quantum, bip-360, bip-361, p2mr, shrincs, shrimps, qramp, checksigmux, tripwire, q-day, ml-dsa, sphincs, slh-dsa), relevancy-sorted over the last 14 days and recency-sorted over the last few hours, following result pages; plus relevancy search of major bitcoin/crypto accounts over the last 5 days, following result pages; engagement re-checked by id for existing posts; X news: bitcoin quantum. Engagement filter (Parker's rule): score = likes + 2*reposts + 2*quotes + replies, only posts with score >= 100 are included (no grace period for new posts); replies, other-chain quantum posts, and generic crypto-industry posts that do not concern Bitcoin are dropped; posts older than 14 days are dropped.",
   "posts": [
     {
@@ -11,7 +11,7 @@
       "author_name": "Watcher Guru",
       "created_at": "2026-12-20T19:13:33Z",
       "text": "JUST IN: Early Bitcoin contributor Adam Back says he thinks Satoshi Nakamoto will move his $BTC following quantum threats.\n\n\"The idea that he's dead or burned his keys, because lots of old coins didn't move - pure speculation.\" https://t.co/aGerI7XV1N",
-      "likes": 5980,
+      "likes": 5981,
       "reposts": 473,
       "replies": 571,
       "quotes": 219,
@@ -69,7 +69,7 @@
       "author_name": "Bitcoin Magazine",
       "created_at": "2026-12-20T20:06:07Z",
       "text": "JUST IN: Michael Saylor lays out his rules for any post-quantum Bitcoin upgrade:\n\n• Options, not requirements • No hard forks • No forcing anyone to move coins • Upgrades as insurance\n\n\"There is no reason to rush post-quantum cryptography into Bitcoin.\" https://t.co/EGx2xAud39",
-      "likes": 1435,
+      "likes": 1434,
       "reposts": 171,
       "replies": 122,
       "quotes": 18,
@@ -261,6 +261,23 @@
       ]
     },
     {
+      "id": "2133618400983499028",
+      "url": "https://x.com/Stacks/status/2133618400983499028",
+      "author_handle": "Stacks",
+      "author_name": "stacks.btc",
+      "created_at": "2026-12-17T17:40:42Z",
+      "text": "New: what's ahead for Stacks in 2027\n\nBitcoin started earning Bitcoin in 2026: 2,780 BTC staked with Stacks in the first 4 months.\n\nIn 2027, Stacks targets the rest of Bitcoin capital markets on STX: open staking, borrowing against staked BTC, quantum security, and more ⬇️\n\nThe Stacks roadmap opens staking to more individuals, builds new uses on top of staked BTC, and raises the security and privacy bar that institutions and individuals need. It follows a first phase in which UTXO Management (Nakamoto Inc.), HashKey Cloud, 21shares, Bullish and other institutions staked BTC, and Circle's USDCx, BitGo, Fireblocks and others integrated with Stacks.\n\n1. Open access to staking (PoX-6)\n\nSelf-custodial staking runs on a whitelist today, and the first staking cycles proved the demand. The planned upgrade opens it to anyone through an open auction, targeted for 2027. Every BTC holder can bid using STX, and the BTC stays in the holder's own timelock on the Bitcoin L1.\n\n2. Borrowing against staked BTC\n\nStacks Labs is building out a way to borrow stablecoins against staked BTC. Until now, borrowing against Bitcoin has meant handing custody to a lender. Here, the BTC stays in the holder's own timelock on the Bitcoin L1 and keeps earning BTC while it backs the loan.\n\n3. Quantum security\n\nInstitutions holding BTC are already asking how onchain assets stay safe once quantum computers can break today's signatures. On Stacks, the first sBTC transfer under a post-quantum signature has gone through on mainnet, and post-quantum block authorization plus an opt-in vault for holders are targeted for April 2027. Bitcoin's own upgrade is a separate track, and Stacks contributors are sharing tested research toward it.\n\n4. Compliant privacy\n\nInstitutions can't run treasury, trading or payments on a ledger where competitors see every move. Shielded transfers with selective disclosure, built on sBTC, keep activity private while staying open to auditors and regulators. An R&D focus for H2 2027.\n\n5. 100x throughput\n\nStacks is working toward roughly 100x sustained throughput. The first capacity upgrade shipped in 2026, and further upgrades are planned for 2027. More capacity lets more trading, lending and payments settle on Stacks.\n\n6. The AI software factory\n\nStacks Labs builds with an AI software factory, where agents write and test code and engineers review every change. That shortens the time it takes for staking, borrowing and security upgrades to ship.\n\nWhere STX fits\n\nEverything in this plan runs through one asset: STX. Staked BTC needs STX locked beside it, at a current 5% of its value, so every 1,000 BTC staked locks STX worth 50 BTC. Under PoX-6, STX bids decide how much BTC can be staked. Loans against staked BTC build on that same capacity, and every trade, loan and payment on Stacks pays its fees in STX.\n\nFull 2027 outlook in the first reply ⬇️",
+      "likes": 198,
+      "reposts": 54,
+      "replies": 50,
+      "quotes": 11,
+      "topic_tags": [
+        "signatures",
+        "q-day",
+        "research"
+      ]
+    },
+    {
       "id": "2135140834693525991",
       "url": "https://x.com/Cointelegraph/status/2135140834693525991",
       "author_handle": "Cointelegraph",
@@ -388,7 +405,7 @@
       "text": "CZ: AI and Quantum Computing Will Eventually Kill Bitcoin If It Stops Upgrading\n\nBinance founder Changpeng Zhao (CZ)@cz_binance   said in a November 28 interview with New Era Finance Podcast that AI and quantum computing are not enemies of the crypto industry. While they could break existing encryption methods or solve previously difficult mathematical problems, technological advances could also lead to better cryptographic solutions. \n\nCZ argued that if Bitcoin stops upgrading, AI and quantum computing could eventually make it obsolete. However, if the community continues to support upgrades, Bitcoin could become increasingly secure. He emphasized that new technologies tend to replace outdated versions rather than destroy entire industries. With greater computing power and advances in mathematical research, future cryptographic systems could be more secure than today's.",
       "likes": 127,
       "reposts": 16,
-      "replies": 56,
+      "replies": 57,
       "quotes": 11,
       "topic_tags": [
         "research"
@@ -429,9 +446,9 @@
       "author_name": "Ash Crypto",
       "created_at": "2026-12-30T21:51:11Z",
       "text": "Bitcoin is pumping after devs confirm they can make BTC quantum resistant without freezing coins or blocking transactions. https://t.co/1gDpoZAcBp",
-      "likes": 2582,
-      "reposts": 267,
-      "replies": 137,
+      "likes": 2592,
+      "reposts": 270,
+      "replies": 138,
       "quotes": 14,
       "topic_tags": [
         "freeze"
@@ -647,9 +664,9 @@
       "author_name": "Ash Crypto",
       "created_at": "2026-12-30T21:27:46Z",
       "text": "BREAKING: Bitcoin developers just found a way to make $BTC quantum-resistant without freezing coins.\n\nThis is super bullish for Crypto. https://t.co/R49K2eqHuu",
-      "likes": 7254,
-      "reposts": 721,
-      "replies": 248,
+      "likes": 7319,
+      "reposts": 733,
+      "replies": 253,
       "quotes": 86,
       "topic_tags": [
         "freeze"
@@ -705,9 +722,9 @@
       "author_name": "Adam Back",
       "created_at": "2026-12-30T21:17:22Z",
       "text": "predicated SHRINCS https://t.co/MC5Ws8W92j (name from predicated ARM32 CPU opcodes). another potential building block which may simplify, address some concerns, and has wider compatibility with more output types if desired.\nTL;DR like being able to convert 256k1 OR SHRINCS to 256k1 AND SHRINCS via a soft-fork organized after the bellstone rings on 192k1.",
-      "likes": 563,
-      "reposts": 64,
-      "replies": 45,
+      "likes": 573,
+      "reposts": 65,
+      "replies": 46,
       "quotes": 4,
       "topic_tags": [
         "shrincs",
@@ -737,7 +754,7 @@
       "author_name": "Ash Crypto",
       "created_at": "2026-12-22T20:59:35Z",
       "text": "Bitcoin pumped $2,000 and broke $47,000 after Anthropic published research on making Bitcoin safe from quantum attacks. https://t.co/XG4P1HrMK1",
-      "likes": 2820,
+      "likes": 2819,
       "reposts": 315,
       "replies": 166,
       "quotes": 22,
@@ -752,7 +769,7 @@
       "author_name": "James Lavish",
       "created_at": "2026-12-29T21:47:31Z",
       "text": "Unfortunate fact: Bitcoiners can exclaim that banks, services, and other companies are currently being hacked while bitcoin remains untouched, all they want.  But the hard truth is that bitcoin price will not fully recover until there is a clear path to making the protocol ai and quantum proof. It likely will require a successful switchover, too.\n\nWhy? Relentless news stories daily, denouncing bitcoin and crypto as \"possibly\" being vulnerable to attacks right now. Truth or not, the damage has already been done and is being repeated over and over. And so, the vast majority of normal people outside the bitcoin bubble are too scared to own it right now. Period.",
-      "likes": 1245,
+      "likes": 1247,
       "reposts": 59,
       "replies": 363,
       "quotes": 37,
@@ -765,9 +782,9 @@
       "author_name": "Bull Theory",
       "created_at": "2026-12-30T21:20:58Z",
       "text": "BREAKING: Bitcoin developers just cleared a major roadblock in $BTC’s quantum-security upgrade.\n\nIt future-proofs the network without freezing coins, blocking transactions, or breaking today’s wallets. https://t.co/PTPmxFcTP1",
-      "likes": 2531,
-      "reposts": 237,
-      "replies": 104,
+      "likes": 2539,
+      "reposts": 238,
+      "replies": 107,
       "quotes": 35,
       "topic_tags": [
         "freeze"
@@ -808,7 +825,7 @@
       "author_name": "Bitcoin News",
       "created_at": "2026-12-31T00:31:33Z",
       "text": "🚨 BITCOIN DEVELOPERS CLOSE IN ON CONSENSUS OVER CRYPTOGRAPHIC UPGRADE\n\nAfter weeks of debate, the developers behind Waystone have agreed to preserve the option of using Bitcoin’s existing secp256k1 cryptography on its own in a proposed new address type.\n\nThe decision brings Waystone and the competing Hashstone proposal into much closer alignment. Both now broadly agree on introducing:\n\n- P2MR, a new address type that keeps public keys hidden on-chain until spending.\n\n- SHRINCS, a hash-based signature scheme designed to resist quantum attacks.\n\n- P-521, a larger elliptic curve offering a greater security margin against classical attacks.\n\nThe central disagreement was never whether stronger cryptography should be made available, but whether users should be required to adopt it when using the new address type.\n\nHashstone developers argued that restricting secp256k1 without evidence of a practical break was unnecessary and that the choice should remain with users and wallet developers.\n\nThe Waystone team has now conceded that imposing such a restriction would lack the broad agreement needed for a consensus change. \n\nIt still strongly recommends adopting stronger cryptography in new wallets, citing the accelerating pace of AI-assisted mathematical discoveries, while acknowledging that no known attack has practically broken secp256k1.\n\nBitcoin developer James O’Beirne welcomed the compromise but criticized what he sees as a concentration of influence among established Bitcoin Core developers and their funding organizations.\n\nHe nevertheless described the outcome as bullish for Bitcoin, arguing that independent groups of developers have demonstrated their ability to meaningfully shape the protocol’s technical direction.\n\n“In the same way that the world is becoming multipolar, so too is bitcoin development,” O’Beirne said.\n\nThe Waystone group has published three draft Bitcoin Improvement Proposals detailing the proposed changes. Further review, testing and broader community agreement are still required before any upgrade can be activated.",
-      "likes": 120,
+      "likes": 122,
       "reposts": 21,
       "replies": 8,
       "quotes": 6,
@@ -963,7 +980,7 @@
       "author_name": "Bitcoin News",
       "created_at": "2026-12-30T21:11:54Z",
       "text": "ADAM BACK OFFERS A MIDDLE PATH IN BITCOIN'S QUANTUM DEBATE\n\nKeep today's secp256k1 keys in the new P2MR output, and let holders opt in to retiring them, with an automatic switch to SHRINCS.\n\nWhere it leaves Waystone vs Hashstone 👇\n\nhttps://t.co/WqPvvmhUZa",
-      "likes": 214,
+      "likes": 216,
       "reposts": 22,
       "replies": 13,
       "quotes": 2,
@@ -980,7 +997,7 @@
       "author_name": "The Wolf Of All Streets",
       "created_at": "2026-12-30T23:19:16Z",
       "text": "BITCOIN $BTC DEVELOPERS PUBLISH DRAFT BIPS FOR THE WAYSTONE POST-QUANTUM UPGRADE AFTER A COMPROMISE WITH A RIVAL PLAN, RULING OUT ANY COIN FREEZES",
-      "likes": 265,
+      "likes": 270,
       "reposts": 16,
       "replies": 25,
       "quotes": 1,
