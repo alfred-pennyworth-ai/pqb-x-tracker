@@ -1,7 +1,7 @@
 {
   "sample": false,
   "schema_version": 1,
-  "updated_at": "2026-12-31T19:39:57Z",
+  "updated_at": "2026-12-31T20:07:25Z",
   "query_notes": "X search, no retweets: (bitcoin OR btc) + quantum/PQ terms (quantum, post-quantum, bip-360, bip-361, p2mr, shrincs, shrimps, qramp, checksigmux, tripwire, q-day, ml-dsa, sphincs, slh-dsa), relevancy-sorted over the last 14 days and recency-sorted over the last few hours, following result pages; plus relevancy search of major bitcoin/crypto accounts over the last 5 days, following result pages; engagement re-checked by id for existing posts; X news: bitcoin quantum. Engagement filter (Parker's rule): score = likes + 2*reposts + 2*quotes + replies, only posts with score >= 100 are included (no grace period for new posts); replies, other-chain quantum posts, and generic crypto-industry posts that do not concern Bitcoin are dropped; posts older than 14 days are dropped.",
   "posts": [
     {
@@ -429,7 +429,7 @@
       "author_name": "Ash Crypto",
       "created_at": "2026-12-30T21:51:11Z",
       "text": "Bitcoin is pumping after devs confirm they can make BTC quantum resistant without freezing coins or blocking transactions. https://t.co/1gDpoZAcBp",
-      "likes": 2601,
+      "likes": 2604,
       "reposts": 270,
       "replies": 138,
       "quotes": 14,
@@ -647,10 +647,10 @@
       "author_name": "Ash Crypto",
       "created_at": "2026-12-30T21:27:46Z",
       "text": "BREAKING: Bitcoin developers just found a way to make $BTC quantum-resistant without freezing coins.\n\nThis is super bullish for Crypto. https://t.co/R49K2eqHuu",
-      "likes": 7417,
-      "reposts": 743,
+      "likes": 7432,
+      "reposts": 746,
       "replies": 259,
-      "quotes": 89,
+      "quotes": 90,
       "topic_tags": [
         "freeze"
       ]
@@ -705,7 +705,7 @@
       "author_name": "Adam Back",
       "created_at": "2026-12-30T21:17:22Z",
       "text": "predicated SHRINCS https://t.co/MC5Ws8W92j (name from predicated ARM32 CPU opcodes). another potential building block which may simplify, address some concerns, and has wider compatibility with more output types if desired.\nTL;DR like being able to convert 256k1 OR SHRINCS to 256k1 AND SHRINCS via a soft-fork organized after the bellstone rings on 192k1.",
-      "likes": 585,
+      "likes": 587,
       "reposts": 69,
       "replies": 46,
       "quotes": 4,
@@ -808,7 +808,7 @@
       "author_name": "Bitcoin News",
       "created_at": "2026-12-31T00:31:33Z",
       "text": "🚨 BITCOIN DEVELOPERS CLOSE IN ON CONSENSUS OVER CRYPTOGRAPHIC UPGRADE\n\nAfter weeks of debate, the developers behind Waystone have agreed to preserve the option of using Bitcoin’s existing secp256k1 cryptography on its own in a proposed new address type.\n\nThe decision brings Waystone and the competing Hashstone proposal into much closer alignment. Both now broadly agree on introducing:\n\n- P2MR, a new address type that keeps public keys hidden on-chain until spending.\n\n- SHRINCS, a hash-based signature scheme designed to resist quantum attacks.\n\n- P-521, a larger elliptic curve offering a greater security margin against classical attacks.\n\nThe central disagreement was never whether stronger cryptography should be made available, but whether users should be required to adopt it when using the new address type.\n\nHashstone developers argued that restricting secp256k1 without evidence of a practical break was unnecessary and that the choice should remain with users and wallet developers.\n\nThe Waystone team has now conceded that imposing such a restriction would lack the broad agreement needed for a consensus change. \n\nIt still strongly recommends adopting stronger cryptography in new wallets, citing the accelerating pace of AI-assisted mathematical discoveries, while acknowledging that no known attack has practically broken secp256k1.\n\nBitcoin developer James O’Beirne welcomed the compromise but criticized what he sees as a concentration of influence among established Bitcoin Core developers and their funding organizations.\n\nHe nevertheless described the outcome as bullish for Bitcoin, arguing that independent groups of developers have demonstrated their ability to meaningfully shape the protocol’s technical direction.\n\n“In the same way that the world is becoming multipolar, so too is bitcoin development,” O’Beirne said.\n\nThe Waystone group has published three draft Bitcoin Improvement Proposals detailing the proposed changes. Further review, testing and broader community agreement are still required before any upgrade can be activated.",
-      "likes": 125,
+      "likes": 126,
       "reposts": 21,
       "replies": 8,
       "quotes": 6,
@@ -963,7 +963,7 @@
       "author_name": "Bitcoin News",
       "created_at": "2026-12-30T21:11:54Z",
       "text": "ADAM BACK OFFERS A MIDDLE PATH IN BITCOIN'S QUANTUM DEBATE\n\nKeep today's secp256k1 keys in the new P2MR output, and let holders opt in to retiring them, with an automatic switch to SHRINCS.\n\nWhere it leaves Waystone vs Hashstone 👇\n\nhttps://t.co/WqPvvmhUZa",
-      "likes": 228,
+      "likes": 229,
       "reposts": 22,
       "replies": 14,
       "quotes": 2,
