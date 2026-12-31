@@ -1,7 +1,7 @@
 {
   "sample": false,
   "schema_version": 1,
-  "updated_at": "2026-12-31T12:08:25Z",
+  "updated_at": "2026-12-31T12:32:02Z",
   "query_notes": "X search, no retweets: (bitcoin OR btc) + quantum/PQ terms (quantum, post-quantum, bip-360, bip-361, p2mr, shrincs, shrimps, qramp, checksigmux, tripwire, q-day, ml-dsa, sphincs, slh-dsa), relevancy-sorted over the last 14 days and recency-sorted over the last few hours, following result pages; plus relevancy search of major bitcoin/crypto accounts over the last 5 days, following result pages; engagement re-checked by id for existing posts; X news: bitcoin quantum. Engagement filter (Parker's rule): score = likes + 2*reposts + 2*quotes + replies, only posts with score >= 100 are included (no grace period for new posts); replies, other-chain quantum posts, and generic crypto-industry posts that do not concern Bitcoin are dropped; posts older than 14 days are dropped.",
   "posts": [
     {
@@ -429,8 +429,8 @@
       "author_name": "Ash Crypto",
       "created_at": "2026-12-30T21:51:11Z",
       "text": "Bitcoin is pumping after devs confirm they can make BTC quantum resistant without freezing coins or blocking transactions. https://t.co/1gDpoZAcBp",
-      "likes": 2496,
-      "reposts": 243,
+      "likes": 2518,
+      "reposts": 253,
       "replies": 135,
       "quotes": 14,
       "topic_tags": [
@@ -647,10 +647,10 @@
       "author_name": "Ash Crypto",
       "created_at": "2026-12-30T21:27:46Z",
       "text": "BREAKING: Bitcoin developers just found a way to make $BTC quantum-resistant without freezing coins.\n\nThis is super bullish for Crypto. https://t.co/R49K2eqHuu",
-      "likes": 6842,
-      "reposts": 691,
-      "replies": 231,
-      "quotes": 83,
+      "likes": 6888,
+      "reposts": 694,
+      "replies": 232,
+      "quotes": 84,
       "topic_tags": [
         "freeze"
       ]
@@ -705,7 +705,7 @@
       "author_name": "Adam Back",
       "created_at": "2026-12-30T21:17:22Z",
       "text": "predicated SHRINCS https://t.co/MC5Ws8W92j (name from predicated ARM32 CPU opcodes). another potential building block which may simplify, address some concerns, and has wider compatibility with more output types if desired.\nTL;DR like being able to convert 256k1 OR SHRINCS to 256k1 AND SHRINCS via a soft-fork organized after the bellstone rings on 192k1.",
-      "likes": 529,
+      "likes": 531,
       "reposts": 60,
       "replies": 45,
       "quotes": 4,
@@ -737,7 +737,7 @@
       "author_name": "Ash Crypto",
       "created_at": "2026-12-22T20:59:35Z",
       "text": "Bitcoin pumped $2,000 and broke $47,000 after Anthropic published research on making Bitcoin safe from quantum attacks. https://t.co/XG4P1HrMK1",
-      "likes": 2818,
+      "likes": 2819,
       "reposts": 315,
       "replies": 166,
       "quotes": 22,
@@ -752,7 +752,7 @@
       "author_name": "James Lavish",
       "created_at": "2026-12-29T21:47:31Z",
       "text": "Unfortunate fact: Bitcoiners can exclaim that banks, services, and other companies are currently being hacked while bitcoin remains untouched, all they want.  But the hard truth is that bitcoin price will not fully recover until there is a clear path to making the protocol ai and quantum proof. It likely will require a successful switchover, too.\n\nWhy? Relentless news stories daily, denouncing bitcoin and crypto as \"possibly\" being vulnerable to attacks right now. Truth or not, the damage has already been done and is being repeated over and over. And so, the vast majority of normal people outside the bitcoin bubble are too scared to own it right now. Period.",
-      "likes": 1236,
+      "likes": 1235,
       "reposts": 58,
       "replies": 360,
       "quotes": 37,
@@ -765,9 +765,9 @@
       "author_name": "Bull Theory",
       "created_at": "2026-12-30T21:20:58Z",
       "text": "BREAKING: Bitcoin developers just cleared a major roadblock in $BTC’s quantum-security upgrade.\n\nIt future-proofs the network without freezing coins, blocking transactions, or breaking today’s wallets. https://t.co/PTPmxFcTP1",
-      "likes": 2466,
-      "reposts": 231,
-      "replies": 99,
+      "likes": 2470,
+      "reposts": 232,
+      "replies": 100,
       "quotes": 35,
       "topic_tags": [
         "freeze"
@@ -963,7 +963,7 @@
       "author_name": "Bitcoin News",
       "created_at": "2026-12-30T21:11:54Z",
       "text": "ADAM BACK OFFERS A MIDDLE PATH IN BITCOIN'S QUANTUM DEBATE\n\nKeep today's secp256k1 keys in the new P2MR output, and let holders opt in to retiring them, with an automatic switch to SHRINCS.\n\nWhere it leaves Waystone vs Hashstone 👇\n\nhttps://t.co/WqPvvmhUZa",
-      "likes": 188,
+      "likes": 191,
       "reposts": 22,
       "replies": 12,
       "quotes": 2,
@@ -980,7 +980,7 @@
       "author_name": "The Wolf Of All Streets",
       "created_at": "2026-12-30T23:19:16Z",
       "text": "BITCOIN $BTC DEVELOPERS PUBLISH DRAFT BIPS FOR THE WAYSTONE POST-QUANTUM UPGRADE AFTER A COMPROMISE WITH A RIVAL PLAN, RULING OUT ANY COIN FREEZES",
-      "likes": 250,
+      "likes": 253,
       "reposts": 15,
       "replies": 25,
       "quotes": 1,
@@ -1020,6 +1020,13 @@
     }
   ],
   "news": [
+    {
+      "title": "Bitcoin Surges Past $51,000 on Quantum Security Progress",
+      "url": "https://x.com/i/trending/2138610997468520652",
+      "source": "X",
+      "published_at": "2026-12-31T12:27:19Z",
+      "summary": "On the last trading day of 2026, Bitcoin jumped over $3,000 in thin year-end trading after developers proposed quantum security upgrades that won't freeze legacy coins, easing uncertainty and sparking a short squeeze. Hundreds of millions in short positions liquidated, adding over $100 billion to the crypto market as Ethereum topped $1,650. Traders see a bull flag breakout but warn of resistance at $51,000–$52,000 and possible pullbacks amid holiday volatility."
+    },
     {
       "title": "Bitcoin Surges Past $51,000 on Quantum Protection Progress",
       "url": "https://x.com/i/trending/2138588912083763509",
@@ -1152,13 +1159,6 @@
       "source": "X",
       "published_at": "2026-12-22T20:47:14Z",
       "summary": "Alloc Init released EPOQUE on December 22, 2026, a new witness encryption scheme that cuts estimated ciphertext sizes by roughly 420 times compared to earlier work, from 338 terabytes to 0.80 TB on a key benchmark. It builds on their Bitcoin PIPEs v2 framework, enabling features like L1 vaults, conditional spending, and shielded private transfers without soft forks, trusted parties, or layer-2 solutions. The scheme includes security countermeasures and a path to post-quantum safety, though sizes remain large and more work is needed for production use. Community voices praised the rapid progress toward practical, cryptography-driven Bitcoin enhancements."
-    },
-    {
-      "title": "Crypto Industry Races to Quantum-Proof Digital Assets",
-      "url": "https://x.com/i/trending/2135443796095627314",
-      "source": "X",
-      "published_at": "2026-12-22T18:43:55Z",
-      "summary": "The crypto world is stepping up defenses against quantum computers that could crack current encryption, with Coinbase leading by securing most of its Bitcoin holdings and Quip Network open-sourcing tools like hybrid signatures and audited smart accounts. Major chains including Bitcoin, Solana, and Ethereum aim for post-quantum upgrades by 2027, while the Quantum Alliance coordinates standards for wallets and cross-chain compatibility. Exchanges and networks are pushing practical steps, like Quip's dual-signature accounts on chains such as Ethereum and Base, to ensure assets stay protected without halting progress."
     }
   ]
 }
