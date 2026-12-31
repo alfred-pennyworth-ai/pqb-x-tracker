@@ -1,7 +1,7 @@
 {
   "sample": false,
   "schema_version": 1,
-  "updated_at": "2026-12-31T02:04:16Z",
+  "updated_at": "2026-12-31T02:35:58Z",
   "query_notes": "X search, no retweets: (bitcoin OR btc) + quantum/PQ terms (quantum, post-quantum, bip-360, bip-361, p2mr, shrincs, shrimps, qramp, checksigmux, tripwire, q-day, ml-dsa, sphincs, slh-dsa), relevancy-sorted over the last 14 days and recency-sorted over the last few hours, following result pages; plus relevancy search of major bitcoin/crypto accounts over the last 5 days, following result pages; engagement re-checked by id for existing posts; X news: bitcoin quantum. Engagement filter (Parker's rule): score = likes + 2*reposts + 2*quotes + replies, only posts with score >= 100 are included (no grace period for new posts); replies, other-chain quantum posts, and generic crypto-industry posts that do not concern Bitcoin are dropped; posts older than 14 days are dropped.",
   "posts": [
     {
@@ -429,9 +429,9 @@
       "author_name": "Ash Crypto",
       "created_at": "2026-12-30T21:51:11Z",
       "text": "Bitcoin is pumping after devs confirm they can make BTC quantum resistant without freezing coins or blocking transactions. https://t.co/1gDpoZAcBp",
-      "likes": 2032,
-      "reposts": 203,
-      "replies": 108,
+      "likes": 2060,
+      "reposts": 210,
+      "replies": 111,
       "quotes": 13,
       "topic_tags": [
         "freeze"
@@ -559,7 +559,7 @@
       "author_name": "Bitcoin Magazine",
       "created_at": "2026-12-19T21:56:09Z",
       "text": "JUST IN: Bitcoin developers just unveiled \"Hashstone,\" a new opt-in post-quantum soft fork proposal 👀\n\nUnlike Waystone, it keeps standalone secp256k1 allowed so users keep full choice. https://t.co/BnpqftRcEJ",
-      "likes": 1345,
+      "likes": 1344,
       "reposts": 145,
       "replies": 130,
       "quotes": 29,
@@ -647,10 +647,10 @@
       "author_name": "Ash Crypto",
       "created_at": "2026-12-30T21:27:46Z",
       "text": "BREAKING: Bitcoin developers just found a way to make $BTC quantum-resistant without freezing coins.\n\nThis is super bullish for Crypto. https://t.co/R49K2eqHuu",
-      "likes": 4600,
-      "reposts": 482,
-      "replies": 161,
-      "quotes": 60,
+      "likes": 4852,
+      "reposts": 499,
+      "replies": 163,
+      "quotes": 64,
       "topic_tags": [
         "freeze"
       ]
@@ -705,9 +705,9 @@
       "author_name": "Adam Back",
       "created_at": "2026-12-30T21:17:22Z",
       "text": "predicated SHRINCS https://t.co/MC5Ws8W92j (name from predicated ARM32 CPU opcodes). another potential building block which may simplify, address some concerns, and has wider compatibility with more output types if desired.\nTL;DR like being able to convert 256k1 OR SHRINCS to 256k1 AND SHRINCS via a soft-fork organized after the bellstone rings on 192k1.",
-      "likes": 298,
-      "reposts": 38,
-      "replies": 34,
+      "likes": 322,
+      "reposts": 41,
+      "replies": 35,
       "quotes": 2,
       "topic_tags": [
         "shrincs",
@@ -752,7 +752,7 @@
       "author_name": "James Lavish",
       "created_at": "2026-12-29T21:47:31Z",
       "text": "Unfortunate fact: Bitcoiners can exclaim that banks, services, and other companies are currently being hacked while bitcoin remains untouched, all they want.  But the hard truth is that bitcoin price will not fully recover until there is a clear path to making the protocol ai and quantum proof. It likely will require a successful switchover, too.\n\nWhy? Relentless news stories daily, denouncing bitcoin and crypto as \"possibly\" being vulnerable to attacks right now. Truth or not, the damage has already been done and is being repeated over and over. And so, the vast majority of normal people outside the bitcoin bubble are too scared to own it right now. Period.",
-      "likes": 1206,
+      "likes": 1208,
       "reposts": 55,
       "replies": 353,
       "quotes": 37,
@@ -765,8 +765,8 @@
       "author_name": "Bull Theory",
       "created_at": "2026-12-30T21:20:58Z",
       "text": "BREAKING: Bitcoin developers just cleared a major roadblock in $BTC’s quantum-security upgrade.\n\nIt future-proofs the network without freezing coins, blocking transactions, or breaking today’s wallets. https://t.co/PTPmxFcTP1",
-      "likes": 2076,
-      "reposts": 192,
+      "likes": 2118,
+      "reposts": 196,
       "replies": 82,
       "quotes": 34,
       "topic_tags": [
@@ -946,8 +946,8 @@
       "author_name": "Bitcoin News",
       "created_at": "2026-12-30T21:11:54Z",
       "text": "ADAM BACK OFFERS A MIDDLE PATH IN BITCOIN'S QUANTUM DEBATE\n\nKeep today's secp256k1 keys in the new P2MR output, and let holders opt in to retiring them, with an automatic switch to SHRINCS.\n\nWhere it leaves Waystone vs Hashstone 👇\n\nhttps://t.co/WqPvvmhUZa",
-      "likes": 104,
-      "reposts": 16,
+      "likes": 114,
+      "reposts": 17,
       "replies": 10,
       "quotes": 0,
       "topic_tags": [
@@ -963,13 +963,31 @@
       "author_name": "The Wolf Of All Streets",
       "created_at": "2026-12-30T23:19:16Z",
       "text": "BITCOIN $BTC DEVELOPERS PUBLISH DRAFT BIPS FOR THE WAYSTONE POST-QUANTUM UPGRADE AFTER A COMPROMISE WITH A RIVAL PLAN, RULING OUT ANY COIN FREEZES",
-      "likes": 135,
-      "reposts": 9,
+      "likes": 148,
+      "reposts": 10,
       "replies": 18,
       "quotes": 0,
       "topic_tags": [
         "freeze",
         "signatures"
+      ]
+    },
+    {
+      "id": "2133468244342198520",
+      "url": "https://x.com/Checker1crypto/status/2133468244342198520",
+      "author_handle": "Checker1crypto",
+      "author_name": "Checker.Crypto",
+      "created_at": "2026-12-17T07:44:02Z",
+      "text": "how 30 crypto projects are getting ready for q-day\n\n> tl;dr on $ALGO and $near you can end up with the same address and a post-quantum key. the difference is what your old key can still do.\n\nsay i find my old laptop a year from now. can i still move the coins with the key on it?\n\n$ALGO. i rekeyed my ed25519 account to falcon-1024. the old key alone won’t work while that rekey is in place.\n$near. i added an ml-dsa-65 key and left the old one with full access. that old key can still move the whole balance.\n$sui. since dec 9, i can rotate to ml-dsa-65 on mainnet without moving my assets. i still need a wallet or tool that supports the switch.\n\n> what if i never switched?\n$qrl launched with xmss in june 2018. quantus supports both ml-dsa-87 and ml-dsa-65 for native $qtc transfers.\n@qlyphsxyz. when you create a quark, you use ml-dsa-87 to sign the transaction that writes it to quantus mainnet.\n$sol has falcon-512 signing via squads on mainnet. solana is targeting march 31, 2027 for broader asset protection.\n\n- stellar smart accounts can verify ml-dsa. classic accounts still use ed25519.\n- ethereum tested xmss for validators on pq-devnet-1. eip-8530 is still a draft.\n\n> honest minus\n- the chart shows one example per project. it doesnt tell you how much of the supply is actually protected.\n- then theres $btc.\n- bip 360 proposes a new output type. bip 361 would restrict spending with old signatures. both are drafts.\n- say bitcoin adopts a new address type tomorrow. i can move my coins. you can move yours.\n\nwho moves satoshi’s?\n\ndyor",
+      "likes": 65,
+      "reposts": 15,
+      "replies": 15,
+      "quotes": 2,
+      "topic_tags": [
+        "bip-360",
+        "bip-361",
+        "signatures",
+        "q-day"
       ]
     },
     {
