@@ -1,7 +1,7 @@
 {
   "sample": false,
   "schema_version": 1,
-  "updated_at": "2026-12-31T22:35:40Z",
+  "updated_at": "2026-12-31T23:33:08Z",
   "query_notes": "X search, no retweets: (bitcoin OR btc) + quantum/PQ terms (quantum, post-quantum, bip-360, bip-361, p2mr, shrincs, shrimps, qramp, checksigmux, tripwire, q-day, ml-dsa, sphincs, slh-dsa), relevancy-sorted over the last 14 days and recency-sorted over the last few hours, following result pages; plus relevancy search of major bitcoin/crypto accounts over the last 5 days, following result pages; engagement re-checked by id for existing posts; X news: bitcoin quantum. Engagement filter (Parker's rule): score = likes + 2*reposts + 2*quotes + replies, only posts with score >= 100 are included (no grace period for new posts); replies, other-chain quantum posts, and generic crypto-industry posts that do not concern Bitcoin are dropped; posts older than 14 days are dropped.",
   "posts": [
     {
@@ -11,23 +11,10 @@
       "author_name": "Watcher Guru",
       "created_at": "2026-12-20T19:13:33Z",
       "text": "JUST IN: Early Bitcoin contributor Adam Back says he thinks Satoshi Nakamoto will move his $BTC following quantum threats.\n\n\"The idea that he's dead or burned his keys, because lots of old coins didn't move - pure speculation.\" https://t.co/aGerI7XV1N",
-      "likes": 5977,
-      "reposts": 472,
+      "likes": 5978,
+      "reposts": 473,
       "replies": 571,
       "quotes": 219,
-      "topic_tags": []
-    },
-    {
-      "id": "2133692887246258279",
-      "url": "https://x.com/AshCrypto/status/2133692887246258279",
-      "author_handle": "AshCrypto",
-      "author_name": "Ash Crypto",
-      "created_at": "2026-12-17T22:36:41Z",
-      "text": "BREAKING: Bitcoin developers just released a new cryptography upgrade called Waystone, the next step in making Bitcoin quantum-safe. https://t.co/dIJo9hi0Dt",
-      "likes": 2644,
-      "reposts": 269,
-      "replies": 100,
-      "quotes": 13,
       "topic_tags": []
     },
     {
@@ -180,7 +167,7 @@
       "created_at": "2026-12-23T21:37:04Z",
       "text": "NEW: Quantum-exposed Bitcoin hit an all-time low, with 1.8M BTC moved to addresses with hidden public keys over the past month. 👀\n\n\"If this 23% monthly decline continues, only lost coins and Satoshi’s BTC could remain exposed in 3 months\", says CryptoQuant founder Ki Young Ju. https://t.co/HeqMSqiUwO",
       "likes": 589,
-      "reposts": 89,
+      "reposts": 90,
       "replies": 100,
       "quotes": 14,
       "topic_tags": []
@@ -256,23 +243,6 @@
       "topic_tags": [
         "signatures",
         "research"
-      ]
-    },
-    {
-      "id": "2133705861448999235",
-      "url": "https://x.com/dario_nakamoto/status/2133705861448999235",
-      "author_handle": "dario_nakamoto",
-      "author_name": "Dario Nakamoto⚡",
-      "created_at": "2026-12-17T23:28:14Z",
-      "text": "News in the Bitcoin cryptography proposal: Waystone!\n\nExtremely grateful they listened and dropped the tripwire completely.\n\nNo forced disabling of ECC at consensus. No forced SHRINCS backup branch. Opt-in disabling is pushed out to separate future discussions. That's a massive win for keeping paternalism out of Bitcoin's consensus rules.\n\nWaystone and Hashcover are now converging. Both agree on:\n- P2MR (bc1z)\n- SHRINCS (BIP-363)\n- No tripwire\n- Optional P-521 Schnorr (which the Hashcover side is slowly opening up to, at least I am)\n\nOnly two real differences are left:\n\n1. Standalone secp256k1: Waystone still bans standalone secp256k1 inside P2MR (only allowing it in hybrids)\n\n2. Explicit hybrids vs. primitives: Waystone adds 6 multiplexed key types (via a prefix byte), Hashcover puts the opcodes in the bag and lets devs use them as they wish.\n\nWe went from a divisive philosophical fight over consensus kill-switches to debating a couple of trade-offs.\n\nThis is how Bitcoin peer review is supposed to work. Onwards!",
-      "likes": 435,
-      "reposts": 39,
-      "replies": 18,
-      "quotes": 7,
-      "topic_tags": [
-        "p2mr",
-        "shrincs",
-        "signatures"
       ]
     },
     {
@@ -416,7 +386,7 @@
       "author_name": "Wu Blockchain",
       "created_at": "2026-12-26T00:00:01Z",
       "text": "CZ: AI and Quantum Computing Will Eventually Kill Bitcoin If It Stops Upgrading\n\nBinance founder Changpeng Zhao (CZ)@cz_binance   said in a November 28 interview with New Era Finance Podcast that AI and quantum computing are not enemies of the crypto industry. While they could break existing encryption methods or solve previously difficult mathematical problems, technological advances could also lead to better cryptographic solutions. \n\nCZ argued that if Bitcoin stops upgrading, AI and quantum computing could eventually make it obsolete. However, if the community continues to support upgrades, Bitcoin could become increasingly secure. He emphasized that new technologies tend to replace outdated versions rather than destroy entire industries. With greater computing power and advances in mathematical research, future cryptographic systems could be more secure than today's.",
-      "likes": 127,
+      "likes": 126,
       "reposts": 16,
       "replies": 57,
       "quotes": 11,
@@ -459,7 +429,7 @@
       "author_name": "Ash Crypto",
       "created_at": "2026-12-30T21:51:11Z",
       "text": "Bitcoin is pumping after devs confirm they can make BTC quantum resistant without freezing coins or blocking transactions. https://t.co/1gDpoZAcBp",
-      "likes": 2619,
+      "likes": 2621,
       "reposts": 270,
       "replies": 139,
       "quotes": 14,
@@ -589,7 +559,7 @@
       "author_name": "Bitcoin Magazine",
       "created_at": "2026-12-19T21:56:09Z",
       "text": "JUST IN: Bitcoin developers just unveiled \"Hashstone,\" a new opt-in post-quantum soft fork proposal 👀\n\nUnlike Waystone, it keeps standalone secp256k1 allowed so users keep full choice. https://t.co/BnpqftRcEJ",
-      "likes": 1344,
+      "likes": 1343,
       "reposts": 144,
       "replies": 130,
       "quotes": 29,
@@ -677,9 +647,9 @@
       "author_name": "Ash Crypto",
       "created_at": "2026-12-30T21:27:46Z",
       "text": "BREAKING: Bitcoin developers just found a way to make $BTC quantum-resistant without freezing coins.\n\nThis is super bullish for Crypto. https://t.co/R49K2eqHuu",
-      "likes": 7535,
-      "reposts": 750,
-      "replies": 260,
+      "likes": 7559,
+      "reposts": 753,
+      "replies": 261,
       "quotes": 90,
       "topic_tags": [
         "freeze"
@@ -735,7 +705,7 @@
       "author_name": "Adam Back",
       "created_at": "2026-12-30T21:17:22Z",
       "text": "predicated SHRINCS https://t.co/MC5Ws8W92j (name from predicated ARM32 CPU opcodes). another potential building block which may simplify, address some concerns, and has wider compatibility with more output types if desired.\nTL;DR like being able to convert 256k1 OR SHRINCS to 256k1 AND SHRINCS via a soft-fork organized after the bellstone rings on 192k1.",
-      "likes": 590,
+      "likes": 594,
       "reposts": 70,
       "replies": 46,
       "quotes": 4,
@@ -795,7 +765,7 @@
       "author_name": "Bull Theory",
       "created_at": "2026-12-30T21:20:58Z",
       "text": "BREAKING: Bitcoin developers just cleared a major roadblock in $BTC’s quantum-security upgrade.\n\nIt future-proofs the network without freezing coins, blocking transactions, or breaking today’s wallets. https://t.co/PTPmxFcTP1",
-      "likes": 2555,
+      "likes": 2558,
       "reposts": 240,
       "replies": 108,
       "quotes": 35,
