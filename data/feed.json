@@ -1,7 +1,7 @@
 {
   "sample": false,
   "schema_version": 1,
-  "updated_at": "2027-01-01T00:39:31Z",
+  "updated_at": "2027-01-01T01:31:04Z",
   "query_notes": "X search, no retweets: (bitcoin OR btc) + quantum/PQ terms (quantum, post-quantum, bip-360, bip-361, p2mr, shrincs, shrimps, qramp, checksigmux, tripwire, q-day, ml-dsa, sphincs, slh-dsa), relevancy-sorted over the last 14 days and recency-sorted over the last few hours, following result pages; plus relevancy search of major bitcoin/crypto accounts over the last 5 days, following result pages; engagement re-checked by id for existing posts; X news: bitcoin quantum. Engagement filter (Parker's rule): score = likes + 2*reposts + 2*quotes + replies, only posts with score >= 100 are included (no grace period for new posts); replies, other-chain quantum posts, and generic crypto-industry posts that do not concern Bitcoin are dropped; posts older than 14 days are dropped.",
   "posts": [
     {
@@ -11,7 +11,7 @@
       "author_name": "Watcher Guru",
       "created_at": "2026-12-20T19:13:33Z",
       "text": "JUST IN: Early Bitcoin contributor Adam Back says he thinks Satoshi Nakamoto will move his $BTC following quantum threats.\n\n\"The idea that he's dead or burned his keys, because lots of old coins didn't move - pure speculation.\" https://t.co/aGerI7XV1N",
-      "likes": 5978,
+      "likes": 5977,
       "reposts": 473,
       "replies": 571,
       "quotes": 219,
@@ -69,7 +69,7 @@
       "author_name": "Bitcoin Magazine",
       "created_at": "2026-12-20T20:06:07Z",
       "text": "JUST IN: Michael Saylor lays out his rules for any post-quantum Bitcoin upgrade:\n\n• Options, not requirements • No hard forks • No forcing anyone to move coins • Upgrades as insurance\n\n\"There is no reason to rush post-quantum cryptography into Bitcoin.\" https://t.co/EGx2xAud39",
-      "likes": 1433,
+      "likes": 1432,
       "reposts": 170,
       "replies": 122,
       "quotes": 18,
@@ -97,7 +97,7 @@
       "author_name": "Cointelegraph",
       "created_at": "2026-12-24T20:00:33Z",
       "text": "🔥 LATEST: Binance moves 506,000 $BTC to new addresses, cutting public key exposure from 81% to 21% amid quantum concerns, per CryptoQuant. https://t.co/FlvJhkUufW",
-      "likes": 1187,
+      "likes": 1186,
       "reposts": 88,
       "replies": 100,
       "quotes": 18,
@@ -181,7 +181,7 @@
       "author_name": "Bitcoin Magazine",
       "created_at": "2026-12-23T21:37:04Z",
       "text": "NEW: Quantum-exposed Bitcoin hit an all-time low, with 1.8M BTC moved to addresses with hidden public keys over the past month. 👀\n\n\"If this 23% monthly decline continues, only lost coins and Satoshi’s BTC could remain exposed in 3 months\", says CryptoQuant founder Ki Young Ju. https://t.co/HeqMSqiUwO",
-      "likes": 589,
+      "likes": 588,
       "reposts": 91,
       "replies": 100,
       "quotes": 14,
@@ -237,7 +237,7 @@
       "text": "MICHAEL SAYLOR WARNS AGAINST RUSHING BITCOIN’S CRYPTOGRAPHIC UPGRADE\n\nIn his latest article, Saylor argues that the greater risk lies in rushing an upgrade that introduces new vulnerabilities into Bitcoin.\n\nHe makes the case that:\n\n- Even harnessing humanity’s entire energy output, a classical attack using known methods and his hardware assumptions would take roughly 20 billion years to crack a single Bitcoin key.\n\n- The 21,954 exposed public keys attributed to Satoshi, securing roughly $50 billion in BTC, serve as an early warning system for cryptographic breakthroughs.\n\n- Post-quantum signatures should be introduced as optional security measures without requiring a hard fork.\n\n- Existing elliptic curve cryptography should not be disabled, nor should Bitcoin holders be forced to migrate their coins.\n\nSaylor views post-quantum upgrades as insurance against a future invention rather than a response to a present danger.",
       "likes": 430,
       "reposts": 63,
-      "replies": 16,
+      "replies": 17,
       "quotes": 5,
       "topic_tags": [
         "signatures",
@@ -444,7 +444,7 @@
       "author_name": "Ash Crypto",
       "created_at": "2026-12-30T21:51:11Z",
       "text": "Bitcoin is pumping after devs confirm they can make BTC quantum resistant without freezing coins or blocking transactions. https://t.co/1gDpoZAcBp",
-      "likes": 2624,
+      "likes": 2625,
       "reposts": 270,
       "replies": 139,
       "quotes": 14,
@@ -574,7 +574,7 @@
       "author_name": "Bitcoin Magazine",
       "created_at": "2026-12-19T21:56:09Z",
       "text": "JUST IN: Bitcoin developers just unveiled \"Hashstone,\" a new opt-in post-quantum soft fork proposal 👀\n\nUnlike Waystone, it keeps standalone secp256k1 allowed so users keep full choice. https://t.co/BnpqftRcEJ",
-      "likes": 1343,
+      "likes": 1342,
       "reposts": 144,
       "replies": 130,
       "quotes": 29,
@@ -662,8 +662,8 @@
       "author_name": "Ash Crypto",
       "created_at": "2026-12-30T21:27:46Z",
       "text": "BREAKING: Bitcoin developers just found a way to make $BTC quantum-resistant without freezing coins.\n\nThis is super bullish for Crypto. https://t.co/R49K2eqHuu",
-      "likes": 7584,
-      "reposts": 756,
+      "likes": 7600,
+      "reposts": 757,
       "replies": 261,
       "quotes": 90,
       "topic_tags": [
@@ -720,8 +720,8 @@
       "author_name": "Adam Back",
       "created_at": "2026-12-30T21:17:22Z",
       "text": "predicated SHRINCS https://t.co/MC5Ws8W92j (name from predicated ARM32 CPU opcodes). another potential building block which may simplify, address some concerns, and has wider compatibility with more output types if desired.\nTL;DR like being able to convert 256k1 OR SHRINCS to 256k1 AND SHRINCS via a soft-fork organized after the bellstone rings on 192k1.",
-      "likes": 595,
-      "reposts": 71,
+      "likes": 596,
+      "reposts": 70,
       "replies": 46,
       "quotes": 4,
       "topic_tags": [
@@ -780,7 +780,7 @@
       "author_name": "Bull Theory",
       "created_at": "2026-12-30T21:20:58Z",
       "text": "BREAKING: Bitcoin developers just cleared a major roadblock in $BTC’s quantum-security upgrade.\n\nIt future-proofs the network without freezing coins, blocking transactions, or breaking today’s wallets. https://t.co/PTPmxFcTP1",
-      "likes": 2562,
+      "likes": 2563,
       "reposts": 241,
       "replies": 108,
       "quotes": 35,
@@ -846,22 +846,6 @@
       "quotes": 2,
       "topic_tags": [
         "p2mr",
-        "signatures"
-      ]
-    },
-    {
-      "id": "2133732570919485788",
-      "url": "https://x.com/BitcoinNewsCom/status/2133732570919485788",
-      "author_handle": "BitcoinNewsCom",
-      "author_name": "Bitcoin News",
-      "created_at": "2026-12-18T01:14:22Z",
-      "text": "BITCOIN DEVELOPERS UNVEIL “WAYSTONE,” A REVISED PROPOSAL TO UPGRADE BITCOIN’S CRYPTOGRAPHY\n\nFollowing community feedback, developers have dropped the controversial “Tripwire” mechanism that would have automatically disabled certain signature types if a cryptographic weakness was demonstrated.\n\nThe revised proposal prioritizes faster adoption of stronger cryptography amid growing concerns over the security of smaller elliptic curves.\n\nWaystone would introduce a new Bitcoin address type supporting three options:\n\n• P-521, a larger elliptic curve offering a greater security margin.\n• SHRINCS, a hash-based, post-quantum signature scheme.\n• A hybrid combining both.\n\nEach option could also be paired with Bitcoin’s existing cryptography, secp256k1, but none would rely on it alone.\n\nUnder the proposal, Bitcoin addresses beginning with “bc1z” would indicate that funds are protected against a potential compromise of secp256k1.\n\nThe upgrade remains a proposal and would require network consensus to activate.",
-      "likes": 82,
-      "reposts": 16,
-      "replies": 6,
-      "quotes": 1,
-      "topic_tags": [
-        "shrincs",
         "signatures"
       ]
     },
@@ -958,7 +942,7 @@
       "author_name": "Bitcoin News",
       "created_at": "2026-12-30T21:11:54Z",
       "text": "ADAM BACK OFFERS A MIDDLE PATH IN BITCOIN'S QUANTUM DEBATE\n\nKeep today's secp256k1 keys in the new P2MR output, and let holders opt in to retiring them, with an automatic switch to SHRINCS.\n\nWhere it leaves Waystone vs Hashstone 👇\n\nhttps://t.co/WqPvvmhUZa",
-      "likes": 234,
+      "likes": 236,
       "reposts": 22,
       "replies": 14,
       "quotes": 2,
