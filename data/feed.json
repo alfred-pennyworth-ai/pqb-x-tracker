@@ -1,7 +1,7 @@
 {
   "sample": false,
   "schema_version": 1,
-  "updated_at": "2027-01-01T17:39:19Z",
+  "updated_at": "2027-01-01T18:08:31Z",
   "query_notes": "X search, no retweets: (bitcoin OR btc) + quantum/PQ terms (quantum, post-quantum, bip-360, bip-361, p2mr, shrincs, shrimps, qramp, checksigmux, tripwire, q-day, ml-dsa, sphincs, slh-dsa), relevancy-sorted over the last 14 days and recency-sorted over the last few hours, following result pages; plus relevancy search of major bitcoin/crypto accounts over the last 5 days, following result pages; engagement re-checked by id for existing posts; X news: bitcoin quantum. Engagement filter (Parker's rule): score = likes + 2*reposts + 2*quotes + replies, only posts with score >= 100 are included (no grace period for new posts); replies, other-chain quantum posts, and generic crypto-industry posts that do not concern Bitcoin are dropped; posts older than 14 days are dropped.",
   "posts": [
     {
@@ -60,6 +60,21 @@
       "topic_tags": [
         "signatures",
         "research"
+      ]
+    },
+    {
+      "id": "2133990410728907255",
+      "url": "https://x.com/AshCrypto/status/2133990410728907255",
+      "author_handle": "AshCrypto",
+      "author_name": "Ash Crypto",
+      "created_at": "2026-12-18T18:18:56Z",
+      "text": "BREAKING: Anchorage Digital has settled a post-quantum Bitcoin transaction on mainnet, with no protocol upgrade needed. https://t.co/KMiydxlaEN",
+      "likes": 1596,
+      "reposts": 163,
+      "replies": 87,
+      "quotes": 24,
+      "topic_tags": [
+        "signatures"
       ]
     },
     {
@@ -360,24 +375,26 @@
       "author_name": "Einstein 👑",
       "created_at": "2026-12-27T10:52:30Z",
       "text": "$269 BILLION IN BITCOIN REMAINS QUANTUM EXPOSED.\n\nOver the past 30 days, 1.77M BTC moved out of quantum vulnerable exposure, marking the largest monthly decline on record.\n\nYet 5.46M BTC remain potentially vulnerable, including coins attributed to Satoshi Nakamoto.\n\nQuantum computing may not be an immediate threat, but preparing Bitcoin for a post quantum future is becoming increasingly important.",
-      "likes": 584,
+      "likes": 583,
       "reposts": 35,
       "replies": 51,
       "quotes": 3,
       "topic_tags": []
     },
     {
-      "id": "2133980950128161204",
-      "url": "https://x.com/solidintel_x/status/2133980950128161204",
-      "author_handle": "solidintel_x",
-      "author_name": "Solid Intel 📡",
-      "created_at": "2026-12-18T17:41:20Z",
-      "text": "INTEL: ANCHORAGE SAYS IT MOVED REAL BITCOIN THROUGH A QUANTUM-RESISTANT VAULT WITH NO BITCOIN UPGRADE NEEDED",
-      "likes": 236,
-      "reposts": 17,
-      "replies": 5,
-      "quotes": 2,
-      "topic_tags": []
+      "id": "2133990993229984174",
+      "url": "https://x.com/Cointelegraph/status/2133990993229984174",
+      "author_handle": "Cointelegraph",
+      "author_name": "Cointelegraph",
+      "created_at": "2026-12-18T18:21:15Z",
+      "text": "🔥 NEW: Anchorage Digital has locked and spent Bitcoin on mainnet using a post-quantum vault that keeps secrets in a hardware security module. https://t.co/GrdgxSmuot",
+      "likes": 199,
+      "reposts": 25,
+      "replies": 28,
+      "quotes": 4,
+      "topic_tags": [
+        "signatures"
+      ]
     },
     {
       "id": "2135808910468477232",
@@ -442,8 +459,8 @@
       "author_name": "Ash Crypto",
       "created_at": "2026-12-30T21:51:11Z",
       "text": "Bitcoin is pumping after devs confirm they can make BTC quantum resistant without freezing coins or blocking transactions. https://t.co/1gDpoZAcBp",
-      "likes": 2652,
-      "reposts": 275,
+      "likes": 2653,
+      "reposts": 276,
       "replies": 139,
       "quotes": 14,
       "topic_tags": [
@@ -629,8 +646,8 @@
       "author_name": "Ash Crypto",
       "created_at": "2026-12-30T21:27:46Z",
       "text": "BREAKING: Bitcoin developers just found a way to make $BTC quantum-resistant without freezing coins.\n\nThis is super bullish for Crypto. https://t.co/R49K2eqHuu",
-      "likes": 8074,
-      "reposts": 873,
+      "likes": 8082,
+      "reposts": 876,
       "replies": 276,
       "quotes": 97,
       "topic_tags": [
@@ -703,7 +720,7 @@
       "author_name": "Ash Crypto",
       "created_at": "2026-12-22T20:59:35Z",
       "text": "Bitcoin pumped $2,000 and broke $47,000 after Anthropic published research on making Bitcoin safe from quantum attacks. https://t.co/XG4P1HrMK1",
-      "likes": 2816,
+      "likes": 2817,
       "reposts": 315,
       "replies": 166,
       "quotes": 22,
@@ -731,7 +748,7 @@
       "author_name": "Bull Theory",
       "created_at": "2026-12-30T21:20:58Z",
       "text": "BREAKING: Bitcoin developers just cleared a major roadblock in $BTC’s quantum-security upgrade.\n\nIt future-proofs the network without freezing coins, blocking transactions, or breaking today’s wallets. https://t.co/PTPmxFcTP1",
-      "likes": 2573,
+      "likes": 2572,
       "reposts": 243,
       "replies": 107,
       "quotes": 35,
@@ -893,7 +910,7 @@
       "author_name": "Bitcoin News",
       "created_at": "2026-12-30T21:11:54Z",
       "text": "ADAM BACK OFFERS A MIDDLE PATH IN BITCOIN'S QUANTUM DEBATE\n\nKeep today's secp256k1 keys in the new P2MR output, and let holders opt in to retiring them, with an automatic switch to SHRINCS.\n\nWhere it leaves Waystone vs Hashstone 👇\n\nhttps://t.co/WqPvvmhUZa",
-      "likes": 239,
+      "likes": 240,
       "reposts": 22,
       "replies": 14,
       "quotes": 2,
@@ -917,22 +934,6 @@
       "topic_tags": [
         "freeze",
         "signatures"
-      ]
-    },
-    {
-      "id": "2133986704575070425",
-      "url": "https://x.com/TheBlockCo/status/2133986704575070425",
-      "author_handle": "TheBlockCo",
-      "author_name": "The Block",
-      "created_at": "2026-12-18T18:04:12Z",
-      "text": "THE BLOCK: Anchorage Digital said it successfully locked and spent bitcoin on mainnet using a post-quantum Bitcoin vault that keeps cryptographic secrets inside a hardware security module (HSM).\n\nThe Dec. 4 proof of concept used Fireblocks Labs' PQB design, while a separate test of Espresso Systems' PQSB approach demonstrated that an HSM could generate post-quantum signatures without external GPUs.\n\nAnchorage stressed that the experiments are research demonstrations, not production-ready products or services for clients.",
-      "likes": 64,
-      "reposts": 13,
-      "replies": 10,
-      "quotes": 2,
-      "topic_tags": [
-        "signatures",
-        "research"
       ]
     },
     {
