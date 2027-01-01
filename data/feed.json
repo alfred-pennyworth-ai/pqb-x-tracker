@@ -1,7 +1,7 @@
 {
   "sample": false,
   "schema_version": 1,
-  "updated_at": "2027-01-01T09:38:16Z",
+  "updated_at": "2027-01-01T10:07:24Z",
   "query_notes": "X search, no retweets: (bitcoin OR btc) + quantum/PQ terms (quantum, post-quantum, bip-360, bip-361, p2mr, shrincs, shrimps, qramp, checksigmux, tripwire, q-day, ml-dsa, sphincs, slh-dsa), relevancy-sorted over the last 14 days and recency-sorted over the last few hours, following result pages; plus relevancy search of major bitcoin/crypto accounts over the last 5 days, following result pages; engagement re-checked by id for existing posts; X news: bitcoin quantum. Engagement filter (Parker's rule): score = likes + 2*reposts + 2*quotes + replies, only posts with score >= 100 are included (no grace period for new posts); replies, other-chain quantum posts, and generic crypto-industry posts that do not concern Bitcoin are dropped; posts older than 14 days are dropped.",
   "posts": [
     {
@@ -11,7 +11,7 @@
       "author_name": "Watcher Guru",
       "created_at": "2026-12-20T19:13:33Z",
       "text": "JUST IN: Early Bitcoin contributor Adam Back says he thinks Satoshi Nakamoto will move his $BTC following quantum threats.\n\n\"The idea that he's dead or burned his keys, because lots of old coins didn't move - pure speculation.\" https://t.co/aGerI7XV1N",
-      "likes": 5975,
+      "likes": 5976,
       "reposts": 472,
       "replies": 571,
       "quotes": 219,
@@ -444,7 +444,7 @@
       "author_name": "Ash Crypto",
       "created_at": "2026-12-30T21:51:11Z",
       "text": "Bitcoin is pumping after devs confirm they can make BTC quantum resistant without freezing coins or blocking transactions. https://t.co/1gDpoZAcBp",
-      "likes": 2644,
+      "likes": 2645,
       "reposts": 274,
       "replies": 139,
       "quotes": 14,
@@ -662,9 +662,9 @@
       "author_name": "Ash Crypto",
       "created_at": "2026-12-30T21:27:46Z",
       "text": "BREAKING: Bitcoin developers just found a way to make $BTC quantum-resistant without freezing coins.\n\nThis is super bullish for Crypto. https://t.co/R49K2eqHuu",
-      "likes": 7822,
-      "reposts": 815,
-      "replies": 269,
+      "likes": 7833,
+      "reposts": 819,
+      "replies": 270,
       "quotes": 96,
       "topic_tags": [
         "freeze"
@@ -764,7 +764,7 @@
       "author_name": "Bull Theory",
       "created_at": "2026-12-30T21:20:58Z",
       "text": "BREAKING: Bitcoin developers just cleared a major roadblock in $BTC’s quantum-security upgrade.\n\nIt future-proofs the network without freezing coins, blocking transactions, or breaking today’s wallets. https://t.co/PTPmxFcTP1",
-      "likes": 2570,
+      "likes": 2571,
       "reposts": 243,
       "replies": 107,
       "quotes": 35,
@@ -847,19 +847,6 @@
       "topic_tags": [
         "research"
       ]
-    },
-    {
-      "id": "2133863962131234840",
-      "url": "https://x.com/EylemCulculoglu/status/2133863962131234840",
-      "author_handle": "EylemCulculoglu",
-      "author_name": "Eylem Cülcüloğlu",
-      "created_at": "2026-12-18T09:56:28Z",
-      "text": "🚨 SON DAKİKA: Bitcoin geliştiricileri, Bitcoin'in kriptografik altyapısını güçlendirmek ve kuantum bilgisayarlar ile yapay zeka destekli kriptografik saldırılara karşı hazırlamak amacıyla Waystone adını verdikleri ortak güncelleme önerisini yayımladı.\n\nBitcoin Core geliştiricisi Pieter Wuille tarafından paylaşılan öneri, Bitcoin'in mevcut 256 bitlik secp256k1 eliptik eğri kriptografisine olan bağımlılığını azaltmayı hedefliyor.\n\nÖnerinin temel bileşenleri:\n\nP-521: Mevcut eliptik eğri kriptografisine kıyasla daha yüksek güvenlik marjı sunan 521 bitlik alternatif imza sistemi.\n\nSHRINCS: SHA-256 tabanlı, kuantum saldırılarına karşı dayanıklı olacak şekilde tasarlanmış dijital imza algoritması.\n\nHibrit kriptografi: Birden fazla imza algoritmasının birlikte kullanılmasıyla tek bir kriptografik sistemin kırılmasına karşı ilave güvenlik.\n\nP2MR (Pay-to-Merkle-Root): Yeni kriptografik imza sistemlerini destekleyecek Bitcoin işlem çıktısı mimarisi.\n\nHenüz öneri aşamasında olan Waystone için kesinleşmiş bir aktivasyon tarihi bulunmuyor.\n\nBitcoin'in geleceği açısından son derece önemli bir gelişme. Kriptografik güvenlik artık yalnızca kuantum bilgisayarlar açısından değil, yapay zeka destekli kriptanaliz çalışmaları açısından da ele alınıyor.\n\nBitcoin'in post-kuantum çağına geçiş süreci hız kazanıyor.\n\n#Bitcoin #BTC #QuantumComputing",
-      "likes": 91,
-      "reposts": 12,
-      "replies": 6,
-      "quotes": 0,
-      "topic_tags": []
     },
     {
       "id": "2135389143500816798",
