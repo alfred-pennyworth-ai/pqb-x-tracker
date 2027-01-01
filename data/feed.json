@@ -1,7 +1,7 @@
 {
   "sample": false,
   "schema_version": 1,
-  "updated_at": "2027-01-01T03:33:06Z",
+  "updated_at": "2027-01-01T04:03:35Z",
   "query_notes": "X search, no retweets: (bitcoin OR btc) + quantum/PQ terms (quantum, post-quantum, bip-360, bip-361, p2mr, shrincs, shrimps, qramp, checksigmux, tripwire, q-day, ml-dsa, sphincs, slh-dsa), relevancy-sorted over the last 14 days and recency-sorted over the last few hours, following result pages; plus relevancy search of major bitcoin/crypto accounts over the last 5 days, following result pages; engagement re-checked by id for existing posts; X news: bitcoin quantum. Engagement filter (Parker's rule): score = likes + 2*reposts + 2*quotes + replies, only posts with score >= 100 are included (no grace period for new posts); replies, other-chain quantum posts, and generic crypto-industry posts that do not concern Bitcoin are dropped; posts older than 14 days are dropped.",
   "posts": [
     {
@@ -11,7 +11,7 @@
       "author_name": "Watcher Guru",
       "created_at": "2026-12-20T19:13:33Z",
       "text": "JUST IN: Early Bitcoin contributor Adam Back says he thinks Satoshi Nakamoto will move his $BTC following quantum threats.\n\n\"The idea that he's dead or burned his keys, because lots of old coins didn't move - pure speculation.\" https://t.co/aGerI7XV1N",
-      "likes": 5977,
+      "likes": 5976,
       "reposts": 473,
       "replies": 571,
       "quotes": 219,
@@ -198,19 +198,6 @@
       "reposts": 67,
       "replies": 42,
       "quotes": 2,
-      "topic_tags": []
-    },
-    {
-      "id": "2133767962121343053",
-      "url": "https://x.com/pete_rizzo_/status/2133767962121343053",
-      "author_handle": "pete_rizzo_",
-      "author_name": "The Bitcoin Historian",
-      "created_at": "2026-12-18T03:35:00Z",
-      "text": "JUST IN: CYPHERPUNK LEGEND ADAM BACK JUST SAID NOTHING WILL STOP #BITCOIN FROM UPGRADING FOR QUANTUM\n\n“THERE IS NOTHING THAT CAN’T BE FIXED”\n\n“THIS IS THE SAME TYPE OF UPGRADE THAT’S HAPPENED IN PROTOCOLS FOR 30 YEARS”\n\n“BTC HAS ALREADY DONE THIS BEFORE”\n\nTHE FUD IS OVERBLOWN. THE UPGRADE IS COMING\n\nHODL ✊🔥 https://t.co/T7SahmVBGp",
-      "likes": 648,
-      "reposts": 92,
-      "replies": 31,
-      "quotes": 0,
       "topic_tags": []
     },
     {
@@ -457,7 +444,7 @@
       "author_name": "Ash Crypto",
       "created_at": "2026-12-30T21:51:11Z",
       "text": "Bitcoin is pumping after devs confirm they can make BTC quantum resistant without freezing coins or blocking transactions. https://t.co/1gDpoZAcBp",
-      "likes": 2634,
+      "likes": 2635,
       "reposts": 273,
       "replies": 139,
       "quotes": 14,
@@ -664,7 +651,7 @@
       "text": "$BTC: The most bullish narrative we have for Bitcoin is the development into a Quantum Resistant network. And this is what I’m talking about since ages, The swap from Standard encryption into BlockChain in all aspects. Wether it’s Tokenized FIAT or Stocks, it’s coming",
       "likes": 2384,
       "reposts": 95,
-      "replies": 97,
+      "replies": 96,
       "quotes": 2,
       "topic_tags": []
     },
@@ -675,8 +662,8 @@
       "author_name": "Ash Crypto",
       "created_at": "2026-12-30T21:27:46Z",
       "text": "BREAKING: Bitcoin developers just found a way to make $BTC quantum-resistant without freezing coins.\n\nThis is super bullish for Crypto. https://t.co/R49K2eqHuu",
-      "likes": 7673,
-      "reposts": 776,
+      "likes": 7707,
+      "reposts": 777,
       "replies": 264,
       "quotes": 90,
       "topic_tags": [
@@ -719,9 +706,9 @@
       "created_at": "2026-12-28T19:33:00Z",
       "text": "Bitcoin has gone into year-end down for the month six times in the past 13 years. It finished positive all six times, @Anchorage’s @dlawant tells @HorusHughes.\n\nHis read on this rally: a relief bounce until volumes and order book depth say otherwise.\n\nPlus: why he thinks the quantum shift will leave “a lot of people surprised at how safe Bitcoin is.”\n\n00:00 - Anchorage Digital’s David Lawant Joins CoinDesk Markets Outlook\n01:30 - Quantum, Rate Hikes and AI: The Themes Driving 2027\n04:51 - Santa Claus Rally or Relief Rally?\n06:50 - Why Uptober Keeps Disappointing\n08:44 - Black Swans Over Chart Patterns\n10:08 - Bitcoin’s New 60-Vol Regime\n14:32 - What the CME Basis Says About Institutions\n18:45 - Can Zcash’s Run Last?\n22:12 - Anchorage Locks Bitcoin in a Post-Quantum Address\n24:29 - Is the Bottom In?",
       "likes": 94,
-      "reposts": 21,
-      "replies": 52,
-      "quotes": 6,
+      "reposts": 22,
+      "replies": 53,
+      "quotes": 7,
       "topic_tags": [
         "signatures"
       ]
@@ -740,22 +727,6 @@
       "topic_tags": [
         "shrincs",
         "signatures"
-      ]
-    },
-    {
-      "id": "2133769414281478645",
-      "url": "https://x.com/BitcoinNewsCom/status/2133769414281478645",
-      "author_handle": "BitcoinNewsCom",
-      "author_name": "Bitcoin News",
-      "created_at": "2026-12-18T03:40:46Z",
-      "text": "⚡️ EXPERIMENTAL POST-QUANTUM LIGHTNING NODES ARE NOW RUNNING ON BITCOIN MAINNET\n\nResearcher Ahmet Kurt (@startimeahmet) and his team have developed PQLN, a modified version of Lightning that introduces quantum-resistant cryptography without requiring a Bitcoin soft fork.\n\nThe upgrade is designed to protect:\n\n- Communications between Lightning nodes\n\n- Payment routing and transaction privacy\n\n- Invoices and payment requests\n\n- Network announcements and authentication\n\nIt also protects against “harvest now, decrypt later” attacks, where adversaries collect encrypted payment data today in hopes of decrypting it with future quantum computers.\n\nUpgraded nodes can still transact with existing Lightning nodes, although those payments may fall back to traditional cryptography.\n\nThe development demonstrates that Lightning can begin its post-quantum migration independently of Bitcoin’s base layer.\n https://t.co/gtJgoXLZiD",
-      "likes": 83,
-      "reposts": 20,
-      "replies": 14,
-      "quotes": 4,
-      "topic_tags": [
-        "signatures",
-        "research"
       ]
     },
     {
@@ -978,23 +949,6 @@
       "quotes": 1,
       "topic_tags": [
         "freeze",
-        "signatures"
-      ]
-    },
-    {
-      "id": "2133768127880253750",
-      "url": "https://x.com/hugomofn/status/2133768127880253750",
-      "author_handle": "hugomofn",
-      "author_name": "Hugo",
-      "created_at": "2026-12-18T03:35:39Z",
-      "text": "Allowing standalone secp256k1 in P2MR lets you build a wallet SegWit and Taproot can't:\n\nKeep using secp256k1 as normal, OR fall back to SHRINCS if secp256k1 ever looks weakened for the amount of bitcoin you hold.\n\nWaystone currently doesn't allow that (Hashcover does). If you want to keep using secp256k1, it forces an AND (secp256k1 + SHRINCS or secp521r1). That means paying for 2 signatures on every spend, even if the threat never materializes or isn't relevant to you cost-wise. Even if an attack costs $100M and you only have $1M worth of bitcoin, you'd still have to pay for that protection in Waystone.\n\nWith SHRINCS, the cost of ALWAYS having to include that signature, instead of keeping it in your back pocket as a last resort, is ~10x the tx size and fees if using stateless SHRINCS.\n\nAnd realistically, most people WILL end up on stateless SHRINCS, because managing state safely across backups and devices is full of footguns.",
-      "likes": 68,
-      "reposts": 16,
-      "replies": 7,
-      "quotes": 3,
-      "topic_tags": [
-        "p2mr",
-        "shrincs",
         "signatures"
       ]
     },
