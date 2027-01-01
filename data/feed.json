@@ -1,7 +1,7 @@
 {
   "sample": false,
   "schema_version": 1,
-  "updated_at": "2027-01-01T01:31:04Z",
+  "updated_at": "2027-01-01T02:36:31Z",
   "query_notes": "X search, no retweets: (bitcoin OR btc) + quantum/PQ terms (quantum, post-quantum, bip-360, bip-361, p2mr, shrincs, shrimps, qramp, checksigmux, tripwire, q-day, ml-dsa, sphincs, slh-dsa), relevancy-sorted over the last 14 days and recency-sorted over the last few hours, following result pages; plus relevancy search of major bitcoin/crypto accounts over the last 5 days, following result pages; engagement re-checked by id for existing posts; X news: bitcoin quantum. Engagement filter (Parker's rule): score = likes + 2*reposts + 2*quotes + replies, only posts with score >= 100 are included (no grace period for new posts); replies, other-chain quantum posts, and generic crypto-industry posts that do not concern Bitcoin are dropped; posts older than 14 days are dropped.",
   "posts": [
     {
@@ -98,7 +98,7 @@
       "created_at": "2026-12-24T20:00:33Z",
       "text": "🔥 LATEST: Binance moves 506,000 $BTC to new addresses, cutting public key exposure from 81% to 21% amid quantum concerns, per CryptoQuant. https://t.co/FlvJhkUufW",
       "likes": 1186,
-      "reposts": 88,
+      "reposts": 87,
       "replies": 100,
       "quotes": 18,
       "topic_tags": []
@@ -395,6 +395,19 @@
       "topic_tags": []
     },
     {
+      "id": "2133755088963354664",
+      "url": "https://x.com/francispouliot_/status/2133755088963354664",
+      "author_handle": "francispouliot_",
+      "author_name": "FRANCIS ⚜️ BULLBITCOIN.COM",
+      "created_at": "2026-12-18T02:43:51Z",
+      "text": "Long story short:\n\n- I don't support Waystone as is\n- I reluctantly agree we have no choice to \"do something\" because economic nodes are crying and will probably accept something worse, and economic node consensus ultimately determines the rules of Bitcoin as long as its backwards compatible\n- Put the opcodes in the bag, allow users that want standalone secp256k1 *and* benefit from stronger protection without migrating *after* an ECC exploit is demonstrated. They can have both, let them\n- Hashcover compromises by adding a larger curve in addition to SHRINCS would be a proposal neither side wanted so technically everyone wins",
+      "likes": 190,
+      "reposts": 22,
+      "replies": 17,
+      "quotes": 4,
+      "topic_tags": []
+    },
+    {
       "id": "2136612964983615549",
       "url": "https://x.com/WuBlockchain/status/2136612964983615549",
       "author_handle": "WuBlockchain",
@@ -444,8 +457,8 @@
       "author_name": "Ash Crypto",
       "created_at": "2026-12-30T21:51:11Z",
       "text": "Bitcoin is pumping after devs confirm they can make BTC quantum resistant without freezing coins or blocking transactions. https://t.co/1gDpoZAcBp",
-      "likes": 2625,
-      "reposts": 270,
+      "likes": 2630,
+      "reposts": 273,
       "replies": 139,
       "quotes": 14,
       "topic_tags": [
@@ -662,9 +675,9 @@
       "author_name": "Ash Crypto",
       "created_at": "2026-12-30T21:27:46Z",
       "text": "BREAKING: Bitcoin developers just found a way to make $BTC quantum-resistant without freezing coins.\n\nThis is super bullish for Crypto. https://t.co/R49K2eqHuu",
-      "likes": 7600,
-      "reposts": 757,
-      "replies": 261,
+      "likes": 7627,
+      "reposts": 760,
+      "replies": 262,
       "quotes": 90,
       "topic_tags": [
         "freeze"
@@ -693,7 +706,7 @@
       "created_at": "2026-12-26T20:30:49Z",
       "text": "🚨 BIG: 1.77M $BTC just moved out of quantum danger in 30 days.\n\nGlassnode says that's the biggest monthly drop on record.\n\nStill exposed: 5.46M $BTC, worth about $269B. Satoshi's coins included. https://t.co/m3xNFFXRqO",
       "likes": 622,
-      "reposts": 64,
+      "reposts": 63,
       "replies": 109,
       "quotes": 18,
       "topic_tags": []
@@ -780,9 +793,9 @@
       "author_name": "Bull Theory",
       "created_at": "2026-12-30T21:20:58Z",
       "text": "BREAKING: Bitcoin developers just cleared a major roadblock in $BTC’s quantum-security upgrade.\n\nIt future-proofs the network without freezing coins, blocking transactions, or breaking today’s wallets. https://t.co/PTPmxFcTP1",
-      "likes": 2563,
-      "reposts": 241,
-      "replies": 108,
+      "likes": 2565,
+      "reposts": 242,
+      "replies": 107,
       "quotes": 35,
       "topic_tags": [
         "freeze"
@@ -959,7 +972,7 @@
       "author_name": "The Wolf Of All Streets",
       "created_at": "2026-12-30T23:19:16Z",
       "text": "BITCOIN $BTC DEVELOPERS PUBLISH DRAFT BIPS FOR THE WAYSTONE POST-QUANTUM UPGRADE AFTER A COMPROMISE WITH A RIVAL PLAN, RULING OUT ANY COIN FREEZES",
-      "likes": 286,
+      "likes": 285,
       "reposts": 17,
       "replies": 26,
       "quotes": 1,
@@ -999,6 +1012,13 @@
     }
   ],
   "news": [
+    {
+      "title": "Bitcoin Developers Advance Flexible Quantum-Resistant Upgrade",
+      "url": "https://x.com/i/trending/2138741151465345033",
+      "source": "X",
+      "published_at": "2027-01-01T00:10:58Z",
+      "summary": "Following a December advisory from U.S. agencies like NSA and NIST, Bitcoin developers updated the Waystone proposal to support secp256k1 alongside larger P-521 curves or hash-based SHRINCS signatures. Adam Back, Blockstream CEO, recommended P-521 with SHRINCS for long-term cold storage as a cautious step, noting no immediate panic for current keys. The flexible design keeps migrations voluntary, highlights Bitcoin's decentralized debate process, and addresses concerns without forcing changes to existing coins. Bitcoin traded above $51,000 as discussions progressed, with no activation date yet set."
+    },
     {
       "title": "Bitcoin Surges Past $51,000 on Quantum Security Progress",
       "url": "https://x.com/i/trending/2138610997468520652",
@@ -1131,13 +1151,6 @@
       "source": "X",
       "published_at": "2026-12-22T23:04:04Z",
       "summary": "Anthropic shared a GitHub repo with over 220 notes from Claude analyzing crypto upgrades like Zcash's Tachyon protocol and Bitcoin's hybrid post-quantum outputs using schemes such as SHRINCS. The notes explore lattice-based defenses while preserving privacy, sparking a 20% surge in Zcash's ZEC token to near $729 and positive moves for Bitcoin. Framed as rough ideas to spark discussion, the release highlights industry pushes to future-proof networks against quantum risks."
-    },
-    {
-      "title": "EPOQUE Slashes Bitcoin Witness Encryption Sizes by 420 Times",
-      "url": "https://x.com/i/trending/2135422740689752088",
-      "source": "X",
-      "published_at": "2026-12-22T20:47:14Z",
-      "summary": "Alloc Init released EPOQUE on December 22, 2026, a new witness encryption scheme that cuts estimated ciphertext sizes by roughly 420 times compared to earlier work, from 338 terabytes to 0.80 TB on a key benchmark. It builds on their Bitcoin PIPEs v2 framework, enabling features like L1 vaults, conditional spending, and shielded private transfers without soft forks, trusted parties, or layer-2 solutions. The scheme includes security countermeasures and a path to post-quantum safety, though sizes remain large and more work is needed for production use. Community voices praised the rapid progress toward practical, cryptography-driven Bitcoin enhancements."
     }
   ]
 }
