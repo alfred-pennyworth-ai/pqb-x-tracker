@@ -1,7 +1,7 @@
 {
   "sample": false,
   "schema_version": 1,
-  "updated_at": "2027-01-01T10:07:24Z",
+  "updated_at": "2027-01-01T10:30:49Z",
   "query_notes": "X search, no retweets: (bitcoin OR btc) + quantum/PQ terms (quantum, post-quantum, bip-360, bip-361, p2mr, shrincs, shrimps, qramp, checksigmux, tripwire, q-day, ml-dsa, sphincs, slh-dsa), relevancy-sorted over the last 14 days and recency-sorted over the last few hours, following result pages; plus relevancy search of major bitcoin/crypto accounts over the last 5 days, following result pages; engagement re-checked by id for existing posts; X news: bitcoin quantum. Engagement filter (Parker's rule): score = likes + 2*reposts + 2*quotes + replies, only posts with score >= 100 are included (no grace period for new posts); replies, other-chain quantum posts, and generic crypto-industry posts that do not concern Bitcoin are dropped; posts older than 14 days are dropped.",
   "posts": [
     {
@@ -505,22 +505,6 @@
       "topic_tags": []
     },
     {
-      "id": "2133871755517452526",
-      "url": "https://x.com/TheEliteCrypto/status/2133871755517452526",
-      "author_handle": "TheEliteCrypto",
-      "author_name": "Elite Crypto",
-      "created_at": "2026-12-18T10:27:26Z",
-      "text": "Bitcoin developers have revised their proposed quantum-security upgrade, now called Waystone.\n\nThey’ve dropped the controversial Tripwire feature after community pushback, making the proposal easier to adopt.\n\nThe plan still includes P-521 for a stronger classical security margin and SHRINCS as an optional post-quantum protection.\n\nWhat does this mean for users?\n\nIt’s a step towards stronger long-term Bitcoin security, but it’s still just a proposal. Nothing is live, and nobody needs to move their BTC.\n\nA pragmatic step towards preparing Bitcoin for the future.\n\nDetails: https://t.co/Oslq2TISUS",
-      "likes": 150,
-      "reposts": 3,
-      "replies": 19,
-      "quotes": 0,
-      "topic_tags": [
-        "shrincs",
-        "signatures"
-      ]
-    },
-    {
       "id": "2134680474912236026",
       "url": "https://x.com/WuBlockchain/status/2134680474912236026",
       "author_handle": "WuBlockchain",
@@ -662,8 +646,8 @@
       "author_name": "Ash Crypto",
       "created_at": "2026-12-30T21:27:46Z",
       "text": "BREAKING: Bitcoin developers just found a way to make $BTC quantum-resistant without freezing coins.\n\nThis is super bullish for Crypto. https://t.co/R49K2eqHuu",
-      "likes": 7833,
-      "reposts": 819,
+      "likes": 7837,
+      "reposts": 820,
       "replies": 270,
       "quotes": 96,
       "topic_tags": [
@@ -720,7 +704,7 @@
       "author_name": "Adam Back",
       "created_at": "2026-12-30T21:17:22Z",
       "text": "predicated SHRINCS https://t.co/MC5Ws8W92j (name from predicated ARM32 CPU opcodes). another potential building block which may simplify, address some concerns, and has wider compatibility with more output types if desired.\nTL;DR like being able to convert 256k1 OR SHRINCS to 256k1 AND SHRINCS via a soft-fork organized after the bellstone rings on 192k1.",
-      "likes": 599,
+      "likes": 600,
       "reposts": 70,
       "replies": 46,
       "quotes": 4,
@@ -764,7 +748,7 @@
       "author_name": "Bull Theory",
       "created_at": "2026-12-30T21:20:58Z",
       "text": "BREAKING: Bitcoin developers just cleared a major roadblock in $BTC’s quantum-security upgrade.\n\nIt future-proofs the network without freezing coins, blocking transactions, or breaking today’s wallets. https://t.co/PTPmxFcTP1",
-      "likes": 2571,
+      "likes": 2572,
       "reposts": 243,
       "replies": 107,
       "quotes": 35,
