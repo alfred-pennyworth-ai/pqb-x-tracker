@@ -1,7 +1,7 @@
 {
   "sample": false,
   "schema_version": 1,
-  "updated_at": "2027-01-01T04:03:35Z",
+  "updated_at": "2027-01-01T04:34:34Z",
   "query_notes": "X search, no retweets: (bitcoin OR btc) + quantum/PQ terms (quantum, post-quantum, bip-360, bip-361, p2mr, shrincs, shrimps, qramp, checksigmux, tripwire, q-day, ml-dsa, sphincs, slh-dsa), relevancy-sorted over the last 14 days and recency-sorted over the last few hours, following result pages; plus relevancy search of major bitcoin/crypto accounts over the last 5 days, following result pages; engagement re-checked by id for existing posts; X news: bitcoin quantum. Engagement filter (Parker's rule): score = likes + 2*reposts + 2*quotes + replies, only posts with score >= 100 are included (no grace period for new posts); replies, other-chain quantum posts, and generic crypto-industry posts that do not concern Bitcoin are dropped; posts older than 14 days are dropped.",
   "posts": [
     {
@@ -201,6 +201,25 @@
       "topic_tags": []
     },
     {
+      "id": "2133785174496182302",
+      "url": "https://x.com/francispouliot_/status/2133785174496182302",
+      "author_handle": "francispouliot_",
+      "author_name": "FRANCIS ⚜️ BULLBITCOIN.COM",
+      "created_at": "2026-12-18T04:43:24Z",
+      "text": "I really did not want to engage in rethoric, but I also feel the need to address some dismissive comments which I perceive to be attempting to portray disagreement with the Waystone proposal as being \"irrational\" or ideologically driven by a blind quest for \"ossification\" (which I do not share), particularly when it comes to the secp256k1 standalone issue. I don't claim to hold the truth. In fact, my central claim is \"I don't know. However, I simply refuse to be told that \"it's been decided\" and that questioning a certain approach to solve a problem makes me part of the problem.\n\n------------------\n\nYes, we know. The Waystone proposal allows people to keep using secp256k1 \"standalone\" in Bitcoin. Of course, because otherwise, it would literally be freezing everyone's coins that haven't migrated which would be truly utterly insane. \n\nBut consider the following argument, and tell me if it is an irrational conspiracy theory:\n\nYou have a gut feeling that secp256k1 is perfectly fine. There is no evidence otherwise. It has never failed. It's battle tested. It has been securing your entire wealth most of your adult life. And that's legitimately a very rational position. The hysteria around it sounds suspiciously familiar and it makes you uneasy.\n\nYou also have a gut feeling that using a hybrid cryptographic construction that merges secp256k1 with another curve P-521 is not as \"risk free\" as it might seem. After all, the same people that are telling you that P-521 hybrid absolutely for sure safe and effective and has no downsides are also telling you that there is definitely a hidden flaw in secp256k1 but we can't find out what it is because that shit is so insanely difficult to comprehend that only secret AI labs can figure it out. Even if the curve itself is fine, there is tons of implementation that needs to be done, and it will be vibecoded with haste.\n\nIt's hard to make a rational calculation of the risks and reward!\n\nBut if there is a demonstrated flaw in secp256k1, that calculation completely changes. Even if the hybrid P-521 construction is completely new and untested in Bitcoin, it's definitely better than staying on the weakened secp256k1. At least, we'll have a lot more information what the bug is or who it affects, for example based on what is happening on chain and who is being rugged. If you don't spend your Bitcoin and you haven't reused addresses and they're on a regular fresh native SegWit v0 address (P2WPKH), you should be able to simply sit tight and observe what is going on in order to make a determination of what to do next.\n\nWith the Waystone proposal, you can't have both. You have to pick between using the new P-521+secpk256k1 hybrid upfront, if you want to be protected by a break in sepck256k1. If you make the wrong choice by staying on secpk256k1, you have to migrate your coins to P-521 after the break in secp256k1 is discovered. That means that you need to revealing your public key while an attack is in progress to protect your coins from this attack which specifically targets people that reveal their public keys... that seems like a pretty bad option when you think about it. So you're forced to make a decision between 2 things that are potentially unsafe. You either choose secp256k1 and you are at risk if there is an ECC break, or you choose the P-521 hybrid and there is some bug in an implementation or some downside that had not been forseen in the few weeks where this proposal was made public.\n\nBut what if there was another way?\n\nWhat if you could keep using secp256k1 as you do today, but the moment there is a demonstrated break in secp256k1, your wallet switches to a P-521 or SHRINCS signing path? Even better, it selects the path based on what is known about the vulnerability itself. Or better yet, you do your own research and select either P-521 or SHRINCS with an understanding of the trade-offs.\n\nThen, if it turns out you were wrong about secp256k1 being safe, you don't need to perform an emergency migration. Your wallet simply uses a different spending path that was already committed to when you received the coins. Assuming you haven't exposed your secp256k1 public keys, you can spend those coins without ever revealing them.\n\nAnd if you're right about secp256k1, nothing changes. And if it turns out there's some mega footgun in the new hybrid signature construction that nobody anticipated, you've avoided relying on that construction altogether.\n\nThis is the type of setup we could have with a Hashcover-style P2MR construction that supports standalone secp256k1, P-521 and SHRINCS leaves.\n\nWhich of these 2 options seems like the most rational choice?\n\nYes, a hybrid both P-521 and secp256k1 signatures provides stronger security guarantees in the event of public key exposure, and a weakening of ECC cryptography, all things being equal. But all things are not equal, because we live in a state of completely uncertainty. I understand that trade-off, and anyone who prefers those guarantees should absolutely be able to choose that construction.\n\nBut why should everyone else be prohibited from making a different risk assessment when we can decide to allow it with the same tools we have at hand?\n\nWhy should that decision be made at the consensus layer instead of the wallet layer, or by the user himself?",
+      "likes": 482,
+      "reposts": 105,
+      "replies": 67,
+      "quotes": 31,
+      "topic_tags": [
+        "p2mr",
+        "freeze",
+        "shrincs",
+        "signatures",
+        "research"
+      ]
+    },
+    {
       "id": "2135106655776104525",
       "url": "https://x.com/BitcoinMagazine/status/2135106655776104525",
       "author_handle": "BitcoinMagazine",
@@ -388,7 +407,7 @@
       "author_name": "CoinDesk",
       "created_at": "2026-12-23T18:45:00Z",
       "text": "Anthropic's Claude finds two major flaws in Bitcoin's proposed quantum-resistant upgrade, the CFTC sues California over prediction markets, and sellers have dominated XRP trading on Binance for nearly a month.\n\n@uyendoe has what you need to know. https://t.co/22sG3fEQfb",
-      "likes": 166,
+      "likes": 167,
       "reposts": 29,
       "replies": 30,
       "quotes": 7,
@@ -444,7 +463,7 @@
       "author_name": "Ash Crypto",
       "created_at": "2026-12-30T21:51:11Z",
       "text": "Bitcoin is pumping after devs confirm they can make BTC quantum resistant without freezing coins or blocking transactions. https://t.co/1gDpoZAcBp",
-      "likes": 2635,
+      "likes": 2637,
       "reposts": 273,
       "replies": 139,
       "quotes": 14,
@@ -662,10 +681,10 @@
       "author_name": "Ash Crypto",
       "created_at": "2026-12-30T21:27:46Z",
       "text": "BREAKING: Bitcoin developers just found a way to make $BTC quantum-resistant without freezing coins.\n\nThis is super bullish for Crypto. https://t.co/R49K2eqHuu",
-      "likes": 7707,
-      "reposts": 777,
+      "likes": 7720,
+      "reposts": 780,
       "replies": 264,
-      "quotes": 90,
+      "quotes": 91,
       "topic_tags": [
         "freeze"
       ]
@@ -764,7 +783,7 @@
       "author_name": "Bull Theory",
       "created_at": "2026-12-30T21:20:58Z",
       "text": "BREAKING: Bitcoin developers just cleared a major roadblock in $BTC’s quantum-security upgrade.\n\nIt future-proofs the network without freezing coins, blocking transactions, or breaking today’s wallets. https://t.co/PTPmxFcTP1",
-      "likes": 2568,
+      "likes": 2569,
       "reposts": 243,
       "replies": 107,
       "quotes": 35,
