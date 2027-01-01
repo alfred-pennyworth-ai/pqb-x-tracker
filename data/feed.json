@@ -1,7 +1,7 @@
 {
   "sample": false,
   "schema_version": 1,
-  "updated_at": "2027-01-01T11:08:05Z",
+  "updated_at": "2027-01-01T11:31:23Z",
   "query_notes": "X search, no retweets: (bitcoin OR btc) + quantum/PQ terms (quantum, post-quantum, bip-360, bip-361, p2mr, shrincs, shrimps, qramp, checksigmux, tripwire, q-day, ml-dsa, sphincs, slh-dsa), relevancy-sorted over the last 14 days and recency-sorted over the last few hours, following result pages; plus relevancy search of major bitcoin/crypto accounts over the last 5 days, following result pages; engagement re-checked by id for existing posts; X news: bitcoin quantum. Engagement filter (Parker's rule): score = likes + 2*reposts + 2*quotes + replies, only posts with score >= 100 are included (no grace period for new posts); replies, other-chain quantum posts, and generic crypto-industry posts that do not concern Bitcoin are dropped; posts older than 14 days are dropped.",
   "posts": [
     {
@@ -140,8 +140,8 @@
       "author_name": "Bitcoin Archive",
       "created_at": "2026-12-24T16:49:36Z",
       "text": "1.15M BTC MOVED OUT OF QUANTUM-EXPOSED KEYS, SAYS STRIVE\n\n• Total exposed down to 5.50M BTC\n\n• No protocol upgrade needed to start\n\n👉 Bitcoin is hardening ahead of time. https://t.co/H2TVDgqATL",
-      "likes": 935,
-      "reposts": 79,
+      "likes": 936,
+      "reposts": 80,
       "replies": 33,
       "quotes": 4,
       "topic_tags": []
@@ -388,7 +388,7 @@
       "author_name": "CoinDesk",
       "created_at": "2026-12-23T18:45:00Z",
       "text": "Anthropic's Claude finds two major flaws in Bitcoin's proposed quantum-resistant upgrade, the CFTC sues California over prediction markets, and sellers have dominated XRP trading on Binance for nearly a month.\n\n@uyendoe has what you need to know. https://t.co/22sG3fEQfb",
-      "likes": 167,
+      "likes": 168,
       "reposts": 29,
       "replies": 30,
       "quotes": 7,
@@ -431,7 +431,7 @@
       "author_name": "STRIKE",
       "created_at": "2026-12-28T20:20:03Z",
       "text": "93.2% of the bitcoin Strike custodies is now quantum-resistant, including 100% of our cold and warm storage.\n\nQuantum-resistant means those coins sit on addresses with no public key exposed onchain. Exposed public keys are the primary concern in any theoretical quantum attack on bitcoin at rest.\n\nWe completed the cold and warm storage migration on December 23, three weeks after the NSA's advisory. We have also built processes to keep those coins quantum-resistant, so moving bitcoin doesn't leave any behind on an exposed key.\n\nThis adds to a custody architecture built to remove single points of failure:\n\n- Cold storage keys are held offline, out of reach of an online attacker.\n- Every cold storage transaction requires multiple signatures, so no one person can move bitcoin.\n- Keys are kept in separate geographic locations, so no one site can be compromised to move it.\n- Wallets can only send to addresses approved in advance.\n- Your bitcoin is held 1:1 and never lent out.\n\nNo quantum computer can break Bitcoin's cryptography today, and Bitcoin's developers are already drafting the upgrade.\n\nYou worked for your bitcoin. When you trust us to protect it, nothing we do matters more. \n\nWe will continue to strengthen our custody as Bitcoin adopts post-quantum signatures.",
-      "likes": 638,
+      "likes": 637,
       "reposts": 58,
       "replies": 49,
       "quotes": 9,
@@ -463,19 +463,6 @@
       "reposts": 16,
       "replies": 20,
       "quotes": 1,
-      "topic_tags": []
-    },
-    {
-      "id": "2133882749962297742",
-      "url": "https://x.com/Cointelegraph/status/2133882749962297742",
-      "author_handle": "Cointelegraph",
-      "author_name": "Cointelegraph",
-      "created_at": "2026-12-18T11:11:07Z",
-      "text": "🔥 NEW: Bitcoin developers propose “Waystone” to protect BTC from future quantum attacks.\n\nThe revised proposal makes quantum-resistant backups optional and drops automatic spending restrictions following community pushback.\nhttps://t.co/n3bzG9n5QW",
-      "likes": 112,
-      "reposts": 20,
-      "replies": 45,
-      "quotes": 9,
       "topic_tags": []
     },
     {
@@ -659,8 +646,8 @@
       "author_name": "Ash Crypto",
       "created_at": "2026-12-30T21:27:46Z",
       "text": "BREAKING: Bitcoin developers just found a way to make $BTC quantum-resistant without freezing coins.\n\nThis is super bullish for Crypto. https://t.co/R49K2eqHuu",
-      "likes": 7846,
-      "reposts": 821,
+      "likes": 7854,
+      "reposts": 822,
       "replies": 271,
       "quotes": 96,
       "topic_tags": [
@@ -689,8 +676,8 @@
       "author_name": "Cointelegraph",
       "created_at": "2026-12-26T20:30:49Z",
       "text": "🚨 BIG: 1.77M $BTC just moved out of quantum danger in 30 days.\n\nGlassnode says that's the biggest monthly drop on record.\n\nStill exposed: 5.46M $BTC, worth about $269B. Satoshi's coins included. https://t.co/m3xNFFXRqO",
-      "likes": 624,
-      "reposts": 63,
+      "likes": 623,
+      "reposts": 62,
       "replies": 109,
       "quotes": 18,
       "topic_tags": []
@@ -829,19 +816,6 @@
         "p2mr",
         "signatures"
       ]
-    },
-    {
-      "id": "2133884754084659427",
-      "url": "https://x.com/scottmelker/status/2133884754084659427",
-      "author_handle": "scottmelker",
-      "author_name": "The Wolf Of All Streets",
-      "created_at": "2026-12-18T11:19:05Z",
-      "text": "BITCOIN $BTC DEVELOPERS PROPOSE \"WAYSTONE\" CRYPTOGRAPHY UPGRADE TO GUARD AGAINST QUANTUM ATTACKS\n\nTHE REVISED PLAN DROPS ITS \"TRIPWIRE\" SHUTOFF AFTER COMMUNITY PUSHBACK AND MAKES QUANTUM-RESISTANT BACKUPS OPTIONAL",
-      "likes": 100,
-      "reposts": 5,
-      "replies": 13,
-      "quotes": 0,
-      "topic_tags": []
     },
     {
       "id": "2134780304980414718",
