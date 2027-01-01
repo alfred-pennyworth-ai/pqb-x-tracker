@@ -1,7 +1,7 @@
 {
   "sample": false,
   "schema_version": 1,
-  "updated_at": "2027-01-01T22:35:33Z",
+  "updated_at": "2027-01-01T23:32:03Z",
   "query_notes": "X search, no retweets: (bitcoin OR btc) + quantum/PQ terms (quantum, post-quantum, bip-360, bip-361, p2mr, shrincs, shrimps, qramp, checksigmux, tripwire, q-day, ml-dsa, sphincs, slh-dsa), relevancy-sorted over the last 14 days and recency-sorted over the last few hours, following result pages; plus relevancy search of major bitcoin/crypto accounts over the last 5 days, following result pages; engagement re-checked by id for existing posts; X news: bitcoin quantum. Engagement filter (Parker's rule): score = likes + 2*reposts + 2*quotes + replies, only posts with score >= 100 are included (no grace period for new posts); replies, other-chain quantum posts, and generic crypto-industry posts that do not concern Bitcoin are dropped; posts older than 14 days are dropped.",
   "posts": [
     {
@@ -374,9 +374,9 @@
       "created_at": "2026-12-23T18:45:00Z",
       "text": "Anthropic's Claude finds two major flaws in Bitcoin's proposed quantum-resistant upgrade, the CFTC sues California over prediction markets, and sellers have dominated XRP trading on Binance for nearly a month.\n\n@uyendoe has what you need to know. https://t.co/22sG3fEQfb",
       "likes": 169,
-      "reposts": 29,
-      "replies": 30,
-      "quotes": 7,
+      "reposts": 30,
+      "replies": 31,
+      "quotes": 8,
       "topic_tags": []
     },
     {
@@ -603,9 +603,9 @@
       "author_name": "Ash Crypto",
       "created_at": "2026-12-30T21:27:46Z",
       "text": "BREAKING: Bitcoin developers just found a way to make $BTC quantum-resistant without freezing coins.\n\nThis is super bullish for Crypto. https://t.co/R49K2eqHuu",
-      "likes": 8126,
-      "reposts": 887,
-      "replies": 279,
+      "likes": 8133,
+      "reposts": 888,
+      "replies": 280,
       "quotes": 98,
       "topic_tags": [
         "freeze"
@@ -692,8 +692,8 @@
       "author_name": "James Lavish",
       "created_at": "2026-12-29T21:47:31Z",
       "text": "Unfortunate fact: Bitcoiners can exclaim that banks, services, and other companies are currently being hacked while bitcoin remains untouched, all they want.  But the hard truth is that bitcoin price will not fully recover until there is a clear path to making the protocol ai and quantum proof. It likely will require a successful switchover, too.\n\nWhy? Relentless news stories daily, denouncing bitcoin and crypto as \"possibly\" being vulnerable to attacks right now. Truth or not, the damage has already been done and is being repeated over and over. And so, the vast majority of normal people outside the bitcoin bubble are too scared to own it right now. Period.",
-      "likes": 1252,
-      "reposts": 60,
+      "likes": 1255,
+      "reposts": 61,
       "replies": 364,
       "quotes": 37,
       "topic_tags": []
@@ -925,6 +925,13 @@
   ],
   "news": [
     {
+      "title": "Bitcoin Surges on Quantum-Resistant Upgrade Progress",
+      "url": "https://x.com/i/trending/2139031393783185644",
+      "source": "X",
+      "published_at": "2027-01-01T23:31:58Z",
+      "summary": "U.S. agencies like the NSA and NIST urged a swift shift from vulnerable signature algorithms, prioritizing post-quantum standards like ML-KEM and ML-DSA, with some curves banned for new use after 2027. Bitcoin developers aligned proposals like Waystone and Hashstone to support quantum-resistant options without forcing coin moves, while projects such as ASI Chain and Injective already rolled out post-quantum features on mainnet and testnets. Observers highlighted crypto's proactive stance compared to traditional banks, with markets now eyeing $50,000 as a key level amid growing momentum."
+    },
+    {
       "title": "NSA Warns AI Advances Threaten Encryption, Bitcoin Community Responds with Upgrades",
       "url": "https://x.com/i/trending/2138394633222668298",
       "source": "X",
@@ -1056,13 +1063,6 @@
       "source": "X",
       "published_at": "2026-12-23T15:54:09Z",
       "summary": "Leaders like Armstrong stress blockchains are ahead on cryptography, with crypto poised to benefit long-term, especially for AI's need for secure digital money. Exchanges are acting—Binance shifts cold-wallet assets to fresh addresses and funds $10 million in post-quantum research, while Coinbase has migrated 92% of its Bitcoin to one-time-use keys. Lawmakers urge quick adoption of quantum-safe measures as a national security priority, and analysts like Morgan Stanley say risks are manageable without invalidating Bitcoin."
-    },
-    {
-      "title": "Anthropic's AI Notes Spark Bitcoin and Zcash Price Surges",
-      "url": "https://x.com/i/trending/2135253331576799298",
-      "source": "X",
-      "published_at": "2026-12-23T11:44:01Z",
-      "summary": "On December 22, Anthropic released a public repository of cryptography notes written by Claude, including ideas for quantum-resistant upgrades to Bitcoin and Zcash. Bitcoin rose 10% in hours to around $49,580 before pulling back, while Zcash jumped 43% to $845 then eased to $714, still up 15.6% over 24 hours. Coinbase CEO Brian Armstrong noted no immediate threats but urged quick upgrades, as blockchains lead in securing against quantum risks. The swings show how AI lab research now sways crypto prices, even for rough ideas."
     }
   ]
 }
