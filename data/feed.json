@@ -1,7 +1,7 @@
 {
   "sample": false,
   "schema_version": 1,
-  "updated_at": "2027-01-01T05:04:16Z",
+  "updated_at": "2027-01-01T05:38:20Z",
   "query_notes": "X search, no retweets: (bitcoin OR btc) + quantum/PQ terms (quantum, post-quantum, bip-360, bip-361, p2mr, shrincs, shrimps, qramp, checksigmux, tripwire, q-day, ml-dsa, sphincs, slh-dsa), relevancy-sorted over the last 14 days and recency-sorted over the last few hours, following result pages; plus relevancy search of major bitcoin/crypto accounts over the last 5 days, following result pages; engagement re-checked by id for existing posts; X news: bitcoin quantum. Engagement filter (Parker's rule): score = likes + 2*reposts + 2*quotes + replies, only posts with score >= 100 are included (no grace period for new posts); replies, other-chain quantum posts, and generic crypto-industry posts that do not concern Bitcoin are dropped; posts older than 14 days are dropped.",
   "posts": [
     {
@@ -12,7 +12,7 @@
       "created_at": "2026-12-20T19:13:33Z",
       "text": "JUST IN: Early Bitcoin contributor Adam Back says he thinks Satoshi Nakamoto will move his $BTC following quantum threats.\n\n\"The idea that he's dead or burned his keys, because lots of old coins didn't move - pure speculation.\" https://t.co/aGerI7XV1N",
       "likes": 5976,
-      "reposts": 473,
+      "reposts": 472,
       "replies": 571,
       "quotes": 219,
       "topic_tags": []
@@ -444,7 +444,7 @@
       "author_name": "Ash Crypto",
       "created_at": "2026-12-30T21:51:11Z",
       "text": "Bitcoin is pumping after devs confirm they can make BTC quantum resistant without freezing coins or blocking transactions. https://t.co/1gDpoZAcBp",
-      "likes": 2639,
+      "likes": 2641,
       "reposts": 273,
       "replies": 139,
       "quotes": 14,
@@ -612,29 +612,13 @@
       ]
     },
     {
-      "id": "2133790870793224489",
-      "url": "https://x.com/yq_acc/status/2133790870793224489",
-      "author_handle": "yq_acc",
-      "author_name": "YQ",
-      "created_at": "2026-12-18T05:06:02Z",
-      "text": "Which post-quantum signatures are chains choosing?\n\n@Ethereum and @Bitcoin lean hash-based: leanSPHINCS and leanXMSS for Ethereum, SHRINCS (draft BIP 363) for Bitcoin.\n\nML-DSA is the most chosen, by 26 of 34 chains. SLH-DSA follows with 20, Falcon with 6.\n\nhttps://t.co/K9gFvIXW4T https://t.co/M73igndrIU",
-      "likes": 150,
-      "reposts": 25,
-      "replies": 27,
-      "quotes": 15,
-      "topic_tags": [
-        "shrincs",
-        "signatures"
-      ]
-    },
-    {
       "id": "2135470137826586960",
       "url": "https://x.com/BitcoinMagazine/status/2135470137826586960",
       "author_handle": "BitcoinMagazine",
       "author_name": "Bitcoin Magazine",
       "created_at": "2026-12-22T20:18:50Z",
       "text": "JUST IN: Bitcoin developer Alloc Init releases \"EPOQUE\", a witness encryption scheme with a path to post-quantum security. 👀\n\nIt \"paves the way for post-quantum Shielded Bitcoin private transfers and custody with no trusted third parties, bridge operators, L2s, or soft forks.\" https://t.co/y68ptBIH5j",
-      "likes": 675,
+      "likes": 676,
       "reposts": 99,
       "replies": 23,
       "quotes": 8,
@@ -662,8 +646,8 @@
       "author_name": "Ash Crypto",
       "created_at": "2026-12-30T21:27:46Z",
       "text": "BREAKING: Bitcoin developers just found a way to make $BTC quantum-resistant without freezing coins.\n\nThis is super bullish for Crypto. https://t.co/R49K2eqHuu",
-      "likes": 7728,
-      "reposts": 783,
+      "likes": 7736,
+      "reposts": 786,
       "replies": 265,
       "quotes": 91,
       "topic_tags": [
@@ -751,7 +735,7 @@
       "author_name": "James Lavish",
       "created_at": "2026-12-29T21:47:31Z",
       "text": "Unfortunate fact: Bitcoiners can exclaim that banks, services, and other companies are currently being hacked while bitcoin remains untouched, all they want.  But the hard truth is that bitcoin price will not fully recover until there is a clear path to making the protocol ai and quantum proof. It likely will require a successful switchover, too.\n\nWhy? Relentless news stories daily, denouncing bitcoin and crypto as \"possibly\" being vulnerable to attacks right now. Truth or not, the damage has already been done and is being repeated over and over. And so, the vast majority of normal people outside the bitcoin bubble are too scared to own it right now. Period.",
-      "likes": 1248,
+      "likes": 1249,
       "reposts": 59,
       "replies": 363,
       "quotes": 37,
@@ -764,7 +748,7 @@
       "author_name": "Bull Theory",
       "created_at": "2026-12-30T21:20:58Z",
       "text": "BREAKING: Bitcoin developers just cleared a major roadblock in $BTC’s quantum-security upgrade.\n\nIt future-proofs the network without freezing coins, blocking transactions, or breaking today’s wallets. https://t.co/PTPmxFcTP1",
-      "likes": 2569,
+      "likes": 2570,
       "reposts": 243,
       "replies": 107,
       "quotes": 35,
