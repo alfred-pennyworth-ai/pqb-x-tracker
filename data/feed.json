@@ -1,7 +1,7 @@
 {
   "sample": false,
   "schema_version": 1,
-  "updated_at": "2027-01-01T17:08:10Z",
+  "updated_at": "2027-01-01T17:39:19Z",
   "query_notes": "X search, no retweets: (bitcoin OR btc) + quantum/PQ terms (quantum, post-quantum, bip-360, bip-361, p2mr, shrincs, shrimps, qramp, checksigmux, tripwire, q-day, ml-dsa, sphincs, slh-dsa), relevancy-sorted over the last 14 days and recency-sorted over the last few hours, following result pages; plus relevancy search of major bitcoin/crypto accounts over the last 5 days, following result pages; engagement re-checked by id for existing posts; X news: bitcoin quantum. Engagement filter (Parker's rule): score = likes + 2*reposts + 2*quotes + replies, only posts with score >= 100 are included (no grace period for new posts); replies, other-chain quantum posts, and generic crypto-industry posts that do not concern Bitcoin are dropped; posts older than 14 days are dropped.",
   "posts": [
     {
@@ -114,21 +114,6 @@
       "reposts": 118,
       "replies": 68,
       "quotes": 6,
-      "topic_tags": [
-        "signatures"
-      ]
-    },
-    {
-      "id": "2133978255023591637",
-      "url": "https://x.com/Cointelegraph/status/2133978255023591637",
-      "author_handle": "Cointelegraph",
-      "author_name": "Cointelegraph",
-      "created_at": "2026-12-18T17:30:38Z",
-      "text": "🔥 UPDATE: Trezor is ready to support post-quantum Bitcoin signing once the network adopts it, says Trezor's Tomas Susanka. https://t.co/glFIwwYzqp",
-      "likes": 1180,
-      "reposts": 82,
-      "replies": 46,
-      "quotes": 7,
       "topic_tags": [
         "signatures"
       ]
@@ -382,6 +367,19 @@
       "topic_tags": []
     },
     {
+      "id": "2133980950128161204",
+      "url": "https://x.com/solidintel_x/status/2133980950128161204",
+      "author_handle": "solidintel_x",
+      "author_name": "Solid Intel 📡",
+      "created_at": "2026-12-18T17:41:20Z",
+      "text": "INTEL: ANCHORAGE SAYS IT MOVED REAL BITCOIN THROUGH A QUANTUM-RESISTANT VAULT WITH NO BITCOIN UPGRADE NEEDED",
+      "likes": 236,
+      "reposts": 17,
+      "replies": 5,
+      "quotes": 2,
+      "topic_tags": []
+    },
+    {
       "id": "2135808910468477232",
       "url": "https://x.com/CoinDesk/status/2135808910468477232",
       "author_handle": "CoinDesk",
@@ -444,8 +442,8 @@
       "author_name": "Ash Crypto",
       "created_at": "2026-12-30T21:51:11Z",
       "text": "Bitcoin is pumping after devs confirm they can make BTC quantum resistant without freezing coins or blocking transactions. https://t.co/1gDpoZAcBp",
-      "likes": 2651,
-      "reposts": 274,
+      "likes": 2652,
+      "reposts": 275,
       "replies": 139,
       "quotes": 14,
       "topic_tags": [
@@ -631,8 +629,8 @@
       "author_name": "Ash Crypto",
       "created_at": "2026-12-30T21:27:46Z",
       "text": "BREAKING: Bitcoin developers just found a way to make $BTC quantum-resistant without freezing coins.\n\nThis is super bullish for Crypto. https://t.co/R49K2eqHuu",
-      "likes": 8067,
-      "reposts": 870,
+      "likes": 8074,
+      "reposts": 873,
       "replies": 276,
       "quotes": 97,
       "topic_tags": [
@@ -705,7 +703,7 @@
       "author_name": "Ash Crypto",
       "created_at": "2026-12-22T20:59:35Z",
       "text": "Bitcoin pumped $2,000 and broke $47,000 after Anthropic published research on making Bitcoin safe from quantum attacks. https://t.co/XG4P1HrMK1",
-      "likes": 2817,
+      "likes": 2816,
       "reposts": 315,
       "replies": 166,
       "quotes": 22,
@@ -882,7 +880,7 @@
       "author_name": "That Martini Guy ₿",
       "created_at": "2026-12-26T21:30:38Z",
       "text": "1.77 million Bitcoin has moved out of quantum-vulnerable exposure over the past 30 days\n\nThis represents the largest monthly reduction in quantum-exposed Bitcoin on record\n\nHowever, significant exposure remains:\n\n- 5.46 million BTC remain potentially vulnerable\n- These holdings are worth approximately $269 billion\n- Around 26% of Bitcoin's maximum supply remains exposed\n- Satoshi's holdings are among those exposed\n\nThe risk primarily concerns Bitcoin held in addresses where the public key has already been revealed",
-      "likes": 186,
+      "likes": 185,
       "reposts": 23,
       "replies": 30,
       "quotes": 5,
