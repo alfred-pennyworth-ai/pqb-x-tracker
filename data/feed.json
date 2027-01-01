@@ -1,7 +1,7 @@
 {
   "sample": false,
   "schema_version": 1,
-  "updated_at": "2027-01-01T19:37:40Z",
+  "updated_at": "2027-01-01T20:02:04Z",
   "query_notes": "X search, no retweets: (bitcoin OR btc) + quantum/PQ terms (quantum, post-quantum, bip-360, bip-361, p2mr, shrincs, shrimps, qramp, checksigmux, tripwire, q-day, ml-dsa, sphincs, slh-dsa), relevancy-sorted over the last 14 days and recency-sorted over the last few hours, following result pages; plus relevancy search of major bitcoin/crypto accounts over the last 5 days, following result pages; engagement re-checked by id for existing posts; X news: bitcoin quantum. Engagement filter (Parker's rule): score = likes + 2*reposts + 2*quotes + replies, only posts with score >= 100 are included (no grace period for new posts); replies, other-chain quantum posts, and generic crypto-industry posts that do not concern Bitcoin are dropped; posts older than 14 days are dropped.",
   "posts": [
     {
@@ -328,7 +328,7 @@
       "author_name": "Defi Rocketeer",
       "created_at": "2026-12-25T17:27:34Z",
       "text": "The next L1 race may have nothing to do with TPS.\n\nI've been tracking post-quantum developments across major blockchains, and the pace of upgrades this December makes me think quantum security could become one of the biggest infrastructure narratives of 2027.\n\nAccording to DefiLlama, 27.8% of Bitcoin's supply, worth roughly $254B, currently has exposed public keys.\n\nWhat concerns me isn't when quantum computers will become powerful enough to break existing cryptography.\n\nIt's how long blockchains will need to migrate millions of users and billions in liquidity before that happens.\n\nWhat i find particularly interesting is how differently blockchains can handle this transition.\n\nSui, Aptos and Algorand already allow users to change their signing keys without changing wallet addresses or moving assets.\n\nBitcoin faces a harder problem with holders may need to actively migrate their funds, leaving dormant wallets and lost coins unresolved.\n\nI think cryptographic agility could become a competitive advantage for L1s in 2027, especially as institutions bring more capital onchain.\n\nHere's where the major networks currently stand:\n\n1/ Post-quantum signatures live on mainnet\n\n> $NEAR - ML-DSA signing live since July.\n> $ALGO - Native Falcon-1024 accounts live since August.\n> $SUI - ML-DSA-65 live since Dec 9.\n> $ZEC - Bonsai signatures live since Dec 17.\n> $CC - Post-quantum signing for wallets and validator nodes introduced on Dec 19.\n> $APT - SLH-DSA activated on Dec 21.\n\n2/ Active implementation and testing\n\n> $SOL - Targeting post-quantum account security and consensus finality in Feb 2027.\n> $ETH - Multiple devnets running, targeting quantum-resistant mainnet transactions in H1 2027.\n> $BNB - Post-quantum signature verification on testnet, targeting a January mainnet upgrade.\n> $AVAX - Quill live on a dedicated testnet.\n> $XRP - Post-quantum signatures and validator migration being tested on AlphaNet.\n\n3/ Research and proposals\n\n> $BTC - BIP-360 and BIP-361 remain proposals.\n> $ADA - Post-quantum cryptography under research, with no confirmed activation schedule.\n> $TON - Backup-key registration and an emergency migration plan announced.\n\nOne important distinction: supporting post-quantum signatures doesn't mean the entire blockchain is quantum-resistant.\n\nExisting accounts, validator keys and infrastructure still need to migrate.\n\nFrom an institutional perspective, I think this could become increasingly important as more equities, Treasuries and other financial assets move onchain.\n\nWhen you're managing billions in tokenized assets, security migration costs and operational continuity matter just as much as network performance.\n\nIn 2027, i'll be paying less attention to how many TPS a chain claims and more attention to how much capital it can actually secure against future quantum threats.\n\nDYOR.",
-      "likes": 194,
+      "likes": 195,
       "reposts": 17,
       "replies": 77,
       "quotes": 6,
@@ -590,7 +590,7 @@
       "author_name": "Doctor Profit 🇨🇭",
       "created_at": "2026-12-23T05:55:49Z",
       "text": "$BTC: The most bullish narrative we have for Bitcoin is the development into a Quantum Resistant network. And this is what I’m talking about since ages, The swap from Standard encryption into BlockChain in all aspects. Wether it’s Tokenized FIAT or Stocks, it’s coming",
-      "likes": 2384,
+      "likes": 2385,
       "reposts": 95,
       "replies": 96,
       "quotes": 2,
@@ -603,8 +603,8 @@
       "author_name": "Ash Crypto",
       "created_at": "2026-12-30T21:27:46Z",
       "text": "BREAKING: Bitcoin developers just found a way to make $BTC quantum-resistant without freezing coins.\n\nThis is super bullish for Crypto. https://t.co/R49K2eqHuu",
-      "likes": 8097,
-      "reposts": 883,
+      "likes": 8103,
+      "reposts": 885,
       "replies": 277,
       "quotes": 96,
       "topic_tags": [
