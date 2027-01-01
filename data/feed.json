@@ -1,7 +1,7 @@
 {
   "sample": false,
   "schema_version": 1,
-  "updated_at": "2027-01-01T03:05:19Z",
+  "updated_at": "2027-01-01T03:33:06Z",
   "query_notes": "X search, no retweets: (bitcoin OR btc) + quantum/PQ terms (quantum, post-quantum, bip-360, bip-361, p2mr, shrincs, shrimps, qramp, checksigmux, tripwire, q-day, ml-dsa, sphincs, slh-dsa), relevancy-sorted over the last 14 days and recency-sorted over the last few hours, following result pages; plus relevancy search of major bitcoin/crypto accounts over the last 5 days, following result pages; engagement re-checked by id for existing posts; X news: bitcoin quantum. Engagement filter (Parker's rule): score = likes + 2*reposts + 2*quotes + replies, only posts with score >= 100 are included (no grace period for new posts); replies, other-chain quantum posts, and generic crypto-industry posts that do not concern Bitcoin are dropped; posts older than 14 days are dropped.",
   "posts": [
     {
@@ -198,6 +198,19 @@
       "reposts": 67,
       "replies": 42,
       "quotes": 2,
+      "topic_tags": []
+    },
+    {
+      "id": "2133767962121343053",
+      "url": "https://x.com/pete_rizzo_/status/2133767962121343053",
+      "author_handle": "pete_rizzo_",
+      "author_name": "The Bitcoin Historian",
+      "created_at": "2026-12-18T03:35:00Z",
+      "text": "JUST IN: CYPHERPUNK LEGEND ADAM BACK JUST SAID NOTHING WILL STOP #BITCOIN FROM UPGRADING FOR QUANTUM\n\n“THERE IS NOTHING THAT CAN’T BE FIXED”\n\n“THIS IS THE SAME TYPE OF UPGRADE THAT’S HAPPENED IN PROTOCOLS FOR 30 YEARS”\n\n“BTC HAS ALREADY DONE THIS BEFORE”\n\nTHE FUD IS OVERBLOWN. THE UPGRADE IS COMING\n\nHODL ✊🔥 https://t.co/T7SahmVBGp",
+      "likes": 648,
+      "reposts": 92,
+      "replies": 31,
+      "quotes": 0,
       "topic_tags": []
     },
     {
@@ -662,9 +675,9 @@
       "author_name": "Ash Crypto",
       "created_at": "2026-12-30T21:27:46Z",
       "text": "BREAKING: Bitcoin developers just found a way to make $BTC quantum-resistant without freezing coins.\n\nThis is super bullish for Crypto. https://t.co/R49K2eqHuu",
-      "likes": 7648,
-      "reposts": 774,
-      "replies": 263,
+      "likes": 7673,
+      "reposts": 776,
+      "replies": 264,
       "quotes": 90,
       "topic_tags": [
         "freeze"
@@ -780,8 +793,8 @@
       "author_name": "Bull Theory",
       "created_at": "2026-12-30T21:20:58Z",
       "text": "BREAKING: Bitcoin developers just cleared a major roadblock in $BTC’s quantum-security upgrade.\n\nIt future-proofs the network without freezing coins, blocking transactions, or breaking today’s wallets. https://t.co/PTPmxFcTP1",
-      "likes": 2567,
-      "reposts": 242,
+      "likes": 2568,
+      "reposts": 243,
       "replies": 107,
       "quotes": 35,
       "topic_tags": [
@@ -965,6 +978,23 @@
       "quotes": 1,
       "topic_tags": [
         "freeze",
+        "signatures"
+      ]
+    },
+    {
+      "id": "2133768127880253750",
+      "url": "https://x.com/hugomofn/status/2133768127880253750",
+      "author_handle": "hugomofn",
+      "author_name": "Hugo",
+      "created_at": "2026-12-18T03:35:39Z",
+      "text": "Allowing standalone secp256k1 in P2MR lets you build a wallet SegWit and Taproot can't:\n\nKeep using secp256k1 as normal, OR fall back to SHRINCS if secp256k1 ever looks weakened for the amount of bitcoin you hold.\n\nWaystone currently doesn't allow that (Hashcover does). If you want to keep using secp256k1, it forces an AND (secp256k1 + SHRINCS or secp521r1). That means paying for 2 signatures on every spend, even if the threat never materializes or isn't relevant to you cost-wise. Even if an attack costs $100M and you only have $1M worth of bitcoin, you'd still have to pay for that protection in Waystone.\n\nWith SHRINCS, the cost of ALWAYS having to include that signature, instead of keeping it in your back pocket as a last resort, is ~10x the tx size and fees if using stateless SHRINCS.\n\nAnd realistically, most people WILL end up on stateless SHRINCS, because managing state safely across backups and devices is full of footguns.",
+      "likes": 68,
+      "reposts": 16,
+      "replies": 7,
+      "quotes": 3,
+      "topic_tags": [
+        "p2mr",
+        "shrincs",
         "signatures"
       ]
     },
