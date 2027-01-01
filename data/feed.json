@@ -1,7 +1,7 @@
 {
   "sample": false,
   "schema_version": 1,
-  "updated_at": "2027-01-01T19:03:52Z",
+  "updated_at": "2027-01-01T19:37:40Z",
   "query_notes": "X search, no retweets: (bitcoin OR btc) + quantum/PQ terms (quantum, post-quantum, bip-360, bip-361, p2mr, shrincs, shrimps, qramp, checksigmux, tripwire, q-day, ml-dsa, sphincs, slh-dsa), relevancy-sorted over the last 14 days and recency-sorted over the last few hours, following result pages; plus relevancy search of major bitcoin/crypto accounts over the last 5 days, following result pages; engagement re-checked by id for existing posts; X news: bitcoin quantum. Engagement filter (Parker's rule): score = likes + 2*reposts + 2*quotes + replies, only posts with score >= 100 are included (no grace period for new posts); replies, other-chain quantum posts, and generic crypto-industry posts that do not concern Bitcoin are dropped; posts older than 14 days are dropped.",
   "posts": [
     {
@@ -11,7 +11,7 @@
       "author_name": "Watcher Guru",
       "created_at": "2026-12-20T19:13:33Z",
       "text": "JUST IN: Early Bitcoin contributor Adam Back says he thinks Satoshi Nakamoto will move his $BTC following quantum threats.\n\n\"The idea that he's dead or burned his keys, because lots of old coins didn't move - pure speculation.\" https://t.co/aGerI7XV1N",
-      "likes": 5974,
+      "likes": 5975,
       "reposts": 472,
       "replies": 571,
       "quotes": 219,
@@ -429,7 +429,7 @@
       "author_name": "Ash Crypto",
       "created_at": "2026-12-30T21:51:11Z",
       "text": "Bitcoin is pumping after devs confirm they can make BTC quantum resistant without freezing coins or blocking transactions. https://t.co/1gDpoZAcBp",
-      "likes": 2655,
+      "likes": 2657,
       "reposts": 277,
       "replies": 139,
       "quotes": 14,
@@ -569,19 +569,6 @@
       ]
     },
     {
-      "id": "2134006861087064166",
-      "url": "https://x.com/BitcoinMagazine/status/2134006861087064166",
-      "author_handle": "BitcoinMagazine",
-      "author_name": "Bitcoin Magazine",
-      "created_at": "2026-12-18T19:24:18Z",
-      "text": "JUST IN: The odds of Bitcoin implementing a quantum-resistant upgrade by the end of 2027 hits an all-time high of 51% on Polymarket 🚀\n\nNever bet against Bitcoin devs. 👏 https://t.co/HLLBqtrPWY",
-      "likes": 2045,
-      "reposts": 215,
-      "replies": 99,
-      "quotes": 15,
-      "topic_tags": []
-    },
-    {
       "id": "2135470137826586960",
       "url": "https://x.com/BitcoinMagazine/status/2135470137826586960",
       "author_handle": "BitcoinMagazine",
@@ -616,10 +603,10 @@
       "author_name": "Ash Crypto",
       "created_at": "2026-12-30T21:27:46Z",
       "text": "BREAKING: Bitcoin developers just found a way to make $BTC quantum-resistant without freezing coins.\n\nThis is super bullish for Crypto. https://t.co/R49K2eqHuu",
-      "likes": 8090,
-      "reposts": 882,
-      "replies": 276,
-      "quotes": 97,
+      "likes": 8097,
+      "reposts": 883,
+      "replies": 277,
+      "quotes": 96,
       "topic_tags": [
         "freeze"
       ]
@@ -718,7 +705,7 @@
       "author_name": "Bull Theory",
       "created_at": "2026-12-30T21:20:58Z",
       "text": "BREAKING: Bitcoin developers just cleared a major roadblock in $BTC’s quantum-security upgrade.\n\nIt future-proofs the network without freezing coins, blocking transactions, or breaking today’s wallets. https://t.co/PTPmxFcTP1",
-      "likes": 2572,
+      "likes": 2574,
       "reposts": 243,
       "replies": 107,
       "quotes": 35,
@@ -938,6 +925,13 @@
   ],
   "news": [
     {
+      "title": "NSA Warns AI Advances Threaten Encryption, Bitcoin Community Responds with Upgrades",
+      "url": "https://x.com/i/trending/2138394633222668298",
+      "source": "X",
+      "published_at": "2027-01-01T19:30:51Z",
+      "summary": "The National Security Agency highlighted how recent AI math advances add urgency to switching from vulnerable encryption like certain elliptic curves to post-quantum cryptography, even though risks aren't immediate. Sen. Bernie Sanders labeled it a national emergency and called for pausing advanced AI work, while agencies urge companies to speed up upgrades. Bitcoin holders stayed calm amid the news, with the price surging nearly 8 percent to $51,657 on December 31 as proposals like Waystone advance quantum-resistant signatures compatible with existing keys. Projects including Algorand and NEAR Protocol have already deployed post-quantum features, and experts like Adam Back recommend stronger curves for long-term security."
+    },
+    {
       "title": "Bitcoin Developers Advance Flexible Quantum-Resistant Upgrade",
       "url": "https://x.com/i/trending/2138741151465345033",
       "source": "X",
@@ -1069,13 +1063,6 @@
       "source": "X",
       "published_at": "2026-12-23T11:44:01Z",
       "summary": "On December 22, Anthropic released a public repository of cryptography notes written by Claude, including ideas for quantum-resistant upgrades to Bitcoin and Zcash. Bitcoin rose 10% in hours to around $49,580 before pulling back, while Zcash jumped 43% to $845 then eased to $714, still up 15.6% over 24 hours. Coinbase CEO Brian Armstrong noted no immediate threats but urged quick upgrades, as blockchains lead in securing against quantum risks. The swings show how AI lab research now sways crypto prices, even for rough ideas."
-    },
-    {
-      "title": "Anthropic Releases Claude's 220+ Crypto Research Notes on Quantum Threats",
-      "url": "https://x.com/i/trending/2135469903448785035",
-      "source": "X",
-      "published_at": "2026-12-22T23:04:04Z",
-      "summary": "Anthropic shared a GitHub repo with over 220 notes from Claude analyzing crypto upgrades like Zcash's Tachyon protocol and Bitcoin's hybrid post-quantum outputs using schemes such as SHRINCS. The notes explore lattice-based defenses while preserving privacy, sparking a 20% surge in Zcash's ZEC token to near $729 and positive moves for Bitcoin. Framed as rough ideas to spark discussion, the release highlights industry pushes to future-proof networks against quantum risks."
     }
   ]
 }
