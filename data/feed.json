@@ -1,7 +1,7 @@
 {
   "sample": false,
   "schema_version": 1,
-  "updated_at": "2027-01-02T11:06:05Z",
+  "updated_at": "2027-01-02T11:38:29Z",
   "query_notes": "X search, no retweets: (bitcoin OR btc) + quantum/PQ terms (quantum, post-quantum, bip-360, bip-361, p2mr, shrincs, shrimps, qramp, checksigmux, tripwire, q-day, ml-dsa, sphincs, slh-dsa), relevancy-sorted over the last 14 days and recency-sorted over the last few hours, following result pages; plus relevancy search of major bitcoin/crypto accounts over the last 5 days, following result pages; engagement re-checked by id for existing posts; X news: bitcoin quantum. Engagement filter (Parker's rule): score = likes + 2*reposts + 2*quotes + replies, only posts with score >= 100 are included (no grace period for new posts); replies, other-chain quantum posts, and generic crypto-industry posts that do not concern Bitcoin are dropped; posts older than 14 days are dropped.",
   "posts": [
     {
@@ -69,7 +69,7 @@
       "author_name": "Bitcoin Magazine",
       "created_at": "2026-12-20T20:06:07Z",
       "text": "JUST IN: Michael Saylor lays out his rules for any post-quantum Bitcoin upgrade:\n\n• Options, not requirements • No hard forks • No forcing anyone to move coins • Upgrades as insurance\n\n\"There is no reason to rush post-quantum cryptography into Bitcoin.\" https://t.co/EGx2xAud39",
-      "likes": 1429,
+      "likes": 1430,
       "reposts": 168,
       "replies": 122,
       "quotes": 18,
@@ -151,8 +151,8 @@
       "author_name": "Cointelegraph",
       "created_at": "2026-12-27T01:30:50Z",
       "text": "🔥 NEW: Adam Back wants to let Bitcoiners choose when to ditch today's signatures.\n\nHis compromise adds an optional switch to opt out of the current ones as quantum-safe signatures come in.\n\nWould you flip it? https://t.co/9SANDzR0y7",
-      "likes": 786,
-      "reposts": 59,
+      "likes": 787,
+      "reposts": 60,
       "replies": 82,
       "quotes": 12,
       "topic_tags": [
@@ -590,7 +590,7 @@
       "author_name": "Doctor Profit 🇨🇭",
       "created_at": "2026-12-23T05:55:49Z",
       "text": "$BTC: The most bullish narrative we have for Bitcoin is the development into a Quantum Resistant network. And this is what I’m talking about since ages, The swap from Standard encryption into BlockChain in all aspects. Wether it’s Tokenized FIAT or Stocks, it’s coming",
-      "likes": 2385,
+      "likes": 2386,
       "reposts": 95,
       "replies": 96,
       "quotes": 2,
@@ -604,7 +604,7 @@
       "created_at": "2026-12-30T21:27:46Z",
       "text": "BREAKING: Bitcoin developers just found a way to make $BTC quantum-resistant without freezing coins.\n\nThis is super bullish for Crypto. https://t.co/R49K2eqHuu",
       "likes": 8202,
-      "reposts": 913,
+      "reposts": 912,
       "replies": 280,
       "quotes": 99,
       "topic_tags": [
@@ -633,8 +633,8 @@
       "author_name": "Cointelegraph",
       "created_at": "2026-12-26T20:30:49Z",
       "text": "🚨 BIG: 1.77M $BTC just moved out of quantum danger in 30 days.\n\nGlassnode says that's the biggest monthly drop on record.\n\nStill exposed: 5.46M $BTC, worth about $269B. Satoshi's coins included. https://t.co/m3xNFFXRqO",
-      "likes": 621,
-      "reposts": 61,
+      "likes": 622,
+      "reposts": 62,
       "replies": 109,
       "quotes": 18,
       "topic_tags": []
@@ -733,7 +733,7 @@
       "author_name": "Cointelegraph",
       "created_at": "2026-12-21T12:02:44Z",
       "text": "Could quantum computers put Satoshi’s Bitcoin up for grabs?\n\n@henriarslanian of @9BlocksCap tells @itsciaranlyons he doesn’t expect Bitcoin to fail, but warns that early BTC holdings could be at risk. #CHAINREACTION https://t.co/XI8t5z7KWF",
-      "likes": 74,
+      "likes": 73,
       "reposts": 12,
       "replies": 21,
       "quotes": 5,
@@ -929,9 +929,9 @@
       "author_name": "The Bitcoin Historian",
       "created_at": "2027-01-02T08:11:00Z",
       "text": "YALE AND NYU CRYPTOGRAPHERS OFFICIALLY SEND A QUANTUM-SAFE #BITCOIN TRANSACTION ON MAINNET\n\nNO SOFT FORK NEEDED\n\nSIGNS IN UNDER 20 SECONDS ON A LAPTOP\n\nTHE QUANTUM THREAT IS DIMINISHING BY THE DAY 🔥 https://t.co/7fCz1vZ7Xm",
-      "likes": 143,
+      "likes": 155,
       "reposts": 24,
-      "replies": 18,
+      "replies": 20,
       "quotes": 2,
       "topic_tags": []
     }
