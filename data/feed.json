@@ -1,7 +1,7 @@
 {
   "sample": false,
   "schema_version": 1,
-  "updated_at": "2027-01-02T09:31:59Z",
+  "updated_at": "2027-01-02T10:03:15Z",
   "query_notes": "X search, no retweets: (bitcoin OR btc) + quantum/PQ terms (quantum, post-quantum, bip-360, bip-361, p2mr, shrincs, shrimps, qramp, checksigmux, tripwire, q-day, ml-dsa, sphincs, slh-dsa), relevancy-sorted over the last 14 days and recency-sorted over the last few hours, following result pages; plus relevancy search of major bitcoin/crypto accounts over the last 5 days, following result pages; engagement re-checked by id for existing posts; X news: bitcoin quantum. Engagement filter (Parker's rule): score = likes + 2*reposts + 2*quotes + replies, only posts with score >= 100 are included (no grace period for new posts); replies, other-chain quantum posts, and generic crypto-industry posts that do not concern Bitcoin are dropped; posts older than 14 days are dropped.",
   "posts": [
     {
@@ -69,8 +69,8 @@
       "author_name": "Bitcoin Magazine",
       "created_at": "2026-12-20T20:06:07Z",
       "text": "JUST IN: Michael Saylor lays out his rules for any post-quantum Bitcoin upgrade:\n\n• Options, not requirements • No hard forks • No forcing anyone to move coins • Upgrades as insurance\n\n\"There is no reason to rush post-quantum cryptography into Bitcoin.\" https://t.co/EGx2xAud39",
-      "likes": 1431,
-      "reposts": 170,
+      "likes": 1429,
+      "reposts": 168,
       "replies": 122,
       "quotes": 18,
       "topic_tags": [
@@ -151,8 +151,8 @@
       "author_name": "Cointelegraph",
       "created_at": "2026-12-27T01:30:50Z",
       "text": "🔥 NEW: Adam Back wants to let Bitcoiners choose when to ditch today's signatures.\n\nHis compromise adds an optional switch to opt out of the current ones as quantum-safe signatures come in.\n\nWould you flip it? https://t.co/9SANDzR0y7",
-      "likes": 788,
-      "reposts": 61,
+      "likes": 786,
+      "reposts": 59,
       "replies": 82,
       "quotes": 12,
       "topic_tags": [
@@ -360,7 +360,7 @@
       "author_name": "Einstein 👑",
       "created_at": "2026-12-27T10:52:30Z",
       "text": "$269 BILLION IN BITCOIN REMAINS QUANTUM EXPOSED.\n\nOver the past 30 days, 1.77M BTC moved out of quantum vulnerable exposure, marking the largest monthly decline on record.\n\nYet 5.46M BTC remain potentially vulnerable, including coins attributed to Satoshi Nakamoto.\n\nQuantum computing may not be an immediate threat, but preparing Bitcoin for a post quantum future is becoming increasingly important.",
-      "likes": 584,
+      "likes": 582,
       "reposts": 35,
       "replies": 51,
       "quotes": 3,
@@ -429,8 +429,8 @@
       "author_name": "Ash Crypto",
       "created_at": "2026-12-30T21:51:11Z",
       "text": "Bitcoin is pumping after devs confirm they can make BTC quantum resistant without freezing coins or blocking transactions. https://t.co/1gDpoZAcBp",
-      "likes": 2661,
-      "reposts": 278,
+      "likes": 2660,
+      "reposts": 277,
       "replies": 139,
       "quotes": 14,
       "topic_tags": [
@@ -603,8 +603,8 @@
       "author_name": "Ash Crypto",
       "created_at": "2026-12-30T21:27:46Z",
       "text": "BREAKING: Bitcoin developers just found a way to make $BTC quantum-resistant without freezing coins.\n\nThis is super bullish for Crypto. https://t.co/R49K2eqHuu",
-      "likes": 8203,
-      "reposts": 915,
+      "likes": 8200,
+      "reposts": 913,
       "replies": 280,
       "quotes": 99,
       "topic_tags": [
@@ -633,8 +633,8 @@
       "author_name": "Cointelegraph",
       "created_at": "2026-12-26T20:30:49Z",
       "text": "🚨 BIG: 1.77M $BTC just moved out of quantum danger in 30 days.\n\nGlassnode says that's the biggest monthly drop on record.\n\nStill exposed: 5.46M $BTC, worth about $269B. Satoshi's coins included. https://t.co/m3xNFFXRqO",
-      "likes": 623,
-      "reposts": 63,
+      "likes": 621,
+      "reposts": 61,
       "replies": 109,
       "quotes": 18,
       "topic_tags": []
@@ -661,7 +661,7 @@
       "author_name": "Adam Back",
       "created_at": "2026-12-30T21:17:22Z",
       "text": "predicated SHRINCS https://t.co/MC5Ws8W92j (name from predicated ARM32 CPU opcodes). another potential building block which may simplify, address some concerns, and has wider compatibility with more output types if desired.\nTL;DR like being able to convert 256k1 OR SHRINCS to 256k1 AND SHRINCS via a soft-fork organized after the bellstone rings on 192k1.",
-      "likes": 606,
+      "likes": 607,
       "reposts": 71,
       "replies": 46,
       "quotes": 4,
@@ -677,8 +677,8 @@
       "author_name": "Ash Crypto",
       "created_at": "2026-12-22T20:59:35Z",
       "text": "Bitcoin pumped $2,000 and broke $47,000 after Anthropic published research on making Bitcoin safe from quantum attacks. https://t.co/XG4P1HrMK1",
-      "likes": 2816,
-      "reposts": 315,
+      "likes": 2814,
+      "reposts": 313,
       "replies": 166,
       "quotes": 22,
       "topic_tags": [
@@ -929,10 +929,10 @@
       "author_name": "The Bitcoin Historian",
       "created_at": "2027-01-02T08:11:00Z",
       "text": "YALE AND NYU CRYPTOGRAPHERS OFFICIALLY SEND A QUANTUM-SAFE #BITCOIN TRANSACTION ON MAINNET\n\nNO SOFT FORK NEEDED\n\nSIGNS IN UNDER 20 SECONDS ON A LAPTOP\n\nTHE QUANTUM THREAT IS DIMINISHING BY THE DAY 🔥 https://t.co/7fCz1vZ7Xm",
-      "likes": 95,
-      "reposts": 14,
+      "likes": 110,
+      "reposts": 16,
       "replies": 14,
-      "quotes": 1,
+      "quotes": 2,
       "topic_tags": []
     }
   ],
