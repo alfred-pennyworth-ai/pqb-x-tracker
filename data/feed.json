@@ -1,7 +1,7 @@
 {
   "sample": false,
   "schema_version": 1,
-  "updated_at": "2027-01-01T23:32:03Z",
+  "updated_at": "2027-01-02T01:37:18Z",
   "query_notes": "X search, no retweets: (bitcoin OR btc) + quantum/PQ terms (quantum, post-quantum, bip-360, bip-361, p2mr, shrincs, shrimps, qramp, checksigmux, tripwire, q-day, ml-dsa, sphincs, slh-dsa), relevancy-sorted over the last 14 days and recency-sorted over the last few hours, following result pages; plus relevancy search of major bitcoin/crypto accounts over the last 5 days, following result pages; engagement re-checked by id for existing posts; X news: bitcoin quantum. Engagement filter (Parker's rule): score = likes + 2*reposts + 2*quotes + replies, only posts with score >= 100 are included (no grace period for new posts); replies, other-chain quantum posts, and generic crypto-industry posts that do not concern Bitcoin are dropped; posts older than 14 days are dropped.",
   "posts": [
     {
@@ -24,7 +24,7 @@
       "author_name": "Bitcoin Magazine",
       "created_at": "2026-12-22T23:56:07Z",
       "text": "NEW: Anthropic's Claude says cracking a Bitcoin wallet using the proposed post-quantum upgrade would be \"nearly as hard as brute force,\" even across 100 million keys 👀 https://t.co/rcdk2TR9bX",
-      "likes": 2473,
+      "likes": 2472,
       "reposts": 260,
       "replies": 107,
       "quotes": 36,
@@ -430,7 +430,7 @@
       "created_at": "2026-12-30T21:51:11Z",
       "text": "Bitcoin is pumping after devs confirm they can make BTC quantum resistant without freezing coins or blocking transactions. https://t.co/1gDpoZAcBp",
       "likes": 2661,
-      "reposts": 277,
+      "reposts": 278,
       "replies": 139,
       "quotes": 14,
       "topic_tags": [
@@ -603,10 +603,10 @@
       "author_name": "Ash Crypto",
       "created_at": "2026-12-30T21:27:46Z",
       "text": "BREAKING: Bitcoin developers just found a way to make $BTC quantum-resistant without freezing coins.\n\nThis is super bullish for Crypto. https://t.co/R49K2eqHuu",
-      "likes": 8133,
-      "reposts": 888,
+      "likes": 8169,
+      "reposts": 914,
       "replies": 280,
-      "quotes": 98,
+      "quotes": 99,
       "topic_tags": [
         "freeze"
       ]
@@ -646,7 +646,7 @@
       "author_name": "CoinDesk",
       "created_at": "2026-12-28T19:33:00Z",
       "text": "Bitcoin has gone into year-end down for the month six times in the past 13 years. It finished positive all six times, @Anchorage’s @dlawant tells @HorusHughes.\n\nHis read on this rally: a relief bounce until volumes and order book depth say otherwise.\n\nPlus: why he thinks the quantum shift will leave “a lot of people surprised at how safe Bitcoin is.”\n\n00:00 - Anchorage Digital’s David Lawant Joins CoinDesk Markets Outlook\n01:30 - Quantum, Rate Hikes and AI: The Themes Driving 2027\n04:51 - Santa Claus Rally or Relief Rally?\n06:50 - Why Uptober Keeps Disappointing\n08:44 - Black Swans Over Chart Patterns\n10:08 - Bitcoin’s New 60-Vol Regime\n14:32 - What the CME Basis Says About Institutions\n18:45 - Can Zcash’s Run Last?\n22:12 - Anchorage Locks Bitcoin in a Post-Quantum Address\n24:29 - Is the Bottom In?",
-      "likes": 94,
+      "likes": 93,
       "reposts": 23,
       "replies": 54,
       "quotes": 8,
@@ -787,6 +787,21 @@
       "quotes": 0,
       "topic_tags": [
         "research"
+      ]
+    },
+    {
+      "id": "2134102476269760748",
+      "url": "https://x.com/david_eng_mba/status/2134102476269760748",
+      "author_handle": "david_eng_mba",
+      "author_name": "David",
+      "created_at": "2026-12-19T01:44:14Z",
+      "text": "Bitcoin’s public key exposure just shrank 20% in 30 days without a single protocol change.\n\nGlassnode reports a record reduction of 1.45 million BTC, from 7.18 million to 5.73 million.\n\nLook at what remains exposed at rest.\n\n• 3.86 million BTC (67%) from address reuse.\n• 1.86 million BTC (33%) from existing output formats.\n\nTwo thirds of the remaining exposure can be reduced through better wallet management without changing Bitcoin’s consensus rules.\n\nThat is precisely what major custodians are doing.\n\nTo date, not a single Bitcoin is known to have been stolen by breaking its cryptography using AI or quantum computing.\n\nBitcoin isn’t quantum proof yet. But while developers build quantum resistant signatures, custodians are already shrinking the target.\n\nThe market is mistaking an operational problem for a fundamental protocol flaw.\n\n$BTC",
+      "likes": 99,
+      "reposts": 7,
+      "replies": 9,
+      "quotes": 0,
+      "topic_tags": [
+        "signatures"
       ]
     },
     {
