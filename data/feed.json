@@ -1,7 +1,7 @@
 {
   "sample": false,
   "schema_version": 1,
-  "updated_at": "2027-01-02T01:37:18Z",
+  "updated_at": "2027-01-02T02:04:54Z",
   "query_notes": "X search, no retweets: (bitcoin OR btc) + quantum/PQ terms (quantum, post-quantum, bip-360, bip-361, p2mr, shrincs, shrimps, qramp, checksigmux, tripwire, q-day, ml-dsa, sphincs, slh-dsa), relevancy-sorted over the last 14 days and recency-sorted over the last few hours, following result pages; plus relevancy search of major bitcoin/crypto accounts over the last 5 days, following result pages; engagement re-checked by id for existing posts; X news: bitcoin quantum. Engagement filter (Parker's rule): score = likes + 2*reposts + 2*quotes + replies, only posts with score >= 100 are included (no grace period for new posts); replies, other-chain quantum posts, and generic crypto-industry posts that do not concern Bitcoin are dropped; posts older than 14 days are dropped.",
   "posts": [
     {
@@ -787,21 +787,6 @@
       "quotes": 0,
       "topic_tags": [
         "research"
-      ]
-    },
-    {
-      "id": "2134102476269760748",
-      "url": "https://x.com/david_eng_mba/status/2134102476269760748",
-      "author_handle": "david_eng_mba",
-      "author_name": "David",
-      "created_at": "2026-12-19T01:44:14Z",
-      "text": "Bitcoin’s public key exposure just shrank 20% in 30 days without a single protocol change.\n\nGlassnode reports a record reduction of 1.45 million BTC, from 7.18 million to 5.73 million.\n\nLook at what remains exposed at rest.\n\n• 3.86 million BTC (67%) from address reuse.\n• 1.86 million BTC (33%) from existing output formats.\n\nTwo thirds of the remaining exposure can be reduced through better wallet management without changing Bitcoin’s consensus rules.\n\nThat is precisely what major custodians are doing.\n\nTo date, not a single Bitcoin is known to have been stolen by breaking its cryptography using AI or quantum computing.\n\nBitcoin isn’t quantum proof yet. But while developers build quantum resistant signatures, custodians are already shrinking the target.\n\nThe market is mistaking an operational problem for a fundamental protocol flaw.\n\n$BTC",
-      "likes": 99,
-      "reposts": 7,
-      "replies": 9,
-      "quotes": 0,
-      "topic_tags": [
-        "signatures"
       ]
     },
     {
