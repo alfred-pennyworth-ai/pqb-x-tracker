@@ -1,7 +1,7 @@
 {
   "sample": false,
   "schema_version": 1,
-  "updated_at": "2027-01-02T03:02:56Z",
+  "updated_at": "2027-01-02T03:39:20Z",
   "query_notes": "X search, no retweets: (bitcoin OR btc) + quantum/PQ terms (quantum, post-quantum, bip-360, bip-361, p2mr, shrincs, shrimps, qramp, checksigmux, tripwire, q-day, ml-dsa, sphincs, slh-dsa), relevancy-sorted over the last 14 days and recency-sorted over the last few hours, following result pages; plus relevancy search of major bitcoin/crypto accounts over the last 5 days, following result pages; engagement re-checked by id for existing posts; X news: bitcoin quantum. Engagement filter (Parker's rule): score = likes + 2*reposts + 2*quotes + replies, only posts with score >= 100 are included (no grace period for new posts); replies, other-chain quantum posts, and generic crypto-industry posts that do not concern Bitcoin are dropped; posts older than 14 days are dropped.",
   "posts": [
     {
@@ -360,7 +360,7 @@
       "author_name": "Einstein 👑",
       "created_at": "2026-12-27T10:52:30Z",
       "text": "$269 BILLION IN BITCOIN REMAINS QUANTUM EXPOSED.\n\nOver the past 30 days, 1.77M BTC moved out of quantum vulnerable exposure, marking the largest monthly decline on record.\n\nYet 5.46M BTC remain potentially vulnerable, including coins attributed to Satoshi Nakamoto.\n\nQuantum computing may not be an immediate threat, but preparing Bitcoin for a post quantum future is becoming increasingly important.",
-      "likes": 583,
+      "likes": 582,
       "reposts": 35,
       "replies": 51,
       "quotes": 3,
@@ -714,21 +714,6 @@
       ]
     },
     {
-      "id": "2134126301078528455",
-      "url": "https://x.com/OriginsNetwork_/status/2134126301078528455",
-      "author_handle": "OriginsNetwork_",
-      "author_name": "Origins Network",
-      "created_at": "2026-12-19T03:18:54Z",
-      "text": "A warning with no proof moved the market. The answer came as something anyone can check.\n\nNine Bitcoin developers set January 2027 as the target for draft post-quantum proposals, to be reviewed in public. A first design is already up on the Delving Bitcoin forum.\n\nThat's the right order for any security claim: show the method, then let others try to break it.\n\nIt's the bar we hold for Origins Network too. Security answers come with the work shown.",
-      "likes": 108,
-      "reposts": 3,
-      "replies": 44,
-      "quotes": 0,
-      "topic_tags": [
-        "signatures"
-      ]
-    },
-    {
       "id": "2135345202143404444",
       "url": "https://x.com/Cointelegraph/status/2135345202143404444",
       "author_handle": "Cointelegraph",
@@ -915,7 +900,7 @@
       "author_name": "Solid Intel 📡",
       "created_at": "2026-12-21T20:18:33Z",
       "text": "INTEL: BITGO SAYS OVER 87% OF THE BITCOIN IT HOLDS HAS NO EXPOSED KEYS FOR QUANTUM HACKERS TO TARGET, AIMS FOR 100% BY Q1 2027",
-      "likes": 89,
+      "likes": 88,
       "reposts": 6,
       "replies": 2,
       "quotes": 0,
