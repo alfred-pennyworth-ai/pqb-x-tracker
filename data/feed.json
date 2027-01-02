@@ -1,7 +1,7 @@
 {
   "sample": false,
   "schema_version": 1,
-  "updated_at": "2027-01-02T02:38:22Z",
+  "updated_at": "2027-01-02T03:02:56Z",
   "query_notes": "X search, no retweets: (bitcoin OR btc) + quantum/PQ terms (quantum, post-quantum, bip-360, bip-361, p2mr, shrincs, shrimps, qramp, checksigmux, tripwire, q-day, ml-dsa, sphincs, slh-dsa), relevancy-sorted over the last 14 days and recency-sorted over the last few hours, following result pages; plus relevancy search of major bitcoin/crypto accounts over the last 5 days, following result pages; engagement re-checked by id for existing posts; X news: bitcoin quantum. Engagement filter (Parker's rule): score = likes + 2*reposts + 2*quotes + replies, only posts with score >= 100 are included (no grace period for new posts); replies, other-chain quantum posts, and generic crypto-industry posts that do not concern Bitcoin are dropped; posts older than 14 days are dropped.",
   "posts": [
     {
@@ -69,7 +69,7 @@
       "author_name": "Bitcoin Magazine",
       "created_at": "2026-12-20T20:06:07Z",
       "text": "JUST IN: Michael Saylor lays out his rules for any post-quantum Bitcoin upgrade:\n\n• Options, not requirements • No hard forks • No forcing anyone to move coins • Upgrades as insurance\n\n\"There is no reason to rush post-quantum cryptography into Bitcoin.\" https://t.co/EGx2xAud39",
-      "likes": 1430,
+      "likes": 1431,
       "reposts": 170,
       "replies": 122,
       "quotes": 18,
@@ -603,7 +603,7 @@
       "author_name": "Ash Crypto",
       "created_at": "2026-12-30T21:27:46Z",
       "text": "BREAKING: Bitcoin developers just found a way to make $BTC quantum-resistant without freezing coins.\n\nThis is super bullish for Crypto. https://t.co/R49K2eqHuu",
-      "likes": 8169,
+      "likes": 8170,
       "reposts": 914,
       "replies": 280,
       "quotes": 99,
@@ -705,12 +705,27 @@
       "author_name": "Bull Theory",
       "created_at": "2026-12-30T21:20:58Z",
       "text": "BREAKING: Bitcoin developers just cleared a major roadblock in $BTC’s quantum-security upgrade.\n\nIt future-proofs the network without freezing coins, blocking transactions, or breaking today’s wallets. https://t.co/PTPmxFcTP1",
-      "likes": 2573,
+      "likes": 2574,
       "reposts": 242,
       "replies": 107,
       "quotes": 35,
       "topic_tags": [
         "freeze"
+      ]
+    },
+    {
+      "id": "2134126301078528455",
+      "url": "https://x.com/OriginsNetwork_/status/2134126301078528455",
+      "author_handle": "OriginsNetwork_",
+      "author_name": "Origins Network",
+      "created_at": "2026-12-19T03:18:54Z",
+      "text": "A warning with no proof moved the market. The answer came as something anyone can check.\n\nNine Bitcoin developers set January 2027 as the target for draft post-quantum proposals, to be reviewed in public. A first design is already up on the Delving Bitcoin forum.\n\nThat's the right order for any security claim: show the method, then let others try to break it.\n\nIt's the bar we hold for Origins Network too. Security answers come with the work shown.",
+      "likes": 108,
+      "reposts": 3,
+      "replies": 44,
+      "quotes": 0,
+      "topic_tags": [
+        "signatures"
       ]
     },
     {
