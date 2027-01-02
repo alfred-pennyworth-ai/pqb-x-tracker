@@ -1,7 +1,7 @@
 {
   "sample": false,
   "schema_version": 1,
-  "updated_at": "2027-01-02T15:35:54Z",
+  "updated_at": "2027-01-02T16:31:33Z",
   "query_notes": "X search, no retweets: (bitcoin OR btc) + quantum/PQ terms (quantum, post-quantum, bip-360, bip-361, p2mr, shrincs, shrimps, qramp, checksigmux, tripwire, q-day, ml-dsa, sphincs, slh-dsa), relevancy-sorted over the last 14 days and recency-sorted over the last few hours, following result pages; plus relevancy search of major bitcoin/crypto accounts over the last 5 days, following result pages; engagement re-checked by id for existing posts; X news: bitcoin quantum. Engagement filter (Parker's rule): score = likes + 2*reposts + 2*quotes + replies, only posts with score >= 100 are included (no grace period for new posts); replies, other-chain quantum posts, and generic crypto-industry posts that do not concern Bitcoin are dropped; posts older than 14 days are dropped.",
   "posts": [
     {
@@ -11,7 +11,7 @@
       "author_name": "Watcher Guru",
       "created_at": "2026-12-20T19:13:33Z",
       "text": "JUST IN: Early Bitcoin contributor Adam Back says he thinks Satoshi Nakamoto will move his $BTC following quantum threats.\n\n\"The idea that he's dead or burned his keys, because lots of old coins didn't move - pure speculation.\" https://t.co/aGerI7XV1N",
-      "likes": 5973,
+      "likes": 5974,
       "reposts": 473,
       "replies": 571,
       "quotes": 220,
@@ -53,7 +53,7 @@
       "author_name": "Bitcoin Magazine",
       "created_at": "2026-12-22T21:53:58Z",
       "text": "JUST IN: Bitcoin rips to $48,000 after Anthropic publishes Claude's research on Bitcoin's post-quantum upgrade proposal 🚀 https://t.co/yt0byGKctc",
-      "likes": 2028,
+      "likes": 2027,
       "reposts": 275,
       "replies": 104,
       "quotes": 37,
@@ -430,7 +430,7 @@
       "created_at": "2026-12-30T21:51:11Z",
       "text": "Bitcoin is pumping after devs confirm they can make BTC quantum resistant without freezing coins or blocking transactions. https://t.co/1gDpoZAcBp",
       "likes": 2661,
-      "reposts": 278,
+      "reposts": 277,
       "replies": 139,
       "quotes": 14,
       "topic_tags": [
@@ -603,9 +603,9 @@
       "author_name": "Ash Crypto",
       "created_at": "2026-12-30T21:27:46Z",
       "text": "BREAKING: Bitcoin developers just found a way to make $BTC quantum-resistant without freezing coins.\n\nThis is super bullish for Crypto. https://t.co/R49K2eqHuu",
-      "likes": 8211,
-      "reposts": 917,
-      "replies": 281,
+      "likes": 8214,
+      "reposts": 916,
+      "replies": 283,
       "quotes": 99,
       "topic_tags": [
         "freeze"
@@ -661,8 +661,8 @@
       "author_name": "Adam Back",
       "created_at": "2026-12-30T21:17:22Z",
       "text": "predicated SHRINCS https://t.co/MC5Ws8W92j (name from predicated ARM32 CPU opcodes). another potential building block which may simplify, address some concerns, and has wider compatibility with more output types if desired.\nTL;DR like being able to convert 256k1 OR SHRINCS to 256k1 AND SHRINCS via a soft-fork organized after the bellstone rings on 192k1.",
-      "likes": 610,
-      "reposts": 71,
+      "likes": 611,
+      "reposts": 72,
       "replies": 46,
       "quotes": 4,
       "topic_tags": [
@@ -692,7 +692,7 @@
       "author_name": "James Lavish",
       "created_at": "2026-12-29T21:47:31Z",
       "text": "Unfortunate fact: Bitcoiners can exclaim that banks, services, and other companies are currently being hacked while bitcoin remains untouched, all they want.  But the hard truth is that bitcoin price will not fully recover until there is a clear path to making the protocol ai and quantum proof. It likely will require a successful switchover, too.\n\nWhy? Relentless news stories daily, denouncing bitcoin and crypto as \"possibly\" being vulnerable to attacks right now. Truth or not, the damage has already been done and is being repeated over and over. And so, the vast majority of normal people outside the bitcoin bubble are too scared to own it right now. Period.",
-      "likes": 1255,
+      "likes": 1254,
       "reposts": 61,
       "replies": 364,
       "quotes": 37,
@@ -929,8 +929,8 @@
       "author_name": "The Bitcoin Historian",
       "created_at": "2027-01-02T08:11:00Z",
       "text": "YALE AND NYU CRYPTOGRAPHERS OFFICIALLY SEND A QUANTUM-SAFE #BITCOIN TRANSACTION ON MAINNET\n\nNO SOFT FORK NEEDED\n\nSIGNS IN UNDER 20 SECONDS ON A LAPTOP\n\nTHE QUANTUM THREAT IS DIMINISHING BY THE DAY 🔥 https://t.co/7fCz1vZ7Xm",
-      "likes": 247,
-      "reposts": 33,
+      "likes": 264,
+      "reposts": 35,
       "replies": 32,
       "quotes": 3,
       "topic_tags": []
